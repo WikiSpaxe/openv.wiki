@@ -42,3 +42,4 @@ Beispiel Abfrage Außentemperatur (**GWG_VBEM**)
 * RX: 0E > Außentemperatur 9,4°C
 
 Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
+Die Liste der [Steuerungen](Geräte) findet ihr hier.
