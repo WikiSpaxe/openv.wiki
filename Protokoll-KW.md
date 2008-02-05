@@ -27,6 +27,13 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 
 Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
 
+**Beispiel Geräte Kennung abfragen**
+* TX: 01 F7 00 F8 02
+* RX: 20 98
+* 0x2098 = V200KW2
+
+Die Liste der [Steuerungen](Geräte) findet ihr hier.
+
 **Beispiel Heizkreis A1 auf Sparbetrieb setzen (V200KW2)**
 * TX: 01 F4 23 03 01 01
 * RX: 00 = Bestätigung OK
