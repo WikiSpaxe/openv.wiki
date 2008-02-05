@@ -4,4 +4,29 @@ Wer nicht die ca. 100€ für den original Optolink Adapter ausgeben möchte, ka
 
 Schaltplan 1
 
-![opto-schema1.jpg](files/opto-schema1.jpg)**
+![Schaltplan 1](files/opto-schema1_small.JPG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Schaltplan 2
+![Schaltplan 2](files/opto-schema2.jpg)**
