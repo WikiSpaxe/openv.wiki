@@ -1,1 +1,16 @@
-Protokollbeschreibung KW 
+Protokollbeschreibung KW
+
+Diese Protokoll wird von den Vitotronic Steuerungen der KW Serie unterstützt.
+Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über diese Protokoll angesprochen werden.
+
+**Serielle Schnittstelle (Optolink):**
+
+* 4800 8 E 2, ohne Handshake Protokoll
+
+**Kommunikation (alle Werte in Hex)**
+
+* Vitotronic sendet periodisch 0x05
+* Sofort nach dem Empfang von 0x05 kann ein Telegramm gesendet werden und wird sofort beantwortet.
+* Ehe ein weiters Telegram gesendet werden kann, muss auf erst das naähste 0x5 gewartet werden.
+
+**Telegrammdetails:**
