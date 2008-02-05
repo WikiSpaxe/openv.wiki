@@ -1,1 +1,1 @@
-Einführung und Allgemeine Informationen
+Informationen über die Optolink Schnittstelle
