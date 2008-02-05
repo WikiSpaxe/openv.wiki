@@ -1,6 +1,8 @@
 **Anleitungen zum Eigenbau des Optolink Adapters**
 
 Wer nicht die ca. 100€ für den original Optolink Adapter ausgeben möchte, kann sich auch selbst einen bauen.
+Wichtig für den Nachbau ist, daß der Phototransistor ein Typ für 880nm mit mit einem engen Spektrum ist, um den Einfluß der Status LED zu minimieren.
+
 
 
 ![Schaltplan 1](files/opto-schema1_smallb.JPG)
