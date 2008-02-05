@@ -1,5 +1,5 @@
 Es sind für die Vitotronic Steuerungen 3 Datenprotokolle bekannt:
 
-GWG - Ältere Gaswandgeräte
-KW - Vitotronic Baureihen 50/100/200
-300 - Neuere Geräte wie z.B. Vitodens 300 
+[ GWG](Protokoll-GWG) - Ältere Gaswandgeräte
+[ KW](Protokoll-KW) - Vitotronic Baureihen 50/100/200
+[ 300](Protokoll-300) - Neuere Geräte wie z.B. Vitodens 300
