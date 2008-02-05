@@ -17,4 +17,3 @@ Damit sollte jeder (Hobby-) Programmierer zurechtkommen, das Auslesen eines Wert
 msgbox "Warmwasser Temp.: " & Str(v_control.V_GetReading(V_Temp_WW))*
 
 Die aktuelle Version unterstützt nur da 300 Protokoll
-
