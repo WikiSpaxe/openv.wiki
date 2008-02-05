@@ -5,6 +5,6 @@
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
 * [300](Protokoll-300)
-[Abfrage Adressen](Adressen)
+[Adressen](Adressen)
 [Windows Software](Windows-Software)
 [Linux Software](Linux-Software)
