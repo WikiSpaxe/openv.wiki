@@ -1,4 +1,4 @@
 [Einführung](Einführung)
-[Die Optolink Schnittstelle](Die-Optolink-Schnittstelle)
+[Optolink Schnittstelle](Die-Optolink-Schnittstelle)
 [Protokolle](Protokolle)
-[GWG](Protokoll-GWG)
+* [GWG](Protokoll-GWG)
