@@ -1,1 +1,1 @@
-Anleitungen zum Eigenbau des Optolink adapters 
+Anleitungen zum Eigenbau des Optolink Adapters
