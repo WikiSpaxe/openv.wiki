@@ -1,6 +1,7 @@
 Protokollbeschreibung KW
 
 Diese Protokoll wird von den Vitotronic Steuerungen der KW Serie unterstützt.
+Es ähnelt dem älteren GEG Protokoll, unterstützt jedoch auch Adressen mit 2 Bytes Länge.
 Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über diese Protokoll angesprochen werden.
 
 **Serielle Schnittstelle (Optolink):**
@@ -26,6 +27,6 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 
 Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
 
-Beispiel Heizkreis A1 auf Sparbetrieb setzen (V200KW2)
+**Beispiel Heizkreis A1 auf Sparbetrieb setzen (V200KW2)**
 * TX: 01 F4 23 03 01 01
 * RX: 00 = Bestätigung OK
