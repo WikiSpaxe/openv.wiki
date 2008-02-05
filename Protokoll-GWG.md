@@ -40,3 +40,5 @@ Das älteste bekannte Protokoll ist für die Geräte vom Typ "GasWandGeräte" un
 Beispiel Abfrage Außentemperatur (**GWG_VBEM**)
 * TX: 01 CB 6F 01 04
 * RX: 0E > Außentemperatur 9,4°C
+
+Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
