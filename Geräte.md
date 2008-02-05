@@ -2,9 +2,9 @@ Es gibt eine Vielzahl verschiedener Vitotronic Steuerungen für diverse Geräte.
 Jede Steuerung hat eine eindeutige zwei Byte Lange ID. Die ID kann über die Adresse 0xF8 abgefragt werden.
 Je nach Gerät unterscheiden sich die [Adressen](Adressen) und das [Protokoll](Protokolle).
 
-| Gerät |   ID   | Protokoll |
+| **Gerät** | **ID** | **Protokol**l |
 |----|----|----|
-| GWG_BT2 | 2054 |GWG |
+| GWG_BT2 | 2054 | GWG |
 | GWG_VBEM, GWG_VBT,GWG_VWMS | 2053 | GWG |
 | HV_GWG , HV_V050, HV_V300KW3 | 2000 | GWG |
 | V050HK1M | 20B4 | KW |
@@ -37,5 +37,4 @@ Je nach Gerät unterscheiden sich die [Adressen](Adressen) und das [Protokoll](P
 | VScotHC1 | 20C9 | 300,KW |
 | VScotHC2 | 20CA | 300,KW |
 | VScotHO1 | 20CB | 300,KW |
-
 
