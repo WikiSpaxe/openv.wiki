@@ -11,3 +11,4 @@
 **Internet Shops die den original Optolink Adapter anbieten:**
 * [Löbbeshop](http://www.loebbeshop.de/viessmann/pd2014575903.htm)
 * [HKS Haustechnik](http://www.hkshaustechnik.de/shop/viessmann/viessmann-zubehoer/viessmann-fernbedienungen/viessmann-diagnose-adapter-optolink.html)
+* [www.heizung24-shop.de](https://www.heizung24-shop.de/product_info.php/products_id/1319078)
