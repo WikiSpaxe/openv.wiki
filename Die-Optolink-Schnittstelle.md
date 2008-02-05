@@ -10,5 +10,4 @@ Damit das funktioniert ist es wichtig das Anwendungen beim Öffnen der Schnittst
 Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity, 2 Stopbits (4800,8,E,2) betrieben.
 
 Hardware Handshake wird nicht unterstützt.
-
 Software Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden da sonst eine Datenbyte das zufällig dem XOFF Zeichen entspricht das Handshake stoppen könnte.
