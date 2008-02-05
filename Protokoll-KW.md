@@ -22,4 +22,6 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 
 **Beispiel Abfrage** **Außentemperatur** **(V200KW2)**
 * TX: 01 F7 55 25 02
-* RX: 5B0 > Außentemperatur 9,1°C
+* RX: 5B 00 > Außentemperatur 9,1°C 
+
+Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
