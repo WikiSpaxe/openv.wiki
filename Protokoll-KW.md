@@ -12,7 +12,7 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 
 * Vitotronic sendet periodisch 0x05
 * Sofort nach dem Empfang von 0x05 kann ein Telegramm gesendet werden und wird sofort beantwortet.
-* Ehe ein weiters Telegram gesendet werden kann, muss auf erst das naähste 0x5 gewartet werden.
+* Ehe ein weiteres Telegramm gesendet werden kann, muss auf erst das nächste 0x5 gewartet werden.
 
 **Telegrammdetails:**
 
