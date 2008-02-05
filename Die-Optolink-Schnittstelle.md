@@ -11,3 +11,8 @@ Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity, 2 Stopbits (4800
 
 Hardware Handshake wird nicht unterstützt.
 Software Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden da sonst eine Datenbyte das zufällig dem XOFF Zeichen entspricht das Handshake stoppen könnte.
+
+
+Internet Shops die den original Optolink Adapter anbieten:
+[Löbbeshop](http://www.loebbeshop.de/viessmann/pd2014575903.htm)
+[HKS Haustechnik](http://www.hkshaustechnik.de/shop/viessmann/viessmann-zubehoer/viessmann-fernbedienungen/viessmann-diagnose-adapter-optolink.html)
