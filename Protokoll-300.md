@@ -43,14 +43,14 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 * Empfangen 06 41 07 01 01 55 25 02 07 01 8D
 * Antwort: 0x0107 = 263 = 26.3°
 
-Die Liste der Adressen für die verschiedenen Steuerungen findet ihr hier.
+Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
 
 **Beispiel Geräte Kennung abfragen**
 * Senden 41 05 00 01 00 F8 02 00
 * Empfangen 06 41 07 01 01 00 F8 02 20 B8 DB
 * 0x20B8 = V333MW1
 
-Die Liste der Steuerungen findet ihr hier.
+Die Liste der [Steuerungen](Geräte) findet ihr hier.
 
 **Beispiel Vitodens 333 Betriebsart schreiben:**
 * Senden 41 06 00 02 23 23 01 XY xx
