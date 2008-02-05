@@ -1,6 +1,6 @@
 [Einführung](Einführung)
 [Optolink Schnittstelle](Die-Optolink-Schnittstelle)
-* [Adapter Eigenbau](Adapter-Eigenbau)
+* [Adapter Eigenbau](Adapter-Eigenbau)[Protokolle](Protokolle)
 [Protokolle](Protokolle)
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
