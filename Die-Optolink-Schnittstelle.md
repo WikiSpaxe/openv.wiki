@@ -1,6 +1,6 @@
 Die Kommunikation zwischen der Vitotronic und einem PC oder anderem Gerät findet über die Optolink Schnittstelle statt.
 
-Dies ist eine einfache Serielle Schnittstelle die auf der die RS232 Datenleitungen direkt in Infrarotsignale umgesetzt werden.
+Dies ist eine einfache Serielle Schnittstelle die auf der die RS232 Datenleitungen direkt in 880nm Infrarotsignale umgesetzt werden.
 
 Ein Adapterkabel ist von Viessmann erhältlich kann aber auch [selbst gebaut](Adapter-Eigenbau) werden.
 
