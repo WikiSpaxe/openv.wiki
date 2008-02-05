@@ -5,12 +5,12 @@ Dies ist eine einfache Serielle Schnittstelle auf der die RS232 Datenleitungen d
 Ein Adapterkabel ist von Viessmann erhältlich kann aber auch [selbst gebaut](Adapter-Eigenbau) werden.
 
 Die Speisung des Infrarotadapters erfolgt üblicherweise über die RS232 Schnittstelle des PC.
-Damit das funktioniert ist es wichtig das Anwendungen beim Öffnen der Schnittstelle die "Data Terminal Ready" Leitung auf high setzen, ansonsten hat der Adapter keinen Saft.
+Damit das funktioniert ist es wichtig das Anwendungen beim Öffnen der Schnittstelle die "Data Terminal Ready" Leitung auf high setzen. Hierdurch wird die Spannung an den Adapter angelegt.
 
 Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity, 2 Stopbits (4800,8,E,2) betrieben.
 
 Hardware Handshake wird nicht unterstützt.
-Software Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden da sonst eine Datenbyte das zufällig dem XOFF Zeichen entspricht das Handshake stoppen könnte.
+Software Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden, da sonst eine Datenbyte das zufällig dem XOFF Zeichen entspricht das Handshake stoppen könnte.
 
 
 Internet Shops die den original Optolink Adapter anbieten:
