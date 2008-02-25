@@ -7,7 +7,7 @@ Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling
 Benötigt wird die libxml2.
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
-vcontrold.xml : Programmspezifische Definitionen
+[ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
 [ vito.xml](vito.xml): Definition der Kommandos und Devices (hier im [SVN](http://openv.de/svn/xml/))
 
 
