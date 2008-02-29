@@ -5,7 +5,7 @@ Aktuelle Version im [SVN](http://openv.de/svn/xml).
 Diese Konfiguratinsdatei dient zur programm-unabhängigen Definition von Kommandos für die Vitotronic [Protokolle](Protokolle).
 Da es sowohl protokoll- als auch anlagespezifischen Unterschiede gibt, wurde hier ein felxibler Ansatz gewählt.
 
-Möchte eine Programm dieses Format nutzen, finden sich hier weitere Infomationen.
+Möchte eine Programm dieses Format nutzen, finden sich [hier](Voraussetzungen) weitere Infomationen.
 
 
 ## Abschnitte: 
@@ -32,7 +32,7 @@ definiert die Kommandos pro Device.
 Die einzelnen Befehle unterscheiden sich sowohl vom Anlagentyp (<device>), als auch vom verwendeten Protokoll. Um hier eine einfache und übersichtliche Konfiguration zu ermöglichen, wurde folgendes Format gewählt:
   1. Es gibt pro Befehl ein Default Konfiguration, die für alle nicht explizit aufgeführten Devices gilt.
   1. Benötigt ein bestimmter Anlagentyp eine spezielle Konfiguration, wird diese unterhalb der default Konfiguration aufgeführt
-  1. Unterstütz eine Anlage bestimmte Befehle nicht, so wird dies durch eine leere Devicekonfiguration definiert. 
+  1. Unterstütz eine Anlage bestimmte Befehle nicht, so wird dies durch eine leere Devicekonfiguration definiert.
 
 Da nicht alle Befehle lesend und schreibend genutzt werden können, wird jeder Befehl explizit für lesend oder schreibend definiert. Dies geschieht durch Angabe des Protokoll-Kommandos (s.u.)
 
@@ -44,7 +44,7 @@ Die Definiton eines Befehls besteht aus der Angabe der Adresse, der Anzahl der B
 **addr:** Adresse als 4Byte Hex (siehe [Adressen](Adressen))
 **len:** Die Anzahl der zu lesenden oder schreibenden Bytes
 **unit:** Die Einheit des Wertes. Diese Einheit muss programmspezifisch zur Verfügung gestellt werden.
-## **** die zu definierenden Units müssen noch mit Beschreibung aufgeführt werden **** 
+## die zu definierenden Units müssen noch mit Beschreibung aufgeführt werden 
 **description:** Eine Beschreibung des Befehls
 
 Beispiel:
@@ -80,8 +80,8 @@ Steht bei einer bestimmte Anlage einen Befehl nicht zur Verfügung, so wird dies
 <command name='gettempA' protocmd='getaddr'>
             --- default Konfig
              <device ID="2098">
-	         --- Device spezifische Konfig
- 	      </device>
+             --- Device spezifische Konfig
+           </device>
              <device ID="2053"/>
 
 ```
