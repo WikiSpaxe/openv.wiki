@@ -1,13 +1,33 @@
 Die Konfiguration des Daemons erfolgt mit XML-Dateien.
-Programmspezifische Konfigurationen sind in der datei **vcontrold.xml** angelegt, kommandospezifische Konfigurationen finden sich in der Datei [vito.xml](vito.xml).
+Programmspezifische Konfigurationen sind in der datei vcontrold.xml angelegt, kommandospezifische Konfigurationen finden sich in der Datei [vito.xml](vito.xml).
 vcontrold.xml inkludiert die Datei vito.xml mittels XInclude.
 
 Die Datei gliedert sich in drei Hauptabschnitte:
-**<unix>:** Maschinennahe Konfigurationen
-**<units>**: Einheiten zur implizierten Umrechnung, hierauf wird in der vito.xml mit dem **<unit> Tag** des Kommandos verwiesen.
-**<protocols>**: Protokoll-spezifische Definition der **protocmd-Kommados** (in vito.xml). Hier werden die verschiedenen Definitionen für die Kommandos getaddr (und später setaddr) definiert).
+<unix>: Maschinennahe Konfigurationen
+<units>: Einheiten zur implizierten Umrechnung, hierauf wird in der vito.xml mit dem <unit> Tag des Kommandos verwiesen.
+<protocols>: Protokoll-spezifische Definition der protocmd-Kommados (in vito.xml). Hier werden die verschiedenen Definitionen für die Kommandos getaddr (und später setaddr) definiert).
 
-### **Abschnitt unix:**=== 
+## Abschnitt unix: 
+**serial:**
+**tty:**Der Name des ttys zur Kommunikation mit der Anlage.
+Hier kann auch eine *IP-Adresse:Port* statt eines Unix devices (z.B. */dev/ttyS0*) angegeben werden.
+Dieser Wert wird durch den Kommandozeilenschalter -h überschrieben.
+Der Kommandozeilenschalter -h überschreibt diesen Wert
+**net**:
+**port:** Der zu öffnende TCP Port für Cli Anfragen.
+Diese Konfiguration wird durch den Kommandozeilenschalter -p überschrieben
+
+**logging**:
+**file:** Name der Log-Datei
+Dieser Wert wird durch den Kommandozeilenschalter -l überschrieben
+**syslog:** Nutzung syslog y=yes, n=no
+Die Syslog Nutzunh kann durch den Schalter -s unabhängig eingeschaltet werden
+**debug:** Ausgabe von Debug Meldungen y=yes, n=no
+
+**device:** Definition des Device Typs. Dies referenziert auf die [vito.xml](vito.xml) und legt das verwendete Protokoll und die
+Zur Verfügung stehenden Befehle fest.
+
+### **Beipsiel:**=== 
 ```xml
 
 <unix>
@@ -30,7 +50,8 @@ Die Datei gliedert sich in drei Hauptabschnitte:
 
 ```
 
-===**Abschnitt units:** 
+====(Zu den folgenden Abschnitten siehe auch [hier.](Voraussetzungen)) 
+==**Abschnitt units:**== 
 **abbrev:** Abkürzung der unit, auf dieses Abkürzung wird mit dem <unit> Tag in <comand> der vito.xml referenziert.
 **calc:** Hier können arithmetische Ausdrücke zur Umrechnung angegeben werden. Zur Zeit sind + - * / ( ) in beliebiger Schachtelung möglich. Als Variablen stehen zur Verfügung:
 * B0...B9 -> zurückgelieferte Bytes der Abfrage
@@ -61,7 +82,9 @@ Zusatztext, der hinter dem Ergebnis ausgegeben wird
 ```
 
 Es können beliebige Units definiert werden.
-### Abschnitt protocols: 
+
+
+## Abschnitt protocols: 
 
 **macro**: Definition von zu sendenden Befehlen, die unter dem Makro Name in <send> des Kommandos in diesem Abschnitt angegeben werden können.
 **commands:** Defintion von Protokoll-Kommandos, die zur direkten Kommunikation mit der Anlage genutzt werden
