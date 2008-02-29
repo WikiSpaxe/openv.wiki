@@ -1,20 +1,98 @@
-**vito.xml:** Programm-unabhängige XML Konfigurationsdatei. Aktuelle Version im [SVN](http://openv.de/svn/xml).
-(Die Konfiguration für vcontrold fidet sich [hier](vcontrold.xml))
+# **vito.xml:** Programm-unabhängige XML Konfigurationsdatei. 
+Aktuelle Version im [SVN](http://openv.de/svn/xml).
+(Die Konfiguration für vcontrold findet sich [hier](vcontrold.xml))
 
-Abschnitte:
-<devices>:
-definiert die unterstützten Anlagentypen
+Diese Konfiguratinsdatei dient zur programm-unabhängigen Definition von Kommandos für die Vitotronic [Protokolle](Protokolle).
+Da es sowohl protokoll- als auch anlagespezifischen Unterschiede gibt, wurde hier ein felxibler Ansatz gewählt.
 
-<commands>
-definiert die Kommandos pro Device.
+Möchte eine Programm dieses Format nutzen, finden sich hier weitere Infomationen.
 
 
-**** genaueres folgt noch *
+## Abschnitte: 
+===<devices>:=== 
+definiert die unterstützten [Anlagentypen](Geräte).
+Folgende Attribute müssen pro **<device>** definiert werden:
+**ID:** Die interne ID der Anlage. Die Referenzierung der Befehle findet an Hand dieser ID statt.
+**name:** Der interne Name der Anlage, Dieser Namen dient nur zur Information.
+**protocol:** Mit diesem Attribut wird das Protokoll und die damit verbundenen internen Befehle *getaddr* und *setaddr* definiert.
 
-Beispiel:**
+Beispiel:
 ```xml
 
-**<vito>
+  <device ID="2098" name="V200KW2" protocol="KW2"/>
+
+```
+
+
+Die Definition der einzelnen Protokolle und die dort verwendeten Byte folgen zum Lesen und Schreiben der Adressen werden nicht in dieser Datei definiert, sondern müssen programmabhängig gelöst werden.
+(In der Datei [vcontrold.xml](vcontrold.xml) wird dies z.B, auch in XML realisiert, eine hardkodierte Lösung ist aber ebenso vorstellbar).
+
+**<commands>**
+definiert die Kommandos pro Device.
+Die einzelnen Befehle unterscheiden sich sowohl vom Anlagentyp (<device>), als auch vom verwendeten Protokoll. Um hier eine einfache und übersichtliche Konfiguration zu ermöglichen, wurde folgendes Format gewählt:
+  1. Es gibt pro Befehl ein Default Konfiguration, die für alle nicht explizit aufgeführten Devices gilt.
+  1. Benötigt ein bestimmter Anlagentyp eine spezielle Konfiguration, wird diese unterhalb der default Konfiguration aufgeführt
+  1. Unterstütz eine Anlage bestimmte Befehle nicht, so wird dies durch eine leere Devicekonfiguration definiert. 
+
+Da nicht alle Befehle lesend und schreibend genutzt werden können, wird jeder Befehl explizit für lesend oder schreibend definiert. Dies geschieht durch Angabe des Protokoll-Kommandos (s.u.)
+
+Ein **command** hat folgende Attribute:
+**name**: Mit diesem Namen wird der Befehl angesprochen
+**protocmd:** Das benutzte interne Protokollkommando (*getaddr* oder *setaddr*)
+
+Die Definiton eines Befehls besteht aus der Angabe der Adresse, der Anzahl der Bytes und die Art der Interpretation dieses Wertes.
+**addr:** Adresse als 4Byte Hex (siehe [Adressen](Adressen))
+**len:** Die Anzahl der zu lesenden oder schreibenden Bytes
+**unit:** Die Einheit des Wertes. Diese Einheit muss programmspezifisch zur Verfügung gestellt werden.
+## **** die zu definierenden Units müssen noch mit Beschreibung aufgeführt werden **** 
+**description:** Eine Beschreibung des Befehls
+
+Beispiel:
+```xml
+
+<command name='gettempA' protocmd='getaddr'>
+             <addr>0800</addr>
+             <len>2</len>
+             <unit>UT</unit>
+             <description>Ermittle die Aussentemeratur in Grad C</description>
+
+```
+
+
+benötigt eine anderer Anlagentyp andere Konfigurationen für den gleichen Befehl, so wird dies unterhalb der default Konfiguration aufgeführt:
+```xml
+
+<commands>
+        <command name='gettempA' protocmd='getaddr'>
+             .... default Konfig
+             <device ID="2098">
+                  <addr>5525</addr>
+                  <len>2</len>
+                  <unit>UT</unit>
+             </device>
+
+```
+
+
+Steht bei einer bestimmte Anlage einen Befehl nicht zur Verfügung, so wird dies so definiert:
+```xml
+
+<command name='gettempA' protocmd='getaddr'>
+            --- default Konfig
+             <device ID="2098">
+	         --- Device spezifische Konfig
+ 	      </device>
+             <device ID="2053"/>
+
+```
+
+
+
+
+Gesmatbeispiel
+```xml
+
+<vito>
   <devices>
         <device ID="2098" name="V200KW2" protocol="KW2"/>
         <device ID="2053" name="GWG_VBEM" protocol="GWG"/>
@@ -45,7 +123,7 @@ Beispiel:**
              </device>
         </command>
   </commands>
-</vito>**
+</vito>
 
 
 ```
