@@ -52,7 +52,7 @@ Die Ausgabe von stderr sollte dafür umgeleitet werden:
 ```
 
 Dies lässt sich mitt der Option -x noch eleganter lösen.
-Der generierte Output wird in die angegebene Dateu geschrieben und diese wird anschließend ausgeführt. Der return Wert von vclient wird vom Return Wert des generierten Scriptes übernommen.
+Der generierte Output wird in die angegebene Dateu geschrieben und diese wird anschließend ausgeführt. Der Return Wert von vclient wird vom Return Wert des generierten Scriptes übernommen.
 ```
 
 cat sh-example.tmpl
