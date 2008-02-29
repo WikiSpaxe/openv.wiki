@@ -1,4 +1,4 @@
-## **Linux Software** 
+# **Linux Software** 
 
 Motivation war die Nutzung einer embedded Lösung wie den [NSLU2](http://www.nslu2-linux.org/) für die Kommunikation und Sammlung von Messwerten.
 In Rahmen dieses Projektes sind zur Zeit zwei C-Programme enstanden, die sich auf jedem beliebigen Linux kompilieren lassen sollten.
