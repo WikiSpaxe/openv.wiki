@@ -1,13 +1,15 @@
 # **vclient-** Client Programm zu Kommunikation mit dem [vcontrold](vcontrold). 
 
 **Aufruf:**
-vclient -h <ip:port> [-c <command1,command2,..>] [-f <commandfile>] [-s <csv-Datei>] [-t <Template-Datei>] [-v]
+vclient -h <ip:port> [-c <command1,command2,..>] [-f <commandfile>] [-s <csv-Datei>] [-t <Template-Datei>] [-o <outpout Datei> [-x exec-Datei>][-v]
 
 -h : IP:Port des vcontrold
 -c: Liste von auszuführenden Kommandos, durch Komma getrennt
 -f: Optional Datei mit Kommandos, pro Zeile ein Kommando
 -s: Ausgabe des Ergebnisses im CSV Format zur Weiterverarbeitung
 -t: Template, Variablen werden mit zurückgelieferten Werten ersetzt.
+-o Output, der stdout Output wird in die angegebene Datei geschrieben
+-x Das umgesetzte Template (-t) wird in die angegebene Datei geschrieben und anschließend ausgeführt.
 -v: Verbose Modus zum testen
 
 ## Template Modus 
@@ -46,6 +48,31 @@ Die Ausgabe von stderr sollte dafür umgeleitet werden:
 ```
 
 ./vclient -h 127.0.0.1:1234 -t sql.tmpl -c gettempA,gettempWW 2>/dev/null  |mysql -D vito
+
+```
+
+Dies lässt sich mitt der Option -x noch eleganter lösen.
+Der generierte Output wird in die angegebene Dateu geschrieben und diese wird anschließend ausgeführt. Der return Wert von vclient wird vom Return Wert des generierten Scriptes übernommen.
+```
+
+cat sh-example.tmpl
+#!/bin/sh
+echo "Das ist ein Beispiel eines ausfuehrbaren Scriptes"
+echo "Kommando 1: $C1 Kommando 2: $C2"
+echo "rrdb Update machen wir mit: update \$db N:$1:$2"
+
+```
+
+Der \ bewirkt, dass die Variable nicht betrachtet wird.
+Nun setzen wir auf Shell Ebene die Variable $db und führen vlient mit dem Schalter -x aus:
+```
+
+export db='VITODB'
+
+./vclient -h 127.0.0.1:1234 -c gettempA,gettempWW -t sh-example.tmpl **-x sh-example.sh**
+Das ist ein Beispiel eines ausfuehrbaren Scriptes
+Kommando 1: gettempA Kommando 2: gettempWW
+rrdb Update machen wir mit: update VITODB N:-2.600000:54.299999
 
 ```
 
