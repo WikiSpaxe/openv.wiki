@@ -43,8 +43,7 @@ Ein **command** hat folgende Attribute:
 Die Definiton eines Befehls besteht aus der Angabe der Adresse, der Anzahl der Bytes und die Art der Interpretation dieses Wertes.
 **addr:** Adresse als 4Byte Hex (siehe [Adressen](Adressen))
 **len:** Die Anzahl der zu lesenden oder schreibenden Bytes
-**unit:** Die Einheit des Wertes. Diese Einheit muss programmspezifisch zur Verfügung gestellt werden.
-## die zu definierenden Units müssen noch mit Beschreibung aufgeführt werden 
+**unit:** Die Einheit des Wertes. Diese Einheit muss [programmspezifisch](Voraussetzungen) zur Verfügung gestellt werden.
 **description:** Eine Beschreibung des Befehls
 
 Beispiel:
