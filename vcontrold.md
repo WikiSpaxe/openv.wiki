@@ -1,6 +1,8 @@
-**vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
+## vcontrold - Linux Daemon für Vito Kommunikation 
+
+**controld** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
 Die Konfiguration erfolgt über XML-Dateien.
-Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem vclient Programm angespochen werden kann.
+Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
 
 Der Quelltext kann im [SVN](http://openv.de/svn/vcontrold/) heruntergeladen werden.
 Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).
