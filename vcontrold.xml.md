@@ -38,9 +38,9 @@ Zur Verfügung stehenden Befehle fest.
         </serial>
         <net>
                 <port>1234</port>
-		<allow ip='127.0.0.1'/>
+        	<allow ip='127.0.0.1'/>
                 <allow ip='192.168.1.0/24'/>
- 	</net>
+     </net>
         <logging>
                 <file>/tmp/vcontrold.log</file>
                 <syslog>y</syslog>
@@ -117,15 +117,15 @@ Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
                 <macro name='GETADDR'>
                     <command>SEND 01 F7</command>
                 </macro>
-		<macro name='SETADDR'>
+        <macro name='SETADDR'>
                     <command>SEND 01 F4</command>
                 </macro>
-	 </macros>
+     </macros>
           <commands>
                 <command name="getaddr">
                      <send>SYNC;GETADDR $addr $len;RECV $len $unit</send>
                 </command>
-		<command name="setaddr">
+        <command name="setaddr">
                      <send>SYNC;SETADDR $addr $len;SEND BYTES $unit;RECV 1</send>
                 </command>
 
