@@ -16,6 +16,7 @@ Der Kommandozeilenschalter -h überschreibt diesen Wert
 **net**:
 **port:** Der zu öffnende TCP Port für Cli Anfragen.
 Diese Konfiguration wird durch den Kommandozeilenschalter -p überschrieben
+**allow ip**: Angabe der IP-Adresse und optionaler Size, für die Verbindungen erlaubt sind
 
 **logging**:
 **file:** Name der Log-Datei
@@ -37,7 +38,9 @@ Zur Verfügung stehenden Befehle fest.
         </serial>
         <net>
                 <port>1234</port>
-        </net>
+		<allow ip='127.0.0.1'/>
+                <allow ip='192.168.1.0/24'/>
+ 	</net>
         <logging>
                 <file>/tmp/vcontrold.log</file>
                 <syslog>y</syslog>
@@ -53,7 +56,11 @@ Zur Verfügung stehenden Befehle fest.
 ====(Zu den folgenden Abschnitten siehe auch [hier.](Voraussetzungen)) 
 ==**Abschnitt units:**== 
 **abbrev:** Abkürzung der unit, auf dieses Abkürzung wird mit dem <unit> Tag in <comand> der vito.xml referenziert.
-**calc:** Hier können arithmetische Ausdrücke zur Umrechnung angegeben werden. Zur Zeit sind + - * / ( ) in beliebiger Schachtelung möglich. Als Variablen stehen zur Verfügung:
+**calc:**
+Hier können arithmetische Ausdrücke zur Umrechnung angegeben werden. Zur Zeit sind + - * / ( ) in beliebiger Schachtelung möglich. Als Variablen stehen zur Verfügung:
+Attribute:
+* **get** : Wandlung bei Abfrage eines Wertes
+* **set:** Wandlung beim Setzen eines Wertes
 * B0...B9 -> zurückgelieferte Bytes der Abfrage
 * V -> Value unter Berücksichtigung des Types <type>
 **type:** Typ der zurückgelieferten Bytes. Zur zeit sind implementiert:
@@ -72,7 +79,7 @@ Zusatztext, der hinter dem Ergebnis ausgegeben wird
 <units>
         <unit name='Temperatur'>
            <abbrev>UT</abbrev>
-           <calc> V/10 </calc>
+           <calc get='V/10' set='V*10'/>
            <type>short</type>
            <entity>Grad Celsius</entity>
         </unit>
@@ -93,7 +100,8 @@ Folgende Kommandos stehen zur Verfügung:
 * SEND <BYTES in Hex>
 * WAIT <BYTES in Hex>
 * RECV <Anzahl Bytes> <optional Unit aus <unit><abbrev>>
-* PAUSE <ms>>
+* PAUSE <ms>
+* SEND BYTES <unit> -> Sende gewandelten Wert als Bytes an die Anlage. Wanldung nach angegebener <unit>
 Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
 * $addr -> vito.xml-><command><addr>
 * $len ->vito.xml-><command><len>
@@ -109,14 +117,53 @@ Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
                 <macro name='GETADDR'>
                     <command>SEND 01 F7</command>
                 </macro>
-          </macros>
+		<macro name='SETADDR'>
+                    <command>SEND 01 F4</command>
+                </macro>
+	 </macros>
           <commands>
                 <command name="getaddr">
                      <send>SYNC;GETADDR $addr $len;RECV $len $unit</send>
                 </command>
-          </commands>
+		<command name="setaddr">
+                     <send>SYNC;SETADDR $addr $len;SEND BYTES $unit;RECV 1</send>
+                </command>
+
+ </commands>
       </protocol>
 </protocols>
+
+```
+
+==Wandlung von Werten beim Setzen (SEND BYTES)== 
+Wird das Kommando SEND BYTES genutzt, wird der übergebene Wert nach den Angaben der <unit> gewandelt und als Bytes in der Darstellung <type> an die Anlage gesendet.
+Beispiel:
+```
+
+vctrld>detail settempWW
+settempWW: SEND 04;WAIT 05;SEND 01 F4 08 04 02;SEND BYTES UT;RECV 1
+        Unit: Temperatur
+        Type: short
+        Calc: V*10
+        Einheit: Grad Celsius
+vctrld>debug on
+vctrld>settempWW 53.4
+DEBUG:Sun Mar  2 14:42:55 2008 : Befehl: settempWW 53.4
+DEBUG:Sun Mar  2 14:42:55 2008 : ClI Net: verbunden 192.168.1.112:3000 (FD:7)
+DEBUG:Sun Mar  2 14:42:55 2008 : >SEND: 04
+DEBUG:Sun Mar  2 14:42:55 2008 : Warte auf 05
+DEBUG:Sun Mar  2 14:42:55 2008 : <RECV: 06
+DEBUG:Sun Mar  2 14:42:58 2008 : <RECV: 05
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 01
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: F4
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 08
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 04
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 02
+DEBUG:Sun Mar  2 14:42:58 2008 : Send Exp:V*10 [V=53.400002]
+DEBUG:Sun Mar  2 14:42:58 2008 : Typ: short (Bytes: 16 02 )
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 16
+DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 02
+
 
 ```
 
