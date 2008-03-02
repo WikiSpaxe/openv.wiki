@@ -31,6 +31,30 @@ vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n]
 *close*: schließe Kommunikationskanal zur Analage (wird nach <comman> offen gehalten)
 *debug on|off*:Zeigt Debug Meldungen (Kommunikation mit der Anlage) an und wieder ab.
 *unit on|off*: Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
+Bei Kommandos, die setaddr verwenden, können so die Hex Werte beim Aufruf mit angegeben werden.
+```
+
+vctrld>unit off
+DEBUG:Sun Mar  2 14:44:32 2008 : Befehl: unit off
+vctrld>settempWW 01 FF
+DEBUG:Sun Mar  2 14:44:41 2008 : Befehl: settempWW 01 FF
+DEBUG:Sun Mar  2 14:44:41 2008 : ClI Net: verbunden 192.168.1.112:3000 (FD:7)
+DEBUG:Sun Mar  2 14:44:41 2008 : >SEND: 04
+DEBUG:Sun Mar  2 14:44:41 2008 : Warte auf 05
+DEBUG:Sun Mar  2 14:44:41 2008 : <RECV: 06
+DEBUG:Sun Mar  2 14:44:44 2008 : <RECV: 05
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: 01
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: F4
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: 08
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: 04
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: 02
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: 01
+DEBUG:Sun Mar  2 14:44:44 2008 : >SEND: FF
+
+
+```
+
+
 
 **Beispielsession:**
 ```
