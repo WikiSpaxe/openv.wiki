@@ -64,15 +64,18 @@ Der zurückgelelieferte Wert ist als 2 Byte **signed short** zu interpretieren. 
 ### Liste der Units 
 | Name (<unit>) | Datentyp | Bytes | Berechnung | Beschreibung |
 |----|----|----|----|----|
-| U**T** | signed short | 2 | * 0.1 | **T**emperatur mit einer Nachkommastelle |
-| U**P** |   | 2 | * 1 | **P**rozentwert 0..100% |
-| U**B** |   | 1 | * 1 | **B**oolean 0 oder 1 (Pumpenstatus) |
-| U**C** |   | 4 | * 1 | **C**ounter (Zähler) |
-| U**T** |   | 4 | * 1 | **T**ime (Sekundenzähler) |
-| U**D** |   | 8 |   | **D**atum im Format <span class="citation">YY YY MM DD WT HH MM SS (WT= Wochentag 0=Montag)
-</span> |
+| UT | signed short | 2 | * 0.1 | Temperatur mit einer Nachkommastelle |
+| PR | short | 2 | * 1 | Prozentwert 0..100% |
+| ST | (unsigned) char | 1 | * 1 | Status Boolean 0 oder 1 |
+| CO | (unsinged) int | 4 | * 1 | Counter (Zähler) |
+| CS | (unsigned) int | 4 | / 3600 | **S**ekundenzähler (/3600 in h) |
+| CT | cycletime | n*2 |   | CycleTime<span class="citation">, Schaltzeiten
+(h <<3 + Min DIV 10)
+</span>An / Aus jeweils ein Byte |
+| BA | enum | 1 |   | Betriebsart |
+| RT | enum | 1 |   | Return Status beim Setzen |
 
 
-*** fehlt noch: Datentypen und Beispiele mi entsprechender Interpretation *****
+*** fehlt noch: Datentypen und Beispiele mit entsprechender Interpretation *
 
 Die Linux Implementierung [vcontrold](vcontrold) löst die Unit-Definition in Form eines generischen Ansatzes. Hier können die verwendeten Units in der Datei [vcontrold.xml](vcontrold.xml) definiert werden. Da es aber z.B. beim Datum kein arithmetisch berechenbares Format gibt, müssen auch hier solche Formate hardcodiert gelöst werden.
