@@ -38,7 +38,7 @@ Zur Verfügung stehenden Befehle fest.
         </serial>
         <net>
                 <port>1234</port>
-        	<allow ip='127.0.0.1'/>
+            <allow ip='127.0.0.1'/>
                 <allow ip='192.168.1.0/24'/>
      </net>
         <logging>
@@ -70,8 +70,49 @@ Attribute:
 * ushort -> 2 Bytes, intern unsigned short
 * int -> 4 Bytes, intern signed int
 * uint -> 4 Bytes, intern unsigned int
-* später: date für 8 byte Datum
-* ...
+* cycletime -> 2 x n Bytes: An/Aus Schaltzeit 
+```
+
+ <unit name='CycleTime'>
+           <abbrev>CT</abbrev>
+           <type>cycletime</type>
+ </unit>
+
+$ ./vclient -h 127.0.0.1:1234 -c 'detail getSchaltMon,getSchaltMon'
+detail getSchaltMon:
+getSchaltMon: SEND 04;WAIT 05;SEND 01 F7 20 00 08;RECV 08 CT
+        Unit: CycleTime (CT)
+          Type: cycletime
+          Calc: (null)
+          Einheit: (null)
+getSchaltMon:
+1:An:06:00  Aus:09:00
+2:An:18:30  Aus:19:30
+3:An:21:00  Aus:22:20
+4:An:--     Aus:--
+
+
+```
+
+
+* enum -> Aufzählungstypen (Übersetzung Bytes in Text), Es können beliebige Bytefolgen (in Hex, Leerzeichen getrennt) angegeben werden. Der Deafult Wert wird durch weglassen des Attributs bytes definiert.
+```xml
+
+ <unit name='BetriebsArt'>
+           <abbrev>BA</abbrev>
+           <type>enum</type>
+           <enum bytes='00' text='AUS'/>
+           <enum bytes='01' text='WW'/>
+           <enum bytes='02' text='H+WW'/>
+           <enum bytes='03' text='RED'/>
+           <enum bytes='04' text='NORM'/>
+           <enum text='UNKNOWN'/>
+ </unit>
+
+
+```
+
+
 **entity:**
 Zusatztext, der hinter dem Ergebnis ausgegeben wird
 ```xml
