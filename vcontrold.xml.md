@@ -70,7 +70,7 @@ Attribute:
 * ushort -> 2 Bytes, intern unsigned short
 * int -> 4 Bytes, intern signed int
 * uint -> 4 Bytes, intern unsigned int
-* cycletime -> 2 x n Bytes: An/Aus Schaltzeit 
+* cycletime -> 2 x n Bytes: An/Aus Schaltzeit
 ```
 
  <unit name='CycleTime'>
@@ -204,6 +204,49 @@ DEBUG:Sun Mar  2 14:42:58 2008 : Send Exp:V*10 [V=53.400002]
 DEBUG:Sun Mar  2 14:42:58 2008 : Typ: short (Bytes: 16 02 )
 DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 16
 DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 02
+
+
+```
+
+Beispiel mit Interpretation des Rückgabewerte:
+```
+
+$ ./vclient -h 127.0.0.1:1234 -c 'detail setTempWWsoll,debug on,setTempWWsoll 54.3'
+detail setTempWWsoll:
+setTempWWsoll: SEND 04;WAIT 05;SEND 01 F4 63 00 02;SEND BYTES UT;RECV 1 RT
+        Unit: Temperatur (UT)
+          Type: short
+          Calc: V*10
+          Einheit: Grad Celsius
+        Unit: ReturnStatus (RT)
+          Type: enum
+          Calc: (null)
+          Einheit: (null)
+          Enum Bytes:00 Text:OK
+          Enum Bytes:05 Text:SYNC (NOT OK)
+          Enum Bytes:<default> Text:NOT OK
+debug on:
+
+setTempWWsoll 54.3:
+DEBUG:Tue Mar 11 20:28:38 2008 : Befehl: setTempWWsoll 54.3
+DEBUG:Tue Mar 11 20:28:38 2008 : ClI Net: verbunden 192.168.1.112:3000 (FD:6)
+DEBUG:Tue Mar 11 20:28:38 2008 : Send Exp:V*10 [V=54.299999]
+DEBUG:Tue Mar 11 20:28:38 2008 : Typ: short (Bytes: 1F 02 )
+DEBUG:Tue Mar 11 20:28:38 2008 : >SEND: 04
+DEBUG:Tue Mar 11 20:28:38 2008 : Warte auf 05
+DEBUG:Tue Mar 11 20:28:38 2008 : <RECV: 06
+DEBUG:Tue Mar 11 20:28:41 2008 : <RECV: 05
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: 01
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: F4
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: 63
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: 00
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: 02
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: 1F
+DEBUG:Tue Mar 11 20:28:41 2008 : >SEND: 02
+DEBUG:Tue Mar 11 20:28:41 2008 : <RECV: 00
+DEBUG:Tue Mar 11 20:28:41 2008 : 00 -> OK
+DEBUG:Tue Mar 11 20:28:41 2008 : OK
+OK
 
 
 ```
