@@ -16,7 +16,7 @@
 [Linux Software](Linux-Software)
 * [vcontrold](vcontrold)
 * [ Konfig vcontrold](vcontrold.xml)
-* [vclient](vito.xml)
+* [vclient](vclient)
 * [XML-Konfiguration](vito.xml)
 * [ Hinweise XML Konfig](Voraussetzungen)
 [Links](Links)
