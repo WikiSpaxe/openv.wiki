@@ -9,7 +9,7 @@ vclient -h <ip:port> [-c <command1,command2,..>] [-f <commandfile>] [-s <csv-Dat
 -s: Ausgabe des Ergebnisses im CSV Format zur Weiterverarbeitung
 -t: Template, Variablen werden mit zurückgelieferten Werten ersetzt.
 -o Output, der stdout Output wird in die angegebene Datei geschrieben
--x Das umgesetzte Template (-t) wird in die angegebene Datei geschrieben und anschließend ausgeführt.
+-x Das umgewandelte Template (-t) wird in die angegebene Datei geschrieben und anschließend ausgeführt.
 -v: Verbose Modus zum testen
 
 ## Template Modus 
@@ -69,7 +69,7 @@ Nun setzen wir auf Shell Ebene die Variable $db und führen vlient mit dem Schal
 
 export db='VITODB'
 
-./vclient -h 127.0.0.1:1234 -c gettempA,gettempWW -t sh-example.tmpl **-x sh-example.sh**
+./vclient -h 127.0.0.1:1234 -c gettempA,gettempWW -t sh-example.tmpl -x sh-example.sh
 Das ist ein Beispiel eines ausfuehrbaren Scriptes
 Kommando 1: gettempA Kommando 2: gettempWW
 rrdb Update machen wir mit: update VITODB N:-2.600000:54.299999
