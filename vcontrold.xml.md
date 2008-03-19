@@ -98,44 +98,42 @@ getSchaltMon:
 * errstate -> 9 Bytes 1. Byte Fehlercode (enum Auswertung) 8 Byte systime
 
 
-```
-
-
 
 * enum -> Aufzählungstypen (Übersetzung Bytes in Text), Es können beliebige Bytefolgen (in Hex, Leerzeichen getrennt) angegeben werden. Der Deafult Wert wird durch weglassen des Attributs bytes definiert.
-[[code format="xml"]]
- <unit name='BetriebsArt'>
-           <abbrev>BA</abbrev>
-           <type>enum</type>
-           <enum bytes='00' text='AUS'/>
-           <enum bytes='01' text='WW'/>
-           <enum bytes='02' text='H+WW'/>
-           <enum bytes='03' text='RED'/>
-           <enum bytes='04' text='NORM'/>
-           <enum text='UNKNOWN'/>
- </unit>
+```xml
+
+<unit name='BetriebsArt'>
+<abbrev>BA</abbrev>
+<type>enum</type>
+<enum bytes='00' text='AUS'/>
+<enum bytes='01' text='WW'/>
+<enum bytes='02' text='H+WW'/>
+<enum bytes='03' text='RED'/>
+<enum bytes='04' text='NORM'/>
+<enum text='UNKNOWN'/>
+</unit>
 
 
 ```
 
 
 **entity:**
-Zusatztext, der hinter dem Ergebnis ausgegeben wird
+ Zusatztext, der hinter dem Ergebnis ausgegeben wird
 ```xml
 
 <units>
-        <unit name='Temperatur'>
-           <abbrev>UT</abbrev>
-           <calc get='V/10' set='V*10'/>
-           <type>short</type>
-           <entity>Grad Celsius</entity>
-        </unit>
-  </units>
+<unit name='Temperatur'>
+<abbrev>UT</abbrev>
+<calc get='V/10' set='V*10'/>
+<type>short</type>
+<entity>Grad Celsius</entity>
+</unit>
+</units>
 
 
 ```
 
-Es können beliebige Units definiert werden.
+ Es können beliebige Units definiert werden.
 
 
 ## Abschnitt protocols: 
@@ -143,56 +141,56 @@ Es können beliebige Units definiert werden.
 **macro**: Definition von zu sendenden Befehlen, die unter dem Makro Name in <send> des Kommandos in diesem Abschnitt angegeben werden können.
 **commands:** Defintion von Protokoll-Kommandos, die zur direkten Kommunikation mit der Anlage genutzt werden
 **send:** Zu sendende Byte-Kommandos. Hier können die Makro Defintionen des Protokolls genutzt werden.
-Folgende Kommandos stehen zur Verfügung:
+ Folgende Kommandos stehen zur Verfügung:
 * SEND <BYTES in Hex>
 * WAIT <BYTES in Hex>
 * RECV <Anzahl Bytes> <optional Unit aus <unit><abbrev>>
 * PAUSE <ms>
 * SEND BYTES <unit> -> Sende gewandelten Wert als Bytes an die Anlage. Wanldung nach angegebener <unit>
-Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
+ Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
 * $addr -> vito.xml-><command><addr>
 * $len ->vito.xml-><command><len>
 * $unit >vito.xml-><command><unit>
 ```xml
 
 <protocols>
-      <protocol name='KW2'>
-          <macros>
-                <macro name='SYNC'>
-                    <command>SEND 04;WAIT 05</command>
-                </macro>
-                <macro name='GETADDR'>
-                    <command>SEND 01 F7</command>
-                </macro>
-        <macro name='SETADDR'>
-                    <command>SEND 01 F4</command>
-                </macro>
-     </macros>
-          <commands>
-                <command name="getaddr">
-                     <send>SYNC;GETADDR $addr $len;RECV $len $unit</send>
-                </command>
-        <command name="setaddr">
-                     <send>SYNC;SETADDR $addr $len;SEND BYTES $unit;RECV 1</send>
-                </command>
+<protocol name='KW2'>
+<macros>
+<macro name='SYNC'>
+<command>SEND 04;WAIT 05</command>
+</macro>
+<macro name='GETADDR'>
+<command>SEND 01 F7</command>
+</macro>
+<macro name='SETADDR'>
+<command>SEND 01 F4</command>
+</macro>
+</macros>
+<commands>
+<command name="getaddr">
+<send>SYNC;GETADDR $addr $len;RECV $len $unit</send>
+</command>
+<command name="setaddr">
+<send>SYNC;SETADDR $addr $len;SEND BYTES $unit;RECV 1</send>
+</command>
 
- </commands>
-      </protocol>
+</commands>
+</protocol>
 </protocols>
 
 ```
 
 ==Wandlung von Werten beim Setzen (SEND BYTES)== 
-Wird das Kommando SEND BYTES genutzt, wird der übergebene Wert nach den Angaben der <unit> gewandelt und als Bytes in der Darstellung <type> an die Anlage gesendet.
-Beispiel:
+ Wird das Kommando SEND BYTES genutzt, wird der übergebene Wert nach den Angaben der <unit> gewandelt und als Bytes in der Darstellung <type> an die Anlage gesendet.
+ Beispiel:
 ```
 
 vctrld>detail settempWW
 settempWW: SEND 04;WAIT 05;SEND 01 F4 08 04 02;SEND BYTES UT;RECV 1
-        Unit: Temperatur
-        Type: short
-        Calc: V*10
-        Einheit: Grad Celsius
+Unit: Temperatur
+Type: short
+Calc: V*10
+Einheit: Grad Celsius
 vctrld>debug on
 vctrld>settempWW 53.4
 DEBUG:Sun Mar  2 14:42:55 2008 : Befehl: settempWW 53.4
@@ -214,23 +212,23 @@ DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 02
 
 ```
 
-Beispiel mit Interpretation des Rückgabewerte:
+ Beispiel mit Interpretation des Rückgabewerte:
 ```
 
 $ ./vclient -h 127.0.0.1:1234 -c 'detail setTempWWsoll,debug on,setTempWWsoll 54.3'
 detail setTempWWsoll:
 setTempWWsoll: SEND 04;WAIT 05;SEND 01 F4 63 00 02;SEND BYTES UT;RECV 1 RT
-        Unit: Temperatur (UT)
-          Type: short
-          Calc: V*10
-          Einheit: Grad Celsius
-        Unit: ReturnStatus (RT)
-          Type: enum
-          Calc: (null)
-          Einheit: (null)
-          Enum Bytes:00 Text:OK
-          Enum Bytes:05 Text:SYNC (NOT OK)
-          Enum Bytes:<default> Text:NOT OK
+Unit: Temperatur (UT)
+Type: short
+Calc: V*10
+Einheit: Grad Celsius
+Unit: ReturnStatus (RT)
+Type: enum
+Calc: (null)
+Einheit: (null)
+Enum Bytes:00 Text:OK
+Enum Bytes:05 Text:SYNC (NOT OK)
+Enum Bytes:<default> Text:NOT OK
 debug on:
 
 setTempWWsoll 54.3:
