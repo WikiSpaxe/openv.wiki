@@ -73,7 +73,10 @@ Der zurückgelelieferte Wert ist als 2 Byte **signed short** zu interpretieren. 
 (h <<3 + Min DIV 10)
 </span>An / Aus jeweils ein Byte |
 | BA | enum | 1 |   | Betriebsart |
-| RT | enum | 1 |   | Return Status beim Setzen |
+| SR | enum | 1 |   | Return Status beim Setzen |
+| TI | systime | 8 |   | WT, TT.MM.JJJJ HH:MM:SS |
+| ES | errstate | 9 |   | 1 Byte Fehler + sysdate |
+| RT | enum | 1 |   | Return Status Umwandlung enum |
 
 
 *** fehlt noch: Datentypen und Beispiele mit entsprechender Interpretation *
