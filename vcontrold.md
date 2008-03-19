@@ -26,7 +26,7 @@ vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n] [-i]
 -s Logging in syslog
 -n kein fork, für Testzwecke
 -i legt eine Datei /tmp/sim-<DevID>.ini an, die als Konfiguration für den Simulator vsim dient. Jeder Befehl wird im Format
-gesendete Bytes = empfangene Bytes
+***gesendete Bytes = empfangene Bytes***
 protokolliert.
 
 **CLI-Kommandos:**
