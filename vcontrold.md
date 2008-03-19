@@ -11,6 +11,10 @@ Benötigt wird die libxml2.
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
 [ vito.xml](vito.xml): Definition der Kommandos und Devices (hier im [SVN](http://openv.de/svn/xml/))
+Der Standardpfad für diese Dateien ist /etc/vcontrold.
+
+Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
+
 
 
 Aufruf:
@@ -23,14 +27,15 @@ vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n]
 -n kein fork, für Testzwecke
 
 **CLI-Kommandos:**
-*device:* Name und ID des konfigurierten Devices
-*protocol*: Name des Protokolls
-*commands*: Für das device in der XML-Datei definierte Kommandos
-*detail <command>*: detailinformationen zum Kommando
-*<command>*: Führe Kommando aus
-*close*: schließe Kommunikationskanal zur Analage (wird nach <comman> offen gehalten)
-*debug on|off*:Zeigt Debug Meldungen (Kommunikation mit der Anlage) an und wieder ab.
-*unit on|off*: Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
+***device:*** Name und ID des konfigurierten Devices
+***protocol*:** Name des Protokolls
+***commands*:** Für das device in der XML-Datei definierte Kommandos
+***detail <command>*:** detailinformationen zum Kommando
+***<command>*:** Führe Kommando aus
+***close*:** schließe Kommunikationskanal zur Analage (wird nach <comman> offen gehalten)
+***debug on|off*:**Zeigt Debug Meldungen (Kommunikation mit der Anlage) an und wieder ab.
+***unit on|off*:** Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
+***reload:*** Neuladen der XML Kinfig Dateien, dabei werden nicht die Werte unter <unix> neu ausgewertet
 Bei Kommandos, die setaddr verwenden, können so die Hex Werte beim Aufruf mit angegeben werden.
 ```
 
