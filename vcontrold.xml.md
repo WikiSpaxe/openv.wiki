@@ -94,6 +94,16 @@ getSchaltMon:
 
 ```
 
+* systime -> 8 Bytes Ausgabe: Wochentag, TT.MM.JJ HH:MM:SS
+* errstate -> 9 Bytes 1. Byte Fehlercode (enum Auswertung) 8 Byte systime
+
+
+```
+
+
+
+```
+
 
 * enum -> Aufzählungstypen (Übersetzung Bytes in Text), Es können beliebige Bytefolgen (in Hex, Leerzeichen getrennt) angegeben werden. Der Deafult Wert wird durch weglassen des Attributs bytes definiert.
 ```xml
