@@ -76,3 +76,19 @@ rrdb Update machen wir mit: update VITODB N:-2.600000:54.299999
 
 ```
 
+Um Kommunikationsfehler mit der Anlage auszuwerten (z.B. ein vclient Prozess loggt zyklisch Messdaten, in dieser Zeit blockiert ein anderer Client die Kommunikation mit der Schnittstelle), sollte die Fehlervariable des ersten lesenden Befehls abgefangen und ausgwertet werden.
+Biespiel:
+```
+
+#!/bin/sh
+
+if [ "x$E1" != x ]; then
+        echo "es ist ein Fehler aufgetreten: $E1"
+else
+        echo "Ergebnis: $C1 = $R1"
+fi
+
+
+```
+
+Wird nun die Verarbeitung im *else* Zweig eingebaut, so stellt man sicher. dass Fehler nicht zu falsch geloggten Daten führen.
