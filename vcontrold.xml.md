@@ -95,7 +95,32 @@ getSchaltMon:
 ```
 
 * systime -> 8 Bytes Ausgabe: Wochentag, TT.MM.JJ HH:MM:SS
+```
+
+<unit name='SystemTime'>
+     <abbrev>TI</abbrev>
+     <type>systime</type>
+</unit>
+
+
+```
+
+
 * errstate -> 9 Bytes 1. Byte Fehlercode (enum Auswertung) 8 Byte systime
+
+```
+
+<unit name='ErrorState'>
+     <abbrev>ES</abbrev>
+     <enum bytes='00' text='kein Fehler'/>
+     <enum bytes='01' text='Fehler 01'/>
+     <enum bytes='02' text='Fehler 02'/>
+     <enum text='UNKNOWN'/>
+    <type>errstate</type>
+</unit>
+
+
+```
 
 
 
@@ -118,7 +143,7 @@ getSchaltMon:
 
 
 **entity:**
- Zusatztext, der hinter dem Ergebnis ausgegeben wird
+Zusatztext, der hinter dem Ergebnis ausgegeben wird
 ```xml
 
 <units>
@@ -133,7 +158,7 @@ getSchaltMon:
 
 ```
 
- Es können beliebige Units definiert werden.
+Es können beliebige Units definiert werden.
 
 
 ## Abschnitt protocols: 
@@ -141,13 +166,13 @@ getSchaltMon:
 **macro**: Definition von zu sendenden Befehlen, die unter dem Makro Name in <send> des Kommandos in diesem Abschnitt angegeben werden können.
 **commands:** Defintion von Protokoll-Kommandos, die zur direkten Kommunikation mit der Anlage genutzt werden
 **send:** Zu sendende Byte-Kommandos. Hier können die Makro Defintionen des Protokolls genutzt werden.
- Folgende Kommandos stehen zur Verfügung:
+Folgende Kommandos stehen zur Verfügung:
 * SEND <BYTES in Hex>
 * WAIT <BYTES in Hex>
 * RECV <Anzahl Bytes> <optional Unit aus <unit><abbrev>>
 * PAUSE <ms>
 * SEND BYTES <unit> -> Sende gewandelten Wert als Bytes an die Anlage. Wanldung nach angegebener <unit>
- Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
+Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
 * $addr -> vito.xml-><command><addr>
 * $len ->vito.xml-><command><len>
 * $unit >vito.xml-><command><unit>
@@ -181,8 +206,8 @@ getSchaltMon:
 ```
 
 ==Wandlung von Werten beim Setzen (SEND BYTES)== 
- Wird das Kommando SEND BYTES genutzt, wird der übergebene Wert nach den Angaben der <unit> gewandelt und als Bytes in der Darstellung <type> an die Anlage gesendet.
- Beispiel:
+Wird das Kommando SEND BYTES genutzt, wird der übergebene Wert nach den Angaben der <unit> gewandelt und als Bytes in der Darstellung <type> an die Anlage gesendet.
+Beispiel:
 ```
 
 vctrld>detail settempWW
@@ -212,7 +237,7 @@ DEBUG:Sun Mar  2 14:42:58 2008 : >SEND: 02
 
 ```
 
- Beispiel mit Interpretation des Rückgabewerte:
+Beispiel mit Interpretation des Rückgabewerte:
 ```
 
 $ ./vclient -h 127.0.0.1:1234 -c 'detail setTempWWsoll,debug on,setTempWWsoll 54.3'
