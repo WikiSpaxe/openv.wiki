@@ -102,12 +102,8 @@ getSchaltMon:
 
 
 
-```
-
-
 * enum -> Aufzählungstypen (Übersetzung Bytes in Text), Es können beliebige Bytefolgen (in Hex, Leerzeichen getrennt) angegeben werden. Der Deafult Wert wird durch weglassen des Attributs bytes definiert.
-```xml
-
+[[code format="xml"]]
  <unit name='BetriebsArt'>
            <abbrev>BA</abbrev>
            <type>enum</type>
