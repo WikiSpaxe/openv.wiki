@@ -175,6 +175,7 @@ Folgende Kommandos stehen zur Verfügung:
 Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
 * $addr -> vito.xml-><command><addr>
 * $len ->vito.xml-><command><len>
+* $hexlen ->vito.xml-><comman><len> in Hex gewandelt
 * $unit >vito.xml-><command><unit>
 ```xml
 
@@ -193,10 +194,10 @@ Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
 </macros>
 <commands>
 <command name="getaddr">
-<send>SYNC;GETADDR $addr $len;RECV $len $unit</send>
+<send>SYNC;GETADDR $addr $hexlen;RECV $len $unit</send>
 </command>
 <command name="setaddr">
-<send>SYNC;SETADDR $addr $len;SEND BYTES $unit;RECV 1</send>
+<send>SYNC;SETADDR $addr $hexlen;SEND BYTES $unit;RECV 1</send>
 </command>
 
 </commands>
