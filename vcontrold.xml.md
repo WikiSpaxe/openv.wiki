@@ -63,6 +63,42 @@ Attribute:
 * **set:** Wandlung beim Setzen eines Wertes
 * B0...B9 -> zurückgelieferte Bytes der Abfrage
 * V -> Value unter Berücksichtigung des Types <type>
+**icalc:**
+Hier können Interger Arithmetik Ausdrücke inklusive Bitmanipulationen durchgeführt werden.
+Zur Zeit steht nur das **Attribut get** zur Verfügung.
+Zur Zeit stehen folgende Opertationen definiert:
+* Int: + - * / () %
+* Bit: & | ^ ~ << >>
+* B0-..B9 -> zurückgelieferte Bytes der Abfrage
+* BP -> Bitposotion, aus der <command> <bit>n</bit> Definition.
+Die XML Sonderzeichen müssen entsprechend berücksichtigt werden:
+& -> &amp;
+> -> &gt;
+< -> &lt;
+Zahlen können dezimal oder als 0x... Schreibweise hexadezimal angegeben werden.
+Um ein bestimmtes Bit auf 0 oder 1 zu testen, kann folgende Unit verwendet werden:
+```xml
+
+        <unit name='Bitstatus'>
+           <abbrev>BST</abbrev>
+           <type>uchar</type>
+           <icalc get="(B0 &amp; (0x01&lt;&lt;BP))&gt;&gt; BP"/>
+           <enum bytes='00' text='0'/>
+           <enum bytes='01' text='1'/>
+           <enum text='UNKNOWN'/>
+        </unit>
+
+
+```
+
+Die get Zeile ohne Sonderzeichen:
+**(B0 & (0x01 << BP) >> BP**)
+B0= empfangnes Byte
+BP=Bit Postition (aus <bit> )
+**0x01<<BP** baut eine Bitmaske mit dem Bit an der richtigen Stelle, dies wird **logisch &** mit dem empfangenen Wert genommen und das Ergebnis wieder **BP Stellen** nach rechts verschoben.
+Das Ergebnis kann dann nur 0x00 oder 0x01 sein.
+Der anschließende <enum> Block dient zur Ausgabe einer alternativen Meldung (hier 00->0 und 01->1)
+
 **type:** Typ der zurückgelieferten Bytes. Zur zeit sind implementiert:
 * char -> 1 Byte, intern signed char
 * uchar -> 1 Byte, intern unsigned char
