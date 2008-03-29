@@ -89,6 +89,27 @@ benötigt eine anderer Anlagentyp andere Konfigurationen für den gleichen Befeh
 
 ```
 
+Unter Umständen benötigt die Definition für ein anderes Device einen anderes Protokoll-Kommando. Ist dies notwendig, kann es als zusätzliches Attribut
+<device ID='xxxx' **protocmd='pcommand'**>
+angegeben werden.
+Dies ist.z.B. bei der Definition des Befehls zu Abfrage der Gerätekennung notwendig. Das GWG Prorokoll nutzt hier eine andere Abfragemethode (virtual read):
+```xml
+
+<command name='getDevType' protocmd='getaddr'>
+           <addr>00F8</addr>
+           <len>2</len>
+           <unit>DT</unit>
+           <description>Ermittle Device Typ der Anlage</description>
+           <device ID="2053" protocmd='getvaddr'>
+                 <addr>F8</addr>
+                 <len>4</len>
+           </device>
+</command>
+
+
+```
+
+
 
 Steht bei einer bestimmte Anlage einen Befehl nicht zur Verfügung, so wird dies so definiert:
 ```xml
