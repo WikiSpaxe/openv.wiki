@@ -43,6 +43,7 @@ Ein **command** hat folgende Attribute:
 Die Definiton eines Befehls besteht aus der Angabe der Adresse, der Anzahl der Bytes und die Art der Interpretation dieses Wertes.
 **addr:** Adresse als 4Byte Hex (siehe [Adressen](Adressen))
 **len:** Die Anzahl der zu lesenden oder schreibenden Bytes
+**bit:** Bit-Postition, die für diesen Befehl ausgwertet werden soll. Der hier definierte Wert steht als BP im <icalc> Ausdruck zur Verfügung.
 **unit:** Die Einheit des Wertes. Diese Einheit muss [programmspezifisch](Voraussetzungen) zur Verfügung gestellt werden.
 **description:** Eine Beschreibung des Befehls
 
@@ -54,6 +55,22 @@ Beispiel:
              <len>2</len>
              <unit>UT</unit>
              <description>Ermittle die Aussentemeratur in Grad C</description>
+
+```
+
+
+```xml
+
+<command name='getZirkuStatus' protocmd='getaddr'>
+         <description>Ermittle Zustand der Zirk.pumpe</description>
+         <device ID="2053">
+             <addr>01</addr>
+             <len>1</len>
+             <bit>2</bit>
+             <unit>BST</unit>
+          </device>
+</command>
+
 
 ```
 
