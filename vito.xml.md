@@ -46,6 +46,8 @@ Die Definiton eines Befehls besteht aus der Angabe der Adresse, der Anzahl der B
 **bit:** Bit-Postition, die für diesen Befehl ausgwertet werden soll. Der hier definierte Wert steht als BP im <icalc> Ausdruck zur Verfügung.
 **unit:** Die Einheit des Wertes. Diese Einheit muss [programmspezifisch](Voraussetzungen) zur Verfügung gestellt werden.
 **description:** Eine Beschreibung des Befehls
+**error**: Bytes in Hex durch Blank getrennt, bei der das Ergebnis als falsch verworfen wird. Beim GWG Protokoll kann damit ein 05 aals fehlerhaft abgefangen werden. Die Anzahl der Bytes muss mit **len** übereinstimmen.
+z.B. <error> 05 05</error>: Werden zwei Bytes 05 empfangen, so ist die Antwort falsch. Der Befehl wird dann <retry> mal wiederholt (siehe Protokoll-Kommandos in der vcontrold.xml).
 
 Beispiel:
 ```xml
