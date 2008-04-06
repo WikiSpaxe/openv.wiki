@@ -18,7 +18,7 @@ Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden
 
 
 Aufruf:
-vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n] [-i]
+vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n] [-i] [-g]
 -x Pfad zur XML Konfigurationsdatei (default /etc/vcontrold)
 -d *Device*, entweder **serielles Device** oder **IP-Adresse:Port** bei Zugriff über [ser2net](http://sourceforge.net/projects/ser2net)
 -l Log-Datei
@@ -28,6 +28,7 @@ vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n] [-i]
 -i legt eine Datei /tmp/sim-<DevID>.ini an, die als Konfiguration für den Simulator vsim dient. Jeder Befehl wird im Format
 ***gesendete Bytes = empfangene Bytes***
 protokolliert.
+-g Debug Modus
 
 **CLI-Kommandos:**
 ***device:*** Name und ID des konfigurierten Devices
