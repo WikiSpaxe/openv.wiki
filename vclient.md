@@ -1,5 +1,10 @@
 # **vclient-** Client Programm zu Kommunikation mit dem [vcontrold](vcontrold). 
 
+Das Programm wird durch den Aufruf
+**make vclient**
+übersetzt.
+
+
 **Aufruf:**
 vclient -h <ip:port> [-c <command1,command2,..>] [-f <commandfile>] [-s <csv-Datei>] [-t <Template-Datei>] [-o <outpout Datei> [-x exec-Datei>][-v]
 
