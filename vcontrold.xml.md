@@ -213,6 +213,8 @@ Als Variablen aus dem command Abschnitt der vito.xml stehen zur Verfügung:
 * $len ->vito.xml-><command><len>
 * $hexlen ->vito.xml-><comman><len> in Hex gewandelt
 * $unit >vito.xml-><command><unit>
+**retry:** Tritt ein Fehler während der Verarbeitung auf (siehe **recvTimeout** oder **vito.xml <error>**) wird der Befehl bis zum definierten Wert wiederholt.
+**recvTimeout:** Beim GWG Protokoll gibt es Probleme mit nicht erkannten Anfragen. In diesem Fall dauert die Antwort länger als die üblichen 30-40ms. Dieser Wert definiert die max. Empfangszeit beim RECV Kommando, in der die Antwort als gültig angesehen wird. 150ms haben sich als sinnvoll erwiesen.
 ```xml
 
 <protocols>
