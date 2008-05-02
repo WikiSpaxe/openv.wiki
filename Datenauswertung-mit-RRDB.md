@@ -80,7 +80,7 @@ getTempA: SEND 04;WAIT 05;SEND 01 CB 6F 01 04;RECV 1 UT1
 
 ```
 
-Die Einheit ist also heir Grad Celsius (wie auch bei getTempWWist).
+Die Einheit ist also hier Grad Celsius (wie auch bei getTempWWist).
 
 Für die Betriebsart sieht die Definition hingegen anderes aus:
 ```
@@ -108,7 +108,7 @@ getBetriebArtM1: SEND 04;WAIT 05;SEND 01 CB 51 01 04;RECV 1 BA
 ```
 
 
-Da wir in der RRDB zu Zahlen verarbeiten können, müssen wir mit dem Befehl **'unit off'** die Enum-Berücksichtigung ausscahlten.
+Da wir in der RRDB zu Zahlen verarbeiten können, müssen wir mit dem Befehl **'unit off'** die Enum-Berücksichtigung ausschalten.
 Es ergeben sich so vier auszuführende Befehle:
   1. getTempA
   1. getTempWWist
