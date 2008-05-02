@@ -8,7 +8,9 @@ In Rahmen dieses Projektes sind zur Zeit zwei C-Programme enstanden, die sich au
 Die Kommunikation erfolgt über eine Programm-unabhängige [XML Konfiguration](vito.xml), die in Zukunft auch von anderen Lösungen genutzt werden soll und so eine einmalige Pflege der Befehle ermöglicht.
 
 Das Projekt steht noch am Anfang. Die Kommunikation mit der Anlage funktioniert nun fehlerfrei und das Definitionsformat der XML-Datei ist festgelegt worden.
-Für das KW2 Protokoll sind schon etliche Befehle definiert worden (siehe im [SVN](http://openv.de/svn/xml)).
+Für das KW2 und GWG Protokoll sind schon etliche Befehle definiert worden (siehe im [SVN](http://openv.de/svn/xml)).
+
+Eine **Auswertung** der Messwerte mit Hilfe von **RRDB** hist hier beschrieben.
 
 
 
