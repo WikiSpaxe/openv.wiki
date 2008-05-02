@@ -10,7 +10,7 @@ Die Kommunikation erfolgt über eine Programm-unabhängige [XML Konfiguration](v
 Das Projekt steht noch am Anfang. Die Kommunikation mit der Anlage funktioniert nun fehlerfrei und das Definitionsformat der XML-Datei ist festgelegt worden.
 Für das KW2 und GWG Protokoll sind schon etliche Befehle definiert worden (siehe im [SVN](http://openv.de/svn/xml)).
 
-Eine **Auswertung** der Messwerte mit Hilfe von **RRDB** hist hier beschrieben.
+Eine **Auswertung** der Messwerte mit Hilfe von **RRDB** hist [hier ](Datenauswertung-mit-RRDB)beschrieben.
 
 
 
