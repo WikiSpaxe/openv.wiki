@@ -20,5 +20,6 @@
 * [Datenauswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
 * [ Hinweise XML Konfig](Voraussetzungen)
-[Atmel Server](Atmel-Server)
+[ Interface](AVR-LAN)
+* [AVR v-control](AVR-v-control)
 [Links](Links)
