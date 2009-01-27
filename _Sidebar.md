@@ -20,6 +20,6 @@
 * [Datenauswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
 * [ Hinweise XML Konfig](Voraussetzungen)
-[ Interface](AVR-LAN)
+[AVR-LAN-Interface](AVR-LAN-Interface)
 * [AVR v-control](AVR-v-control)
 [Links](Links)
