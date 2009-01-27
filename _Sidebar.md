@@ -1,5 +1,5 @@
-[Motivation](home)
-[Einführung](Einführung)
+[Einführung](home)
+[Motivation](Motivation)
 [Optolink Schnittstelle](Die-Optolink-Schnittstelle)
 * [Adapter Eigenbau](Adapter-Eigenbau)
 [Protokolle](Protokolle)
