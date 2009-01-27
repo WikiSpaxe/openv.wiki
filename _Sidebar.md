@@ -1,25 +1,18 @@
 [Einführung](home)
-
 [Motivation](Motivation)
-
 [Optolink Schnittstelle](Die-Optolink-Schnittstelle)
 * [Adapter Eigenbau](Adapter-Eigenbau)
-
 [Protokolle](Protokolle)
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
 * [300](Protokoll-300)
-
 [Geräte](Geräte)
-
 [Adressen](Adressen)
-
 [Windows Software](Windows-Software)
 * [v-control](v-control)
 * [v-commDLL](v-commDLL)
 * [IpSymcon Interface](IpSymcon-Interface)
 * [RS232 Test](RS232-Test)
-
 [Linux Software](Linux-Software)
 * [vcontrold](vcontrold)
 * [ Konfig vcontrold](vcontrold.xml)
@@ -28,5 +21,4 @@
 * [XML-Konfiguration](vito.xml)
 * [ Hinweise XML Konfig](Voraussetzungen)
 [Atmel Server](Atmel-Server)
-
 [Links](Links)
