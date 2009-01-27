@@ -1,5 +1,5 @@
-[Motivation](Motivation)
-[Einführung](home)
+[Motivation](home)
+[Einführung](Einführung)
 [Optolink Schnittstelle](Die-Optolink-Schnittstelle)
 * [Adapter Eigenbau](Adapter-Eigenbau)
 [Protokolle](Protokolle)
@@ -20,4 +20,5 @@
 * [Datenauswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
 * [ Hinweise XML Konfig](Voraussetzungen)
+[Atmel Server](Atmel-Server)
 [Links](Links)
