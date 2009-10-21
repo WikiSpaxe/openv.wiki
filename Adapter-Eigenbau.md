@@ -13,4 +13,4 @@ Wichtig für den Nachbau ist, daß der Phototransistor ein Typ für 880nm mit mi
 ![Schaltplan 2](files/opto-schema2.jpg)
 ----
 
-![Schaltung 3 - Dank an Peter für die Korrektur](files/Optolink_small.jpg)
+![Optolink_small.jpg](files/Optolink_small.jpg)
