@@ -1,16 +1,16 @@
-Die Kommunikation zwischen der Vitotronic und einem PC oder anderem Gerät findet über die Optolink Schnittstelle statt.
+Die Kommunikation zwischen der Vitotronic und einem PC oder anderem Gerät findet über die Optolink-Schnittstelle statt.
 
-Dies ist eine einfache Serielle Schnittstelle auf der die RS232 Datenleitungen direkt in 880nm Infrarotsignale umgesetzt werden.
+Die Vitotronic benutzt dazu ihre Status-LED's zwischen Manometer und Reset-Knopf. Dabei fungiert die linke LED (rot) zusätzlich zur Störungsanzeige als Infrarot-Empfänger, die rechte LED (grün) als Betriebsanzeige und Infrarotsender. Die Vitotronic sendet im Infrarotbereich mit einer Wellenlänge von 880nm, der Empfänger hat sein Empfindlichkeitsmaximum bei 860nm. Letzterer besitzt aber kein Infrarotfilter, weshalb der Empfänger auch auf Licht (störend) reagiert.
 
-Ein Adapterkabel ist von Viessmann erhältlich kann aber auch [selbst gebaut](Adapter-Eigenbau) werden.
+Technisch müssen von einem Adapter PC <-> Vitotronic elektrische Signale in Infrarot und zurück gewandelt werden. Diese Optolink-Adapter sind von Viessmann erhältlich, können aber auch [selbst gebaut](Adapter-Eigenbau) werden. 
 
-Die Speisung des Infrarotadapters erfolgt üblicherweise über die RS232 Schnittstelle des PC.
-Damit das funktioniert ist es wichtig das Anwendungen beim Öffnen der Schnittstelle die "Data Terminal Ready" Leitung auf high setzen. Hierdurch wird die Spannung an den Adapter angelegt.
+Die Stromversorgung des Infrarotadapters erfolgt üblicherweise über die RS232-Schnittstelle des PC. Zusätzlicher Anschluss einer Spannungsquelle ist nur bei der Schaltung 2 (siehe [Adapter Eigenbau](Adapter-Eigenbau), hier über USB-Anschluss) notwendig.
+Damit das funktioniert, ist es wichtig, dass Anwendungen beim Öffnen der Schnittstelle die DTR-Leitung ("Data Terminal Ready") aktivieren. Dadurch liegt positive Spannung an DTR und der Adapter ist arbeitsfähig. Ist der RS232-Port geschlossen, gibt es nur negative Spannungen auf den Leitungen.
 
-Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity, 2 Stopbits (4800,8,E,2) betrieben.
+Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity (gerade Parität) und 2 Stopbits (4800,8,E,2) betrieben.
 
-Hardware Handshake wird nicht unterstützt.
-Software Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden, da sonst eine Datenbyte das zufällig dem XOFF Zeichen entspricht das Handshake stoppen könnte.
+Hardware-Handshake wird nicht unterstützt.
+Software-Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden, da sonst eine Datenbyte, dass zufällig dem XOFF Zeichen entspricht, das Handshake stoppen könnte.
 
 
-Internet Shops die den original Optolink Adapter anbieten findet Ihr unter [Links](Links).
+Internet-Shops, die den original Optolink-Adapter anbieten, findet Ihr unter [Links](Links).
