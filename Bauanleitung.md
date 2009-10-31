@@ -36,7 +36,7 @@ Die Leiterplattenbilder einschl. Dokumentationen stehen hier zum Download bereit
 5. Maßzeichnung [DokMaße.pdf](files/DokMaße.pdf)
 6. Stromlaufplan [Optolink-RS232PC_Schema_CAM.pdf](files/Optolink-RS232PC_Schema_CAM.pdf)
 
-Das angegebene Gehäuse stammt von der [Fa. TEKO](http://www.teko.it/de/home/). Datenblatt siehe [beim Hersteller](http://www.teko.it/multimedia/manuali/pdf/10006.pdf).
+Das angegebene Gehäuse stammt von der [Fa. TEKO](http://www.teko.it/de/home/), verfügbar bei [Reichelt](http://www.reichelt.de) . Datenblatt siehe [beim Hersteller](http://www.teko.it/multimedia/manuali/pdf/10006.pdf).
 
 Zum maßstabsgerechten Ausdruck der PDF-Dateien die Option "Seitenanpassung" ausschalten!
 Zu Dokumentationszwecken kann man sie aber auch mit "In Druckbereich einpassen" drucken.
