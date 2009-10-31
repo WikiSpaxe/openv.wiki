@@ -6,7 +6,8 @@ Von den [vorgeschlagenen Schaltungen](Adapter-Eigenbau) wird hier Nr. 3 etwas mo
 Als Opto-Bauteile dienen Exemplare im 3mm-Allplast-Gehäuse - äußerlich aussehend wie entsprechende LED.
 Als Infrarotempfänger dient hier der Fototransistor T41 (SFH 309FA). Der spektrale Vergleich mit dem Infrarot-Sender der Vitotronic (SFH 7222) sieht folgendermaßen aus:
 
-![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) Beachte, dass der angegebene SFH 722**5** in Schaltung Nr. 3 als Sender nicht korrekt ist.
+![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) Beachte, dass der angegebene SFH 722**5** in [Schaltung Nr. 3](Adapter-Eigenbau#Schaltung-Nr.-3) als Sender nicht korrekt ist.
+Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Checkmit [RS 232-Test](RS232-Test)).
 
 Als Infrarotsender wird der SFH487 verwendet, er passt ebenfalls gut zur Empfindlichkeit des Empängers der Vitotronic:
 ![Vergleich_SFH331_SFH487.gif](files/Vergleich_SFH331_SFH487.gif)
@@ -21,9 +22,9 @@ Als Infrarotsender wird der SFH487 verwendet, er passt ebenfalls gut zur Empfind
 
 
 
-Beachte, dass der angegebene SFH 48**5** in Schaltung Nr. 3 ein Typ mit 5mm Durchmesser ist.
+Beachte, dass der angegebene SFH 48**5** in [Schaltung Nr. 3](Adapter-Eigenbau#Schaltung-Nr.-3) ein Typ mit 5mm Durchmesser ist.
 
-Andere Opto-Bauteile sind bei Beachtung der Arbeitswellenlängen auch verwendbar. Siehe auch die Hinweise im Stromlaufplan.
+Andere Opto-Bauteile sind bei Beachtung der Arbeitswellenlängen auch verwendbar. Siehe auch die Hinweise im [Stromlaufplan](Bauanleitung#Stromlaufplan).
 Wird anstelle des hier angegebenen Fototransistors SFH309FA ein anderer Typ verwendet, muss ggf. R42 geändert werden.
 
 **Hinweise zum Aufbau:**
