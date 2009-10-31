@@ -3,4 +3,4 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 
 [USB_optolink_v2_All.pdf](files/USB_optolink_v2_All.pdf)
 
-Wer sich die SMD Löterei nicht zutraut. Ab 10 Platinen würde sich eine Fertigung von Platinen rechnen, ein fertig aufgebauter Adapter schläge dann mit ca. 35€ zu Buche. Näheres unter der e-Mail Adresse im Schematic.
+Wer sich die SMD Löterei nicht zutraut. Ab 10 Platinen würde sich eine Fertigung von Platinen rechnen, ein fertig aufgebauter Adapter schläge dann mit ca. 35€ zu Buche. Näheres unter der e-Mail Adresse im Schematic oder Kontaktaufnahme übers Wiki.
