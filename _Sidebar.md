@@ -1,35 +1,26 @@
-[Einführung](home)
-
-[Motivation](Motivation)
-
-[Optolink Schnittstelle](Die-Optolink-Schnittstelle)
+**[Einführung](home)**
+**[Motivation](Motivation)**
+**[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
 * [Adapter Eigenbau](Adapter-Eigenbau)
 * [Bauanleitung](Bauanleitung) 
-* 
-[Protokolle](Protokolle)
+**[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
 * [300](Protokoll-300)
-
-[Geräte](Geräte)
-
-[Adressen](Adressen)
-
-[Windows Software](Windows-Software)
+**[Geräte](Geräte)**
+**[Adressen](Adressen)**
+**[Windows Software](Windows-Software)**
 * [v-control](v-control)
 * [v-commDLL](v-commDLL)
 * [IpSymcon Interface](IpSymcon-Interface)
 * [RS232 Test](RS232-Test)
-
-[Linux Software](Linux-Software)
+**[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
 * [ Konfig vcontrold](vcontrold.xml)
 * [vclient](vclient)
 * [Datenauswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
 * [ Hinweise XML Konfig](Voraussetzungen)
-
-[AVR-LAN-Interface](AVR-LAN-Interface)
+**[AVR-LAN-Interface](AVR-LAN-Interface)**
 * [AVR v-control](AVR-v-control)
-
-[Links](Links)
+**[Links](Links)**
