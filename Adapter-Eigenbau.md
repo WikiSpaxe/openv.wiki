@@ -13,4 +13,10 @@ Wichtig für den Nachbau ist, daß der Phototransistor ein Typ für 880nm mit mi
  ![Schaltplan 2](files/opto-schema2.jpg)
 ----
 
- ![Optolink_small.jpg](files/Optolink_small.jpg)
+ ![Schaltplan 3 - Dank an Peter für die Korrektur: Allerdings muss noch die Fotodiode D31 gedreht werden.](files/Optolink_small.jpg)
+
+----
+
+ ![Schaltplan 4 Optolink mit USB-Interface](files/USB-OPTO_small.png)
+Verwendet wird das virtuelle Comport IC FTDI FT232RL. Die passenden Treiber gibt es auf der FTDI Website.
+
