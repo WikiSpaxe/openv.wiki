@@ -3,6 +3,7 @@
 **[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
 * [Adapter Eigenbau](Adapter-Eigenbau)
 ** [Bauanleitung RS232](Bauanleitung)
+** [Bauanleitung USB](Bauanleitung-USB)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
