@@ -5,12 +5,12 @@ Wichtig für den Nachbau ist, daß der Phototransistor ein Typ für 880nm mit mi
 
 
 
-![Schaltplan 1 (Sendediode korrekt)](files/opto-schema_fix_small.JPG)
+ ![Schaltplan 1 (Sendediode korrekt)](files/opto-schema_fix_small.JPG)
 
 ----
 
 
-![Schaltplan 2](files/opto-schema2.jpg)
+ ![Schaltplan 2](files/opto-schema2.jpg)
 ----
 
-![Optolink_small.jpg](files/Optolink_small.jpg)
+ ![Optolink_small.jpg](files/Optolink_small.jpg)
