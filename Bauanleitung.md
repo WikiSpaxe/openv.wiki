@@ -7,7 +7,7 @@ Als Opto-Bauteile dienen Exemplare im 3mm-Allplast-Gehäuse - äußerlich ausseh
 Als Infrarotempfänger dient hier der Fototransistor T41 (SFH 309FA). Der spektrale Vergleich mit dem Infrarot-Sender der Vitotronic (SFH 7222) sieht folgendermaßen aus:
 
 ![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) Beachte, dass der angegebene SFH 722**5** in [Schaltung Nr. 3](Adapter-Eigenbau#Schaltung-Nr.-3) als Sender nicht korrekt ist.
-Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Checkmit [RS 232-Test](RS232-Test)).
+Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Check mit [RS 232-Test](RS232-Test)).
 
 Als Infrarotsender wird der SFH487 verwendet, er passt ebenfalls gut zur Empfindlichkeit des Empängers der Vitotronic:
 ![Vergleich_SFH331_SFH487.gif](files/Vergleich_SFH331_SFH487.gif)
@@ -29,12 +29,14 @@ Wird anstelle des hier angegebenen Fototransistors SFH309FA ein anderer Typ verw
 
 **Hinweise zum Aufbau:**
 Die Leiterplattenbilder einschl. Dokumentationen stehen hier zum Download bereit:
+0. Stromlaufplan [Optolink-RS232PC_Schema_CAM.pdf](files/Optolink-RS232PC_Schema_CAM.pdf)
 1. Leiterzugbild mit Platinenumriss [Brd-Plot.pdf](files/Brd-Plot.pdf)
 2. Dito, aber gespiegelt [Brd-Plot-Mirr.pdf](files/Brd-Plot-Mirr.pdf)
 3. Vorlage für Bohrhilfe [Brd-Drillmanuell.pdf](files/Brd-Drillmanuell.pdf)
-4. Bestückungsplan [DokBestückung.pdf](files/DokBestückung.pdf)
-5. Maßzeichnung [DokMaße.pdf](files/DokMaße.pdf)
-6. Stromlaufplan [Optolink-RS232PC_Schema_CAM.pdf](files/Optolink-RS232PC_Schema_CAM.pdf)
+4. Bohrsymboltabelle [Brd-Bohrsymbole.pdf](files/Brd-Bohrsymbole.pdf)
+5. Bestückungsplan [DokBestückung.pdf](files/DokBestückung.pdf)
+6. Maßzeichnung [DokMaße.pdf](files/DokMaße.pdf)
+ 
 
 Das angegebene Gehäuse stammt von der [Fa. TEKO](http://www.teko.it/de/home/), verfügbar bei [Reichelt](http://www.reichelt.de) . Datenblatt siehe [beim Hersteller](http://www.teko.it/multimedia/manuali/pdf/10006.pdf).
 
@@ -42,5 +44,15 @@ Zum maßstabsgerechten Ausdruck der PDF-Dateien die Option "Seitenanpassung" aus
 Zu Dokumentationszwecken kann man sie aber auch mit "In Druckbereich einpassen" drucken.
 
 Zur Selbstherstellung der Leiterplatten hat sich bewährt, das Leiterzugbild (Nr.1) mit einem Laserdrucker auf geeignete Folie zu drucken und damit das fotosensitive Platinenmaterial zu belichten. Ist die Tonerdeckung nicht ausreichend, kann man zusätzlich Datei Nr.2 ausdrucken, beide Folien mit der Schichtseite zusammenkleben und damit belichten.
-Um sich das Bohren der Platine zu erleichtern, sollte in jedem Fall eine Folie mit Datei Nr. 3 für die Belichtung mit verwendet werden.
+Um sich das Bohren der Platine zu erleichtern, sollte in jedem Fall eine Folie mit Datei Nr. 3 für die Belichtung mit verwendet werden. Die Bohrsymboltabelle (Datei Nr.4) enthält die Zuordnung der Bohrerdurchmesser zu den einzelnen Platinenlöchern.
 Weitere Hinweise zur Platinenherstellung sind in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) zu finden.
+
+Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu können, empfiehlt sich folgendes Vorgehen:
+* Gebohrte, aber unbestückte Platine **mit Leiterzügen nach oben** ins Gehäuse einbauen.
+* Durch die Löcher laut Bestückungsplan (Datei Nr. 5) L3, L4 (0,6mm) und L5 - L8 (1,4mm) das Gehäuse bohren.
+* Platine ausbauen, Gehäuse an der Stelle L3 und L4 für IRED und Fototransistor auf 3,5mm aufbohren.
+* Platine bestücken. IRED und Fototransistor so, dass sie mit der Gehäuseoberfläche abschließen.
+* Die vier Kupferstifte (aus 1,5mm² Kupferleitung = 1,4mm Durchmesser, 25mm lang) so einbauen, dass sie aus dem montierten Gehäuse 8mm herausstehen. Sie passen dann in das "Viessman-V" an der Heizung.
+* Platine jetzt mit der Leiterzugseite nach unten in das nicht gebohrte Gehäuseteil einbauen.
+* Das gebohrte Gehäuseteil für das Anschlusskabel ausbrechen, montieren.
+
