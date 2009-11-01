@@ -19,4 +19,4 @@ Weitere Hinweise und Unterlagen zur Schaltung 3 siehe [Bauanleitung](Bauanleitun
 ----
 
  ![Schaltplan 4 Optolink mit USB-Interface](files/USB-OPTO_small.png)
-Verwendet wird das virtuelle Comport IC FTDI FT232RL. Die passenden Treiber gibt es auf der FTDI Website.
+Verwendet wird das virtuelle Comport IC FTDI FT232RL. Die passenden Treiber gibt es auf der [FTDI Website](http://www.ftdichip.com).
