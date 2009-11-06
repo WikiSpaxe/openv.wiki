@@ -34,9 +34,9 @@ protokolliert.
 ***device:*** Name und ID des konfigurierten Devices
 ***protocol*:** Name des Protokolls
 ***commands*:** Für das device in der XML-Datei definierte Kommandos
-***detail <command>*:** detailinformationen zum Kommando
+***detail <command>*:** Detailinformationen zum Kommando
 ***<command>*:** Führe Kommando aus
-***close*:** schließe Kommunikationskanal zur Analage (wird nach <comman> offen gehalten)
+***close*:** schließe Kommunikationskanal zur Anlage (wird nach <command> offen gehalten)
 ***debug on|off*:**Zeigt Debug Meldungen (Kommunikation mit der Anlage) an und wieder ab.
 ***unit on|off*:** Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
 ***reload:*** Neuladen der XML Kinfig Dateien, dabei werden nicht die Werte unter <unix> neu ausgewertet
