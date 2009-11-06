@@ -3,7 +3,7 @@ Aktuelle Version im [SVN](http://openv.de/svn/xml).
 (Die Konfiguration für vcontrold findet sich [hier](vcontrold.xml))
 
 Diese Konfiguratinsdatei dient zur programm-unabhängigen Definition von Kommandos für die Vitotronic [Protokolle](Protokolle).
-Da es sowohl protokoll- als auch anlagespezifischen Unterschiede gibt, wurde hier ein felxibler Ansatz gewählt.
+Da es sowohl protokoll- als auch anlagespezifischen Unterschiede gibt, wurde hier ein flexibler Ansatz gewählt.
 
 Möchte eine Programm dieses Format nutzen, finden sich [hier](Voraussetzungen) weitere Infomationen.
 
