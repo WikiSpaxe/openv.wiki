@@ -63,3 +63,8 @@ Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu kön
 | ![Platine, bestückt](files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
 |----|----|----|
 
+
+| ![Adapter, komplett](files/Adapter_kpl.jpg) |
+|----|
+| ![Adapter, in Betrieb](files/Adapter_inBetrieb.jpg) |
+
