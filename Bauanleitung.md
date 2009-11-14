@@ -1,8 +1,10 @@
+# Bauanleitung Optolink - RS232 - Adapter 
 Von den [vorgeschlagenen Schaltungen](Adapter-Eigenbau) wird hier Nr. 3 etwas modifiziert und in Form einer Aufbauanleitung genauer dargestellt. (Download des Stromlaufplans siehe unten).
 
 ![Optolink-RS232PC_Schema.gif](files/Optolink-RS232PC_Schema.gif)
 
-**Hinweise zur Bauelementauswahl:**
+
+## **Hinweise zur Bauelementauswahl:** 
 Als Opto-Bauteile dienen Exemplare im 3mm-Allplast-Gehäuse - äußerlich aussehend wie entsprechende LED.
 Als Infrarotempfänger dient hier der Fototransistor T41 (SFH 309FA). Der spektrale Vergleich mit dem Infrarot-Sender der Vitotronic (SFH 7222) sieht folgendermaßen aus:
 
@@ -55,7 +57,12 @@ Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu kön
 * Die vier Kupferstifte (aus 1,5mm² Kupferleitung = 1,4mm Durchmesser, 25mm lang) so einbauen, dass sie aus dem montierten Gehäuse 8mm herausstehen. Das entspricht einer Länge von 22mm ab Oberfläche Platine. Sie passen dann in das "Viessman-V" an der Heizung.
 * Platine jetzt mit der Leiterzugseite nach unten in das oben **nicht** gebohrte Gehäuseteil einbauen.
 * Das andere Gehäuseteil für das Anschlusskabel seitlich bohren, montieren.
+## Fotos des Adapters: 
+<span style="display: block; text-align: center;">
+| ![Platine, bestückt](files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
+|----|----|----|
 
-Fotos des Adapters:
-![Platine, bestückt](files/Platine_bestückt.jpg) ![Adapter, Unterseite](files/Adapter_Unterseite.jpg)
-![Platine, eingebaut](files/Platine_eingebaut.jpg)
+
+
+
+</span>
