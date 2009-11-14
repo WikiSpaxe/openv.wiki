@@ -55,3 +55,7 @@ Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu kön
 * Die vier Kupferstifte (aus 1,5mm² Kupferleitung = 1,4mm Durchmesser, 25mm lang) so einbauen, dass sie aus dem montierten Gehäuse 8mm herausstehen. Das entspricht einer Länge von 22mm ab Oberfläche Platine. Sie passen dann in das "Viessman-V" an der Heizung.
 * Platine jetzt mit der Leiterzugseite nach unten in das oben **nicht** gebohrte Gehäuseteil einbauen.
 * Das andere Gehäuseteil für das Anschlusskabel seitlich bohren, montieren.
+
+Fotos des Adapters:
+![Platine, bestückt](files/Platine_bestückt.jpg) ![Adapter, Unterseite](files/Adapter_Unterseite.jpg)
+![Platine, eingebaut](files/Platine_eingebaut.jpg)
