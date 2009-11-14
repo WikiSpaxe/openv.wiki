@@ -1,7 +1,7 @@
 **[Einführung](home)**
 **[Motivation](Motivation)**
 **[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
-* [Adapter Eigenbau](Adapter-Eigenbau)
+* [Adapter Eigenbauschaltungen](Adapter-Eigenbau)
 ** [Bauanleitung RS232](Bauanleitung)
 ** [Bauanleitung USB](Bauanleitung-USB)
 **[Protokolle](Protokolle)**
