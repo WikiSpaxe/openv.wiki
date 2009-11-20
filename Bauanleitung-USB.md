@@ -5,4 +5,12 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 
 [Treiber für virtuellen COM-Port](http://www.ftdichip.com/Drivers/VCP.htm)
 
+![vitolink_offen.jpg](files/vitolink_offen.jpg)
+**Bild 1: Fertig aufgebaute Platine
+
+![vitolink_front.jpg](files/vitolink_front.jpg)
+<span style="-webkit-border-horizontal-spacing: 1px; -webkit-border-vertical-spacing: 1px; font-family: Arial; line-height: normal; white-space: pre;">Bild 2: Platine im Gehäuse mit Bohrungen für die Zentrierung im "V"</span>**
+
+**<span style="color: #ff0000;">WICHTIG!</span>** **Da die beiden Opto Bauelemente sich auf Höhe der Platinenrückseite befinden spiegeln sich die Infrarotstrahlen an der Gehäuseinnenwand. Es muss mit einer Trennwand im Gehäuse, z.B. schwarze Pappe, dafür gesorgt werden, daß kein optischer Kurzschluß zwischen den Bauteilen entsteht. Sonst gibt es Empfangsprobleme.**
+
 Wer sich die SMD Löterei nicht zutraut. Ab 10 Platinen würde sich eine Fertigung von Platinen rechnen, ein fertig aufgebauter Adapter schläge dann mit ca. 35€ zu Buche. Die mechanische Bearbeitung des Gehäuses muss jeder selbst machen. Näheres unter der e-Mail Adresse im Schematic oder Kontaktaufnahme übers Wiki.
