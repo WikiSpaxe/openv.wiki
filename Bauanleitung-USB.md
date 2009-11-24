@@ -3,7 +3,7 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 
 [USB_optolink_v2_All.pdf](files/USB_optolink_v2_All.pdf)
 
-[Treiber für virtuellen COM-Port](http://www.ftdichip.com/Drivers/VCP.htm)
+[Treiber für virtuellen COM-Port](http://www.ftdichip.com/Drivers/VCP.htm) bitte **_vor_** dem Anstöpseln des Adapters an den PC installieren.
 
 ![vitolink_offen.jpg](files/vitolink_offen.jpg)
 **Bild 1: Fertig aufgebaute Platine
