@@ -1,4 +1,4 @@
-# Voraussetzungen für die Nutung des vito.xml Formates 
+# Voraussetzungen für die Nutzung des vito.xml Formates 
 
 Will ein Programm diese Konfiguration nutzen, müssen folgende Funktionen zur Verfügung gestellt werden:
   1. Pro angegebenem Protokoll müssen die Befehle getaddr und setaddr vorhanden sein
