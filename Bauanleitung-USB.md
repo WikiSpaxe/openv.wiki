@@ -14,3 +14,7 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 **<span style="color: #ff0000;">WICHTIG!</span>** **Da die beiden Opto Bauelemente sich auf Höhe der Platinenrückseite befinden, spiegeln sich die Infrarotstrahlen an der Gehäuseinnenwand. Es muss mit einer Trennwand im Gehäuse, z.B. schwarze Pappe, dafür gesorgt werden, daß kein optischer Kurzschluß zwischen den Bauteilen entsteht. Sonst gibt es Empfangsprobleme.**
 
 Wer sich die SMD Löterei nicht zutraut. Ab 10 Platinen würde sich eine Fertigung von Platinen rechnen, ein fertig aufgebauter Adapter schläge dann mit 35,-€ plus Versandkosten zu Buche. Die mechanische Bearbeitung des Gehäuses muss jeder selbst machen. Näheres unter der e-Mail Adresse im Schematic oder Kontaktaufnahme übers Wiki.
+
+![Adapter.jpg](files/Adapter.jpg)
+**Bild 3: Alternative Abdeckung aus 2 mm Birkensperrholz mit direkt aufgeklebter Platine
+Das "V" ist aus Modellbauleisten und geht durch die Platine**
