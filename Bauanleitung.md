@@ -8,8 +8,7 @@ Von den [vorgeschlagenen Schaltungen](Adapter-Eigenbau) wird hier Nr. 3 etwas mo
 Als Opto-Bauteile dienen Exemplare im 3mm-Allplast-Gehäuse - äußerlich aussehend wie entsprechende LED.
 Als Infrarotempfänger dient hier der Fototransistor T41 (SFH 309FA). Der spektrale Vergleich mit dem Infrarot-Sender der Vitotronic (SFH 7222) sieht folgendermaßen aus:
 
-![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) Beachte, dass der angegebene SFH 722**5** in [Schaltung Nr. 3](Adapter-Eigenbau#Schaltung-Nr.-3) als Sender nicht korrekt ist.
-Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Check mit [RS 232-Test](RS232-Test)).
+![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Check mit [RS 232-Test](RS232-Test)).
 
 Als Infrarotsender (IRED, Infrarot emittierende Diode) wird der Typ SFH487 verwendet, er passt ebenfalls gut zur Empfindlichkeit des Empfängers der Vitotronic:
 ![Vergleich_SFH331_SFH487.gif](files/Vergleich_SFH331_SFH487.gif)
@@ -41,7 +40,7 @@ Die Leiterplattenbilder einschl. Dokumentationen stehen hier zum Download bereit
 6. Maßzeichnung [DokMaße.pdf](files/DokMaße.pdf)
 
 
-Das angegebene Gehäuse stammt von der [Fa. TEKO](http://www.teko.it/de/home/), verfügbar bei [Reichelt](http://www.reichelt.de) . Datenblatt siehe [beim Hersteller](http://www.teko.it/multimedia/manuali/pdf/10006.pdf).
+Das angegebene Gehäuse stammt von der [Fa. TEKO](http://www.teko.it/de/home/), verfügbar bei [Reichelt](http://www.reichelt.de/) . Datenblatt siehe [beim Hersteller](http://www.teko.it/multimedia/manuali/pdf/10006.pdf).
 
 Zum maßstabsgerechten Ausdruck der PDF-Dateien die Option "Seitenanpassung" ausschalten!
 Zu Dokumentationszwecken kann man sie aber auch mit "In Druckbereich einpassen" drucken.
@@ -51,12 +50,12 @@ Um sich das Bohren der Platine zu erleichtern, sollte in jedem Fall eine Folie m
 Weitere Hinweise zur Platinenherstellung sind in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) zu finden.
 
 Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu können, empfiehlt sich folgendes Vorgehen:
-* Gebohrte, aber unbestückte Platine in ein Gehäuseteil einbauen.
-* Durch die Löcher laut Bestückungsplan (Datei Nr. 5) L3, L4 und L5 bis L8 (1,4mm) das Gehäuse bohren.
-* Platine ausbauen, Gehäuse an der Stelle L3 und L4 für IRED und Fototransistor auf 3,5mm aufbohren.
-* Platine bestücken. IRED und Fototransistor so, dass sie mit der Gehäuseoberfläche abschließen (14mm zwischen Oberfläche Bestückungsseite der Platine und Oberkante Bauteil).
-* Die vier Kupferstifte (aus 1,5mm² Kupferleitung = 1,4mm Durchmesser, 25mm lang) so einbauen, dass sie aus dem montierten Gehäuse 8mm herausstehen. Das entspricht einer Länge von 22mm ab Oberfläche Platine. Sie passen dann in das "Viessman-V" an der Heizung.
-* Platine jetzt mit der Leiterzugseite nach unten in das oben **nicht** gebohrte Gehäuseteil einbauen.
+* Gebohrte, aber unbestückte Platine in ein Gehäuseteil einbauen. 
+* Durch die Löcher laut Bestückungsplan (Datei Nr. 5) L3, L4 und L5 bis L8 (1,4mm) das Gehäuse bohren. 
+* Platine ausbauen, Gehäuse an der Stelle L3 und L4 für IRED und Fototransistor auf 3,5mm aufbohren. 
+* Platine bestücken. IRED und Fototransistor so, dass sie mit der Gehäuseoberfläche abschließen (14mm zwischen Oberfläche Bestückungsseite der Platine und Oberkante Bauteil). 
+* Die vier Kupferstifte (aus 1,5mm² Kupferleitung = 1,4mm Durchmesser, 25mm lang) so einbauen, dass sie aus dem montierten Gehäuse 8mm herausstehen. Das entspricht einer Länge von 22mm ab Oberfläche Platine. Sie passen dann in das "Viessman-V" an der Heizung. 
+* Platine jetzt mit der Leiterzugseite nach unten in das oben **nicht** gebohrte Gehäuseteil einbauen. 
 * Das andere Gehäuseteil für das Anschlusskabel seitlich bohren, montieren.
 ##  
 ==Fotos des Adapters== 
