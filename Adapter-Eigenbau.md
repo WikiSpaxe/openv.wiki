@@ -14,7 +14,7 @@ Wichtig für den Nachbau ist, daß der Phototransistor ein Typ für 880nm mit mi
 ----
 
  
-![Schaltplan 3](files/OptolinkSchaltung3.jpg)Bauanleitung für Schaltung 3.
+![Schaltplan 3](files/OptolinkSchaltung3.jpg)Bauanleitung für Schaltung 3: [OptolinkSchaltung3.pdf](files/OptolinkSchaltung3.pdf)
 Weitere Hinweise und Unterlagen zur Schaltung 3 siehe [Bauanleitung](Bauanleitung).
 
 ----
