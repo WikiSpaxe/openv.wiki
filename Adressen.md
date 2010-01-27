@@ -8,7 +8,7 @@ Factor | Bytes |   | Addr | Values
 Factor | Bytes |   | Addr | Values
 Factor | Bytes |   | Addr | Value
 Factor | Bytes |
-| Gerätekennung |   |   | 0x00F8 | 20B8 | 2 |   | 0x00F8 | 20A0 | 2 |   | 0x00F8 | 20C2 | 2 |   | 0x00F8 | 20A4 | 2 |   | 0x00F8 | 2098 | 2 |   |   |   |   |
+| Gerätekennung |   |   | 0x00F8 | 20B8 | 2 |   | 0x00F8 | 20A0 | 2 |   | 0x00F8 | 20C2 | 2 |   | 0x00F8 | 20A4 | 2 |   | 0x00F8 | 2098 | 2 |   | 0x00F8 | 2047 | 2 |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Temperaturen (Ist-Werte) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Aussentemperatur (Sensor 1) | ATS |   | 0x0800 | / 10 | 2 |   |   |   |   |   |   |   |   |   | 0x0800 | / 10 | 2 |   | 0x0800 | / 10 | 2 |   |   |   |   |
