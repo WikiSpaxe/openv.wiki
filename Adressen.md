@@ -10,15 +10,15 @@ Factor | Bytes |   | Addr | Value
 Factor | Bytes |
 | Gerätekennung |   |   | 0x00F8 | 20B8 | 2 |   | 0x00F8 | 20A0 | 2 |   | 0x00F8 | 20C2 | 2 |   | 0x00F8 | 20A4 | 2 |   | 0x00F8 | 2098 | 2 |   | 0x00F8 | 2047 | 2 |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Temperaturen (Ist-Werte) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Aussentemperatur (Sensor 1) | ATS |   | 0x0800 | / 10 | 2 |   |   |   |   |   |   |   |   |   | 0x0800 | / 10 | 2 |   | 0x0800 | / 10 | 2 |   |   |   |   |
+| **Temperaturen (Ist-Werte)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Aussentemperatur (Sensor 1) | ATS |   | 0x0800 | / 10 | 2 |   |   |   |   |   |   |   |   |   | 0x0800 | / 10 | 2 |   | 0x0800 | / 10 | 2 |   | 0x0101 | / 10 | 2 |
 | Kesseltemperatur (Sensor 3) | KTS |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |
 | Speichertemperatur (Sensor 5) | STS1 |   | 0x0804 | / 10 | 2 |   | 0x0804 | / 10 | 2 |   |   |   |   |   | 0x0804 | / 10 | 2 |   | 0x0804 | / 10 | 2 |   |   |   |   |
 | Speichertemperatur 2 (Sensor 5B) | STS2 |   | 0x0806 | / 10 | 2 |   | 0x0806 | / 10 | 2 |   |   |   |   |   | 0x0806 | / 10 | 2 |   |   |   |   |   |   |   |   |
 | Abgastemperatur (Sensor 15) | AGTS |   |   |   |   |   | 0x0808 | / 10 | 2 |   |   |   |   |   | 0x0808 | / 10 | 2 |   | 0x0808 | / 10 | 2 |   |   |   |   |
 | Rücklauftemperatur (17A) | RLTS |   | 0x080A | / 10 | 2 |   | 0x080A | / 10 | 2 |   | 0x0808 | / 10 | 2 |   | 0x080A | / 10 | 2 |   | 0x080A | / 10 | 2 |   |   |   |   |
 | Vorlauftemperatur (17B) | VLTS |   | 0x080C | / 10 | 2 |   | 0x080C | / 10 | 2 |   |   |   |   |   | 0x080C | / 10 | 2 |   | 0x080C | / 10 | 2 |   |   |   |   |
-| Vorlauftemperatur Anlage |   |   | 0x0950 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Vorlauftemperatur Anlage |   |   | 0x0950 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x010A | / 10 | 2 |
 | Aussentemperatur Tiefpass |   |   | 0x5525 | / 10 | 2 |   |   |   |   |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   |   |   |   |
 | Aussentemperatur gedämpft |   |   | 0x5527 | / 10 | 2 |   |   |   |   |   | 0x5527 | / 10 | 2 |   | 0x5527 | / 10 | 2 |   | 0x5527 | / 10 | 2 |   |   |   |   |
 | Kesseltemperatur Kessel1 |   |   | 0xA202 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -42,7 +42,7 @@ Factor | Bytes |
 | Raumtemperatur M3 Tiefpass |   |   | 0x089A | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Maximal erreichte Abgastemperatur |   |   |   |   |   |   | 0x089F | / 10 | 2 |   |   |   |   |   | 0x089F | / 10 | 2 |   | 0x089F | / 10 | 2 |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Temperaturen (aktuelle Soll-Werte) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Temperaturen (aktuelle Soll-Werte)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlaufsolltemperatur Anlage |   |   | 0x5600 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlaufsolltemperatur A1M1 |   |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   |   |   |   |
 | Vorlaufsolltemperatur M2 |   |   | 0x3544 | / 10 | 2 |   |   |   |   |   | 0x3544 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -54,7 +54,7 @@ Factor | Bytes |
 | Kesselsolltemperatur Kessel3 |   |   | 0xA2A6 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Kesselsolltemperatur Kessel4 |   |   | 0xA2E6 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Brenner |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Brenner** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | aktuelle Stufe (Brennerstatus) |   |   |   |   |   |   | 0x551E | 0..2 | 1 |   |   |   |   |   | 0x551E | 0..2 | 1 |   | 0x551E | 0..2 | 1 |   |   |   |   |
 | aktuelle Leistung (0..100%) |   |   |   |   |   |   | 0x55E3 | / 2 | 1 |   |   |   |   |   | 0x55E3 | / 2 | 1 |   | 0x55E3 | / 2 | 1 |   |   |   |   |
 | Brennerstörung |   |   |   |   |   |   | 0x0883 | 0..1 | 1 |   |   |   |   |   | 0x0883 | 0..1 | 1 |   | 0x0883 | 0..1 | 1 |   |   |   |   |
@@ -65,7 +65,7 @@ Factor | Bytes |
 | Betriebsstunden Stufe 1 |   |   |   |   |   |   | 0x0886 | Sek | 4 |   | 0x0886 | Sek | 4 |   | 0x0886 | Sek | 4 |   | 0x08A7 | Sek | 4 |   |   |   |   |
 | Betriebsstunden Stufe 2 |   |   |   |   |   |   | 0x08A3 | Sek | 4 |   |   |   |   |   | 0x08A3 | Sek | 4 |   | 0x08AB | Sek | 4 |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Solar |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Solar** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Kollektortemperatur |   |   |   |   |   |   |   |   |   |   | 0x6564 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |
 | Betriebsstunden |   |   |   |   |   |   |   |   |   |   | 0x6568 |   | 2 |   |   |   |   |   |   |   |   |   |   |   |   |
 | Nachladeunterdrückung |   |   |   |   |   |   |   |   |   |   | 0x6551 | 0..1 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -73,7 +73,7 @@ Factor | Bytes |
 | Speichertemperatur |   |   |   |   |   |   |   |   |   |   | 0x6566 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |
 | Wärmemenge |   |   |   |   |   |   |   |   |   |   | 0x6560 | kWh | 4 |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Zustände Pumpen, Mischer, etc. |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Zustände Pumpen, Mischer, etc.** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Speicherladepumpe |   |   | 0x0845 | 0..1 | 1 |   |   |   |   |   | 0x6513 | 0..1 | 1 |   | 0x0845 | 0..1 | 1 |   | 0x0845 | 0..1 | 1 |   |   |   |   |
 | Zirkulationspumpe |   |   | 0x0846 | 0..1 | 1 |   |   |   |   |   | 0x6515 | 0..1 | 1 |   | 0x0846 | 0..1 | 1 |   | 0x0846 | 0..1 | 1 |   |   |   |   |
 | Mischerposition M1 (0..100%) |   |   | 0x254C | / 2 | 1 |   |   |   |   |   |   |   |   |   | 0x254C | / 2 | 1 |   | 0x254C | / 2 | 1 |   |   |   |   |
@@ -89,7 +89,7 @@ Factor | Bytes |
 0..100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |
 | Umschaltventil |   |   |   |   |   |   |   |   |   |   | 0x0A10 | 0..3 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Betriebszustände (read only) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Betriebszustände (read only)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Sammelstörung |   |   | 0x0847 | 0..1 | 1 |   | 0x0847 | 0..1 | 1 |   | 0x0A82 | 0..1 | 1 |   | 0x0847 | 0..1 | 1 |   | 0x0847 | 0..1 | 1 |   |   |   |   |
 | aktuelle Betriebsart A1M1 |   |   | 0x2500 |   | 22 |   | 0x2500 |   | 22 |   | 0x2500 |   | 22 |   | 0x2500 |   | 22 |   | 0x2500 |   | 22 |   |   |   |   |
 | aktuelle Betriebsart M2 |   |   | 0x3500 |   | 22 |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x3500 |   | 22 |   |   |   |   |
@@ -105,11 +105,10 @@ Factor | Bytes |
 0..1 | 2 |   | 0xA305 | 0..200
 0..1 | 2 |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Funktionen |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Funktionen** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | maximal erreichte Abgastemp. zurücksetzen |   |   |   |   |   |   | 0x08A1 | 0 | 2 |   |   |   |   |   | 0x08A1 | 0 | 2 |   | 0x08A1 | 0 | 2 |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Bedienung (read write) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Bedienung (read write)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Betriebsart A1M1 |   |   | 0x2301 |   | 1 |   |   |   |   |   | 0x2323 |   | 1 |   | 0x2301 |   | 1 |   | 0x2301 |   | 1 |   |   |   |   |
 | Betriebsart M2 |   |   | 0x3301 |   | 1 |   |   |   |   |   | 0x3323 |   | 1 |   |   |   |   |   | 0x3301 |   | 1 |   |   |   |   |
 | Betriebsart M3 |   |   | 0x4301 |   | 1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -120,10 +119,8 @@ Factor | Bytes |
 | Partybetrieb M2 |   |   | 0x3303 | 0..1 | 1 |   |   |   |   |   | 0x3303 | 0..1 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |
 | Partybetrieb M3 |   |   | 0x4303 | 0..1 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Betriebszustand detailliert (read only)
-(M2: 0x35.., M3: 0x45.., wo vorhanden) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+||||||||||| **Betriebszustand detailliert (read only)
+(M2: 0x35.., M3: 0x45.., wo vorhanden)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Betriebsart |   |   | 0x2501 |   | 1 |   | 0x2501 |   | 1 |   | 0x2501 |   | 1 |   | 0x2501 |   | 1 |   | 0x2501 |   | 1 |   |   |   |   |
 | Timer Aufheizphase |   |   | 0x2502 | / 10 | 4 |   |   |   |   |   |   |   |   |   | 0x2502 | / 10 | 4 |   | 0x2502 | / 10 | 4 |   |   |   |   |
 | Warmwasser Freigabe |   |   | 0x2508 |   | 1 |   | 0x2508 |   | 1 |   |   |   |   |   | 0x2508 |   | 1 |   | 0x2508 |   | 1 |   |   |   |   |
@@ -132,6 +129,7 @@ Factor | Bytes |
 | Raum Solltemperatur |   |   | 0x250C | / 10 | 2 |   |   |   |   |   | 0x250C | / 10 | 2 |   | 0x250C | / 10 | 2 |   | 0x250C | / 10 | 2 |   |   |   |   |
 | Frostgefahr |   |   | 0x2510 |   | 1 |   |   |   |   |   | 0x2510 |   | 1 |   | 0x2510 |   | 1 |   | 0x2510 |   | 1 |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Wärmepumpe** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Primärkreis Vorlauftemperatur (Luft) [°C] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0103 | /10 | 2 |
 | Primärkreis Rücklauftemperatur (Luft) [°C] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0104 | /10 | 2 |
 | Sekundärkreis Vorlauftemperatur (Wasser) [°C] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0105 | /10 | 2 |
