@@ -42,6 +42,6 @@ GWG_VBT2 | 2053 | GWG | Unterscheidung der Geräte durch die erweiterte Kennung:
 | VScotHC1 | 20C9 | 300,KW |   |
 | VScotHC2 | 20CA | 300,KW |   |
 | VScotHO1 | 20CB | 300,KW |   |
-| VBC700_AW | 2047 | 300,??   | Vitocal-A |
+| VBC700_AW | 2047 | 300,KW | Vitocal-A |
 | VBC700_BW_WW | 2046 |   | Vitocal-G |
 
