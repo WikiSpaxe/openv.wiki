@@ -44,4 +44,6 @@ GWG_VBT2 | 2053 | GWG | Unterscheidung der Geräte durch die erweiterte Kennung:
 | VScotHO1 | 20CB | 300,KW |   |
 | VBC700_AW | 2047 | 300,KW | Vitocal-A |
 | VBC700_BW_WW | 2046 |   | Vitocal-G |
+| VBC550S | 2032 |   | Vitolig Scheitholzkessel |
+| VBC550P | 2033 |   | Vitolig Pelletkessel |
 
