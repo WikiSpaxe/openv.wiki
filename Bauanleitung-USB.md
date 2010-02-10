@@ -1,6 +1,8 @@
 **Bauanleitung für Schaltung Nr. 4**
 Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem PC. Da der USB Baustein nur im SMD Gehäuse erhältlich ist kann man auch gleich den gesamten Adapter in SMD Technik ausführen. Der Vorteil, man braucht kaum Bohrlöcher. Die IR-Sender bzw. Empfängerbauteile haben sog. reverse gull-wing Gehäuse, d.h. sie schauen durch eine Bohrung in der Platine durch diese hindurch. In den Pads dieser beiden Bauteile befinden sich Markierungen für Bohrlöcher, so daß sie bei Beschaffungsproblemen durch Durchsteckbauelemente (Bezeichnung s. z.B. Schaltung Nr. 3) ersetzt werden könnten. Das PDF-Dokument enthält alle nötigen Files zum Aufbau.
 
+Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein fertig aufgebauter Adapter schläge dann mit 37,50€ incl. Versandkosten und Gehäuse zu Buche. Die mechanische Bearbeitung des Gehäuses muss jeder selbst machen. Näheres unter ![Optolink.png](files/Optolink.png) oder Kontaktaufnahme übers Wiki.
+
 [USB_optolink_v2_All.pdf](files/USB_optolink_v2_All.pdf)
 
 [Treiber für virtuellen COM-Port](http://www.ftdichip.com/Drivers/VCP.htm) bitte **_vor_** dem Anstöpseln des Adapters an den PC installieren.
@@ -13,8 +15,6 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 Bild 2: Platine im Gehäuse mit Bohrungen für die Zentrierung im "V"</span>**
 
 **<span style="color: #ff0000;">WICHTIG!</span>** **Da die beiden Opto Bauelemente sich auf Höhe der Platinenrückseite befinden, spiegeln sich die Infrarotstrahlen an der Gehäuseinnenwand. Es muss mit einer Trennwand im Gehäuse, z.B. schwarze Pappe, dafür gesorgt werden, daß kein optischer Kurzschluß zwischen den Bauteilen entsteht. Sonst gibt es Empfangsprobleme.**
-
-Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein fertig aufgebauter Adapter schläge dann mit 37,50€ incl. Versandkosten und Gehäuse zu Buche. Die mechanische Bearbeitung des Gehäuses muss jeder selbst machen. Näheres unter ![Optolink.png](files/Optolink.png) oder Kontaktaufnahme übers Wiki.
 
 ![Adapter.jpg](files/Adapter.jpg)
 **Bild 3: Alternative Abdeckung aus 2 mm Birkensperrholz mit direkt aufgeklebter Platine**
