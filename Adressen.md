@@ -13,8 +13,9 @@ Factor | Bytes |
 | **Temperaturen (Ist-Werte)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Aussentemperatur (Sensor 1) | ATS |   | 0x0800 | / 10 | 2 |   |   |   |   |   |   |   |   |   | 0x0800 | / 10 | 2 |   | 0x0800 | / 10 | 2 |   | 0x0101 | / 10 | 2 |
 | Kesseltemperatur (Sensor 3) | KTS |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |
-| Speichertemperatur (Sensor 5) | STS1 |   | 0x0804 | / 10 | 2 |   | 0x0804 | / 10 | 2 |   |   |   |   |   | 0x0804 | / 10 | 2 |   | 0x0804 | / 10 | 2 |   |   |   |   |
+| Speichertemperatur (Sensor 5) | STS1 |   | 0x0804 | / 10 | 2 |   | 0x0804 | / 10 | 2 |   |   |   |   |   | 0x0804 | / 10 | 2 |   | 0x0804 | / 10 | 2 |   | 0x010b | / 10 | 2 |
 | Speichertemperatur 2 (Sensor 5B) | STS2 |   | 0x0806 | / 10 | 2 |   | 0x0806 | / 10 | 2 |   |   |   |   |   | 0x0806 | / 10 | 2 |   |   |   |   |   |   |   |   |
+| WW Oben ( Brauchwasser) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x010d | /10 | 2 |
 | Abgastemperatur (Sensor 15) | AGTS |   |   |   |   |   | 0x0808 | / 10 | 2 |   |   |   |   |   | 0x0808 | / 10 | 2 |   | 0x0808 | / 10 | 2 |   |   |   |   |
 | Rücklauftemperatur (17A) | RLTS |   | 0x080A | / 10 | 2 |   | 0x080A | / 10 | 2 |   | 0x0808 | / 10 | 2 |   | 0x080A | / 10 | 2 |   | 0x080A | / 10 | 2 |   |   |   |   |
 | Vorlauftemperatur (17B) | VLTS |   | 0x080C | / 10 | 2 |   | 0x080C | / 10 | 2 |   |   |   |   |   | 0x080C | / 10 | 2 |   | 0x080C | / 10 | 2 |   |   |   |   |
@@ -26,7 +27,7 @@ Factor | Bytes |
 | Kesseltemperatur Kessel3 |   |   | 0xA282 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Kesseltemperatur Kessel4 |   |   | 0xA2C2 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlauftemperatur A1M1 |   |   | 0x2900 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Vorlauftemperatur M2 |   |   | 0x3900 | / 10 | 2 |   |   |   |   |   | 0x3900 | / 10 | 2 |   |   |   |   |   | 0x3900 | / 10 | 2 |   |   |   |   |
+| Vorlauftemperatur M2 |   |   | 0x3900 | / 10 | 2 |   |   |   |   |   | 0x3900 | / 10 | 2 |   |   |   |   |   | 0x3900 | / 10 | 2 |   | 0x0116 | / 10 | 2 |
 | Vorlauftemperatur M3 |   |   | 0x4900 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Rücklauftemperatur M2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x3902 | / 10 | 2 |   |   |   |   |
 | Kesseltemperatur |   |   |   |   |   |   | 0xA309 | / 100 | 2 |   | 0xA393 | / 100 | 2 |   | 0xA309 | / 100 | 2 |   | 0xA309 | / 100 | 2 |   |   |   |   |
@@ -137,4 +138,6 @@ Factor | Bytes |
 | Druck im Verdampfer [bar] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0680 | /10 | 2 |
 | Druck im Kondensator [bar] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0682 | /10 | 2 |
 | Temperatur im Verdampfer [°C] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0102 | /10 | 2 |
+| Betriebsstunden Verdichter [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0580
+0x05A2 | /3600 | 4 |
 
