@@ -4,13 +4,19 @@
 Die Konfiguration erfolgt über XML-Dateien.
 Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
 
-Der Quelltext kann im [SVN](http://openv.de/svn/vcontrold/) heruntergeladen werden.
+Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **(Das SVN ist zur Zeit nicht aktiv.).**
+
+Hier der Abzug des SVN Archivs vom 07.07.2010 zum direkten Download:
+
+[svn20100707-rev35.tgz](files/svn20100707-rev35.tgz)
+
+
 Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).
 Benötigt wird die libxml2.
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
-[ vito.xml](vito.xml): Definition der Kommandos und Devices (hier im [SVN](http://openv.de/svn/xml/))
+[ vito.xml](vito.xml): Definition der Kommandos und Devices.
 Der Standardpfad für diese Dateien ist /etc/vcontrold.
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
