@@ -1,5 +1,5 @@
 # **vito.xml:** Programm-unabhängige XML Konfigurationsdatei. 
-Aktuelle Version im [SVN](http://openv.de/svn/xml).
+
 (Die Konfiguration für vcontrold findet sich [hier](vcontrold.xml))
 
 Diese Konfiguratinsdatei dient zur programm-unabhängigen Definition von Kommandos für die Vitotronic [Protokolle](Protokolle).
