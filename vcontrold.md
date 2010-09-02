@@ -4,7 +4,7 @@
 Die Konfiguration erfolgt über XML-Dateien.
 Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
 
-Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **(Das SVN ist zur Zeit nicht aktiv.).**
+Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
 
 Hier der Abzug des SVN Archivs vom 07.07.2010 zum direkten Download:
 
