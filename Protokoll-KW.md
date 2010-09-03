@@ -17,7 +17,7 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 **Telegrammdetails:**
 
 * 01 Telegramm-Start-Byte
-* F7 Type F7= Lesen F4=Schrieben
+* F7 Type F7= Lesen F4=Schreiben
 * XX XX Adresse
 * XX Anzahl der angefragten Bytes
 
