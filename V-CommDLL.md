@@ -2,8 +2,7 @@
 
 **License: Freeware**
 **Source: Yes**
-**Download: http://www.openv.de/upload/v_comm_dll.zip**
-
+**Download:** 
 [v_comm_dll.zip](files/v_comm_dll.zip)
 
 V-CommDLL ist eine ActiveX DLL zur einfachen Einbindung des Optolink Protokolls in Windows Programme.
