@@ -2,33 +2,37 @@
 
 _**Inhalt**_
 
-* Grundsätzliches
-* Einführung
-* Elektrische Eigenschaften
-* Protokoll
-* Zusatzgeräte
-* Praxis, Eigenbau etc.
+* [Grundsätzliches](KM-Bus#KMB_grundsatz)
+* [Warnung](KM-Bus#KMB_warnung)
+* [Einführung](KM-Bus#KMB_einführung)
+* [Elektrische Eigenschaften](KM-Bus#KMB_elektrische_eigenschaften)
+* [Protokoll](KM-Bus#KMB_protokoll)
+* [Zusatzgeräte](KM-Bus#KMB_zusatzgeräte)
+* [KM-Bus Interface](KM-Bus-Interface)
 
 ----
 
 
-_**Grundsätzliches:**_
+_**Grundsätzliches **_
 
 Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software folgender Geräte und damit zusammenhängenden Schlußfolgerungen:
 * Vitotronik 200KW2 (Heizungssteuerung)
 * Vitotrol 200A/300 (Fernbedienung)
 * Funktionserweiterung 1...10V (Zusatzgerät)
 
-**Achtung:**
-* Es wird keine Garantie auf Richtigkeit und Vollständigkeit gegeben
-* Für Schäden, die an Geräten entstehen ist der Anwender selbst verantwortlich
-* Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig
+
+----
+
+**_Warnung_: **
+* *Es wird keine Garantie auf Richtigkeit und Vollständigkeit gegeben*
+* *Für Schäden, die an Geräten entstehen ist der Anwender selbst verantwortlich*
+* *Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig*
 
 
 ----
 
 
-_**Einführung**_
+_**Einführung **_
 
 Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen um verschiedene Zusatzgeräte anschzuschliessen.
 
@@ -36,7 +40,7 @@ Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen 
 ----
 
 
-_**Elektrische Eigenschaften**_
+_**Elektrische Eigenschaften **_
 
 Elektrisch ist der KM-Bus mit dem M-Bus (Meter-Bus) vergleichbar.
 
@@ -54,7 +58,7 @@ Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 8 Datenbit, gerade Parit
 ----
 
 
-**_Protokoll_**
+**_Protokoll _**
 
 Grundsätzliches:
 
@@ -286,7 +290,7 @@ Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigeten Daten 
 ----
 
 
-_**Zusatzgeräte:**_
+_**Zusatzgeräte: **_
 
 Als KM-Bus Teilnehmer kommen in Frage: (List unvollständig):
 
