@@ -1,9 +1,18 @@
 <span style="font-size: 150%;">KM-Bus Interace</span>
 
+**Inhalt**
 
-_Logging:_
+* Grundsätzliches
+* Hardware
+* Software (Logging)
+* Ausblick
 
-Mein erstes Ziel war das mitloggen von Temperaturen, Pumen- und Brennerstatus sowie Fehlerstati.
+_**Grundsätzliches**_
+
+Ziel ist es, ein dem Optolink-Logging ähnliches Logging an dem KM-Bus zu bewerkstelligen.
+
+
+_**Hardware**_
 
 **1. Passiv:**
 
@@ -33,7 +42,7 @@ _Vorteile_:
 * Mehr Daten verfügbar (?)
 * Kein weiterer KM-Bus Teilnehmer nötig
 * Mehrere Geräte können Emuliert werden
-* **Sehr cool ;-)**
+* 
 
 _Nachteile_:
 * höherer Hardware Aufwand
@@ -44,6 +53,13 @@ _Nachteile_:
 
 Ich verwende hierbei den ST-Baustein vom Funktionserweiterungsmodul. Neben dem ST-MBus-Interface sind auch noch 2 Optokoppler mit drauf.
 Das ganze ist also schön galvanisch getrennt (und passt in eine Streichholzschachtel - wer sowas noch kennt).
+Als einfache Eigenbau-Variante kann man natürlich auch obige Schaltung verwenden, erweitert durch einen ebenso einfachen Sendemechanismus:![KMB_RXTX_IF2.JPG](files/KMB_RXTX_IF2.JPG)
+
+
+***ACHTUNG: nur ein Vorschlag. Habe diese Schaltung noch nicht getestet. Bitte auch die M-Bus-Spec mit beachten.***
+Zumindest ist der Widerstand R5 anzupassen um die Strom-Differenz zu erzeugen. Ggf. sind beide Signale auf der CPU Seite zu invertieren.
+
+_**Software**_
 
 Wie oben beschrieben sendet der Master ca. alle 5 Minuten Telegramme um die ID aller möglichen Teilnehmer abzufragen.
 Wenn ein Teilnehmer angeschlossen ist muß er quasi sofort auf das Telegramm antworten.
@@ -54,4 +70,60 @@ vermutlich ist es in einem "Nicht Echtzeit-Betriebssystem" (Windows, Linux) nich
 Ich verwende daher einen externen Mikrocontroller, der die Buskommunikation macht und zur Zeit zum PC hin eine Optolink Schnittstelle emuliert.
 Somit ist es möglich, die Bestehende PC SW zu verwenden.
 
-Prinzipieller
+Wenn ein Gerät an den KM-Bus angeschlossen wird passiert folgendes:
+("Log" der Kommunikation zwischen Vitotronik 200KW2 und Vitotrol)
+* Master sendet Read-ID command (0x33 auf Adresse 0xF8, Länge 0x04)
+* Slave antwortet mit seiner ID (0xB3..)
+
+Das ganze passiert ca. 5 Mal.
+Dann liest der Master 1 Byte von Adresse 0. Wenn das "1" ist, schreibt er auf Adresse 0x0A.
+Danach sendet der Master regelmäßig:
+
+  1. sehr oft: PING. Damit gibt er dem Slave die Möglichkeit, Daten zu senden
+  1. oft: Datensatz 0x19 mit den Daten 0xFF 0x90
+  1. ca. alle 70 Sekunden: Datensatz 0x1D: Temperaturen, Pumen- und Fehlerstati (harharhar !)
+
+Die Software macht nun folgendes:
+Es gibt eine ISR (Interrupt Service Routine) welche folgende Aufgagben übernimmt:
+* Telegramm empfangen
+* CRC upaten
+* Empfänger Klasse, SubKlasse und CRC überprüfen
+* Automatische Antwort für PING anstoßen (wird über FIFO und TX ISR ausgeführt)
+* Daten in speziellen Puffer kopieren und MAIN informieren (Flag)
+
+Diese ISR ist das Herzstück.
+
+Main macht folgendes:
+* warten auf das Daten-Ready-Flag
+* Auswerten und Aufbereiten der Daten
+* Schnittstelle zum PC auf Basis des "Optolink" Protokolls
+
+Soviel zum Logging. Die bisherige PC SW läßt sich komplett einsetzen (was das Loggen betrifft).
+
+_**Ausblick:**_
+
+Denkbar für einen weiteren Ausbauf:
+* virtual Vitotrol (WEB): eine Webseite, welche eine Vitotrol emuliert
+* DCF-77 als KM-Bus Teilnehmer
+* Vitocom über den PC (e-mail, SMS, etc.)
+
+Um noch an das [AVR-LAN-Interface](AVR-LAN-Interface) anzuknüpfen:
+
+_**Ein KM <-> LAN (oder/und Seriell etc.) Interface:**_
+
+zum KM-Bus:
+Kommunikation wie oben besprochen, nur für mehrere Geräte.
+
+zum LAN, UART,etc.:
+
+einzelne Geräte werden als Slots abgebildet.
+Jedem Slot kann ein Datensatz, bestehend aus Klass, SubKlass und ID zugewiesen werden.
+Ist ein Slot so belegt, verhält sich das Interface gegenüber dem KM-Bus wie ein solches Gerät:
+Es antwortet also auf alle Anfragen bezüglich Klass/SubKlass dieses Gerätes.
+Dafür wird für jedes Gerät ein entsprechenden Speicher angelget.
+
+Ein Client über LAN etc. kann sich also einen Slot "buchen" und darüber Daten mit dem Master (Vitotronic) austauschen.
+Vorteil ist, das die einzelnen Klients nicht das "aufwändigere" KM-Bus Protokoll mit den zugehöreigen Timings sprechen müssen sondern "einfach" eine Verbingund zum LAN-Interface aufbauen und dort Daten abladen oder aufnehmen.
+
+
+***ES GIBT VIEL ZU TUN....*** **und das ist auch gut so !**
