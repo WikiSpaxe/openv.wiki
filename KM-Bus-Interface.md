@@ -2,17 +2,17 @@
 
 **Inhalt**
 
-* Grundsätzliches
-* Hardware
-* Software (Logging)
-* Ausblick
+* [Grundsätzliches](KM-Bus-Interface#KMBI_grundsatz)
+* [Hardware](KM-Bus-Interface#KMBI_hardware)
+* [Software](KM-Bus-Interface#KMBI_software)
+* [Ausblick](KM-Bus-Interface#KMBI_ausblick)
 
-_**Grundsätzliches**_
+_**Grundsätzliches **_
 
 Ziel ist es, ein dem Optolink-Logging ähnliches Logging an dem KM-Bus zu bewerkstelligen.
 
 
-_**Hardware**_
+_**Hardware **_
 
 **1. Passiv:**
 
@@ -59,7 +59,7 @@ Als einfache Eigenbau-Variante kann man natürlich auch obige Schaltung verwende
 ***ACHTUNG: nur ein Vorschlag. Habe diese Schaltung noch nicht getestet. Bitte auch die M-Bus-Spec mit beachten.***
 Zumindest ist der Widerstand R5 anzupassen um die Strom-Differenz zu erzeugen. Ggf. sind beide Signale auf der CPU Seite zu invertieren.
 
-_**Software**_
+_**Software **_
 
 Wie oben beschrieben sendet der Master ca. alle 5 Minuten Telegramme um die ID aller möglichen Teilnehmer abzufragen.
 Wenn ein Teilnehmer angeschlossen ist muß er quasi sofort auf das Telegramm antworten.
@@ -100,7 +100,7 @@ Main macht folgendes:
 
 Soviel zum Logging. Die bisherige PC SW läßt sich komplett einsetzen (was das Loggen betrifft).
 
-_**Ausblick:**_
+_**Ausblick **_
 
 Denkbar für einen weiteren Ausbauf:
 * virtual Vitotrol (WEB): eine Webseite, welche eine Vitotrol emuliert
