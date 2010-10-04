@@ -14,6 +14,20 @@ _**Grundsätzliches **_
 
 Ziel ist es, ein dem Optolink-Logging ähnliches Logging an dem KM-Bus zu bewerkstelligen.
 
+_**Achtung*****:***_
+
+***Bitte Vorsicht walten lassen, wenn am KM-Bus gearbeitet wird !***
+***Ich empfehle, einen dedizierten M-Busbaustein (z.B. ST...) und Optokoppler zu verwenden.***
+***Ihr seid elektrisch mit der Heizungssteuerung verbunden und könnt diese beschädigen !***
+
+Das Protokoll der Optolinkschnittstelle ist wesentlich mächtiger was den Zugriff auf die Steuerung angeht (direktes schreiben und lesen von RAM und Ports), ist aber durch die Optische Trennung leichter zu handeln.
+
+Beim KM-Bus ist es umgekehrt:
+Die Kommandos erachte ich (persönlich, keine Garantie auf richtigkeit) als eher unkritisch, da sich nicht tief in das System eingreifen.
+Kritisch ist hier eher die Tatsache das elektrische auf dem Bus rumgenagelt wird. **Also bitte Vorsicht !**
+
+Auch bei M-Bus Baustein und optischer Trennung: man kann immernoch den Bus lahmlegen. Die Anlage wird man wohl nicht aus dem Tritt bringen (soweit ich das bisher sehen kann), aber angeschlossene Teilnehmer können im schlimmsten Fall nicht mehr kommunizieren (was durchaus noch erträglich ist).
+
 
 ----
 
