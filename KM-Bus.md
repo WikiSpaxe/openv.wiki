@@ -1,0 +1,259 @@
+**KM-Bus**
+
+**Inhalt**
+
+* Grundsätzliches
+* Einführung
+* Elektrische Eigenschaften
+* Protokoll
+* Zusatzgeräte
+
+_**Grundsätzliches:**_
+
+Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software folgender Geräte und damit zusammenhängenden Schlußfolgerungen:
+* Vitotronik 200KW2 (Heizungssteuerung)
+* Vitotrol 200A/300 (Fernbedienung)
+* Funktionserweiterung 1...10V (Zusatzgerät)
+
+**Achtung:**
+* Es wird keine Garantie auf Richtigkeit und Vollständigkeit gegeben
+* Für Schäden, die an Geräten entstehen ist der Anwender selbst verantwortlich
+* Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig
+
+_**Einführung**_
+
+Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen um verschiedene Zusatzgeräte anschzuschliessen.
+
+
+_**Elektrische Eigenschaften**_
+
+Elektrisch ist der KM-Bus mit dem M-Bus (Meter-Bus) vergleichbar.
+Der Bus-Master sendet durch Änderung der Spannung, der Slave sendet durch Änderung der Stromaufnahme.
+Für den M-Bus (und damit auch für die elektrische Schnittstelle des KM-Bus) gibt es spezielle Bausteine, z.B. ST...
+
+Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 8 Datenbit, gerade Parität, 1 Stopp-Bit)
+
+
+**_Protokoll_**
+
+Grundsätzliches:
+
+Der Master kontrolliert immer den Bus.
+Ein Slave kann nur auf ein Telegramm des Masters Antworten, er darf nicht spontan senden.
+
+Ähnlich einigen Befehlen der Protokolle der Optolink-Schnittstelle wird auch hier mit "virtuelle Adressen" gearbeitet.
+Das heisst, im Protokoll werden Adressen verwendet, die unterschiedlichen Funktionen im Slave zugeordnet sind.
+Teilweise stehen einfache Speicheradressen dahinter, Teilweise Ports oder ganze Funtionen.
+
+**Die Funktionserweiterung hat z.B intern Folgende Adressen:**
+
+| virtuelle Adresse | physikalische Adresse | Lesen | Schreiben | Bedeutung |
+|----|----|----|----|----|
+| 0x00 | 0x8B | X |   | write once flag für 0x82 |
+| 0x01 | 0x8C | X |   |   |
+| 0x10 | 0x8D | X | X | set/clear PortA0 (Pumpe) |
+| 0x11 | 0x8E | X | X | Muster für PortA0 |
+| 0x20 | 0x8F | X |   | invertierter Status von PortA0 |
+| 0x22 | 0x82 | X |   |   |
+| 0x23 | PortA 3-1,PortB0 | X |   | PortPins Rohdaten |
+|   |   |   |   |   |
+| 0x30-0x3F | RAM (0x80-0x8F) | X |   | RAM Rohdaten |
+|   |   |   |   |   |
+| 0x40-0x4F | Datenflash 0x1000-0x100F | X | X | Datenflash |
+|   |   |   |   |   |
+| 0x50 | 0x89 |   | X | hier muß ein MagicWord (0x5A) geschrieben werden um ein Schreiben auf das Datenflash zu ermöglichen. |
+|   |   |   |   |   |
+| 0xF8-0xFB | N/A | X |   | ID bytes: 0x04 0xE0 0x01 0x01 |
+| 0xFC-0xFF | N/A | X |   | 0xFF 0xFF 0xFF 0xFF |
+
+*(die Zuordnung habe ich noch nicht vollständig geklärt, die Tabelle dient nur zu Veranschaulichung)*
+
+Die Vitrotrol unterstützt dagegen nur die Adressen 0x00 (wird anscheinend immer mit 0x00 beantwortet) und 0xF8 (ID bytes).
+
+
+
+Kommuniziert wird mit Telegrammen. Ein Telegramm ist wie folgt aufgebaut:
+
+**[DK][SK][CMD][LEN][DSK][SSK][...][CRC1][CRC2]**
+
+**Dabei bedeutet:**
+
+| DK | Zielgeräte Klasse |
+|----|----|
+| SK | Source Geräte Klasse |
+| CMD | Command |
+| LEN | Länge des gesammten Telegramms |
+| DSK | Ziel-Subklasse |
+| SSK | Source-Subklasse |
+| [...] | ggf. Daten |
+| CRC1 | Low Byte CRC16 |
+| CRC2 | High Byte CRC16 |
+
+Die CRC wird über das gesammte Telegramm gebildet. Das "Polynom" ist 0x8408.
+
+**Vorteil bei dieser CRC:**
+Beim Empfang wird die CRC über das gesammte Telegram (inkl.CRC Bytes) gebildet.
+Bei einem korrekten Telegramm ist die CRC über alles 0.
+
+_**Mögliche Busteilnehmer**_
+
+
+Bei der Vitotronik 200KW2 sind folgende Befehle grundsätzlich möglich:
+| CMD | Bedeutung | Länge | Kommentar |
+|----|----|----|----|
+| 0x00 | PING | 8 |   |
+| 0x31 | Leseanforderung 1 Byte | 9 |   |
+| 0x33 | Leseanforderung N Byte | 9 |   |
+| 0x3F | Leseanforderung Datensatz N | 10 |   |
+| 0x43 | ??? |   |   |
+| 0x80 | PONG | 8 |   |
+| 0xB1 | Datensendung 1 Byte | 10 |   |
+| 0xB3 | Datensendung N Byte | 10 + 2 * N |   |
+| 0xBF | Datensendung Datensatz N | 11 + X |   |
+| 0xC3 | ??? |   |   |
+
+
+Ist Bit 7 im Befehl gelöscht, handelt es sich um einen Datenanforderungs-Befehl.
+Ist Bit 7 im Befehl gesetzt, handelt es sich um einen Datensende-Befehl.
+
+_*Bisher habe ich nicht beobachtet, dass der Slave Befehle mit gelöschtem Bit7 gesendet hat.*_
+
+Es bilden sich somit Befehls-Paare:
+
+| Master sendet | Slave antwortet | Kommentar |
+|----|----|----|
+| 0x31 | 0xB1 | Der Master fordert vom Slave ein Byte |
+| 0x33 | 0xB3 | Der Master fordert vom Slave N Bytes |
+| 0x3F | 0xBF oder nichts | Der Master fordert vom Slave Datensatz N |
+| 0x00 | 0x80 oder 0xBF | Der Master gibt dem Slave die Möglichkeit, Daten zu senden.
+Der Slave antwortet nur, wenn er Daten zu senden hat. |
+| 0xB1 | nichts | Der Master schickt dem Slave ein Byte |
+| 0xB3 | nichts | Der Master schickt dem Slave N Byte |
+| 0xBF | nichts | Der Master schickt dem Slave Datensatz N |
+
+
+
+_**Die Befehle im Einzelnen:**_
+
+**0x31 / 0xB1:**
+
+Master: [DK][SK]**[0x31][0x09]**[DSK][SSK]**[ADR]**[CRC1][CRC2]
+Slave: [DK][SK]**[0xB1][0x0A]**[DSK][SSK]**[ADR][DAT]**[CRC1][CRC2]
+
+ADR ist dabei die zu lesende Adresse, DAT das Datenbyte
+
+**0x33 / 0xB3:**
+
+Master: [DK][SK]**[0x33][0x0A]**[DSK][SSK]**[ADR][N]**[CRC1][CRC2]
+Slave: [DK][SK]**[0xB3][0x08+N*2]**[DSK][SSK]**[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]**[CRC1][CRC2]
+
+ADR: die Startadresse der Daten
+N: die Anzahl der Daten (aufeinanderfolgend)
+
+z.B lesen der ID:
+M: 01 00 33 0A 01 01 **F8 04** 31 B4
+S. 00 11 B3 10 01 01 **F8 _11_ F9 _38_ FA _00_ FB _05_** 36 13
+
+Es werden 4 Byte von der Adresse 0xF8 angefordert, der Slave antwortet mit dem Inhalt **11 38 00 05**
+
+**0x3F / 0xBF:**
+
+Master: [DK][SK]**[0x3F][0x09]**[DSK][SSK]**[N]**[CRC1][CRC2]
+Slave: [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2] oder nichts
+
+Der Master fordert Datensatz N vom Slave an. Der Slave sendet den Datensatz DAT_0 - DAT_X
+
+**0xB1:**
+
+Master: [DK][SK]**[0xB1][0x09]**[DSK][SSK]**[ADR][DAT]**[CRC1][CRC2]
+Der Master schreibt 1 Byte (DAT) an Adress ADR
+
+**0xB3:**
+
+Master: [DK][SK]**[0xB3][0x08+N*2]**[DSK][SSK]**[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]**[CRC1][CRC2]
+Der Master schreibt N Byte ab Adresse ADR
+
+**0xBF:**
+
+Master: [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2]
+
+Der Master schickt einen Datensatz
+
+**0x00:**
+
+Master: [DK][SK]**[0x00][0x08]**[DSK][SSK][CRC1][CRC2]
+Slave: [DK][SK]**[0x80][0x08]**[DSK][SSK][CRC1][CRC2] oder [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2]
+
+Der Master schickt eine Art PING oder Token. Hat der angesprochene Slave Daten, so kann er diese jetzt schicken. Wenn nicht antwortet er mit einem Leeren Telegram (PONG)
+
+
+Die Vitotronik 200KW2 kennt folgende Klassen und Unterklassen:
+| Klasse | SubKlasse | interner Slot | Geräte | CMD1 | CMD2 | CMD3 | Kommentar |
+|----|----|----|----|----|----|----|----|
+| 0x11 | 0x01 | 0x34,0x38 | Vitotrol200A/300 | X | X | X |   |
+|   | 0x02 | 0x34,0x38 |   | X | X | X |   |
+|   | 0x03 | 0x34,0x38 |   | X | X | X |   |
+|   | 0x00 | 0x34,0x38 |   |   |   | X |   |
+| 0x20 | 0x02 | 0x71 |   | X | X |   |   |
+|   | 0x03 | 0x71 |   | X | X |   |   |
+|   | 0xEE | 0x81 |   | X | X | X |   |
+| 0x01 | 0x01 | 0x11 |   | X | X |   |   |
+| 0x01 | 0x02 | 0x11 |   | X | X |   |   |
+| 0x01 | 0x03 | 0x11 |   | X | X |   |   |
+| 0x20 | 0xEE | 0x81 |   | X | X | X |   |
+| 0x04 | 0x01 | 0x11,0x12 | *Funktionserweiterung (?)* | X | X |   |   |
+
+
+Jedes Gerät hat eine 4 Byte ID.
+
+Aufbau der ID:
+| ID1 | ID2 | ID3 | ID4 |   |
+|----|----|----|----|----|
+| Klasse | interner Slot | SerienNummer 1 | SerienNummer 2 |   |
+
+
+Meine Vitrotrol hat z.B. die ID **11 38 00 05**
+Meine Funktionserweiterung hat die ID **04 E0 01 01**
+
+Vergleicht man die ID der Funktionserweiterung (F) mit der Tabelle der Vitotronik, so erkennt man, dass F von der Vitotronik nicht erkannt wird. In der Klasse 04 wird nur die Subklasse **01**, nicht aber die SubKlasse **E0** akzeptiert.
+
+Die Vitotronik sendet ca. alle 5 Minuten Befehle aus, um die ID Bytes möglicher Busteilnehmer zu lesen:
+Ein Ausschnitt:
+| Telegram | Bedeutung |
+|----|----|
+| **11** 00 33 0A **03** 01-F8 04-3F D6 | read ID 4 bytes from device 110.3 |
+| **20** 00 33 0A **02** 01-F8 04-B3 A6 | read ID 4 bytes from device 20.02 |
+| **01** 00 33 0A **01** 01-F8 04-31 B4 | read ID 4 bytes from device 01.01 |
+| **01** 00 33 0A **02** 01-F8 04-FC 91 | read ID 4 bytes from device 01.02 |
+| **01** 00 33 0A **03** 01-F8 04-47 8D | read ID 4 bytes from device 01.03 |
+| **20** 00 33 0A **EE** 01-F8 04-0D 85 | read ID 4 bytes from device 20.EE |
+
+
+
+
+
+_**Ein Beispiel:**_
+-> 01 00 33 0A 01 01-F8 04-31 B4
+
+Zielklasse 01, Quellklasse 00
+Command 33 (mehrere Bytes lesen)
+Länge: 10 Byte
+ZielSubKlasse 01, QuellSubKlasse 01
+Adresse der angeforderten Daten: 0xF8
+Länge der angeforderten Daten: 4
+Die beiden letzen Byte sind die CRC
+
+Ist ein Gerät der entsprechenden Klasse angeschlossen (bei mir die Vitotrol) so antwortet dieses mit folgenden Telegram:
+
+<- 00 01 B3 0C 01 01 F8 11 F9 38 FA 00 FB 05 + 2Byte CRC
+
+Die Vitotrol schickt also vor jedem Datenbyte die zugehörige Adresse.
+Soweit die ersten Messungen.
+
+Mein Ziel ist es, das Logging der Temperaturen und Brennerzustänge über den KM-Bus anstelle der Optolink Schnittstelle vorzunehmen.
+
+Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigeten Daten (T-Aussen, T-Kessel, T-Wasser etc) anzeigen kann.
+
+
+
+_**Zusatzgeräte**_
