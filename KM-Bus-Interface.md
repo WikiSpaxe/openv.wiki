@@ -7,10 +7,15 @@
 * [Software](KM-Bus-Interface#KMBI_software)
 * [Ausblick](KM-Bus-Interface#KMBI_ausblick)
 
+
+----
+
 _**Grundsätzliches **_
 
 Ziel ist es, ein dem Optolink-Logging ähnliches Logging an dem KM-Bus zu bewerkstelligen.
 
+
+----
 
 _**Hardware **_
 
@@ -59,6 +64,9 @@ Als einfache Eigenbau-Variante kann man natürlich auch obige Schaltung verwende
 ***ACHTUNG: nur ein Vorschlag. Habe diese Schaltung noch nicht getestet. Bitte auch die M-Bus-Spec mit beachten.***
 Zumindest ist der Widerstand R5 anzupassen um die Strom-Differenz zu erzeugen. Ggf. sind beide Signale auf der CPU Seite zu invertieren.
 
+
+----
+
 _**Software **_
 
 Wie oben beschrieben sendet der Master ca. alle 5 Minuten Telegramme um die ID aller möglichen Teilnehmer abzufragen.
@@ -99,6 +107,9 @@ Main macht folgendes:
 * Schnittstelle zum PC auf Basis des "Optolink" Protokolls
 
 Soviel zum Logging. Die bisherige PC SW läßt sich komplett einsetzen (was das Loggen betrifft).
+
+
+----
 
 _**Ausblick **_
 
