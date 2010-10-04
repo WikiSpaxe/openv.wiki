@@ -1,0 +1,411 @@
+<html><head xmlns="http://www.w3.org/1999/xhtml"><meta http-equiv="X-UA-Compatible" content="IE=7"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link href="KM-Bus-Dateien/159366255A.css" _mce_href="http://www.wikispaces.com/stylesheet/editor/www/159366255A.gz.css" rel="stylesheet"></head><body style="overflow: hidden;" dir="ltr" id="tinymce" class="mceContentBody wiki"><p><br></p><p><br></p><p><strong>KM-Bus</strong></p><p><br></p><p><strong>Inhalt</strong></p><p><br></p><ul><li>Grundsätzliches<br></li><li>Einführung</li><li>Elektrische Eigenschaften</li><li>Protokoll</li><li>Zusatzgeräte</li></ul><p><br></p><p><u><strong>Grundsätzliches:</strong></u></p><p><br></p><p>Alles,
+was hier dargestellt wird stammt aus Messungen und Analsyse der
+Software folgender Geräte und damit zusammenhängenden Schlußfolgerungen:</p><ul><li>Vitotronik 200KW2 (Heizungssteuerung)<br></li><li>Vitotrol 200A/300 (Fernbedienung)<br></li><li>Funktionserweiterung 1...10V (Zusatzgerät)</li></ul><p><br></p><p><strong>Achtung:</strong> </p><ul><li>Es wird keine Garantie auf Richtigkeit und Vollständigkeit gegeben</li><li>Für Schäden, die an Geräten entstehen ist der Anwender selbst verantwortlich</li><li>Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig<br></li></ul><p><br></p><p><u><strong>Einführung</strong></u><br></p><p><br></p><p>Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen um verschiedene Zusatzgeräte anschzuschliessen.</p><p><br></p><p><br></p><p><u><strong>Elektrische Eigenschaften</strong></u></p><p><br></p><p>Elektrisch ist der KM-Bus mit dem M-Bus (Meter-Bus) vergleichbar.</p><p>Der Bus-Master sendet durch Änderung der Spannung, der Slave sendet durch Änderung der Stromaufnahme.<br></p><p>Für den M-Bus (und damit auch für die elektrische Schnittstelle des KM-Bus) gibt es spezielle Bausteine, z.B. ST...</p><p><br></p><p>Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 8 Datenbit, gerade Parität, 1 Stopp-Bit)</p><p><br></p><p><br></p><p><strong><u>Protokoll</u></strong></p><p><br></p><p>Grundsätzliches:</p><p><br></p><p>Der Master kontrolliert immer den Bus.</p><p>Ein Slave kann nur auf ein Telegramm des Masters Antworten, er darf nicht spontan senden.</p><p><br></p><p>Ähnlich einigen Befehlen der Protokolle der Optolink-Schnittstelle wird auch hier mit "virtuelle Adressen" gearbeitet.</p><p>Das heisst, im Protokoll werden Adressen verwendet, die unterschiedlichen Funktionen im Slave zugeordnet sind.</p><p>Teilweise stehen einfache Speicheradressen dahinter, Teilweise Ports oder ganze Funtionen.<br></p><p><br></p><p><strong>Die Funktionserweiterung hat z.B intern Folgende Adressen:</strong></p><p>
+</p><table class="wiki_table" width="605" height="417">
+<tbody><tr>
+<th colspan="1">virtuelle Adresse&nbsp; <br></th>
+<th colspan="1">physikalische Adresse&nbsp; <br></th>
+<th colspan="1"> Lesen&nbsp; <br></th><th colspan="1">Schreiben<br></th>
+<th colspan="1">Bedeutung<br></th>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x00<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x8B<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">write once flag für 0x82<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x01<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x8C<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x10<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x8D<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">set/clear PortA0 (Pumpe)<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x11<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x8E<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Muster für PortA0<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x20<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x8F<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">invertierter Status von PortA0<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x22<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x82<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x23<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">PortA 3-1,PortB0<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">PortPins Rohdaten<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;"><br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x30-0x3F<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">RAM (0x80-0x8F)<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">RAM Rohdaten<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;"><br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x40-0x4F<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Datenflash 0x1000-0x100F<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Datenflash<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;"><br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x50<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x89<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;"><br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">hier muß ein MagicWord (0x5A) geschrieben werden um ein Schreiben auf das Datenflash zu ermöglichen.<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;"><br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0xF8-0xFB<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">N/A<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">ID bytes: 0x04 0xE0 0x01 0x01<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0xFC-0xFF<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">N/A<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px; text-align: center;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0xFF 0xFF 0xFF 0xFF<br></td>
+</tr>
+
+
+
+</tbody></table><p>
+<em>(die Zuordnung habe ich noch nicht vollständig geklärt, die Tabelle dient nur zu Veranschaulichung)</em></p><p><br></p><p>Die Vitrotrol unterstützt dagegen nur die Adressen 0x00 (wird anscheinend immer mit 0x00 beantwortet) und 0xF8&nbsp; (ID bytes).<br><br><br></p><p><br></p><p>Kommuniziert wird mit Telegrammen. Ein Telegramm ist wie folgt aufgebaut:</p><p><br></p><p><strong>[DK][SK][CMD][LEN][DSK][SSK][...][CRC1][CRC2]</strong><br><br><strong>Dabei bedeutet:</strong></p><p><br></p><table class="wiki_table">
+<tbody><tr>
+<td style="height: 20px;" _mce_style="height: 20px;">DK<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Zielgeräte Klasse<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">SK<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Source Geräte Klasse<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">CMD<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Command<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">LEN<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Länge des gesammten Telegramms<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">DSK<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Ziel-Subklasse<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">SSK<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Source-Subklasse<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">[...]<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">ggf. Daten<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">CRC1<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Low Byte CRC16<br></td>
+</tr><tr><td>CRC2<br></td><td>High Byte CRC16<br></td></tr>
+</tbody></table><p>Die CRC wird über das gesammte Telegramm gebildet. Das "Polynom" ist 0x8408.</p><p><br></p><p><strong>Vorteil bei dieser CRC:</strong> </p><p>Beim Empfang wird die CRC über das gesammte Telegram (inkl.CRC Bytes) gebildet.</p><p>Bei einem korrekten Telegramm ist die CRC über alles 0.<br></p><p><br></p><p><u><strong>Mögliche Busteilnehmer</strong></u><br></p><p><br></p><p><br></p><p>Bei der Vitotronik 200KW2 sind folgende Befehle grundsätzlich möglich:</p><table class="wiki_table" width="573" height="218">
+<tbody><tr>
+<th colspan="1">CMD<br></th>
+<th colspan="1">Bedeutung<br></th>
+<th colspan="1">Länge<br></th>
+<th colspan="1">Kommentar<br></th>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0x00<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">PING<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">8<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0x31<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Leseanforderung 1 Byte<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">9<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0x33<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Leseanforderung N Byte<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">9 <br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0x3F<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Leseanforderung Datensatz N<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">10<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0x43<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">???<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0x80<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">PONG<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">8<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0xB1<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Datensendung 1 Byte<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">10<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;">0xB3<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Datensendung N Byte<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">10 + 2 * N<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;"><p>0xBF</p></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Datensendung Datensatz N<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">11 + X<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr><tr><td>0xC3<br></td><td class="">???<br></td><td><br></td><td><br></td></tr>
+</tbody></table><p><br></p><p>Ist Bit 7 im Befehl gelöscht, handelt es sich um einen Datenanforderungs-Befehl.<br>Ist Bit 7 im Befehl gesetzt, handelt es sich um einen Datensende-Befehl.</p><p><br></p><p><u><em>Bisher habe ich nicht beobachtet, dass der Slave Befehle mit gelöschtem Bit7 gesendet hat.</em></u><br></p><p><br></p><p>Es bilden sich somit Befehls-Paare:</p><p><br></p><table class="wiki_table">
+<tbody><tr>
+<th colspan="1">Master sendet <br></th>
+<th colspan="1">Slave antwortet<br></th>
+<th colspan="1">Kommentar<br></th>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x31<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">0xB1<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Der Master fordert vom Slave ein Byte<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x33<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">0xB3<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Der Master fordert vom Slave N Bytes<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x3F<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">0xBF oder nichts<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Der Master fordert vom Slave Datensatz N<br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x00<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">0x80 oder 0xBF<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;"><p>Der Master gibt dem Slave die Möglichkeit, Daten zu senden.</p><p>Der Slave antwortet nur, wenn er Daten zu senden hat.<br></p></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0xB1<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">nichts<br></td>
+<td style="height: 20px;" _mce_style="height: 20px;">Der Master schickt dem Slave ein Byte<br></td>
+</tr><tr><td class="">0xB3<br></td><td>nichts<br></td><td>Der Master schickt dem Slave N Byte<br></td></tr><tr><td class="">0xBF<br></td><td>nichts<br></td><td>Der Master schickt dem Slave Datensatz N<br></td></tr>
+</tbody></table><p>
+<br></p><p><br></p><p><u><strong>Die Befehle im Einzelnen:</strong></u></p><p><br></p><p><strong>0x31 / 0xB1:</strong></p><p><br></p><p>Master: [DK][SK]<strong>[0x31][0x09]</strong>[DSK][SSK]<strong>[ADR]</strong>[CRC1][CRC2]<br>
+</p><p>Slave:&nbsp;&nbsp; [DK][SK]<strong>[0xB1][0x0A]</strong>[DSK][SSK]<strong>[ADR][DAT]</strong>[CRC1][CRC2]<br></p><p><br></p><p>ADR ist dabei die zu lesende Adresse, DAT das Datenbyte<br></p><p><br></p><p><strong>0x33 / 0xB3:</strong><br></p><p><br></p><p>Master: [DK][SK]<strong>[0x33][0x0A]</strong>[DSK][SSK]<strong>[ADR][N]</strong>[CRC1][CRC2]<br></p><p>Slave:&nbsp;&nbsp; [DK][SK]<strong>[0xB3][0x08+N*2]</strong>[DSK][SSK]<strong>[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]</strong>[CRC1][CRC2]<br></p><p><br></p><p>ADR: die Startadresse der Daten</p><p>N: die Anzahl der Daten (aufeinanderfolgend)<br></p><p><br></p><p>z.B lesen der ID:</p><p>M: 01 00 33 0A 01 01 <strong>F8 04</strong> 31 B4<br></p><p>S. 00 11 B3 10 01 01 <strong>F8 <u>11</u> F9 <u>38</u> FA <u>00</u> FB <u>05</u></strong> 36&nbsp; 13<br></p><p><br></p><p>Es werden 4 Byte von der Adresse 0xF8 angefordert, der Slave antwortet mit dem Inhalt <strong>11 38 00 05</strong><br></p><p><br></p><p><strong>0x3F / 0xBF:</strong></p><p><br></p><p>Master: [DK][SK]<strong>[0x3F][0x09]</strong>[DSK][SSK]<strong>[N]</strong>[CRC1][CRC2]</p><p>Slave:&nbsp;&nbsp; [DK][SK]<strong>[0xBF][0x08 + N +1]</strong>[DSK][SSK]<strong>[N][DAT_0]</strong><strong>[DAT_1]...</strong><strong>[DAT_X]</strong>[CRC1][CRC2] oder nichts<br>
+</p>
+<p><br>
+</p>
+<p>Der Master fordert Datensatz N vom Slave an. Der Slave sendet den Datensatz DAT_0 - DAT_X<br></p>
+<p><br>
+</p>
+<p>0xB1:</p>
+<p><br>
+</p>
+<p>Master: [DK][SK]<strong>[0xB1][0x09]</strong>[DSK][SSK]<strong>[ADR][DAT]</strong>[CRC1][CRC2]</p>
+<p>Der Master schreibt 1 Byte (DAT) an Adress ADR</p>
+<p><br>
+</p>
+<p>0xB3:</p>
+<p><br>
+</p>
+<p>Master:&nbsp;&nbsp; [DK][SK]<strong>[0xB3][0x08+N*2]</strong>[DSK][SSK]<strong>[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]</strong>[CRC1][CRC2]</p>
+<p>Der Master schreibt N Byte ab Adresse ADR</p>
+<p><br>
+</p>
+<p>0xBF:</p>
+<p><br>
+</p>
+<p>Master:&nbsp;&nbsp; [DK][SK]<strong>[0xBF][0x08 + N +1]</strong>[DSK][SSK]<strong>[N][DAT_0]</strong><strong>[DAT_1]...</strong><strong>[DAT_X]</strong>[CRC1][CRC2]</p>
+<p><br>
+</p>
+<p>Der Master schickt einen Datensatz<br>
+</p>
+<p><br>
+</p>
+<p>0x00:</p>
+<p><br>
+</p>
+<p>Master: [DK][SK]<strong>[0x00][0x08]</strong>[DSK][SSK]<strong></strong>[CRC1][CRC2]</p>
+<p>Slave:&nbsp;&nbsp; [DK][SK]<strong>[0x80][0x08]</strong>[DSK][SSK]<strong></strong>[CRC1][CRC2] oder [DK][SK]<strong>[0xBF][0x08 + N +1]</strong>[DSK][SSK]<strong>[N][DAT_0]</strong><strong>[DAT_1]...</strong><strong>[DAT_X]</strong>[CRC1][CRC2]</p>
+<p><br>
+</p>
+<p>Der Master schickt eine Art PING oder Token. Hat der angesprochene
+Slave Daten, so kann er diese jetzt schicken. Wenn nicht antwortet er
+mit einem Leeren Telegram (PONG)<br>
+</p>
+<p><br>
+</p>
+<p><br>
+</p>
+<p>Die Vitotronik 200KW2 kennt folgende Klassen und Unterklassen:</p>
+<table class="wiki_table" width="626" height="238">
+<tbody><tr>
+<th class="" colspan="1">Klasse<br></th>
+<th class="" colspan="1">SubKlasse<br></th><th class="" colspan="1">interner Slot<br></th>
+<th class="" colspan="1">Geräte<br></th>
+<th class="" colspan="1">CMD1<br></th>
+<th class="" colspan="1"><p>CMD2</p></th><th class="" colspan="1">CMD3<br></th><th class="" colspan="1">Kommentar<br></th>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x11<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x01<br></td><td class="">0x34,0x38<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Vitotrol200A/300<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x02<br></td><td class="">0x34,0x38<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x03<br></td><td class="">0x34,0x38<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x00<br></td><td class="">0x34,0x38<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;"><br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x20<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x02<br></td><td class="">0x71<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x03<br></td><td class="">0x71<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td><td class=""><br></td>
+</tr><tr><td class=""><br></td><td class="">0xEE<br></td><td class="">0x81<br></td><td class=""><br></td><td style="text-align: center;" class="">X<br></td><td style="text-align: center;" class="">X<br></td><td style="text-align: center;" class="">X<br></td><td class=""><br></td></tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x01<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x01<br></td><td class="">0x11<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x01<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x02<br></td><td class="">0x11<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x01<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x03<br></td><td class="">0x11<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td><td class=""><br></td>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0x20<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">0xEE<br></td><td class=""><p>0x81<br></p></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td>
+<td class="" style="height: 20px; text-align: center;" _mce_style="height: 20px;">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td class=""><br></td>
+</tr><tr><td class="">0x04<br></td><td class="">0x01<br></td><td class="">0x11,0x12<br></td><td class=""><em>Funktionserweiterung (?)</em><br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class="">X<br></td><td style="text-align: center;" _mce_style="text-align: center;" class=""><br></td><td class=""><br></td></tr>
+</tbody></table><p><br></p><p>Jedes Gerät hat eine 4 Byte ID.<br></p><p><br></p><p>Aufbau der ID:</p><table class="wiki_table">
+<tbody><tr>
+<th colspan="1">ID1<br></th>
+<th colspan="1">ID2<br></th>
+<th colspan="1">ID3<br></th>
+<th colspan="1">ID4<br></th>
+<th colspan="1"><br></th>
+</tr>
+<tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">Klasse<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">interner Slot<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">SerienNummer1<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">SerienNummer2<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><br></td>
+</tr>
+</tbody></table><p>
+<br></p><p>Meine Vitrotrol hat z.B. die ID <strong>11 38 00 05</strong></p><p>Meine Funktionserweiterung hat die ID <strong>04 E0 01 01</strong><br></p><p><br></p><p>Vergleicht
+man die ID der Funktionserweiterung (F) mit der Tabelle der Vitotronik,
+so erkennt man, dass F von der Vitotronik nicht erkannt wird. In der
+Klasse 04 wird nur die Subklasse <strong>01</strong>, nicht aber die SubKlasse <strong>E0</strong> akzeptiert.<br></p><p><br></p><p>Die Vitotronik sendet ca. alle 5 Minuten Befehle aus, um die ID Bytes möglicher Busteilnehmer zu lesen:</p><p>Ein Ausschnitt:</p><table class="wiki_table" width="638" height="159">
+<tbody><tr><th colspan="1">Telegram<br></th><th class="" colspan="1">Bedeutung<br></th></tr><tr>
+<td class="" style="height: 20px;" _mce_style="height: 20px;"><strong>11</strong> 00 33 0A <strong>03</strong> 01-F8 04-3F D6<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">read ID 4 bytes from device 110.3<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;"><strong>20</strong> 00 33 0A <strong>02</strong> 01-F8 04-B3 A6 <br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">read ID 4 bytes from device 20.02<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;"><strong>01</strong> 00 33 0A <strong>01</strong> 01-F8 04-31 B4<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">read ID 4 bytes from device 01.01<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;"><strong>01</strong> 00 33 0A <strong>02</strong> 01-F8 04-FC 91<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">read ID 4 bytes from device 01.02<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;"><strong>01</strong> 00 33 0A<strong> 03</strong> 01-F8 04-47 8D<br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">read ID 4 bytes from device 01.03<br></td>
+</tr>
+<tr>
+<td style="height: 20px;" _mce_style="height: 20px;"><strong>20</strong> 00 33 0A <strong>EE</strong> 01-F8 04-0D 85 <br></td>
+<td class="" style="height: 20px;" _mce_style="height: 20px;">read ID 4 bytes from device 20.EE<br></td>
+</tr>
+
+</tbody></table><p>
+<br></p><p><br></p><p><br></p><p><br></p><p><u><strong>Ein Beispiel:</strong></u><br></p><p>-&gt; 01 00 33 0A 01 01-F8 04-31 B4<br><br>Zielklasse 01, Quellklasse 00<br>Command 33 (mehrere Bytes lesen)<br>Länge: 10 Byte<br>ZielSubKlasse 01, QuellSubKlasse 01<br>Adresse der angeforderten Daten: 0xF8<br>Länge der angeforderten Daten: 4<br>Die beiden letzen Byte sind die CRC<br><br>Ist ein Gerät der entsprechenden Klasse angeschlossen (bei mir die Vitotrol) so antwortet dieses mit folgenden Telegram:<br><br>&lt;- 00 01 B3 0C 01 01 F8 11 F9 38 FA 00 FB 05 + 2Byte CRC<br><br>Die Vitotrol schickt also vor jedem Datenbyte die zugehörige Adresse.<br>Soweit die ersten Messungen.<br><br>Mein
+Ziel ist es, das Logging der Temperaturen und Brennerzustänge über den
+KM-Bus anstelle der Optolink Schnittstelle vorzunehmen.<br><br>Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigeten Daten (T-Aussen, T-Kessel, T-Wasser etc) anzeigen kann.<br></p><p><br></p><p><br></p><p><br></p><p><u><strong>Zusatzgeräte</strong></u><br></p></body></html>
