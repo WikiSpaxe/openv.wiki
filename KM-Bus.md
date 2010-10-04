@@ -17,9 +17,8 @@ _**Grundsätzliches **_
 
 Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software folgender Geräte und damit zusammenhängenden Schlußfolgerungen:
 
-|   |
-|----|
 | Gerät | Funktion | CPU | Kommentar |
+|----|----|----|----|
 | Vitotronik 200KW2 | Heizungssteuerung | M30612MC | SW läßt sich mit etwas Aufwand über [Optolink](Protokoll-GWG) auslesen, Code ca. 128 KByte |
 | Vitotrol 200A/300 | Fernbedienung | M37510EF | SW läßt sich bequem über einen EPROM Brenner auslesen, Code ca. 48 KByte |
 | Funktionserweiterung 1...10V | Zusatzgerät | ST7FLITE09 | Fluses nicht gesetzt -> einfach auslesbar, code ca. 1,5 KByte ;-) |
@@ -136,12 +135,12 @@ Bei der Vitotronik 200KW2 sind folgende Befehle grundsätzlich möglich:
 | 0x31 | Leseanforderung 1 Byte | 9 |   |
 | 0x33 | Leseanforderung N Byte | 9 |   |
 | 0x3F | Leseanforderung Datensatz N | 10 |   |
-| 0x43 | ??? |   |   |
+| 0x43 | ??? |   | wird weder von Funktoinserweiterung noch von Vitotrol verwendet |
 | 0x80 | PONG | 8 |   |
 | 0xB1 | Datensendung 1 Byte | 10 |   |
 | 0xB3 | Datensendung N Byte | 10 + 2 * N |   |
 | 0xBF | Datensendung Datensatz N | 11 + X |   |
-| 0xC3 | ??? |   |   |
+| 0xC3 | ??? |   | wird weder von Funktoinserweiterung noch von Vitotrol verwendet |
 
 
 Ist Bit 7 im Befehl gelöscht, handelt es sich um einen Datenanforderungs-Befehl.
