@@ -1,4 +1,4 @@
-<span style="font-size: 150%;">KM-Bus Interace</span>
+<span style="font-size: 150%;">KM-Bus Interface</span>
 
 **Inhalt**
 
