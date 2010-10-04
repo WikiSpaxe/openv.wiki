@@ -16,9 +16,16 @@ _**Inhalt**_
 _**Grundsätzliches **_
 
 Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software folgender Geräte und damit zusammenhängenden Schlußfolgerungen:
-* Vitotronik 200KW2 (Heizungssteuerung)
-* Vitotrol 200A/300 (Fernbedienung)
-* Funktionserweiterung 1...10V (Zusatzgerät)
+
+|   |
+|----|
+| Gerät | Funktion | CPU | Kommentar |
+| Vitotronik 200KW2 | Heizungssteuerung | M30612MC | SW läßt sich mit etwas Aufwand über [Optolink](Protokoll-GWG) auslesen, Code ca. 128 KByte |
+| Vitotrol 200A/300 | Fernbedienung | M37510EF | SW läßt sich bequem über einen EPROM Brenner auslesen, Code ca. 48 KByte |
+| Funktionserweiterung 1...10V | Zusatzgerät | ST7FLITE09 | Fluses nicht gesetzt -> einfach auslesbar, code ca. 1,5 KByte ;-) |
+
+Gerade die Vitotronik enthält relativ viel Software (Disassembly ca. 57000 Zeilen Code. Es besteht also durchaus die Möglichkeit, dass ich etwas übersehen habe. Die analyse ist noch lang nicht beendet. Im Gegensatz dazu sind die lächerlichen 1214 Zeilen von der Funktionserweiterung geradezu übersichtlich und lieferte doch wertvolle Informationen.
+
 
 
 ----
@@ -26,7 +33,7 @@ Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software 
 **_Warnung_: **
 * *Es wird keine Garantie auf Richtigkeit und Vollständigkeit gegeben*
 * *Für Schäden, die an Geräten entstehen ist der Anwender selbst verantwortlich*
-* *Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig*
+* *Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig (bitte beachten, wenn kommerziell gearbeitet wird !)*
 
 
 ----
