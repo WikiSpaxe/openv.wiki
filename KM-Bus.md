@@ -1,12 +1,16 @@
-**KM-Bus**
+<span style="font-size: 150%;">KM-Bus</span>
 
-**Inhalt**
+_**Inhalt**_
 
 * Grundsätzliches
 * Einführung
 * Elektrische Eigenschaften
 * Protokoll
 * Zusatzgeräte
+* Praxis, Eigenbau etc.
+
+----
+
 
 _**Grundsätzliches:**_
 
@@ -20,18 +24,34 @@ Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software 
 * Für Schäden, die an Geräten entstehen ist der Anwender selbst verantwortlich
 * Patent- und Eingentumsbelange werden in diesem Artikel nicht berücksichtig
 
+
+----
+
+
 _**Einführung**_
 
 Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen um verschiedene Zusatzgeräte anschzuschliessen.
 
 
+----
+
+
 _**Elektrische Eigenschaften**_
 
 Elektrisch ist der KM-Bus mit dem M-Bus (Meter-Bus) vergleichbar.
-Der Bus-Master sendet durch Änderung der Spannung, der Slave sendet durch Änderung der Stromaufnahme.
+
+Der Bus-Master sendet durch Änderung der Spannung:
+Die Ruhespannung ist ca. 28.8V, wenn gesendet wird, wird der Pegel auf ca.14.4V für eine Null abgesenkt.
+
+Der Slave sendet durch Änderung der Stromaufnahme.
+
 Für den M-Bus (und damit auch für die elektrische Schnittstelle des KM-Bus) gibt es spezielle Bausteine, z.B. ST...
 
+
 Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 8 Datenbit, gerade Parität, 1 Stopp-Bit)
+
+
+----
 
 
 **_Protokoll_**
@@ -186,6 +206,14 @@ Slave: [DK][SK]**[0x80][0x08]**[DSK][SSK][CRC1][CRC2] oder [DK][SK]**[0xBF][0x08
 
 Der Master schickt eine Art PING oder Token. Hat der angesprochene Slave Daten, so kann er diese jetzt schicken. Wenn nicht antwortet er mit einem Leeren Telegram (PONG)
 
+**0x43 & 0xC3:**
+
+Dieses Kommando-Paar wird anscheinend weder von der Funktionserweiterung noch von der Vitotrol unterstützt.
+
+
+----
+
+
 
 Die Vitotronik 200KW2 kennt folgende Klassen und Unterklassen:
 | Klasse | SubKlasse | interner Slot | Geräte | CMD1 | CMD2 | CMD3 | Kommentar |
@@ -255,5 +283,25 @@ Mein Ziel ist es, das Logging der Temperaturen und Brennerzustänge über den KM
 Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigeten Daten (T-Aussen, T-Kessel, T-Wasser etc) anzeigen kann.
 
 
+----
 
-_**Zusatzgeräte**_
+
+_**Zusatzgeräte:**_
+
+Als KM-Bus Teilnehmer kommen in Frage: (List unvollständig):
+
+| Name | Bestell-Nr.(zur Identifizierung) | ID | unterstützte Kommonds |
+|----|----|----|----|
+| Vitotrol 200 | 7450 017 |   |   |
+| Vitotrol 300 | 7248 907 |   |   |
+| Funktionserweiterung 0 - 10 V | 7174 718 |   |   |
+| Vitocom 100, Typ GSM mit / ohne SIM | Z004594 / Z004615 |   |   |
+| Schaltmodul-V |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+
+
+----
