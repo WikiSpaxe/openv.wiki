@@ -75,7 +75,7 @@ Ein Slave kann nur auf ein Telegramm des Masters Antworten, er darf nicht sponta
 Das heisst, im Protokoll werden Adressen verwendet, die unterschiedlichen Funktionen im Slave zugeordnet sind.
 Teilweise stehen einfache Speicheradressen dahinter, Teilweise Ports oder ganze Funtionen.
 
-**Die Funktionserweiterung hat z.B intern Folgende Adressen:**
+**Die "Funktionserweiterung 0...10V" hat z.B intern Folgende Adressen:**
 
 | virtuelle Adresse | physikalische Adresse | Lesen | Schreiben | Bedeutung |
 |----|----|----|----|----|
@@ -104,7 +104,7 @@ Die Vitrotrol unterstützt dagegen nur die Adressen 0x00 (wird anscheinend immer
 
 Kommuniziert wird mit Telegrammen. Ein Telegramm ist wie folgt aufgebaut:
 
-**[DK][SK][CMD][LEN][DSK][SSK][...][CRC1][CRC2]**
+**[DK][SK][CMD][LEN][DSL][SSK][...][CRC1][CRC2]**
 
 **Dabei bedeutet:**
 
@@ -113,7 +113,7 @@ Kommuniziert wird mit Telegrammen. Ein Telegramm ist wie folgt aufgebaut:
 | SK | Source Geräte Klasse |
 | CMD | Command |
 | LEN | Länge des gesammten Telegramms |
-| DSK | Ziel-Subklasse |
+| DSL | interner Slot |
 | SSK | Source-Subklasse |
 | [...] | ggf. Daten |
 | CRC1 | Low Byte CRC16 |
@@ -167,15 +167,15 @@ _**Die Befehle im Einzelnen:**_
 
 **0x31 / 0xB1:**
 
-Master: [DK][SK]**[0x31][0x09]**[DSK][SSK]**[ADR]**[CRC1][CRC2]
-Slave: [DK][SK]**[0xB1][0x0A]**[DSK][SSK]**[ADR][DAT]**[CRC1][CRC2]
+Master: [DK][SK]**[0x31][0x09]**[DSL][SSK]**[ADR]**[CRC1][CRC2]
+Slave: [DK][SK]**[0xB1][0x0A]**[DSL][SSK]**[ADR][DAT]**[CRC1][CRC2]
 
 ADR ist dabei die zu lesende Adresse, DAT das Datenbyte
 
 **0x33 / 0xB3:**
 
-Master: [DK][SK]**[0x33][0x0A]**[DSK][SSK]**[ADR][N]**[CRC1][CRC2]
-Slave: [DK][SK]**[0xB3][0x08+N*2]**[DSK][SSK]**[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]**[CRC1][CRC2]
+Master: [DK][SK]**[0x33][0x0A]**[DSL][SSK]**[ADR][N]**[CRC1][CRC2]
+Slave: [DK][SK]**[0xB3][0x08+N*2]**[DSL][SSK]**[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]**[CRC1][CRC2]
 
 ADR: die Startadresse der Daten
 N: die Anzahl der Daten (aufeinanderfolgend)
@@ -188,31 +188,31 @@ Es werden 4 Byte von der Adresse 0xF8 angefordert, der Slave antwortet mit dem I
 
 **0x3F / 0xBF:**
 
-Master: [DK][SK]**[0x3F][0x09]**[DSK][SSK]**[N]**[CRC1][CRC2]
-Slave: [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2] oder nichts
+Master: [DK][SK]**[0x3F][0x09]**[DSL][SSK]**[N]**[CRC1][CRC2]
+Slave: [DK][SK]**[0xBF][0x08 + N +1]**[DSL][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2] oder nichts
 
 Der Master fordert Datensatz N vom Slave an. Der Slave sendet den Datensatz DAT_0 - DAT_X
 
 **0xB1:**
 
-Master: [DK][SK]**[0xB1][0x09]**[DSK][SSK]**[ADR][DAT]**[CRC1][CRC2]
+Master: [DK][SK]**[0xB1][0x09]**[DSL][SSK]**[ADR][DAT]**[CRC1][CRC2]
 Der Master schreibt 1 Byte (DAT) an Adress ADR
 
 **0xB3:**
 
-Master: [DK][SK]**[0xB3][0x08+N*2]**[DSK][SSK]**[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]**[CRC1][CRC2]
+Master: [DK][SK]**[0xB3][0x08+N*2]**[DSL][SSK]**[ADR_0][DAT_0][ADR_1][DAT_1]...[ADR_N-1][DAT_N-1]**[CRC1][CRC2]
 Der Master schreibt N Byte ab Adresse ADR
 
 **0xBF:**
 
-Master: [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2]
+Master: [DK][SK]**[0xBF][0x08 + N +1]**[DSL][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2]
 
 Der Master schickt einen Datensatz
 
 **0x00:**
 
-Master: [DK][SK]**[0x00][0x08]**[DSK][SSK][CRC1][CRC2]
-Slave: [DK][SK]**[0x80][0x08]**[DSK][SSK][CRC1][CRC2] oder [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2]
+Master: [DK][SK]**[0x00][0x08]**[DSL][SSK][CRC1][CRC2]
+Slave: [DK][SK]**[0x80][0x08]**[DSL][SSK][CRC1][CRC2] oder [DK][SK]**[0xBF][0x08 + N +1]**[DSK][SSK]**[N][DAT_0]****[DAT_1]...****[DAT_X]**[CRC1][CRC2]
 
 Der Master schickt eine Art PING oder Token. Hat der angesprochene Slave Daten, so kann er diese jetzt schicken. Wenn nicht antwortet er mit einem Leeren Telegram (PONG)
 
@@ -226,28 +226,83 @@ Dieses Kommando-Paar wird anscheinend weder von der Funktionserweiterung noch vo
 
 
 Die Vitotronik 200KW2 kennt folgende Klassen und Unterklassen:
-| Klasse | SubKlasse | interner Slot | Geräte | CMD1 | CMD2 | CMD3 | Kommentar |
-|----|----|----|----|----|----|----|----|
-| 0x11 | 0x01 | 0x34,0x38 | Vitotrol200A/300 | X | X | X |   |
-|   | 0x02 | 0x34,0x38 |   | X | X | X |   |
-|   | 0x03 | 0x34,0x38 |   | X | X | X |   |
-|   | 0x00 | 0x34,0x38 |   |   |   | X |   |
-| 0x20 | 0x02 | 0x71 |   | X | X |   |   |
-|   | 0x03 | 0x71 |   | X | X |   |   |
-|   | 0xEE | 0x81 |   | X | X | X |   |
-| 0x01 | 0x01 | 0x11 |   | X | X |   |   |
-| 0x01 | 0x02 | 0x11 |   | X | X |   |   |
-| 0x01 | 0x03 | 0x11 |   | X | X |   |   |
-| 0x20 | 0xEE | 0x81 |   | X | X | X |   |
-| 0x04 | 0x01 | 0x11,0x12 | *Funktionserweiterung (?)* | X | X |   |   |
+| Tabelle | Klasse | interner Slot | ID2 | Geräte | CMD1 | CMD2 | CMD3 | Kommentar |
+|----|----|----|----|----|----|----|----|----|
+| 1 | 0x11 | 0x01 | 0x34,0x38 | Vitotrol200A/300 | X | X | X |   |
+| 2 | 0x11 | 0x02 | 0x34,0x38 |   | X | X | X |   |
+| 3 | 0x11 | 0x03 | 0x34,0x38 |   | X | X | X |   |
+| 4 | 0x11 | 0x00 | 0x34,0x38 |   |   |   | X |   |
+| 5 | 0x20 | 0x02 | 0x71 |   | X | X |   |   |
+| 6 | 0x20 | 0x03 | 0x71 |   | X | X |   |   |
+| 7 | 0x01 | 0x01 | 0x11 |   | X | X |   |   |
+| 8 | 0x01 | 0x02 | 0x11 |   | X | X |   |   |
+| 9 | 0x01 | 0x03 | 0x11 |   | X | X |   |   |
+| 10 | 0x20 | 0xEE | 0x81 |   | X | X | X |   |
+| 11 | 0x04 | 0x01 | 0x11,0x12 | *Funktionserweiterung (?)* | X | X |   |   |
 
+
+In der SW der 200KW2 gibt es 11 Tabellen.
+In diesen Tabellen sind zu jeder Teilnehmerklasse Daten wie
+* Klasse
+* interne Slot Nr
+* mögliches ID2 byte
+* verfügbare Kommandos (CMD1-3)
+* etc.
+
+enthalten.
+
+Wir ein Telegram vom Master versendet, so bedient er sich beim Zusammenbau aus dieser Tablle.
+Als Ziel (erstes Telegamm Byte) wird die Klasse verwendet, als Byte Nr.5 der interne Slot.
+So kann die 200KW2 z.B. 3 Vitotrol verwalten, aber nur eine Funktionserweiterung.
+
+Eine Besonderheit scheint 0x20 Slot 0xEE darzustellen.
+Diese scheint intern angeschlossen zu sein. Es werden nämlich Daten von diesem Gerät gelesen, obwohl nichts angeschlossen ist.
+
+*[todo: weitere Zuordnung für Klassen 0x20 und 0x01]*
+
+_**Commands**_
+
+**CMD1:**
+Ist für jede Tabelle ausser für 4 möglich.
+
+Für die Tabellen 1,2,3,5,6,7,8,9 und 11 ist dieses Kommondo anscheinend das gleiche:
+es wird versucht, die ID zu lesen
+
+In Tabelle 10 ist das Kommando fast identisch, mit dem Unterschied, dass die ID sofort aus dem Speicher gelöscht wird, wenn die Buskommunikation einmal nicht klappt.
+
+**CMD2:**
+Gleiche Kommandos für
+* Tabellen 1-3
+* Tabellen 5,6
+* Tabellen 7-9
+* Tabelle A
+
+Für Tabelle 4 ist diese Kommando nicht verfügbar. Die SubKlasse "0" der Tablle 4 deutet schon darauf hin, dass es sich um eine Art Broadcast handelt.
+Schaut man z.B. in der SW zur Vitotrol, so sieht man, dass diese auf auf die SubKlass 1-3 und auf 0 reagiert.
+Die Funktionserweiterung reagiert auf 0x10 und 0.
+
+Das es wird für die Geräte dieser Klasse immer die selbe Routine angesprungen.
+z.B Klasse 1-3: dort wird der Befehl 0x3F (Lese Datensatz) gesendet.
+Das lässt darauf schließen, dass Geräte der Klassen 1-3 funktionsgleich sind.
+
+**CMD3:**
+Auch hier werden wieder Gruppen gebildet:
+* Tabellen 1-3
+* Tabelle 4
+* Tabelle A
+
+Tabelle 1-3 erhält über dieses Kommando regelmäßig ein Update für Themperaturen sowie Pumpen und Fehlerstati mit dem Befehl 0xBF.
+Für Tabelle 4 ist hier auf das Kommando 0xBF vorgesehen. Scheint ein Broadcast an die Tabllen 1-3 zu sein.
+An Tablle A wird hier z.B regelmäßig das Telegram **20 00 B3 0C EE 01-10 98 11 00-33 01** gesendet. (Schreibe 0x98 an Adressse 0x10 und 0x00 an 0x11).
+
+_**Die ID**_
 
 Jedes Gerät hat eine 4 Byte ID.
 
 Aufbau der ID:
-| ID1 | ID2 | ID3 | ID4 |   |
-|----|----|----|----|----|
-| Klasse | interner Slot | SerienNummer 1 | SerienNummer 2 |   |
+| ID1 | ID2 | ID3 | ID4 |
+|----|----|----|----|
+| Klasse | interner Slot | SerienNummer 1 | SerienNummer 2 |
 
 
 Meine Vitrotrol hat z.B. die ID **11 38 00 05**
