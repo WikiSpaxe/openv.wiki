@@ -7,6 +7,7 @@ _**Inhalt**_
 * [Einführung](KM-Bus#KMB_einführung)
 * [Elektrische Eigenschaften](KM-Bus#KMB_elektrische_eigenschaften)
 * [Protokoll](KM-Bus#KMB_protokoll)
+* [command 0xBF (under contruction)](KM-Bus-Command-0xBF)
 * [Zusatzgeräte](KM-Bus#KMB_zusatzgeräte)
 * [KM-Bus Interface](KM-Bus-Interface)
 
@@ -23,7 +24,9 @@ Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software 
 | Vitotrol 200A/300 | Fernbedienung | M37510EF | SW läßt sich bequem über einen EPROM Brenner auslesen, Code ca. 48 KByte |
 | Funktionserweiterung 1...10V | Zusatzgerät | ST7FLITE09 | Fluses nicht gesetzt -> einfach auslesbar, code ca. 1,5 KByte ;-) |
 
-Gerade die Vitotronik enthält relativ viel Software (Disassembly ca. 57000 Zeilen Code. Es besteht also durchaus die Möglichkeit, dass ich etwas übersehen habe. Die analyse ist noch lang nicht beendet. Im Gegensatz dazu sind die lächerlichen 1214 Zeilen von der Funktionserweiterung geradezu übersichtlich und lieferte doch wertvolle Informationen.
+Gerade die Vitotronik enthält relativ viel Software (Disassembly ca. 57000 Zeilen Code. Es besteht also durchaus die Möglichkeit, dass ich etwas übersehen habe.
+Die Analyse ist noch lang nicht beendet. 
+Im Gegensatz dazu sind die lächerlichen 1214 Zeilen von der Funktionserweiterung geradezu übersichtlich und lieferten doch wertvolle Informationen.
 
 
 
