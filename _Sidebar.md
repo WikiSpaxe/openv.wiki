@@ -25,6 +25,7 @@
 * [XML-Konfiguration](vito.xml)
 * [Hinweise XML Konfig](Voraussetzungen)
 **[KM-Bus](KM-Bus)**
+* [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
 * [KM-Bus Interface](KM-Bus-Interface)
 **[AVR-LAN-Interface](AVR-LAN-Interface)**
 * [AVR v-control](AVR-v-control)
