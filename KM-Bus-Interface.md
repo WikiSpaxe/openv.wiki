@@ -23,8 +23,8 @@ _**Achtung*****:***_
 Das Protokoll der Optolinkschnittstelle ist wesentlich mächtiger was den Zugriff auf die Steuerung angeht (direktes schreiben und lesen von RAM und Ports), ist aber durch die Optische Trennung leichter zu handeln.
 
 Beim KM-Bus ist es umgekehrt:
-Die Kommandos erachte ich (persönlich, keine Garantie auf richtigkeit) als eher unkritisch, da sich nicht tief in das System eingreifen.
-Kritisch ist hier eher die Tatsache das elektrische auf dem Bus rumgenagelt wird. **Also bitte Vorsicht !**
+Die Kommandos erachte ich (persönlich, keine Garantie auf Richtigkeit) als eher unkritisch, da sie nicht tief in das System eingreifen.
+Kritisch ist hier eher die Tatsache, daß elektrisch auf dem Bus rumgenagelt wird. **Also bitte Vorsicht !**
 
 Auch bei M-Bus Baustein und optischer Trennung: man kann immernoch den Bus lahmlegen. Die Anlage wird man wohl nicht aus dem Tritt bringen (soweit ich das bisher sehen kann), aber angeschlossene Teilnehmer können im schlimmsten Fall nicht mehr kommunizieren (was durchaus noch erträglich ist).
 
@@ -52,7 +52,7 @@ Der Anschluß KM-Bus mit mit dem Stecker 145 1,2 Verbunden (Polung beachten !)
 VCC ist die Betriebsspannung meines Zielsystems.
 Am Anschluß CPU kann ich direkt auf die UART eines Mikrocontrollers oder über einen Pegelwandler oder USB-Seriell Baustein an den PC gehen.
 
-Wie auch immer: Mit 1200 8E1 bekomme ich alle Telegramme es Bus-Masters mit.
+Wie auch immer: Mit 1200 8E1 bekomme ich alle Telegramme des Bus-Masters mit.
 
 **2.Aktiv**
 
