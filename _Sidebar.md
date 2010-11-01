@@ -2,8 +2,8 @@
 **[Motivation](Motivation)**
 **[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
 * [Adapter Eigenbauschaltungen](Adapter-Eigenbau)
-** [Bauanleitung RS232](Bauanleitung)
-** [Bauanleitung USB](Bauanleitung-USB)
+* [Bauanleitung RS232](Bauanleitung)
+* [Bauanleitung USB](Bauanleitung-USB)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
