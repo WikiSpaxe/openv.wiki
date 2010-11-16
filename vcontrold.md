@@ -45,7 +45,7 @@ protokolliert.
 ***close*:** schließe Kommunikationskanal zur Anlage (wird nach <command> offen gehalten)
 ***debug on|off*:**Zeigt Debug Meldungen (Kommunikation mit der Anlage) an und wieder ab.
 ***unit on|off*:** Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
-***reload:*** Neuladen der XML Kinfig Dateien, dabei werden nicht die Werte unter <unix> neu ausgewertet
+***reload:*** Neuladen der XML Konfig Dateien, dabei werden nicht die Werte unter <unix> neu ausgewertet
 Bei Kommandos, die setaddr verwenden, können so die Hex Werte beim Aufruf mit angegeben werden.
 ```
 
