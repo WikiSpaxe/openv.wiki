@@ -17,11 +17,12 @@ neue Features (3.0):
 * Auslesen Solardaten
 * Schreibe/Lesen auch für Heizkreis M2
 
-Installation:
+Installationsanleitung:
 * v-control herunterladen und entpacken
-* Kommunikationsmodul (USB oder RS232) anschliessen, ggf. Treiber installieren ( zu finden)
+* Kommunikationsmodul (USB oder RS232) anschliessen, ggf. Treiber installieren ([für die USB-Version hier](http://www.ftdichip.com/Drivers/VCP.htm) zu finden, der USB-Adapter kann einfach eingesteckt werden, und wird vom Hardware-Wizard gefunden. Wenn Windows nach einem Treiber verlangt, auf das entsprechnde Verzeichnis verweisen)
 * v-commDLL herunetrladen, auspacken und installieren
-* sollte v-control nicht starten, kann es sein das die VB6 runtime (Visual Basic - Bibliothek) noch fehlt. diese kann [hier](http://support.microsoft.com/kb/192461/de) heruntergeladen werden. 
+* sollte v-control nicht starten, kann es sein das die VB6 runtime (Visual Basic - Bibliothek) noch fehlt. Diese kann [hier](http://support.microsoft.com/kb/192461/de) heruntergeladen werden.
+* den Adapter an der Heizung anbringen und Kommunikation testen (wenn man den falschen COM-Port gewählt hat, werden die einzelnen Parameter scheinbar sehr langsam hintereinander gelesen. Dann bitte den COM-Port wechseln)
 
 Screenshots:**
 
