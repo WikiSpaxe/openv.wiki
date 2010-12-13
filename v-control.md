@@ -1,10 +1,10 @@
 **V-control**
 
-**License: Freeware
-Source: No
-Download:
-Release: [v-control1_2_5.zip](files/v-control1_2_5.zip)
-Beta: [v-control1_3_0M.zip](files/v-control1_3_0M.zip)**
+**License: Freeware**
+**Source: No**
+**Download:**
+**Release: [v-control1_2_5.zip](files/v-control1_2_5.zip)**
+**Beta: [v-control1_3_0M.zip](files/v-control1_3_0M.zip)**
 
 
 Features (2.5):
@@ -16,6 +16,12 @@ neue Features (3.0):
 * Unterstütze Protokolle: [300](Protokoll-300), KW, GWG
 * Auslesen Solardaten
 * Schreibe/Lesen auch für Heizkreis M2
+
+Installation:
+* v-control herunterladen und entpacken
+* Kommunikationsmodul (USB oder RS232) anschliessen, ggf. Treiber installieren ( zu finden)
+* v-commDLL herunetrladen, auspacken und installieren
+* sollte v-control nicht starten, kann es sein das die VB6 runtime (Visual Basic - Bibliothek) noch fehlt. diese kann [hier](http://support.microsoft.com/kb/192461/de) heruntergeladen werden. 
 
 Screenshots:**
 
