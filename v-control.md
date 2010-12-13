@@ -20,7 +20,7 @@ neue Features (3.0):
 Installationsanleitung:
 * v-control herunterladen und entpacken
 * Kommunikationsmodul (USB oder RS232) anschliessen, ggf. Treiber installieren ([für die USB-Version hier](http://www.ftdichip.com/Drivers/VCP.htm) zu finden, der USB-Adapter kann einfach eingesteckt werden, und wird vom Hardware-Wizard gefunden. Wenn Windows nach einem Treiber verlangt, auf das entsprechende Verzeichnis verweisen)
-* v-commDLL herunetrladen, auspacken und installieren
+* v-commDLL herunterladen, auspacken und installieren
 * sollte v-control nicht starten, kann es sein das die VB6 runtime (Visual Basic - Bibliothek) noch fehlt. Diese kann [hier](http://support.microsoft.com/kb/192461/de) heruntergeladen werden.
 * den Adapter an der Heizung anbringen und Kommunikation testen (wenn man den falschen COM-Port gewählt hat, werden die einzelnen Parameter scheinbar (laut Statuszeile) sehr langsam hintereinander (mehrere Sekunden für einen Parameter) gelesen. Dann bitte den COM-Port wechseln)
 
