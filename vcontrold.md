@@ -1,4 +1,5 @@
-## vcontrold - Linux Daemon für Vito Kommunikation 
+##  
+vcontrold - Linux Daemon für Vito Kommunikation
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
 Die Konfiguration erfolgt über XML-Dateien.
@@ -13,6 +14,8 @@ Hier der Abzug des SVN Archivs vom 07.07.2010 zum direkten Download:
 
 Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).
 Benötigt wird die libxml2.
+Die aktuellste Version aus dem SVN lässt sich auch mit Cygwin für Windows compilieren! Dazu ist das makefile "Makefile.cygwin" zu verwenden. Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
+
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
