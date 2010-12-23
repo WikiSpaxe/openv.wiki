@@ -10,10 +10,9 @@ Für weitere Enthusiasten gibt hier Links mit Informationen zum M-Bus:
 Und hier der Schaltplan von der Uni Paderborn, der fast identisch auch beim Ingenierbüro Gasperowicz zu finden ist:
 [minimaster.tif](files/minimaster.tif)
 
-Ich habe eine original Viessmann 10V-Interface zerlegt und dabei folgendes Schaltild ermittelt :
-Mikrocontroller
+Ich habe eine original Viessmann 10V-Interface zerlegt und dabei folgendes Schaltbild ermittelt :
 
-
+**Mikrocontroller**
 ![Mikrocontrollerr.JPG](files/Mikrocontrollerr.JPG)
-Busadapter
+**Busadapter**
 ![Busadapter.JPG](files/Busadapter.JPG)
