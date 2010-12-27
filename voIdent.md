@@ -1,8 +1,8 @@
-**voIdent - VitoOpen Identifikation
+**voIdent - VitoOpen Identifikation**
 
-License: Freeware
-Source: No
-Download: [voIdent_v1.1.zip](files/voIdent_v1.1.zip)**
+**License: Freeware**
+**Source: No**
+**Download: [voIdent_v1.3.zip](files/voIdent_v1.3.zip)**
 
 Kleines Programm zum Testen der Optolink Schnittstelle.
 Bei bekannten Geräten wird die Bezeichnung, die ID und das Protokoll ausgegeben.
