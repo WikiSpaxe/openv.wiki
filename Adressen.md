@@ -163,18 +163,18 @@ Factor | Bytes |   | Addr | Value Factor | Bytes |
 | Anzahl Einschaltungen
 Zusatzausgang (Z-Pumpe) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0510 |   | 4 |
 | Anzahl Einschaltungen Sammelmeldung |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0511 |   | 4 |
-| Anzahl Einschaltungen Umschaltventil Heizen/Warmwasser |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0514 |   | 4 |
+| Anzahl Einschaltungen Umschaltventil Heizen/Warmwasser |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0514 |   | 4 |   | 0x0514 |   | 4 |
 | Anzahl Einschaltungen Speicherladepumpe |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0516 |   | 4 |
 | Status Ein/Aus (läuft)
-Verdichter |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0400 | 0..1 | 1 |
+Verdichter |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0400 | 0..1 | 1 |   | 0x0400 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
 Primärquelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0402 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
 Sekundärquelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0404 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
-Durchlauferh. Stufe1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0408 | 0..1 | 1 |
+Durchlauferh. Stufe1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0408 | 0..1 | 1 |   | 0x0408 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
-Durchlauferh. Stufe2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0409 | 0..1 | 1 |
+Durchlauferh. Stufe2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0409 | 0..1 | 1 |   | 0x0409 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
 Pumpe Heizkreis A1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x040D | 0..1 | 1 |
 | Status Ein/Aus (läuft)
@@ -188,5 +188,5 @@ Sammelmeldung |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 | Status Ein/Aus (läuft)
 Umschaltventil Heizen/Warmwasser |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0414 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
-Speicherladepumpe |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0416 | 0..1 | 1 |
+Speicherladepumpe |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0416 | 0..1 | 1 |   | 0x0416 | 0..1 | 1 |
 
