@@ -38,7 +38,7 @@ GWG_VBT2 | 2053 | GWG | Unterscheidung der Geräte durch die erweiterte Kennung:
 | VPendHO1 | 20C5 | 300,KW |   |
 | VPlusHC1 | 20C6 | 300,KW |   |
 | VPlusHC2 | 20C7 | 300,KW |   |
-| VPlusHO1 | 20C8 | 300,KW |   |
+| VPlusHO1 | 20C8 | 300,KW | Vitotronic 200 KW6 |
 | VScotHC1 | 20C9 | 300,KW |   |
 | VScotHC2 | 20CA | 300,KW |   |
 | VScotHO1 | 20CB | 300,KW |   |
