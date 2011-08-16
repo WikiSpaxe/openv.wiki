@@ -21,8 +21,8 @@ Factor | Bytes |   | Addr | Value Factor | Bytes |   |
 | Rücklauftemperatur (17A) | RLTS |   | 0x080A | / 10 | 2 |   | 0x080A | / 10 | 2 |   | 0x0808 | / 10 | 2 |   | 0x080A | / 10 | 2 |   | 0x080A | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlauftemperatur (17B) | VLTS |   | 0x080C | / 10 | 2 |   | 0x080C | / 10 | 2 |   |   |   |   |   | 0x080C | / 10 | 2 |   | 0x080C | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlauftemperatur Anlage |   |   | 0x0950 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x010A | / 10 | 2 |   | 0x010A | /10 | 2 |   |
-| Aussentemperatur Tiefpass |   |   | 0x5525 | / 10 | 2 |   |   |   |   |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   |   |   |   |   |   |   |   |   |
-| Aussentemperatur gedämpft |   |   | 0x5527 | / 10 | 2 |   |   |   |   |   | 0x5527 | / 10 | 2 |   | 0x5527 | / 10 | 2 |   | 0x5527 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Aussentemperatur Tiefpass |   |   | 0x5525 | / 10 | 2 |   |   |   |   |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   | 0x5525 | / 10 | 2 |   | 0x5525 | /10 | 2 |   |   |   |   |   |   |   |   |   |
+| Aussentemperatur gedämpft |   |   | 0x5527 | / 10 | 2 |   |   |   |   |   | 0x5527 | / 10 | 2 |   | 0x5527 | / 10 | 2 |   | 0x5527 | / 10 | 2 |   | 0x5527 | /10 | 2 |   |   |   |   |   |   |   |   |   |
 | Kesseltemperatur Kessel1 |   |   | 0xA202 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Kesseltemperatur Kessel2 |   |   | 0xA242 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Kesseltemperatur Kessel3 |   |   | 0xA282 | / 100 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
