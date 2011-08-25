@@ -11,11 +11,11 @@ Hierzu "setze ich mich" in die Nähe einer ähnlichen Adressen und baue die Sect
 
 Den (Winows)-Deamon killen, damit die xml neu gelesen wird und mittels einer Testdatei die einsprechende Abfrage im vclient testen.
 
-<span style="color: #404040;">*vclient -h*</span><span style="color: #c0c0c0;"> *127.0.0.1*</span><span style="color: #404040;">*<span style="color: #c0c0c0;">:3002</span> -c getSystemTime,^*</span>
-<span style="color: #404040;">*getBetriebArt,^*</span>
-<span style="color: #404040;">*getBetriebArtM2,^*</span>
-<span style="color: #404040;">*getTempWWsoll*</span>
-<span style="color: #404040;">*pause*</span>
+<span style="color: #0000ff;">*vclient -h* *127.0.0.1**:3002 -c getSystemTime,^*</span>
+<span style="color: #0000ff;">*getBetriebArt,^*</span>
+<span style="color: #0000ff;">*getBetriebArtM2,^*</span>
+<span style="color: #0000ff;">*getTempWWsoll*</span>
+<span style="color: #0000ff;">*pause*</span>
 
 Hier die gewuenschten Abfragen erweitern, Zeichen ^ schließt in Windows CMD / bat Dateien fuer einen Zeilenumbruch direkt ans Komma an.
 ----
@@ -41,7 +41,9 @@ Den get Befehl fuer WWSoll muss man zeitverzoegert ausfuehren. Es funktioniert m
 *<device ID="2053"/>*
 *</command>*
 
-<span style="color: #404040;"> </span>
-vclient -h <span style="color: #c0c0c0;">127.0.0.1:3002</span> -c 'detail setTempWWsoll,debug on,setTempWWsoll 52.0'
-vclient -h <span style="color: #c0c0c0;">127.0.0.1:3002</span> -c 'detail setTempKOffset,debug on,setTempKOffset 12.0'
-<span style="color: #404040;"> </span>
+
+<span style="color: #0000ff;">*vclient -h 127.0.0.1:3002 -c 'detail setTempWWsoll,debug on,setTempWWsoll 60.0'*</span>
+<span style="color: #0000ff;">*vclient -h 127.0.0.1:3002 -c 'detail setTempKOffset,debug on,setTempKOffset 12.0'*</span>
+<span style="color: #0000ff;">*pause*</span>
+<span style="color: #0000ff;">*vclient -h 127.0.0.1:3002 -c 'detail getTempWWsoll'*</span>
+<span style="color: #0000ff;">*vclient -h 127.0.0.1:3002-c 'detail getTempKOffset'*</span>
