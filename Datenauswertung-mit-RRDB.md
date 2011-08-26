@@ -11,8 +11,6 @@ Ablauf:
 ## Abfrage der Messwerte 
 Zuerst muss festgelegt werden, welche Messwerte abgefragt und in der Datenbank gespeichert werden sollen.
 
-```
-
 ./vclient -h 192.168.1.4:3002 -c commands
 commands:
 getTempA: Ermittle die Aussentemeratur in Grad C
@@ -53,8 +51,7 @@ getTempRueck: Ermittle die Rueckauftemepratur
 getX4Func: Ermittle Funktion des Eingang X4.1 X4.2
 setX4Func: Setze Funktion des Eingang X4.1 X4.2
 
-
-```
+<span style="color: #800000;">Anmerkung: get: Testabfrage usw. sind im v-controld.xml nur für GWG Protokoll hinterlegt. Für KW# nicht!</span>
 
 
 Aus dieser Liste sollen nun folgende Befehle abgefragt werden:
