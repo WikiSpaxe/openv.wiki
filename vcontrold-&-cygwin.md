@@ -1,23 +1,56 @@
 **Seite in Bearbeitung - hier entsteht in den nächsten Tagen eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
-So lange ist eine Kopie des Textes unter Linux hier eingehängt. 21.11.2011 ceteris paribus
+So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt. 
+Offene Punkte in rot. 21.11.2011 ceteris paribus
 
+* Beschreibung
+* Installationsanleitung
+  1. cygwin installieren
+  1. cygwin konfigurieren
+  1. vcontrold-Verzeichnis aufbauen
+* Visualisierung mit Apachen und rrd einrichten
+> 
+> 
+> 
 vcontrold - Linux Daemon für Vito Kommunikation
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
 Die Konfiguration erfolgt über XML-Dateien.
 Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
+
+<span style="color: #ff0000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
+
+Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
 [vcontrold.zip](files/vcontrold.zip)
 
-Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
+**XML-Dateien**
+für Vitotronic 200 VScotHO1
+<span style="color: #ff0000;"><file einfügen></span>
+für Vitotronic 200KW1
+<span style="color: #ff0000;"><file einfügen></span>
 
-Hier der Abzug des SVN Archivs vom 07.07.2010 zum direkten Download:
-
-![x-gzip.png](http://c1.wikicdn.com/i/mime/32/application/x-gzip.png)(file/view/svn20100707-rev35.tgz) [svn20100707-rev35.tgz](file_view_svn20100707-rev35.tgz)
 
 
-<span style="color: #ff0000;">Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).</span>
-Benötigt wird die libxml2.
-Die aktuellste Version aus dem SVN lässt sich auch mit Cygwin für Windows compilieren! Dazu ist das makefile "Makefile.cygwin" zu verwenden. Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
+**INSTALLATIONSANLEITUNG:**
+1. cygwin runterladen und instalieren.
+zusätzlich zum standart benötigte pakete: cygrunsrv und libxml2
+
+2. cygserver einrichten:
+dazu cygwin starten und eingeben: 
+> cygserver-config alle fragen mit ja beantworten.
+überprüfen ob er läuft mit
+> net start | grep cyg CYGWIN cygserver <--- das ist die ausgabe wenn der server gestartet ist ansonsten mit
+> net start cygserver starten. (das kann man auch in der Systemsteuerung machen unter Verwaltung->Dienste da taucht der cygserver dann natürlich auch auf)
+
+3. Path in Windows editieren
+wie hier beschrieben: [http://vlaurie.com/computers2/Articles/environment.htm](http://vlaurie.com/computers2/Articles/environment.htm)
+den Pfad zum cygwin\bin Verzeichnis hinzufügen:
+zum beispiel C:\cygwin\bin
+
+
+Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
+
+
+
 
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
