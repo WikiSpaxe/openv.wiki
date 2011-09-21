@@ -18,6 +18,10 @@
 * [RS232 Test](RS232-Test)
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
+Deamon für Windows (benötigte Cygwin)
+* [vcontrold & cygwin](vcontrold)
+
+
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
 * [Konfig vcontrold](vcontrold.xml)
