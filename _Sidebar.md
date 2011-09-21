@@ -18,7 +18,7 @@
 * [RS232 Test](RS232-Test)
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
-<span style="color: #0000ff;"> **Windows Deamon**</span>
+<span style="color: #0000ff;"> **Windows "Daemon"**</span>
 * [@vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
