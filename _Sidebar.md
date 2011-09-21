@@ -18,11 +18,8 @@
 * [RS232 Test](RS232-Test)
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
-**[Windows Deamon
-](Windows-Software)**
+**[Windows Deamon](Windows-Software)**
 * [@vcontrold & cygwin](vcontrold-&-cygwin)
-
-
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
 * [Konfig vcontrold](vcontrold.xml)
