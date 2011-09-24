@@ -69,15 +69,15 @@ zusätzlich zum standart benötigte pakete: cygrunsrv und libxml2
 
 2. cygserver einrichten:
 dazu cygwin starten und eingeben:
-> cygserver-config alle fragen mit ja beantworten.
-überprüfen ob er läuft mit
+> cygserver-config alle Fragen mit ja beantworten.
+überprüfen ob der Server läuft mit
 > net start | grep cyg CYGWIN cygserver <--- das ist die ausgabe wenn der server gestartet ist ansonsten mit
 > net start cygserver starten. (das kann man auch in der Systemsteuerung machen unter Verwaltung->Dienste da taucht der cygserver dann natürlich auch auf)
 
 3. Path in Windows editieren
 wie hier beschrieben: [http://vlaurie.com/computers2/Articles/environment.htm](http://vlaurie.com/computers2/Articles/environment.htm)
 den Pfad zum cygwin\bin Verzeichnis hinzufügen:
-zum beispiel C:\cygwin\bin
+zum Beispiel C:\cygwin\bin
 
 Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
 
