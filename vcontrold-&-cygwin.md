@@ -1,6 +1,8 @@
 **Seite in Bearbeitung - hier entsteht in den nächsten Tagen eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
-So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt. 
-Offene Punkte in rot. 21.11.2011 ceteris paribus
+So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt.
+Offene / zu prüfende Punkte in rot. 
+Stand 21.11.2011 ceteris paribus
+Letzte Bearbeitung 24.09.2011
 
 * Beschreibung
 * Installationsanleitung
@@ -10,8 +12,7 @@ Offene Punkte in rot. 21.11.2011 ceteris paribus
 * Visualisierung mit Apachen und rrd einrichten
 > 
 > 
-> 
-vcontrold - Linux Daemon für Vito Kommunikation
+# **Beschreibung** vcontrold - Linux Daemon für Vito Kommunikation 
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
 Die Konfiguration erfolgt über XML-Dateien.
@@ -23,19 +24,20 @@ Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
 [vcontrold.zip](files/vcontrold.zip)
 
 **XML-Dateien**
-für Vitotronic 200 VScotHO1
-<span style="color: #ff0000;"><file einfügen></span>
-für Vitotronic 200KW1
-<span style="color: #ff0000;"><file einfügen></span>
+für 
+Vitotronic 200 VScotHO1und Vitotronic 200KW1
+<span style="color: #ff0000; line-height: 0px; overflow: hidden;">﻿</span>
+[universal_vito.xml](files/universal_vito.xml)
+Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
 
 
 
-**INSTALLATIONSANLEITUNG:**
+# **INSTALLATIONSANLEITUNG:** 
 1. cygwin runterladen und instalieren.
 zusätzlich zum standart benötigte pakete: cygrunsrv und libxml2
 
 2. cygserver einrichten:
-dazu cygwin starten und eingeben: 
+dazu cygwin starten und eingeben:
 > cygserver-config alle fragen mit ja beantworten.
 überprüfen ob er läuft mit
 > net start | grep cyg CYGWIN cygserver <--- das ist die ausgabe wenn der server gestartet ist ansonsten mit
