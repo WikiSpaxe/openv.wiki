@@ -14,13 +14,13 @@ Letzte Bearbeitung 24.09.2011
 * Installationsanleitung
   1. cygwin installieren
   1. cygwin konfigurieren
+  1. Path in Windows editieren (cygwin hinzufügen)
   1. vcontrold-Verzeichnis aufbauen
+  1. rrd-Datenbank erzeugen
 * Visualisierung mit Apachen und rrd einrichten
 
 
 * Fehlersuche und "Stolperfallen".
-> 
-> 
 # **Beschreibung** vcontrold - Linux Daemon für Vito Kommunikation 
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
@@ -54,7 +54,7 @@ Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Inte
 
 
 # **INSTALLATIONSANLEITUNG:** 
-1. cygwin runterladen und instalieren.
+1. cygwin runterladen und installieren.
 zusätzlich zum standart benötigte pakete: cygrunsrv und libxml2
 
 2. cygserver einrichten:
@@ -69,8 +69,9 @@ wie hier beschrieben: [http://vlaurie.com/computers2/Articles/environment.htm](h
 den Pfad zum cygwin\bin Verzeichnis hinzufügen:
 zum beispiel C:\cygwin\bin
 
-
 Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
+
+
 
 
 #  
@@ -79,6 +80,24 @@ Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unt
 <span style="color: #ff0000;"><downloadlink></span>
 
 Pfad ändern zu C:\Apache (Keine Leerzeichen wg. batchbetrieb!)
+
+htdocs Verzeichnis
+
+## rrd: 
+Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
+<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
+
+**Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*
+**Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
+
+
+# **Fehlersuche und "Stolperfallen":** 
+§1 Sage Dir immer "Es kommt von UNIX her " das heißt Groß-/Kleinschreibung bei Befehlen und Kommandos beachten.
+getWWtemp <span style="color: #ff0000;">**<>**</span>getWwtemp<span style="color: #ff0000;">**<>**</span>getwwtemp**<span style="color: #ff0000;"><></span>**getWWTemp<span style="color: #ff0000;">**<>**</span>getwWtemp
+
+$2 in den batch-Dateien für rrd müssen Formatierungen und Zeilenumbrüche eingehalten werden.
+
+
 
 
 
