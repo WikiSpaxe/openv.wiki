@@ -88,6 +88,10 @@ Im vcotrold-Verzeichnis befinden sich am Ende:
 ** rrdupdate.exe
 ** rrdcgi.exe
 
+[rrdtool runterladen](http://www.gknw.net/mirror/rrdtool/rrdtool-1.2.30-bin-w32.zip) und ist vcontrold-Verzeichnis extrahieren.
+
+
+
 ## rrd-Datenbank erzeugen: 
 ==rrd:== 
 Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
