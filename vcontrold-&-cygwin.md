@@ -19,6 +19,7 @@ Letzte Bearbeitung 24.09.2011
   1. rrd-Datenbank erzeugen
   1. Manuel testen
   1. automatischen Betrieb mit Scheduler einrichten
+  1. Watchdog für vcontrold und wichtige Dienste.
 
 * Visualisierung mit Apachen und rrd einrichten
 
@@ -95,21 +96,25 @@ Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd di
 **Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*
 **Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
 
+<span style="color: #ff0000;"><hier noch Batch zum Erzeugen und updaten, 2 Beispiele für Gas und Öl></span>
 
 ## Manuel testen 
 Nachdem die datenbank erzeugt wurde, lässt man einige male den update-batch laufen.
 Je nach Wahl der RRA kann es einge Durchläufe dauern, bis im Diagramm Werte angezeigt und Kurven gezeichnet werden.
+<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Test-Beispielen , Ergebnisse, Output, debug modus einschalten / ausschalten></span>
+
 ## automatischen Betrieb mit Scheduler einrichten: 
 Weil man ja nicht die ganze Zeit klicken will, kann man den Betrieb automatisieren.
-Ein freies tool hierzu ist [System Scheduler Wincron](http://www.splinterware.com/products/wincron.htm).
+Ein freies Tool hierzu ist [System Scheduler Wincron](http://www.splinterware.com/products/wincron.htm).
+
+<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen welche Jobs wie oft.></span>
 
 
 
 # Visualisierung mit Apachen und rrd einrichten: 
-
-<span style="color: #ff0000;"><downloadlink></span>
-
-Pfad ändern zu C:\Apache (Keine Leerzeichen wg. batchbetrieb!)
+Installationspaket unter [Apche](http://www.apache.org/dyn/closer.cgi/httpd/binaries/win32/) herunterladen.
+Installation starten.
+<span style="color: #0000ff;">**Zielverzeichnis ändern zu C:\Apache (Keine Leerzeichen wg. batchbetrieb!)**</span>
 
 htdocs Verzeichnis
 
@@ -123,8 +128,7 @@ getWWtemp <span style="color: #ff0000;">**<>**</span>getWwtemp<span style="color
 $2 in den batch-Dateien für rrd müssen Formatierungen und Zeilenumbrüche eingehalten werden.
 
 
-
-
+_______________________________________________________________________
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
 
