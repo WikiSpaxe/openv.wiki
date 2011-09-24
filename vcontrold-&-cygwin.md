@@ -93,6 +93,23 @@ Im vcotrold-Verzeichnis befinden sich am Ende:
 Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
 <span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
 
+| RRA: | CF | xff | step | rows | Auflösung in Sec | Auflösung in h | Auflösung in d | Länge | Insgesamt Tage |
+|----|----|----|----|----|----|----|----|----|----|
+|   | AVERAGE |   | 30 | 1 | 3600 | 1 | 0,041666667 | 1 | 0,04 |
+|   | MINIMUM |   | 360 | 1 | 43200 | 12 | 0,5 | 1 | 0,5 |
+|   | MAXIMUM |   | 720 | 1 | 86400 | 24 | 1 | 1 | 1 |
+|   | LAST |   | 720 | 31 | 86400 | 24 | 1 | 31 | 31 |
+|   |   |   | 720 | 365 | 86400 | 24 | 1 | 365 | 365 |
+|   |   |   | 1440 | 31 | 172800 | 48 | 2 | 31 | 62 |
+|   |   |   | 2160 | 30 | 259200 | 72 | 3 | 30 | 90 |
+|   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |
+|   |   |   ||||||||||| Hier ist Step die Azahl RDPs (rawdatapoints, die einen cdp consolidated datapoint bilden) |   |
+|   |   |   |   ||||| rows ist die Anzahl CDPs die gehalten werden |   |   |   |
+
+
+
 **Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*
 **Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
 
@@ -128,7 +145,7 @@ getWWtemp <span style="color: #ff0000;">**<>**</span>getWwtemp<span style="color
 $2 in den batch-Dateien für rrd müssen Formatierungen und Zeilenumbrüche eingehalten werden.
 
 
-_______________________________________________________________________
+___
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
 
