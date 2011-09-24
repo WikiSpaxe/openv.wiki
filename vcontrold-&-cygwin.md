@@ -1,6 +1,6 @@
 **Seite in Bearbeitung - hier entsteht in den nächsten Tagen eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
 So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt.
-Offene / zu prüfende Punkte in rot. 
+Offene / zu prüfende Punkte in rot.
 Stand 21.11.2011 ceteris paribus
 Letzte Bearbeitung 24.09.2011
 
@@ -20,11 +20,18 @@ Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclie
 
 <span style="color: #ff0000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
 
+Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
+[ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
+[ vito.xml](vito.xml): Definition der Kommandos und Devices.
+Der Standardpfad für diese Dateien ist C:\vcontrold.
+
+
+
 Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
 [vcontrold.zip](files/vcontrold.zip)
 
 **XML-Dateien**
-für 
+für
 Vitotronic 200 VScotHO1und Vitotronic 200KW1
 <span style="color: #ff0000; line-height: 0px; overflow: hidden;">﻿</span>
 [universal_vito.xml](files/universal_vito.xml)
@@ -55,10 +62,7 @@ Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unt
 
 
 
-Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
-[ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
-[ vito.xml](vito.xml): Definition der Kommandos und Devices.
-Der Standardpfad für diese Dateien ist /etc/vcontrold.
+
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
 
