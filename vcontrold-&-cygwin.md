@@ -5,11 +5,20 @@ Stand 21.11.2011 ceteris paribus
 Letzte Bearbeitung 24.09.2011
 
 * Beschreibung
+** Vcontrold
+** Konfiguration & Standardpfade 
+** Voraussetzungen
+** 
+
+
 * Installationsanleitung
   1. cygwin installieren
   1. cygwin konfigurieren
   1. vcontrold-Verzeichnis aufbauen
 * Visualisierung mit Apachen und rrd einrichten
+
+
+* Fehlersuche und "Stolperfallen".
 > 
 > 
 # **Beschreibung** vcontrold - Linux Daemon für Vito Kommunikation 
@@ -18,17 +27,18 @@ Letzte Bearbeitung 24.09.2011
 Die Konfiguration erfolgt über XML-Dateien.
 Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
 
+Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
+[vcontrold.zip](files/vcontrold.zip)
 <span style="color: #ff0000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
 
-Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
+## **Die Konfiguration** des Programms wird in zwei XML-Dateien vorgenommen: 
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
 [ vito.xml](vito.xml): Definition der Kommandos und Devices.
 Der Standardpfad für diese Dateien ist C:\vcontrold.
 
 
 
-Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
-[vcontrold.zip](files/vcontrold.zip)
+
 
 **XML-Dateien**
 für
