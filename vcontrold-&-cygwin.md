@@ -4,6 +4,7 @@ Offene / zu prüfende Punkte in rot.
 Stand 21.11.2011 ceteris paribus
 Letzte Bearbeitung 24.09.2011
 
+### Inhaltsverzeichnis: 
 * Beschreibung
 ** Vcontrold
 ** XML-Konfiguration & Standardpfade
@@ -25,6 +26,8 @@ Letzte Bearbeitung 24.09.2011
 
 
 * Fehlersuche und "Stolperfallen".
+
+
 # **Beschreibung** vcontrold - Linux Daemon für Vito Kommunikation 
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
@@ -61,7 +64,7 @@ Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
 
 
 # **INSTALLATIONSANLEITUNG:** 
-1. cygwin runterladen und installieren.
+1[. cygwin runterladen](http://cygwin.com/setup.exe) und installieren.
 zusätzlich zum standart benötigte pakete: cygrunsrv und libxml2
 
 2. cygserver einrichten:
