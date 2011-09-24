@@ -6,7 +6,7 @@ Letzte Bearbeitung 24.09.2011
 
 * Beschreibung
 ** Vcontrold
-** Konfiguration & Standardpfade 
+** XML-Konfiguration & Standardpfade
 ** Voraussetzungen
 ** 
 
@@ -25,10 +25,12 @@ Letzte Bearbeitung 24.09.2011
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
 Die Konfiguration erfolgt über XML-Dateien.
-Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
+Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient (Erklärung)](vclient) Programm angespochen werden kann.
 
-Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
+Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 20.09.2011 zum direkten Download:
 [vcontrold.zip](files/vcontrold.zip)
+Anmerkung die enthaltene Version des vcontrold läuft nicht mit der vlient.exe des SVN sonder nur mit der im vcontrold.zip enthaltenen.
+
 <span style="color: #ff0000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
 
 ## **Die Konfiguration** des Programms wird in zwei XML-Dateien vorgenommen: 
@@ -37,15 +39,17 @@ Hier der Abzug des Archivs vom 20.09.2011 zum direkten Download:
 Der Standardpfad für diese Dateien ist C:\vcontrold.
 
 
-
-
-
 **XML-Dateien**
 für
 Vitotronic 200 VScotHO1und Vitotronic 200KW1
 <span style="color: #ff0000; line-height: 0px; overflow: hidden;">﻿</span>
 [universal_vito.xml](files/universal_vito.xml)
 Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
+
+
+# Voraussetzungen: 
+Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.
+
 
 
 
@@ -69,8 +73,12 @@ zum beispiel C:\cygwin\bin
 Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
 
 
+#  
+=Visualisierung mit Apachen und rrd einrichten:= 
 
+<span style="color: #ff0000;"><downloadlink></span>
 
+Pfad ändern zu C:\Apache (Keine Leerzeichen wg. batchbetrieb!)
 
 
 
