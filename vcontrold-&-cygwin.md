@@ -48,8 +48,11 @@ Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
 
 
 # Voraussetzungen: 
-Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.
-
+* Hardware, am besten ein Notebook mit geringem Stromverbrauch und gutem Akku. (Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.) 
+* Internetzugang
+* Dnydns-Client (und Konto) 
+* [Optolink-Adapter](Adapter-Eigenbau)
+* Angelegtes Verzeichnis C:\vcontrold
 
 
 
@@ -71,8 +74,15 @@ zum beispiel C:\cygwin\bin
 
 Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
 
-
-
+##  
+==vcontrold-Verzeichnis aufbauen:== 
+Im vcotrold-Verzeichnis befinden sich am Ende: 
+** die vcontrold.exe (von dieser Seite)
+** vclient.exe (von dieser Seite)
+** vcontrold.xml (von dieser Seite)
+** vito.xml (von dieser Seite)
+** rrdupdate.exe 
+** rrdcgi.exe 
 
 #  
 =Visualisierung mit Apachen und rrd einrichten:= 
