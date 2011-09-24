@@ -17,6 +17,9 @@ Letzte Bearbeitung 24.09.2011
   1. Path in Windows editieren (cygwin hinzufügen)
   1. vcontrold-Verzeichnis aufbauen
   1. rrd-Datenbank erzeugen
+  1. Manuel testen
+  1. automatischen Betrieb mit Scheduler einrichten
+
 * Visualisierung mit Apachen und rrd einrichten
 
 
@@ -48,9 +51,9 @@ Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
 
 
 # Voraussetzungen: 
-* Hardware, am besten ein Notebook mit geringem Stromverbrauch und gutem Akku. (Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.) 
+* Hardware, am besten ein Notebook mit geringem Stromverbrauch und gutem Akku. (Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.)
 * Internetzugang
-* Dnydns-Client (und Konto) 
+* Dnydns-Client (und Konto)
 * [Optolink-Adapter](Adapter-Eigenbau)
 * Angelegtes Verzeichnis C:\vcontrold
 
@@ -76,16 +79,33 @@ Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unt
 
 ##  
 ==vcontrold-Verzeichnis aufbauen:== 
-Im vcotrold-Verzeichnis befinden sich am Ende: 
+Im vcotrold-Verzeichnis befinden sich am Ende:
 ** die vcontrold.exe (von dieser Seite)
 ** vclient.exe (von dieser Seite)
 ** vcontrold.xml (von dieser Seite)
 ** vito.xml (von dieser Seite)
-** rrdupdate.exe 
-** rrdcgi.exe 
+** rrdupdate.exe
+** rrdcgi.exe
 
-#  
-=Visualisierung mit Apachen und rrd einrichten:= 
+## rrd-Datenbank erzeugen: 
+==rrd:== 
+Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
+<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
+
+**Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*
+**Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
+
+
+## Manuel testen 
+Nachdem die datenbank erzeugt wurde, lässt man einige male den update-batch laufen.
+Je nach Wahl der RRA kann es einge Durchläufe dauern, bis im Diagramm Werte angezeigt und Kurven gezeichnet werden.
+## automatischen Betrieb mit Scheduler einrichten: 
+Weil man ja nicht die ganze Zeit klicken will, kann man den Betrieb automatisieren.
+Ein freies tool hierzu ist [System Scheduler Wincron](http://www.splinterware.com/products/wincron.htm).
+
+
+
+# Visualisierung mit Apachen und rrd einrichten: 
 
 <span style="color: #ff0000;"><downloadlink></span>
 
@@ -93,12 +113,7 @@ Pfad ändern zu C:\Apache (Keine Leerzeichen wg. batchbetrieb!)
 
 htdocs Verzeichnis
 
-## rrd: 
-Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
-<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
 
-**Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*
-**Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
 
 
 # **Fehlersuche und "Stolperfallen":** 
