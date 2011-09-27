@@ -19,7 +19,7 @@
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
 <span style="color: #0000ff;"> **Windows "Daemon"**</span>
-* [@vcontrold & cygwin](vcontrold-&-cygwin)
+* [vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
 * [Konfig vcontrold](vcontrold.xml)
