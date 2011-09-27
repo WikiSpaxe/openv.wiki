@@ -28,7 +28,7 @@ Letzte Bearbeitung 24.09.2011
 * Fehlersuche und "Stolperfallen".
 
 
-# **Beschreibung** vcontrold - Linux Daemon für Vito Kommunikation 
+# **Beschreibung** vcontrold - Daemon für Vito Kommunikation 
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
 Die Konfiguration erfolgt über XML-Dateien.
@@ -36,23 +36,23 @@ Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclie
 
 Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 20.09.2011 zum direkten Download:
 [vcontrold.zip](files/vcontrold.zip)
-Anmerkung die enthaltene Version des vcontrold läuft nicht mit der vlient.exe des SVN sonder nur mit der im vcontrold.zip enthaltenen.
 
-<span style="color: #ff0000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
+<span style="color: #000000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
 
 ## **Die Konfiguration** des Programms wird in zwei XML-Dateien vorgenommen: 
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
 [ vito.xml](vito.xml): Definition der Kommandos und Devices.
-Der Standardpfad für diese Dateien ist C:\vcontrold.
+Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.exe liegt. Zum Beispiel C:\vcontrold.
 
 
 **XML-Dateien**
 für
 Vitotronic 200 VScotHO1und Vitotronic 200KW1
-<span style="color: #ff0000; line-height: 0px; overflow: hidden;">﻿</span>
+﻿
 [universal_vito.xml](files/universal_vito.xml)
 Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
 
+<span style="color: #ff0000;">hier fehlt noch die vcontrold.xml!</span>
 
 # Voraussetzungen: 
 * Hardware, am besten ein Notebook mit geringem Stromverbrauch und gutem Akku. (Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.)
@@ -65,7 +65,7 @@ Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
 
 # **INSTALLATIONSANLEITUNG:** 
 1[. cygwin runterladen](http://cygwin.com/setup.exe) und installieren.
-zusätzlich zum standart benötigte pakete: cygrunsrv und libxml2
+zusätzlich zum Standart benötigte Pakete: cygrunsrv und libxml2
 
 2. cygserver einrichten:
 dazu cygwin starten und eingeben:
@@ -79,7 +79,7 @@ wie hier beschrieben: [http://vlaurie.com/computers2/Articles/environment.htm](h
 den Pfad zum cygwin\bin Verzeichnis hinzufügen:
 zum Beispiel C:\cygwin\bin
 
-Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
+Bisher nur getestet unter Windows XP, andere sollten auch laufen, vorausgesetzt Cygwin wird unterstützt.
 
 ##  
 ==vcontrold-Verzeichnis aufbauen:== 
