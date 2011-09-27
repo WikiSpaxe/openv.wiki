@@ -2,7 +2,7 @@
 So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt.
 Offene / zu prüfende Punkte in rot.
 Stand 21.11.2011 ceteris paribus
-Letzte Bearbeitung 24.09.2011
+Letzte Bearbeitung 27.09.2011
 
 ### Inhaltsverzeichnis: 
 * Beschreibung
@@ -45,14 +45,16 @@ Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 20.09.2011 zum d
 Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.exe liegt. Zum Beispiel C:\vcontrold.
 
 
-**XML-Dateien**
+**XML-Dateien (vito.xml und vcontrold.xml)**
 für
 Vitotronic 200 VScotHO1und Vitotronic 200KW1
-﻿
-[universal_vito.xml](files/universal_vito.xml)
-Nach dem Download bitte den prefix "universal_" im Dateinamen löschen!
+﻿[vito.zip](files/vito.zip)
+Stand 27.09.2011
 
-<span style="color: #ff0000;">hier fehlt noch die vcontrold.xml!</span>
+
+Nach dem Download ggf den prefix "universal_" im Dateinamen löschen!
+
+
 
 # Voraussetzungen: 
 * Hardware, am besten ein Notebook mit geringem Stromverbrauch und gutem Akku. (Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.)
