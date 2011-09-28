@@ -50,7 +50,9 @@ für
 Vitotronic 200 VScotHO1und Vitotronic 200KW1
 ﻿
 
+
 Stand 28.09.2011
+
 
 [vito.zip](files/vito.zip)
 Nach dem Download ggf den prefix "universal_" im Dateinamen löschen!
