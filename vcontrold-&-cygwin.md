@@ -48,13 +48,8 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 **XML-Dateien (vito.xml und vcontrold.xml)**
 für
 Vitotronic 200 VScotHO1und Vitotronic 200KW1
-﻿
-
-
-Stand 28.09.2011
-
-
 [vito.zip](files/vito.zip)
+28.09.2011
 Nach dem Download ggf den prefix "universal_" im Dateinamen löschen!
 
 
