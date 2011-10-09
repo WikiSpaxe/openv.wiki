@@ -2,7 +2,7 @@
 So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt.
 Offene / zu prüfende Punkte in rot.
 Stand 21.11.2011 ceteris paribus
-Letzte Bearbeitung 28.09.2011
+Letzte Bearbeitung 09.10.2011
 
 ### Inhaltsverzeichnis: 
 * Beschreibung
@@ -60,6 +60,12 @@ Nach dem Download ggf den prefix "universal_" im Dateinamen löschen!
 * [Optolink-Adapter](openv_Adapter-Eigenbau)
 * Angelegtes Verzeichnis C:\vcontrold
 
+Nomenklatur: 
+<serveradresse> (IP-Adresse des PC auf dem der vcontrold-Deamon läuft)*
+<clientadresse> (IP-Adresse des PC auf dem der vclient läuft)*
+
+* bei mir laufen Server und Clientkomponenten alle auf einem Blech! Das spart Strom.
+
 
 
 # **INSTALLATIONSANLEITUNG:** 
@@ -70,9 +76,10 @@ zusätzlich zum Standart benötigte Pakete: cygrunsrv und libxml2
 dazu cygwin starten und eingeben:
 > cygserver-config alle Fragen mit ja beantworten.
 überprüfen ob der Server läuft mit
-> net start | grep cyg CYGWIN cygserver <--- das ist die ausgabe wenn der server gestartet ist ansonsten mit
-> net start cygserver starten. (das kann man auch in der Systemsteuerung machen unter Verwaltung->Dienste da taucht der cygserver dann natürlich auch auf)
-
+> ***net start | grep cyg***
+> ***CYGWIN cygserver*** <--- das ist die ausgabe wenn der server gestartet ist ansonsten mit
+> **net start cygserver** cygserver starten. (das kann man auch in der Systemsteuerung machen unter Verwaltung->Dienste da taucht der cygserver dann natürlich auch auf)
+<Funktionstest>
 3. Path in Windows editieren
 wie hier beschrieben: [http://vlaurie.com/computers2/Articles/environment.htm](http://vlaurie.com/computers2/Articles/environment.htm)
 den Pfad zum cygwin\bin Verzeichnis hinzufügen:
@@ -82,7 +89,25 @@ Bisher nur getestet unter Windows XP, andere sollten auch laufen, vorausgesetzt 
 
 ##  
 ==vcontrold-Verzeichnis aufbauen:== 
-Im vcotrold-Verzeichnis befinden sich am Ende:
+1. Verzeichnis C:\vcontrold anlegen.
+
+2. die beiden Zip-Dateien von oben:
+* vcontrold-v0.97.zip
+* vito.zip 
+ins Verzeichnis C:\vcontrold entpacken.
+
+<span style="color: #ff0000;"><Adressen / Netzwerksegment in den XML-Dateien anpassen></span>
+
+Funtionstest: Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
+***cd C:\vcontrold***
+Deamon starten
+Zweites Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
+vclient.exe starten mit (Netzwerkadresse entsprechend anpassen)
+***﻿***
+***﻿***
+3. [rrdtool runterladen](http://www.gknw.net/mirror/rrdtool/rrdtool-1.2.30-bin-w32.zip)und ins Verzeichnis C:\vcontrold extrahieren.
+
+Im vcontrold-Verzeichnis befinden sich am Ende:
 ** die vcontrold.exe (von dieser Seite)
 ** vclient.exe (von dieser Seite)
 ** vcontrold.xml (von dieser Seite)
@@ -90,14 +115,13 @@ Im vcotrold-Verzeichnis befinden sich am Ende:
 ** rrdupdate.exe
 ** rrdcgi.exe
 
-[rrdtool runterladen](http://www.gknw.net/mirror/rrdtool/rrdtool-1.2.30-bin-w32.zip) und ist vcontrold-Verzeichnis extrahieren.
-
-
+4. Die Batchdateien für Erzeugung und Betrieb der rrd-Datenbank ins Verzeichnis C:\vcontrold extrahieren.
+<span style="color: #ff0000;"><hier rrdDownload.zip></span>
 
 ## rrd-Datenbank erzeugen: 
 ==rrd:== 
 Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
-<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
+<span style="color: #ff0000;"><hier noch genauere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
 
 | RRA: | CF | xff | step | rows | Auflösung in Sec | Auflösung in h | Auflösung in d | Länge | Insgesamt Tage |
 |----|----|----|----|----|----|----|----|----|----|
@@ -148,8 +172,9 @@ htdocs Verzeichnis
 §1 Sage Dir immer "Es kommt von UNIX her " das heißt Groß-/Kleinschreibung bei Befehlen und Kommandos beachten.
 getWWtemp <span style="color: #ff0000;">**<>**</span>getWwtemp<span style="color: #ff0000;">**<>**</span>getwwtemp**<span style="color: #ff0000;"><></span>**getWWTemp<span style="color: #ff0000;">**<>**</span>getwWtemp
 
-$2 in den batch-Dateien für rrd müssen Formatierungen und Zeilenumbrüche eingehalten werden.
+§2 in den batch-Dateien für rrd müssen Formatierungen und Zeilenumbrüche eingehalten werden.
 
+§3 Eine Zwangstrennung des Routers erzeugt eine Lücke, wenn vclient.exe über das Netz (z.B. 192.168.178.1) geht anstatt über Loopback-Adresse 127.0.0.1 mit dem Deamon zu kommunizieren.
 
 ___
 
