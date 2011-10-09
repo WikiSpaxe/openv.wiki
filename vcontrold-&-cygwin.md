@@ -56,11 +56,14 @@ Nach dem Download ggf den prefix "universal_" im Dateinamen löschen!
 # Voraussetzungen: 
 * Hardware, am besten ein Notebook mit geringem Stromverbrauch und gutem Akku. (Getestet ist alles Beschriebene auf 2 Panasonic Toughbooks CF72 mit jeweils Intel PIII 843 MHz und 384MB RAM.)
 * Internetzugang
+* Ein Router der Dyndns unterstützt (z.B. Fritz Box)
 * Dnydns-Client (und Konto)
+* Feste IP-Adresse des Servers eingestellt<serveradresse> [Netzwerkkarte einstellen](http://www.netzwerktotal.de/netzwerkwinxp.htm)
 * [Optolink-Adapter](openv_Adapter-Eigenbau)
-* Angelegtes Verzeichnis C:\vcontrold
+* Etwas Geduld und Ruhe um Schritt für Schritt das ganze aufzubauen. (Wenn was klemmt, ruhig mal einen Tag Pause einlegen).
 
-Nomenklatur: 
+
+Nomenklatur:
 <serveradresse> (IP-Adresse des PC auf dem der vcontrold-Deamon läuft)*
 <clientadresse> (IP-Adresse des PC auf dem der vclient läuft)*
 
@@ -93,7 +96,7 @@ Bisher nur getestet unter Windows XP, andere sollten auch laufen, vorausgesetzt 
 
 2. die beiden Zip-Dateien von oben:
 * vcontrold-v0.97.zip
-* vito.zip 
+* vito.zip
 ins Verzeichnis C:\vcontrold entpacken.
 
 <span style="color: #ff0000;"><Adressen / Netzwerksegment in den XML-Dateien anpassen></span>
@@ -102,7 +105,7 @@ Funtionstest: Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
 ***cd C:\vcontrold***
 Deamon starten
 Zweites Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
-vclient.exe starten mit (Netzwerkadresse entsprechend anpassen)
+vclient.exe starten mit <span style="color: #ff0000;"><Befehlsbeispiel> </span>(<serveradresse> entsprechend anpassen)
 ***﻿***
 ***﻿***
 3. [rrdtool runterladen](http://www.gknw.net/mirror/rrdtool/rrdtool-1.2.30-bin-w32.zip)und ins Verzeichnis C:\vcontrold extrahieren.
@@ -278,6 +281,7 @@ DEBUG:Mon Feb 25 19:44:54 2008 : Befehl: quit
 good bye!
 DEBUG:Mon Feb 25 19:44:54 2008 : Verbindung beendet (fd:6)
 Connection closed by foreign host.
+
 
 
 ```
