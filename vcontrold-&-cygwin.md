@@ -1,7 +1,7 @@
 **Seite in Bearbeitung - hier entsteht in den nächsten Tagen eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
 So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt.
 Offene / zu prüfende Punkte in rot.
-Stand 21.11.2011 ceteris paribus
+Stand 24.10.2011 ceteris paribus
 Letzte Bearbeitung 24.10.2011
 
 ### Inhaltsverzeichnis: 
@@ -158,17 +158,20 @@ Im vcontrold-Verzeichnis befinden sich am Ende:
 <span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getSystemTime*</span>
 
 2. rrd-update.tmpl. ist das template mit dem Befehl und den Variablen um später die definierte Datenbank zu füttern (update)
-<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">
-[rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)
-Der Zusammenhang zwischen Datei 1 und 2 ist im Bild dargestellt, bitte mit rechter Maustaste in neuem Fenster öffnen!
+es handelt sich um einen "Einzeiler"
+**rrdtool update vito.rrd N:$1:$2:$3:$4:$5:$6:$7:$8:$9:$10:$11:$12:$13:$14:$15:$16:$18:$19:$21:$22:$23:$24:$25:$26:$27:$28:$29:$30:$31:$32**
 
-</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;"> [rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;"> Der Zusammenhang zwischen Datei 1 und 2 ist im Bild dargestellt, bitte mit rechter Maustaste in neuem Fenster öffnen!</span>
+
+
 3. der batch zum Erzeugen der datenbank selbst
+<span style="color: #ff0000;"><in Bearbeitung></span>
 4. die dynamisch erzeugte Update-Datei
+<span style="color: #ff0000;"><in Bearbeitung></span>
 
 
-<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">
-</span>
+
 ## erzeugen: 
 
 ==rrd:== 
@@ -190,8 +193,8 @@ Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd di
 |   |   |   ||||||||||| Hier ist Step die Azahl RDPs (rawdatapoints, die einen cdp consolidated datapoint bilden) |   |
 |   |   |   |   ||||| rows ist die Anzahl CDPs die gehalten werden |   |   |   |
 
-<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">
-</span>
+
+
 <span style="background-color: #ffffff;">**Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*</span>
 <span style="background-color: #ffffff;">**Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*</span>
 
@@ -243,10 +246,8 @@ rem RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden i
 Rem Anwendung durchschnittliche Tagestemperatur.Einen Monat lang
 pause
 
-
-
 ----
-
+<span style="color: #ff0000;"><in Bearbeitung></span>
 
 
 
