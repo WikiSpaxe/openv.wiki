@@ -346,9 +346,9 @@ Ist ein Gerät der entsprechenden Klasse angeschlossen (bei mir die Vitotrol) so
 Die Vitotrol schickt also vor jedem Datenbyte die zugehörige Adresse.
 Soweit die ersten Messungen.
 
-Mein Ziel ist es, das Logging der Temperaturen und Brennerzustänge über den KM-Bus anstelle der Optolink Schnittstelle vorzunehmen.
+Mein Ziel ist es, das Logging der Temperaturen und Brennerzustände über den KM-Bus anstelle der Optolink Schnittstelle vorzunehmen.
 
-Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigeten Daten (T-Aussen, T-Kessel, T-Wasser etc) anzeigen kann.
+Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigten Daten (T-Aussen, T-Kessel, T-Wasser etc.) anzeigen kann.
 
 
 ----
@@ -358,7 +358,7 @@ _**Zusatzgeräte: **_
 
 Als KM-Bus Teilnehmer kommen in Frage: (Liste unvollständig):
 
-| *Name* | *Bestell-Nr.(zur Identifizierung)* | *ID* | *unterstützte Kommandos* |
+| Name | Bestell-Nr.(zur Identifizierung) | ID | unterstützte Kommandos |
 |----|----|----|----|
 | Vitotrol 200 | 7450 017 |   |   |
 | Vitotrol 300 | 7248 907 |   |   |
