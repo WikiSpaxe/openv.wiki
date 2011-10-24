@@ -4,11 +4,11 @@ _**Inhalt**_
 
 * [Grundsätzliches](KM-Bus#KMB_grundsatz)
 * [Warnung](KM-Bus#KMB_warnung)
-* [Einführung](KM-Bus#KMB_einführung)
+* [Einführung](KM-Bus#KMB_einf%C3%BChrung)
 * [Elektrische Eigenschaften](KM-Bus#KMB_elektrische_eigenschaften)
 * [Protokoll](KM-Bus#KMB_protokoll)
 * [command 0xBF (under contruction)](KM-Bus-Command-0xBF)
-* [Zusatzgeräte](KM-Bus#KMB_zusatzgeräte)
+* [Zusatzgeräte](KM-Bus#KMB_zusatzger%C3%A4te)
 * [KM-Bus Interface](KM-Bus-Interface)
 
 ----
@@ -20,12 +20,12 @@ Alles, was hier dargestellt wird stammt aus Messungen und Analsyse der Software 
 
 | Gerät | Funktion | CPU | Kommentar |
 |----|----|----|----|
-| Vitotronik 200KW2 | Heizungssteuerung | M30612MC | SW läßt sich mit etwas Aufwand über [Optolink](Protokoll-GWG) auslesen, Code ca. 128 KByte |
+| Vitotronic 200KW2 | Heizungssteuerung | M30612MC | SW läßt sich mit etwas Aufwand über [Optolink](Protokoll-GWG) auslesen, Code ca. 128 KByte |
 | Vitotrol 200A/300 | Fernbedienung | M37510EF | SW läßt sich bequem über einen EPROM Brenner auslesen, Code ca. 48 KByte |
 | Funktionserweiterung 1...10V | Zusatzgerät | ST7FLITE09 | Fluses nicht gesetzt -> einfach auslesbar, code ca. 1,5 KByte ;-) |
 
-Gerade die Vitotronik enthält relativ viel Software (Disassembly ca. 57000 Zeilen Code. Es besteht also durchaus die Möglichkeit, dass ich etwas übersehen habe.
-Die Analyse ist noch lang nicht beendet. 
+Gerade die Vitotronic enthält relativ viel Software (Disassembly ca. 57000 Zeilen Code. Es besteht also durchaus die Möglichkeit, dass ich etwas übersehen habe.
+Die Analyse ist noch lang nicht beendet.
 Im Gegensatz dazu sind die lächerlichen 1214 Zeilen von der Funktionserweiterung geradezu übersichtlich und lieferten doch wertvolle Informationen.
 
 
@@ -43,7 +43,7 @@ Im Gegensatz dazu sind die lächerlichen 1214 Zeilen von der Funktionserweiterun
 
 _**Einführung **_
 
-Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen um verschiedene Zusatzgeräte anschzuschliessen.
+Der KM-Bus ist eine elektrische Schnittstelle bei Viessmann Heizungssteuerungen um verschiedene Zusatzgeräte anzuschschliessen.
 
 
 ----
@@ -58,7 +58,7 @@ Die Ruhespannung ist ca. 28.8V, wenn gesendet wird, wird der Pegel auf ca.14.4V 
 
 Der Slave sendet durch Änderung der Stromaufnahme.
 
-Für den M-Bus (und damit auch für die elektrische Schnittstelle des KM-Bus) gibt es spezielle Bausteine, z.B. TSS721A
+Für den M-Bus (und damit auch für die elektrische Schnittstelle des KM-Bus) gibt es spezielle Bausteine, z.B. [TSS721A](http://www.ti.com/product/tss721a)
 
 
 Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 8 Datenbit, gerade Parität, 1 Stopp-Bit)
@@ -99,7 +99,7 @@ Teilweise stehen einfache Speicheradressen dahinter, Teilweise Ports oder ganze 
 | 0xF8-0xFB | N/A | X |   | ID bytes: 0x04 0xE0 0x01 0x01 |
 | 0xFC-0xFF | N/A | X |   | 0xFF 0xFF 0xFF 0xFF |
 
-*(die Zuordnung habe ich noch nicht vollständig geklärt, die Tabelle dient nur zu Veranschaulichung)*
+*(die Zuordnung habe ich noch nicht vollständig geklärt, die Tabelle dient nur zur Veranschaulichung)*
 
 Die Vitrotrol unterstützt dagegen nur die Adressen 0x00 (wird anscheinend immer mit 0x00 beantwortet) und 0xF8 (ID bytes).
 
@@ -131,7 +131,7 @@ Bei einem korrekten Telegramm ist die CRC über alles 0.
 _**Mögliche Busteilnehmer**_
 
 
-Bei der Vitotronik 200KW2 sind folgende Befehle grundsätzlich möglich:
+Bei der Vitotronic 200KW2 sind folgende Befehle grundsätzlich möglich:
 | CMD | Bedeutung | Länge | Kommentar |
 |----|----|----|----|
 | 0x00 | PING | 8 |   |
@@ -228,7 +228,7 @@ Dieses Kommando-Paar wird anscheinend weder von der Funktionserweiterung noch vo
 
 
 
-Die Vitotronik 200KW2 kennt folgende Klassen und Unterklassen:
+Die Vitotronic 200KW2 kennt folgende Klassen und Unterklassen:
 | Tabelle | Klasse | interner Slot | ID2 | Geräte | CMD1 | CMD2 | CMD3 | Kommentar |
 |----|----|----|----|----|----|----|----|----|
 | 1 | 0x11 | 0x01 | 0x34,0x38 | Vitotrol200A/300 | X | X | X |   |
@@ -254,7 +254,7 @@ In diesen Tabellen sind zu jeder Teilnehmerklasse Daten wie
 
 enthalten.
 
-Wir ein Telegram vom Master versendet, so bedient er sich beim Zusammenbau aus dieser Tablle.
+Wir ein Telegram vom Master versendet, so bedient er sich beim Zusammenbau aus dieser Tabelle.
 Als Ziel (erstes Telegamm Byte) wird die Klasse verwendet, als Byte Nr.5 der interne Slot.
 So kann die 200KW2 z.B. 3 Vitotrol verwalten, aber nur eine Funktionserweiterung.
 
@@ -311,9 +311,9 @@ Aufbau der ID:
 Meine Vitrotrol hat z.B. die ID **11 38 00 05**
 Meine Funktionserweiterung hat die ID **04 E0 01 01**
 
-Vergleicht man die ID der Funktionserweiterung (F) mit der Tabelle der Vitotronik, so erkennt man, dass F von der Vitotronik nicht erkannt wird. In der Klasse 04 wird nur die Subklasse **01**, nicht aber die SubKlasse **E0** akzeptiert.
+Vergleicht man die ID der Funktionserweiterung (F) mit der Tabelle der Vitotronic, so erkennt man, dass F von der Vitotronic nicht erkannt wird. In der Klasse 04 wird nur die Subklasse **01**, nicht aber die SubKlasse **E0** akzeptiert.
 
-Die Vitotronik sendet ca. alle 5 Minuten Befehle aus, um die ID Bytes möglicher Busteilnehmer zu lesen:
+Die Vitotronic sendet ca. alle 5 Minuten Befehle aus, um die ID Bytes möglicher Busteilnehmer zu lesen:
 Ein Ausschnitt:
 | Telegram | Bedeutung |
 |----|----|
@@ -365,7 +365,7 @@ Als KM-Bus Teilnehmer kommen in Frage: (List unvollständig):
 | Funktionserweiterung 0 - 10 V | 7174 718 |   |   |
 | Vitocom 100, Typ GSM mit / ohne SIM | Z004594 / Z004615 |   |   |
 | Schaltmodul-V |   |   |   |
-|   |   |   |   |
+| Vitosolic 200 | 7170 926 |   |   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
