@@ -356,9 +356,9 @@ Die Daten sollten verfügbar sein, da z.B. die Vitotrol alle benötigeten Daten 
 
 _**Zusatzgeräte: **_
 
-Als KM-Bus Teilnehmer kommen in Frage: (List unvollständig):
+Als KM-Bus Teilnehmer kommen in Frage: (Liste unvollständig):
 
-| Name | Bestell-Nr.(zur Identifizierung) | ID | unterstützte Kommonds |
+| *Name* | *Bestell-Nr.(zur Identifizierung)* | *ID* | *unterstützte Kommandos* |
 |----|----|----|----|
 | Vitotrol 200 | 7450 017 |   |   |
 | Vitotrol 300 | 7248 907 |   |   |
