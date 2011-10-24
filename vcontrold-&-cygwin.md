@@ -119,7 +119,57 @@ Im vcontrold-Verzeichnis befinden sich am Ende:
 4. Die Batchdateien für Erzeugung und Betrieb der rrd-Datenbank ins Verzeichnis C:\vcontrold extrahieren.
 <span style="color: #ff0000;"><hier rrdDownload.zip></span>
 
-## rrd-Datenbank erzeugen: 
+## rrd-Datenbank 
+==Hierzu muß man die Zusammenhänge zwischen den Dateien verstehen.== 
+3 (4) Dateien sind hier wichtig :
+
+1. vc-command.txt ist die Liste der Befehle die man aufrufen möchte.
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempA*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempAged*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempWWist*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempWWsoll*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempKsoll*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempKist*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempAbgas*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempVLsollM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempVListM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempKol*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempStp*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempSpu*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempRaumNorSollM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getTempRaumRedSollM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getBrennerStarts*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getBrennerStunden1*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*unit off*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getBetriebArt*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getBetriebArtM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*unit on*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getLeistungIst*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getSolarStunden*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getSolarLeistung*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getPumpeStatusIntern*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getPumpeStatusM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getPumpeStatusSp*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getPumpeStatusZirku*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getPumpeStatusSolar*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getExtSperren*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getNeigungM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getNiveauM2*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;">*getSystemTime*</span>
+<span style="font-family: 'Courier New',Courier,monospace; font-size: 80%;"> </span>
+2. rrd-update.tmpl. ist das template mit dem Befehl und den Variablen um später die definierte Datenbank zu füttern (update)
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">
+[rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)
+Der Zusammenhang zwischen Datei 1 und 2 ist im Bild dargestellt, bitte mit rechter Maustaste in neuem Fenster öffnen!
+
+</span>
+3. der batch zum Erzeugen der datenbank selbst
+4. die dynamisch erzeugte Update-Datei
+
+
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;"> </span>
+## erzeugen: 
+
 ==rrd:== 
 Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd die Datenpunkte verwurstet.
 <span style="color: #ff0000;"><hier noch genauere Angaben mit spezifischen Beispielen , z.B. AT alle 5 Minuten, MIN, MAX usw.></span>
@@ -139,14 +189,67 @@ Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd di
 |   |   |   ||||||||||| Hier ist Step die Azahl RDPs (rawdatapoints, die einen cdp consolidated datapoint bilden) |   |
 |   |   |   |   ||||| rows ist die Anzahl CDPs die gehalten werden |   |   |   |
 
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;"> </span>
+<span style="background-color: #ffffff;">**Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*</span>
+<span style="background-color: #ffffff;">**Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*</span>
 
 
-**Rem** *RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet*
-**Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
+<span style="background-color: #ffffff; color: #0000ff; font-family: Arial,Helvetica,sans-serif;">Zwischen den beiden Linien folgt der Text für ein Batch zum Erzeugen von vito.rrd </span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**<span style="color: #0000ff; font-family: Arial,Helvetica,sans-serif;"> " ^" ist Zeilenumbruch</span>**</span>
 
-<span style="color: #ff0000;"><hier noch Batch zum Erzeugen und updaten, 2 Beispiele für Gas und Öl></span>
+----
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**rrdtool create vito.rrd --step 120 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempA:GAUGE:180:-50:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempAged:GAUGE:180:-50:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempWWist:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempWWsoll:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempKsoll:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempKist:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempAbgas:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempVLsollM2:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempVListM2:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempKol:GAUGE:180:-50:200 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempStp:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempSpu:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempRaumN**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**orSollM2:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:TempRaumRedSollM2:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:BrennerStarts:GAUGE:180:0:1000000 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:BrennerStunden1:GAUGE:180:0:1000000 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:BetriebArt:GAUGE:180:0:5 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:BetriebArtM2:GAUGE:180:0:5 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:LeistungIst:GAUGE:180:0:100 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:SolarStunden:GAUGE:180:0:1000000 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:SolarLeistung:GAUGE:180:0:1000000 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:PumpeStatusIntern:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:PumpeStatusM2:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:PumpeStatusSp:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:PumpeStatusZirku:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:PumpeStatusSolar:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:ExtSperren:GA**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**UGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:NeigungM2:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:NiveauM2:GAUGE:180:0:10 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**DS:SystemTime:GAUGE:180:0:1000000 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:LAST:0.5:1:2880 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:AVERAGE:0.5:3:720 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:AVERAGE:0.5:720:31 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:MIN:0.5:12:2880 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:MAX:0.5:12:2880 ^**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:AVERAGE:0.5:12:2880**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**RRA:MAX:0.5:180:365 ^**</span>
 
-[rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**rem RRA:AVERAGE:0.5:720:31 720 Werte (alle 120 Sekunden) 720x120 = 1Tag werden im Schnitt zu einem ConsolidatedDataPoint CDP verarbeitet**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**Rem Anwendung durchschnittliche Tagestemperatur.Einen Monat lang**</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">**pause**</span>
+
+
+----
+
+
+
+
+
 ## Manuel testen 
 Nachdem die datenbank erzeugt wurde, lässt man einige male den update-batch laufen.
 Je nach Wahl der RRA kann es einge Durchläufe dauern, bis im Diagramm Werte angezeigt und Kurven gezeichnet werden.
@@ -208,33 +311,6 @@ protokolliert.
 ***unit on|off*:** Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
 ***reload:*** Neuladen der XML Konfig Dateien, dabei werden nicht die Werte unter <unix> neu ausgewertet
 Bei Kommandos, die setaddr verwenden, können so die Hex Werte beim Aufruf mit angegeben werden.
-```
-
-vctrld>unit off
-DEBUG:Sun Mar 2 14:44:32 2008 : Befehl: unit off
-vctrld>settempWW 01 FF
-DEBUG:Sun Mar 2 14:44:41 2008 : Befehl: settempWW 01 FF
-DEBUG:Sun Mar 2 14:44:41 2008 : ClI Net: verbunden 192.168.1.112:3000 (FD:7)
-DEBUG:Sun Mar 2 14:44:41 2008 : >SEND: 04
-DEBUG:Sun Mar 2 14:44:41 2008 : Warte auf 05
-DEBUG:Sun Mar 2 14:44:41 2008 : <RECV: 06
-DEBUG:Sun Mar 2 14:44:44 2008 : <RECV: 05
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: 01
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: F4
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: 08
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: 04
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: 02
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: 01
-DEBUG:Sun Mar 2 14:44:44 2008 : >SEND: FF
-
-
-
-
-
-
-**Beispielsession:**
-
-```
 
 ```
 
