@@ -2,7 +2,7 @@
 So lange ist eine teilweise Kopie des Textes unter Linux hier eingehängt.
 Offene / zu prüfende Punkte in rot.
 Stand 21.11.2011 ceteris paribus
-Letzte Bearbeitung 09.10.2011
+Letzte Bearbeitung 24.10.2011
 
 ### Inhaltsverzeichnis: 
 * Beschreibung
@@ -106,8 +106,6 @@ Funtionstest: Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
 Deamon starten
 Zweites Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
 vclient.exe starten mit <span style="color: #ff0000;"><Befehlsbeispiel> </span>(<serveradresse> entsprechend anpassen)
-***﻿***
-***﻿***
 3. [rrdtool runterladen](http://www.gknw.net/mirror/rrdtool/rrdtool-1.2.30-bin-w32.zip)und ins Verzeichnis C:\vcontrold extrahieren.
 
 Im vcontrold-Verzeichnis befinden sich am Ende:
@@ -147,7 +145,7 @@ Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd di
 **Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
 
 <span style="color: #ff0000;"><hier noch Batch zum Erzeugen und updaten, 2 Beispiele für Gas und Öl></span>
-
+[rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)
 ## Manuel testen 
 Nachdem die datenbank erzeugt wurde, lässt man einige male den update-batch laufen.
 Je nach Wahl der RRA kann es einge Durchläufe dauern, bis im Diagramm Werte angezeigt und Kurven gezeichnet werden.
