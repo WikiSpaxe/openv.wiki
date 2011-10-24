@@ -145,6 +145,7 @@ Zunächst sollte man sich klar machen, was man darstellen möchte und wie rrd di
 **Rem** *Anwendung durchschnittliche Tagestemperatur.Einen Monat lang*
 
 <span style="color: #ff0000;"><hier noch Batch zum Erzeugen und updaten, 2 Beispiele für Gas und Öl></span>
+
 [rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)
 ## Manuel testen 
 Nachdem die datenbank erzeugt wurde, lässt man einige male den update-batch laufen.
