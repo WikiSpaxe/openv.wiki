@@ -1,8 +1,10 @@
-**Seite in Bearbeitung - hier entsteht in den nächsten Tagen eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
+**Seite in Bearbeitung - hier entsteht eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
 
 Offene / zu prüfende Punkte in rot.
-**<span style="color: #008000;">Stand 26.10.2011 ceteris paribus</span>**
-**<span style="color: #008000;">Letzte Bearbeitung 26.10.2011 update von vito.xml - Adressen für Niveau M1und Neigung M1 für Device 20CB VScotHO1 ergänzt</span>**
+**<span style="color: #008000;">Stand 27.10.2011 ceteris paribus</span>**
+**<span style="color: #008000;">27.10.2011 update von vito.xml - Befehl "getAnlagenschema" eingefügt</span>**
+**<span style="color: #008000;">27.10.2011 update von vito.xml - Units für Niveau M1 berichtigt</span>**
+**<span style="color: #008000;">26.10.2011 update von vito.xml - Adressen für Niveau M1und Neigung M1 für Device 20CB VScotHO1 ergänzt</span>**
 
 ### Inhaltsverzeichnis: 
 * Beschreibung
@@ -45,8 +47,14 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 
 
 **XML-Dateien (vito.xml und vcontrold.xml)**
-für
-Vitotronic 200 VScotHO1und Vitotronic 200KW1
+für Vitotronic 200 VScotHO1und Vitotronic 200KW1
+[27102011_vito.zip](files/27102011_vito.zip)
+
+Stand vom 27.10.2011
+<span style="color: #000000;">27.10.2011 update von vito.xml - Befehl "getAnlagenschema" eingefügt</span>
+
+<span style="color: #000000;">27.10.2011 update von vito.xml - Units für Niveau M1 berichtigt</span>
+
 [26102011_vito.zip](files/26102011_vito.zip)
 
 Stand vom 26.10.2011
