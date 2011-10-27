@@ -47,7 +47,7 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 
 
 **XML-Dateien (vito.xml und vcontrold.xml)**
-für Vitotronic 200 VScotHO1und Vitotronic 200KW1
+(getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
 [27102011_vito.zip](files/27102011_vito.zip)
 
 Stand vom 27.10.2011
@@ -170,8 +170,8 @@ Im vcontrold-Verzeichnis befinden sich am Ende:
 es handelt sich um einen "Einzeiler"
 **rrdtool update vito.rrd N:$1:$2:$3:$4:$5:$6:$7:$8:$9:$10:$11:$12:$13:$14:$15:$16:$18:$19:$21:$22:$23:$24:$25:$26:$27:$28:$29:$30:$31:$32**
 
-<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;"> [rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)</span>
-<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;"> Der Zusammenhang zwischen Datei 1 und 2 ist im Bild dargestellt, bitte mit rechter Maustaste in neuem Fenster öffnen!</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">[rrd-update.tmpl_vc-commands.jpg](files/rrd-update.tmpl_vc-commands.jpg)</span>
+<span style="display: block; font-family: 'Courier New',Courier,monospace; text-align: left;">Der Zusammenhang zwischen Datei 1 und 2 ist im Bild dargestellt, bitte mit rechter Maustaste in neuem Fenster öffnen!</span>
 
 
 3. der batch zum Erzeugen der datenbank selbst
