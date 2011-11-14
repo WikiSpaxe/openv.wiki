@@ -1,7 +1,10 @@
 **Seite in Bearbeitung - hier entsteht eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
 
 Offene / zu prüfende Punkte in rot.
-**<span style="color: #008000;">Stand 27.10.2011 ceteris paribus</span>**
+**<span style="color: #008000;">Stand 14.11.2011 ceteris paribus</span>**
+**<span style="color: #008000;">14.11.2011 update von vito.xml - Befehl "</span>**getKA3_KonfiFrostgrenzeM1_GWG**<span style="color: #008000;">" eingefügt (Codierung 2 Parameter A3)</span>**
+**<span style="color: #008000;"> update von vito.xml - Befehl "</span>**setKA3_KonfiFrostgrenzeM1_GWG**<span style="color: #008000;">" eingefügt (Codierung 2 Parameter A3)</span>**
+
 **<span style="color: #008000;">27.10.2011 update von vito.xml - Befehl "getAnlagenschema" eingefügt</span>**
 **<span style="color: #008000;">27.10.2011 update von vito.xml - Units für Niveau M1 berichtigt</span>**
 **<span style="color: #008000;">26.10.2011 update von vito.xml - Adressen für Niveau M1und Neigung M1 für Device 20CB VScotHO1 ergänzt</span>**
@@ -47,18 +50,20 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 
 
 **XML-Dateien (vito.xml und vcontrold.xml)**
-(getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
-[27102011_vito.zip](files/27102011_vito.zip)
+(getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1) 
+Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
+Vitotronic 200 VScotHO1
 
+[14112011vito.zip](files/14112011vito.zip)
+Stand vom 14.11.2011
+<span style="font-family: Arial,Helvetica,sans-serif;"><span style="color: #000000;">update von vito.xml - Befehl "</span><span style="color: #0000ff; font-family: Arial,Helvetica,sans-serif;">**get**</span>KA3_KonfiFrostgrenzeM1_GWG<span style="color: #008000;">" <span style="color: #000000;">eingefügt (Codierung 2 Parameter A3)</span></span></span>
+<span style="font-family: Arial,Helvetica,sans-serif;"><span style="color: #000000;">update von vito.xml - Befehl "</span><span style="color: #ff0000; font-family: Arial,Helvetica,sans-serif;">**set**</span>KA3_KonfiFrostgrenzeM1_GWG<span style="color: #008000;">" <span style="color: #000000;">eingefügt (Codierung 2 Parameter A3)</span></span></span>
+
+[27102011_vito.zip](files/27102011_vito.zip)
 Stand vom 27.10.2011
 <span style="color: #000000;">27.10.2011 update von vito.xml - Befehl "getAnlagenschema" eingefügt</span>
-
 <span style="color: #000000;">27.10.2011 update von vito.xml - Units für Niveau M1 berichtigt</span>
 
-[26102011_vito.zip](files/26102011_vito.zip)
-
-Stand vom 26.10.2011
-26.10.2011 update von vito.xml - Adressen für Niveau M1und Neigung M1 für Device 20CB VScotHO1 ergänzt
 
 
 
