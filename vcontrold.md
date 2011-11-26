@@ -16,6 +16,11 @@ Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling
 Benötigt wird die libxml2.
 Die aktuellste Version aus dem SVN lässt sich auch mit Cygwin für Windows compilieren! Dazu ist das makefile "Makefile.cygwin" zu verwenden. Bisher nur getestet unter Windows XP, andere sollten auch laufen wenn Cygwin unterstützt wird.
 
+Um auf Ubuntu oder FreeBSD kompilieren zu können sind die folgenden Patches hilfreich. Die Patche beziehen sich auf Version svn20100707-rev35, siehe oben.
+
+[patch.gz](files/patch.gz)
+
+Zu Anwenden den patch in das Hauptverzeichnis der vcontrold Sourcen laden und entpacken. Danach mit **patch -p <patch** anwenden und wie gehabt komilieren. Es wird das normale Makefile verwendet. Je nach lokaler Gegebenheit muss der Include und Library Pfad für die *libxml2* angepasst werden.
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
