@@ -4,6 +4,7 @@
 * [Adapter Eigenbauschaltungen](Adapter-Eigenbau)
 * [Bauanleitung RS232](Bauanleitung)
 * [Bauanleitung USB](Bauanleitung-USB)
+* [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
@@ -18,7 +19,7 @@
 * [RS232 Test](RS232-Test)
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
-<span style="color: #0000ff;"> **Windows "Daemon"**</span>
+<span style="color: #0000ff;">**Windows "Daemon"**</span>
 * [vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
