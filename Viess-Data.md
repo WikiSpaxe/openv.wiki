@@ -14,13 +14,16 @@ dass ich kein C# Programmierer bin. Also nehmt mir meine Lösungen nicht übel, 
 Über konstruktive Kritik freue ich mich immer.
 
 Installationsvoraussetzung: .net-Framework 3.5.
-Aufruf: ..\Viess_Data\Viess_Data\bin\Debug\Viess_data.exe
+Die Programmierumgebung stellt MS zum Download kostenlos zur Verfügung: Visual Studio 2010 C#.
+Programmaufruf: ..\Viess_Data\Viess_Data\bin\Debug\Viess_data.exe
 
-Ich habe bewust das Fenster auf 800x480 eingestellt, da meine Zielhardware exact diese Bildschirmgröße hat.Hier werkelt ein Atomprozessor mit 1,6 GHz.
-Die Hardware hat eine Leistungsaufnahme und Windows von ca. 7W, was ich noch erträglich finde bei 365/24.
+Ich habe bewust das Fenster auf 800x480 eingestellt, da meine Zielhardware exakt diese Bildschirmgröße hat. Hier werkelt ein Atomprozessor mit 1,6 GHz.
+Die Hardware hat eine Leistungsaufnahme unter Windows von ca. 7W, was ich noch erträglich finde bei 365/24. Windows deshalb, weil ich die Harware tauschen kann, ohne die Software neu anpassen zu müssen.
 
 Startbeschreibung: Im Tab-Control die Seite 2 "Einstellung" anwählen. Schnittstelle auswählen und oben den "Play" Button betätigen. Die Einstellung kann mit dem Button oben Links gespeichert werden.
 Nun sollte sich die Software connecten und die Steuerung anzeigen. Ich habe leider nur das KW-Protokoll implementieren können, da ich das 300er nicht testen kann. Die Datenpunkte sind aus dem Wiki, empirisch ermittelt und aus der Bedienungsanleitung des Herstellers ;-).
+
+Automatisch wird nun alle 20 Sekunden die Steuerung abgefragt. Pro Minute wird ein Datensatz in eine csv Datei geschrieben. Pro Woche sind es 10080 Datensätze, deren Werte auch grafisch angezeigt werden können. Wenn ihr meint dass es zu viel ist, dafür gibt es den Source Code ;-). Alle 20 Sekunden habe ich genommen, um mindestens 2 mal pro Minute die Daten zu holen. Ich habe sehr oft Datenfehler und bis die gehandelt sind sind einige Sekunden weg. Als ich die Abfrage noch jede Minute hatte hatte ich einige Datenausfälle.
 
 (weitere Beschreibung folgt, wenn ich mehr Zeit habe)
 
