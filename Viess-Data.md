@@ -3,6 +3,9 @@ Software zur Parameteroptimierung und Kontrolle einer Heizungsanlage (bei mir V2
 Name: [Viess_Data.zip](files_Viess_Data.zip)
 Stand: 24.12.2011
 
+Update: [Viess_Data_internet_02.zip](files/Viess_Data_internet_02.zip)
+Stand: 28.12.2011; Button "AllesSichern" überarbeitet, Länderspezifische Korrekturen
+
 Freeware: Ja
 
 Source: Ja, C#
