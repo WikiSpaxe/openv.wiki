@@ -29,6 +29,7 @@
 * [Datenauswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
 * [Hinweise XML Konfig](Voraussetzungen)
+* [Kompletlösung mit USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 **[KM-Bus](KM-Bus)**
 * [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
 * [KM-Bus Interface](KM-Bus-Interface)
