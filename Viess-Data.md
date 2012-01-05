@@ -1,14 +1,20 @@
-Software zur Parameteroptimierung und Kontrolle einer Heizungsanlage (bei mir V200KW2)
-
-Name: [Viess_Data.zip](files_Viess_Data.zip)
-Stand: 24.12.2011
-
-Update: [Viess_Data_internet_02.zip](files/Viess_Data_internet_02.zip)
-Stand: 28.12.2011; Button "AllesSichern" überarbeitet, Länderspezifische Korrekturen
+# Viess-Data 
+Software zur Parameteroptimierung, Überwachung, Visualisierung und Kontrolle einer Heizungsanlage (bei mir V200KW2)
 
 Freeware: Ja
-
 Source: Ja, C#
+
+Installationsvoraussetzung: Win XP(32Bit) SP3 (getestet) .net-Framework 3.5
+Die Programmierumgebung stellt MS zum Download kostenlos zur Verfügung: Visual Studio 2010 C#.
+Programmaufruf: ..\Viess_Data\Viess_Data\bin\Debug\Viess_data.exe
+
+Name: [Viess_Data_02.zip](files_Viess_Data_internet_02.zip)
+
+Stand: 24.12.2011: ß1
+Update1: 
+Stand: 28.12.2011; Button "AllesSichern" überarbeitet, Länderspezifische Korrekturen
+
+
 
 **Zunächst möchte ich allen danken, die hier so hervorragende Pinonierarbeit geleistet haben.** Daher will ich auch meinen Beitrag dazu leisten.
 
@@ -16,9 +22,7 @@ Mein erstes C# Projekt steht als ß-Release. Ich habe daran ca. 1 Jahr in meiner
 dass ich eigentlich kein C# Programmierer bin. Also nehmt mir meine Lösungen nicht übel, weil sie vielleicht nicht "sauber" programmiert wurden.
 Über konstruktive Kritik jedoch freue ich mich immer.
 
-Installationsvoraussetzung: .net-Framework 3.5.
-Die Programmierumgebung stellt MS zum Download kostenlos zur Verfügung: Visual Studio 2010 C#.
-Programmaufruf: ..\Viess_Data\Viess_Data\bin\Debug\Viess_data.exe
+
 
 Ich habe bewust das Fenster auf 800x480 eingestellt, da meine Zielhardware exakt diese Bildschirmgröße hat. Hier werkelt ein Atomprozessor mit 1,6 GHz.
 Die Hardware hat eine Leistungsaufnahme unter Windows von ca. 7W, was ich noch erträglich finde bei 365/24. Windows deshalb, weil ich die Harware tauschen kann, ohne die Software neu anpassen zu müssen.
