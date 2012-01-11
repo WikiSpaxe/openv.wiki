@@ -1,5 +1,5 @@
 **Adressen um Werte abzufragen oder zu setzen**
-|   |   |   ||||| V333MW1 |   ||||| V100GC1 |   ||||| VDensHO1 |   ||||| V200GW1 |   ||||| V200KW2 |   ||||| VPlusH01 |   ||||| Vitocal 300A |   ||||| Vitocal 300G |   ||||| Vitocal 350A |
+|   |   |   ||||| V333MW1 |   ||||| V100GC1 |   ||||| VDensHO1 |   ||||| V200GW1 |   ||||| V200KW2 |   ||||| VPlusH01 |   ||||| Vitocal 300A |   ||||| Vitocal 300G |   ||||| Vitocal 350A / V200WO1B |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 |   |   |   | Addr | Values
 Factor | Bytes |   | Addr | Values
@@ -192,8 +192,9 @@ Umschaltventil Heizen/Warmwasser |   |   |   |   |   |   |   |   |   |   |   |  
 Speicherladepumpe |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0416 | 0..1 | 1 |   | 0x0416 | 0..1 | 1 |   | 0x0416 | 0..1 | 1 |
 
 
-<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: -25px; width: 1px;">
+
 | Value |   |   |
 |----|----|----|
 
-</span>
+
+<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: -25px; width: 1px;"> **200 WO1B**</span>
