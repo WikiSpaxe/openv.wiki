@@ -11,7 +11,7 @@ Programmaufruf: ..\Viess_Data\Viess_Data\bin\Debug\Viess_data.exe
 Name: [Viess_Data_02.zip](files_Viess_Data_internet_02.zip)
 
 Stand: 24.12.2011: ß1
-Update1: 
+Update1:
 Stand: 28.12.2011; Button "AllesSichern" überarbeitet, Länderspezifische Korrekturen
 
 
@@ -30,8 +30,10 @@ Die Hardware hat eine Leistungsaufnahme unter Windows von ca. 7W, was ich noch e
 Startbeschreibung: Im Tab-Control die Seite 2 "Einstellung" anwählen. Schnittstelle auswählen und oben den "Play" Button betätigen. Die Einstellung kann mit dem Button oben Links gespeichert werden.
 Nun sollte sich die Software connecten und die Steuerung anzeigen. Ich habe leider nur das KW-Protokoll implementieren können, da ich das 300er nicht testen kann. Die Datenpunkte sind aus dem Wiki und aus der Bedienungsanleitung des Herstellers per Dump ermittelt ;-).
 
-nach dem Betätigen des Startbuttons wird nun alle 20 Sekunden die Steuerung abgefragt. Pro Minute wird ein Datensatz in eine csv Datei geschrieben. Pro Woche sind es 10080 Datensätze, deren Werte auch grafisch angezeigt werden können. Wenn ihr meint dass es zu viel ist, dafür gibt es den Source Code ;-). Alle 20 Sekunden habe ich genommen, um mindestens 2 mal pro Minute die Daten zu holen. Ich habe sehr oft Datenfehler und bis die gehandelt sind sind einige Sekunden weg. Als ich die Abfrage noch jede Minute hatte, hatte ich einige Datenausfälle.
+Nach dem Betätigen des Startbuttons wird nun alle 20 Sekunden die Steuerung abgefragt. Damit die grafische Anzeige auch was anzeigen kann, müssen die Datenpunkte historisch gespeichert werden. Pro Minute wird ein Datensatz in eine csv Datei geschrieben. Eine neue .csv Datei wird pro Woche angelegt. Sollte man meine Vorgaben mit dem Speichern ändern wollen, weil.z.B. kein AbgastmpSensor vorhanden ist, kann man den entsprechenden Haken im Grid entfernen und unten "Datendatei erstellen" betätigen. Achtung, es werden alle Daten gelöscht und es kann sein, dass Altdatenbestände nicht mehr gelesen werden können. Eine andere Möglichkeit der "Nichtanzeige": Unter dem Reiter "Graph" rechte Maustaste, Options können die Graphen ein und ausgeschaltet werden. Wenn man es dauerhaft haben will sollte es gespeichert werden. Die schönste Eigenschaft des Graphen ist jedoch das Schieben der Kurven. Durch Klick und Festhalten der linken Maustaste, können die Graphen nach "zeitlich geschoben werden indem man die Maus bewegt und bestimmte Vorgänge nochmals angezeigt werden. Im Übrigen gehen hier keine Daten verloren. Sie werden weithin in der .csv Datei gespeichert. Pro Woche sind es 10080 Datensätze.
+Wenn ihr meint dass es zu viel ist, dafür gibt es den Source Code ;-). Alle 20 Sekunden habe ich genommen, um mindestens 2 mal pro Minute die Daten zu holen. Ich habe sehr oft Datenfehler und bis die gehandelt sind, sind einige Sekunden weg. Als ich die Abfrage noch jede Minute hatte, hatte ich einige Datenausfälle, die im Kurvenverlauf angezeigt wurden.
+Durch Betätigen des Buttons mit der Schleife werden nochmals alle Datenpunkte gelesen. Dies ist interessant für das Lesen der Zeiten, da die Textboxen nur aktualisiert werden, wenn sie sichtbar sind.
 
-(weitere Beschreibung folgt, wenn ich mehr Zeit habe)
 
-Frohes Fest und guten Rutsch wünscht ich allen.
+
+(weitere Beschreibung folgt, wenn ich Zeit habe)
