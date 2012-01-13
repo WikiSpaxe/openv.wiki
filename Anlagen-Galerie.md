@@ -6,7 +6,10 @@ Da sich die Tabellen hier leider nicht sortieren lassen, würde ich vorschlagen 
 | **Benutzer** | **Standort** | **Heizungsanlage/Steuerung** | **Interface** | **Software** | **Computer Hardware** | **Auswertungsseite** | **Weiterer Link** |
 |----|----|----|----|----|----|----|----|
 |   | 23456 |   |   |   |   |   |   |
-|   | 45678 |   |   |   |   |   |   |
+| warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | ist bei Dirk bestellt | noch keine,
+aber unter XP | Toshiba Tecra 8000
+400Mhz, 256 MByte
+17W |   |   |
 | brainhunter | 73434 | Vitodens 200-W + Erweiterungssatz | Selbstbau
 Rs232 Optolink Interface | vcontrold + cacti
 Debian Linux | Alix 1.D
