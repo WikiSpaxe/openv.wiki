@@ -2,7 +2,7 @@
 
 ==Mein Setup== 
 ### Anlage 
-Steuerung VitoDens H01 ID: 20C?
+Steuerung VitoDens H01 ID: 20C2
 Vitosol
 Optolinkadapter (USB mit FTDI)
 
@@ -11,6 +11,18 @@ Sheevaplug mit Ubuntu
 ## Software 
 ser2net für die Bereitstellung eines TCP/IP Port zum seriellen Optolink Port
 vconnect die 300er Implementierung
-Externer Webserver mit [munin](http://munin-monitoring.org/) zur grafischen Aufbereitung
+Externer Webserver mit [munin](http://munin-monitoring.org/) zur grafischen Aufbereitung. Nutzt intern das rrdtool.
 
-Download des aktuellen SVN Status. (TODO)
+Download des aktuellen SVN Status.
+[vconn.tar.bz2](files/vconn.tar.bz2)
+
+## Anmerkung 
+Die Software ist auf einem Status, dass sie für meine Zwecke macht was sie soll. D.h. sie kompiliert unter Mac OS X, FreeBSD 8, Linux und Windows mit Cygwin.
+Es fehlen noch etliche Features. Die Konfiguration der Adressen ist noch hardcoded im Quelltext vorgenommen, kann jedoch verallgemeinert werden. Die Adressen sind nach den Tabellen hier im Wiki soweit eingetragen funktional, aber eben nur für meine Steuerung.
+
+Es sind sicherlich noch viele Fehler in der Software und die Flexibilität lässt noch zu wünschen übrig, aber man muss ja mal einen Anfang machen.
+
+Ich habe mit vcontrold meine Anlage ebenfalls auslesen können, jedoch aufgrund nicht nachvollziehbarer Umstände immer wieder Lesefehler erhalten, die in unsinnigen Werten resultierten. Deshalb ist die Fehlerabsicherung des 300 Protokoll für mich wesentlicher Grund gewesen eine Implementierung vorzunehmen. Die erhöhte Geschwindigkeit gegenüber dem KW Protokoll ist ein angenehmer Nebeneffekt.
+
+## Beispiel Munin 
+![vito-day-5.png](files/vito-day-5.png)
