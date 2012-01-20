@@ -19,7 +19,7 @@ Download des aktuellen SVN Status.
 Auspacken und kompilieren
 ```
 
-tar xvfz vconn.tar.bz
+tar xvfz vconn.tar.bz2
 cd vConnect
 make
 sudo make install
