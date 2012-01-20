@@ -17,11 +17,15 @@ Download des aktuellen SVN Status.
 [vconn.tar.bz2](files/vconn.tar.bz2)
 
 Beispiel zum Ausslesen der Aussentemperatur und der Kesseltemperatur:
-*vConnect localhost 3000 getTempA getTempKist*
-*getTempA.value 1.7*
-*getTempKist.value 45*
+```
 
-## Anmerkung 
+vConnect localhost 3000 getTempA getTempKist
+getTempA.value 1.7
+getTempKist.value 45
+
+```
+
+==Anmerkung== 
 Die Software ist auf einem Status, dass sie für meine Zwecke macht was sie soll. D.h. sie kompiliert unter Mac OS X, FreeBSD 8, Linux und Windows mit Cygwin.
 Es fehlen noch etliche Features. Die Konfiguration der Adressen ist noch hardcoded im Quelltext vorgenommen, kann jedoch verallgemeinert werden. Die [Adressen](Adressen) sind nach den Tabellen hier im Wiki soweit eingetragen funktional, aber eben nur für meine Steuerung.
 
