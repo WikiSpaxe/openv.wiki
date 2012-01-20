@@ -25,6 +25,17 @@ getTempKist.value 45
 
 ```
 
+===Konfig für ser2net=== 
+Um wie im obigen Beispiel via TCP/IP auf Port 3000 des Hosts zugreifen zu können, wird folgende Konfig für ser2net gebraucht.
+```bash
+
+# /etc/ser2net.conf
+#
+# Parameter für vito RS232 4800 8E2
+3000:raw:600:/dev/ttyUSB0:4800 EVEN 2STOPBITS 8DATABITS LOCAL -RTSCTS
+
+```
+
 ==Anmerkung== 
 Die Software ist auf einem Status, dass sie für meine Zwecke macht was sie soll. D.h. sie kompiliert unter Mac OS X, FreeBSD 8, Linux und Windows mit Cygwin.
 Es fehlen noch etliche Features. Die Konfiguration der Adressen ist noch hardcoded im Quelltext vorgenommen, kann jedoch verallgemeinert werden. Die [Adressen](Adressen) sind nach den Tabellen hier im Wiki soweit eingetragen funktional, aber eben nur für meine Steuerung.
