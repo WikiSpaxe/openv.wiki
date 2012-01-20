@@ -2,14 +2,14 @@
 
 ==Mein Setup== 
 ### Anlage 
-Steuerung VitoDens H01 ID: 20C2
+Steuerung VitoDens HO1 ID: 20C2
 Vitosol
 Optolinkadapter (USB mit FTDI)
 
 ### Externer Datensammler 
 Sheevaplug mit Ubuntu
 ## Software 
-ser2net für die Bereitstellung eines TCP/IP Port zum seriellen Optolink Port
+[ser2net](http://ser2net.sourceforge.net/) für die Bereitstellung eines TCP/IP Port zum seriellen Optolink Port
 vconnect die 300er Implementierung
 Externer Webserver mit [munin](http://munin-monitoring.org/) zur grafischen Aufbereitung. Nutzt intern das rrdtool.
 
@@ -25,7 +25,8 @@ getTempKist.value 45
 
 ```
 
-===Konfig für ser2net=== 
+Da diese Werte direkt in den Munin plugins verwendet werden habe ich die .value Syntax direkt festgeschrieben.
+### Konfig für ser2net 
 Um wie im obigen Beispiel via TCP/IP auf Port 3000 des Hosts zugreifen zu können, wird folgende Konfig für ser2net gebraucht.
 ```bash
 
