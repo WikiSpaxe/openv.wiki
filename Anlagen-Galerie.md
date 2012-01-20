@@ -16,6 +16,12 @@ Debian Linux | Alix 1.D
 500 MHz AMD Geode
 256 MByte
 ca. 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Bilder Link (kommt noch) |
-|   |   |   |   |   |   |   |   |
+| fnobis | 59427 | Vitodens 200 WB2A + Vitocell 353
+Vitotronic 200 HO1
+Vitosolic | Viessmann Optolink USB | vconnect + munin
+Linux(Ubuntu), FreeBSD
+Mac OS X | Sheevaplug
+512MB DRAM | [Link](http://newgate.radio-do.de/munin/radio-do.de/newgate.radio-do.de/index.html#heizung) | user guest
+pw vitoopen |
 |   |   |   |   |   |   |   |   |
 
