@@ -40,6 +40,9 @@ Offene / zu prüfende Punkte in rot.
 Die Konfiguration erfolgt über XML-Dateien.
 Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient (Erklärung)](openv_vclient) Programm angespochen werden kann.
 
+Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 20.01.2011 zum direkten Download:
+
+[vcontrold-v0.98.zip](files/vcontrold-v0.98.zip)
 Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 28.09.2011 zum direkten Download:
 [vcontrold-v0.97.zip](files/vcontrold-v0.97.zip)
 <span style="color: #000000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
