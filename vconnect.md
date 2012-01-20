@@ -25,7 +25,7 @@ Es sind sicherlich noch viele Fehler in der Software und die Flexibilität läss
 Ich habe mit vcontrold meine Anlage ebenfalls auslesen können, jedoch aufgrund nicht nachvollziehbarer Umstände immer wieder Lesefehler erhalten, die in unsinnigen Werten resultierten. Deshalb ist die Fehlerabsicherung des 300 Protokoll für mich wesentlicher Grund gewesen eine Implementierung vorzunehmen. Die erhöhte Geschwindigkeit gegenüber dem KW Protokoll ist ein angenehmer Nebeneffekt.
 
 ## Beispiel Munin 
-![vito-day-5.png](files/vito-day-5.png)
+![vito-day-5.png](files/vito-day-5.png) ![vito-week-1.png](files/vito-week-1.png)
 
 Ich werde diese Seite im Laufe der Zeit noch erweitern und nähere Anleitungen hinzufügen. In der Zwischenzeit nutzt das Forum, diskutiert darüber und fragt mich im Zweifelsfall direkt.
 
