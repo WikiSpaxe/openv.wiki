@@ -36,6 +36,8 @@ landen wir im Verzeichniss mit dem Sourcecode.
 Um vcontrold und vclient zu Kompilieren muss zuerst das Makefile konfiguriert werden:
 ```bash
 
+chmod +x auto-build.sh
+./auto-build.sh
 ./configure
 
 ```
@@ -58,12 +60,12 @@ Installiert vcontrold und vclient im System.
 
 ## Windows + Cygwin 
 Da Windows keine Posix kompatible Umgebung ist, muss diese mit Cygwin emuliert werden. Cygwin gibt es [HIER](http://cygwin.com/install.html).
-Nach dem Download wird die Setup.exe gestartet. Bei der Paketauswahl werden die folgenden Pakete benötigt:
-* muss
-* ich
-* noch
-* raus
-* suchen
+Nach dem Download wird die Setup.exe gestartet. Zum Kompilieren werden bei der Paketauswahl folgende Pakete **zusätzlich** benötigt:
+* gcc
+* libxml2-devel
+* subversion
+* make
+* automake
 
 Wenn die Installation fertiggestellt ist startet man die cygwin Shell (cygwin.bat im Installationsverzeichniss).
 
@@ -87,8 +89,11 @@ landen wir im Verzeichniss mit dem Sourcecode.
 
 ### Kompilieren 
 Um vcontrold und vclient zu Kompilieren muss zuerst das Makefile konfiguriert werden:
+
 ```bash
 
+chmod +x auto-build.sh
+./auto-build.sh
 ./configure
 
 ```
