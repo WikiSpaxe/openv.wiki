@@ -116,3 +116,11 @@ Es muss nicht ein extra Makefile verwendet werden. Automake übernimmt uns hier 
 http://www.gnu.org/software/automake/manual/html_node/Cross_002dCompilation.html
 
 *Hier Text einfügen*
+
+
+## Weitere Hinweise: 
+
+Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).
+Benötigt wird die libxml2.
+
+Ab Revision 11 lässt sich die Software auch auf FreeBSD und einem Macintosh mit OS X 10.6 übersetzen. Dazu reicht es auf OS X das generische Makefile oder das XCode Projekt zu benutzen. Unter FreeBSD muss der Pfad für die libxml2 auf /usr/local angepasst werden.
