@@ -10,11 +10,21 @@ Optolinkadapter (USB mit FTDI)
 Sheevaplug mit Ubuntu
 ## Software 
 [ser2net](http://ser2net.sourceforge.net/) für die Bereitstellung eines TCP/IP Port zum seriellen Optolink Port
-vconnect die 300er Implementierung
+[vconnect](vconnect) die 300er Implementierung
 Externer Webserver mit [munin](http://munin-monitoring.org/) zur grafischen Aufbereitung. Nutzt intern das rrdtool.
 
 Download des aktuellen SVN Status.
 [vconn.tar.bz2](files/vconn.tar.bz2)
+
+Auspacken und kompilieren
+```
+
+tar xvfz vconn.tar.bz
+cd vConnect
+make
+sudo make install
+
+```
 
 Beispiel zum Ausslesen der Aussentemperatur und der Kesseltemperatur:
 ```
