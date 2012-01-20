@@ -1,7 +1,8 @@
 **Seite in Bearbeitung - hier entsteht eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
 
 Offene / zu prüfende Punkte in rot.
-**<span style="color: #008000;">Stand 14.11.2011 ceteris paribus</span>**
+**<span style="color: #008000;">Stand 20.01.2012 ceteris paribus</span>**
+**<span style="color: #008000;">20.01.2012 Neue version von vcontrold und vclient.exe (0.98)</span>**
 **<span style="color: #008000;">14.11.2011 update von vito.xml - Befehl "</span>**getKA3_KonfiFrostgrenzeM1_GWG**<span style="color: #008000;">" eingefügt (Codierung 2 Parameter A3)</span>**
 **<span style="color: #008000;"> update von vito.xml - Befehl "</span>**setKA3_KonfiFrostgrenzeM1_GWG**<span style="color: #008000;">" eingefügt (Codierung 2 Parameter A3)</span>**
 
@@ -50,7 +51,7 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 
 
 **XML-Dateien (vito.xml und vcontrold.xml)**
-(getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1) 
+(getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
 Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
 Vitotronic 200 VScotHO1
 
