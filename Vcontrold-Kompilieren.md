@@ -1,0 +1,113 @@
+## Grundsätzliche Vorraussetzungen 
+vcontrold setzt eine Posix kompatible Umgebung vorraus. Desweiteren wird zum kompilieren libxml2 benötigt.
+Um den Sourcecode aus dem SVN zu bekommen wird Subversion verwendet.
+
+
+## Linux Debian/Ubuntu 
+===Benötigte Pakete installieren:=== 
+Die Pakete können einfach über den Paketmanager bezogen werden:
+```bash
+
+sudo apt-get install subversion build-essential libxml2-dev
+
+```
+
+Da sich diese Anleitung auf Debian und Ubuntu bezieht können die Pakete in anderen Distributionen andere Namen besitzen.
+
+### Quellcode aus dem SVN laden 
+Zuerst suchen wir uns ein Verzeichnis in dem wir die Sourcefiles ablegen. Hier im Beispiel sei es ein Unterordner "vcontrold" im aktuellen Verzeichniss
+Ein eingeben von
+```bash
+
+svn co https://vcontrold.svn.sourceforge.net/svnroot/vcontrold vcontrold
+
+```
+
+startet den Download der Sourcefiles, die dann auf der Festplatte liegen. Mit:
+```bash
+
+cd vcontrold/vcontrold
+
+```
+
+landen wir im Verzeichniss mit dem Sourcecode.
+
+### Kompilieren 
+Um vcontrold und vclient zu Kompilieren muss zuerst das Makefile konfiguriert werden:
+```bash
+
+./configure
+
+```
+
+Ein anschließendes
+```bash
+
+make
+
+```
+
+erstellt die Ausführbaren Programme und
+```bash
+
+sudo make install
+
+```
+
+Installiert vcontrold und vclient im System.
+
+## Windows + Cygwin 
+Da Windows keine Posix kompatible Umgebung ist, muss diese mit Cygwin emuliert werden. Cygwin gibt es [HIER](http://cygwin.com/install.html).
+Nach dem Download wird die Setup.exe gestartet. Bei der Paketauswahl werden die folgenden Pakete benötigt:
+* muss
+* ich
+* noch
+* raus
+* suchen
+
+Wenn die Installation fertiggestellt ist startet man die cygwin Shell (cygwin.bat im Installationsverzeichniss).
+
+### Quellcode aus dem SVN laden 
+Zuerst suchen wir uns ein Verzeichnis in dem wir die Sourcefiles ablegen. Hier im Beispiel sei es ein Unterordner "vcontrold" im aktuellen Verzeichniss.
+Ein eingeben von
+```bash
+
+svn co https://vcontrold.svn.sourceforge.net/svnroot/vcontrold vcontrold
+
+```
+
+startet den Download der Sourcefiles, die dann auf der Festplatte liegen. Mit
+```bash
+
+cd vcontrold/vcontrold
+
+```
+
+landen wir im Verzeichniss mit dem Sourcecode.
+
+### Kompilieren 
+Um vcontrold und vclient zu Kompilieren muss zuerst das Makefile konfiguriert werden:
+```bash
+
+./configure
+
+```
+
+Ein anschließendes
+```bash
+
+make
+
+```
+
+erstellt die Ausführbaren Programme vcontrold.exe und vclient.exe.
+
+_**Hinweis**_: Bitte an den cygserver denken!! siehe [vcontrold & cygwin](vcontrold-&-cygwin)
+
+
+## Embedded Linux Cross Compilation 
+Für Embedded Linux wie es auf vielen NAS Systemen und Routern eingesetzt wird, muss man vcontrold für eine andere Zielplatform kompilieren.
+Es muss nicht ein extra Makefile verwendet werden. Automake übernimmt uns hier die Arbeit. siehe:
+http://www.gnu.org/software/automake/manual/html_node/Cross_002dCompilation.html
+
+*Hier Text einfügen*
