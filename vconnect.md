@@ -18,7 +18,7 @@ Download des aktuellen SVN Status.
 
 ## Anmerkung 
 Die Software ist auf einem Status, dass sie für meine Zwecke macht was sie soll. D.h. sie kompiliert unter Mac OS X, FreeBSD 8, Linux und Windows mit Cygwin.
-Es fehlen noch etliche Features. Die Konfiguration der Adressen ist noch hardcoded im Quelltext vorgenommen, kann jedoch verallgemeinert werden. Die Adressen sind nach den Tabellen hier im Wiki soweit eingetragen funktional, aber eben nur für meine Steuerung.
+Es fehlen noch etliche Features. Die Konfiguration der Adressen ist noch hardcoded im Quelltext vorgenommen, kann jedoch verallgemeinert werden. Die [Adressen](Adressen) sind nach den Tabellen hier im Wiki soweit eingetragen funktional, aber eben nur für meine Steuerung.
 
 Es sind sicherlich noch viele Fehler in der Software und die Flexibilität lässt noch zu wünschen übrig, aber man muss ja mal einen Anfang machen.
 
@@ -26,3 +26,8 @@ Ich habe mit vcontrold meine Anlage ebenfalls auslesen können, jedoch aufgrund 
 
 ## Beispiel Munin 
 ![vito-day-5.png](files/vito-day-5.png)
+
+Ich werde diese Seite im Laufe der Zeit noch erweitern und nähere Anleitungen hinzufügen. In der Zwischenzeit nutzt das Forum, diskutiert darüber und fragt mich im Zweifelsfall direkt.
+
+Gruß
+Frank
