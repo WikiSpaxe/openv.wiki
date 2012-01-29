@@ -21,6 +21,7 @@
 * [VitoGraph](VitoGraph)
 * [Viess-Data](Viess-Data)
 <span style="color: #0000ff;">**Windows "Daemon"**</span>
+* [vcontrold "lite"](vcontrold-lite)
 * [vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
