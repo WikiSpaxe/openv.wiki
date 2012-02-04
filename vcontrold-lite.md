@@ -1,4 +1,4 @@
-<span style="font-size: 160%;">_**Vcontrols / CSV-Viewer**_</span>
+<span style="font-size: 160%;">_**Vcontrold / CSV-Viewer**_</span>
 _**In den kommenden Tagen möchte ich an dieser Stelle einen detaillierten Weg für den ambitionierten Laien beschreiben, wie Werte mittels vcontrold ausgelesen, in eine CSV geschrieben und einfach graphisch dargestellt werden können - eigentlich steht hier nicht wirklich viel Neues - ich möchte lediglich die vielen unterschiedlichen Quellen auf eine Seite zusammenführen!**_
 
 _**Am Ende dieses Artikels wird auf einem Notebook alle 2 Minuten ein Graph fortgeschrieben:**_
@@ -48,14 +48,14 @@ Zum Abschluss muss noch der CYGWIN Pfad in die Umgebungsvariable eingetragen wer
 
 _**4. Konfiguration vcontrold**_
 _**4.1. Grundsätzliches**_
-Das Programm vcontrold besteht aus 2 Komponenten. 
+Das Programm vcontrold besteht aus 2 Komponenten.
 
 **_vcontrold_**
 Der Server-Teil (der in den Speiche geladen wird) heißt ***vcontrold.exe***. Beim starten des Programms findet die Initialisierung mittels der beiden Dateien ***vcontrold.xml*** und ***vito.xml*** statt. Grundsätzlich werden in der vcontrold.xml die allgemeinen Initialisierungen durchgeführt (SENDEN, SYNC und Umrechnung für die Ergebnisse) definiert.In der vito.xml hingegen werden die gerätespezifischen Adressen für diese Befehle hinterlegt.
 Da diese beiden Dateien grundlegend für die Funktion sind, sollte man sich die Zeit nehmen das Zusammenspiel zu verstehen: [vito](vito.xml) / [@vcontrold](vcontrold)
 
-<span style="color: #ff0000;">Für jeden Test gilt also:</span>
-<span style="color: #ff0000;">Vcontrold muss beendet und neu gestartet werden damit die Änderungen in den XMLs aktiv werden.</span>
+<span style="color: #ff0000;">Für jeden Test gilt also: Vcontrold muss beendet und neu gestartet werden damit die Änderungen in den XMLs aktiv werden.</span>
+
 <span style="color: #000000;">Das Beenden funktioniert auf Command-Line-Ebene mit dem Kommando: ***taskkill /F /IM "vcontrold.exe"***. Alternativ besteht auch die Möglichkeit über <STRG>-<ALT>-<ENTF>/Taskmanager/Prozesse den Prozess zu beenden.</span>
 
 _**vclient**_
@@ -89,8 +89,45 @@ bspw: ***vclient -h 127.0.0.1:1234 -c getTempA***
 <span style="color: #ff0000;">Wichtig ist auf die Groß-/Kleinschreibung der Befehle zu achten! Desweiteren kommt es auf meinem Notebook dazu, dass bei jedem ersten Anstecken der Schnittstelle erstmal ein Init durchgeführt werden muss. Auch wenn sich das der Brainhunter nicht erklären kann. Ich muss als erstes den Befehl ***stty -F /dev/ttyS1 4800*** absetzten!</span>
 
 _**5. Die Skripte**_
+Alle nachstehend aufgeführten Dateien sind im [vcontrold_batches.zip](files/vcontrold_batches.zip) enthalten.
+Um nun die Abfragen zu automatisieren habe ich den Schedular [JIT](http://www.gibinsoft.com/gipoutils/scheduler/) verwendet. Grundsätzlich geht auch das mit allen anderen Schedularen oder aber man erstellt sich in einem Skript einfach eine Schleife:
 
-Um nun die Abfragen zu automatisieren habe ich den Schedular JIT verwendet. Grundsätzlich geht auch das mit allen anderen Schedularen oder aber man erstellt sich in einem Skript einfach eine Schleife:
+Basis für das eingesetzte Tool [csv-viewer](http://www.mikrocontroller.net/topic/179827#2523520) ist eine Semikolon getrennte Textdatei. Diese Datei wird mittels eines vcontrold-Aufruf erstellt.
 
+Hierzu werden alle benötigten Aufrufe in eine Kommando-Datei ***vclient_perid.cmd*** geschrieben.
+Der zyklische Aufruf, der mittels Jet oder einem anderen Schedular abgesetzt werden kann lautet dann
 
-_**Soweit für heute - in den kommenden Tagen gibt es mehr - falls noch Interesse bestehen sollte!**_
+***vclient -h 127.0.0.1:1234 -f vclient_perid.cmd -s output.txt***
+
+Hierdurch werden nun alle Aufrufe in die Datei output.txt geschrieben. Da in dieser Datei nun noch Datum und Uhrzeit fehlen, muss jede Zeile hierum ergänzt werden. Dies geschieht durch:
+
+***set /p viesswert=<output.txt***
+***echo %date%;%time:~0,5%;%viesswert% >> output.csv***
+***del output.txt***
+
+Im Ergebnis steht nun die Datei ***Output.csv***, in die bei jedem Aufruf eine Statuszeile mit Datum und Uhrzeit geschrieben wird. Das ganze Skript hierzu steckt in der Batch ***viess_abfrage.cmd***
+Desweiteren habe ich noch folgende Batches beigefügt:
+- ***viess_init*** ==> enthält die bei mir notwendige Initialisierung mit stty
+- ***viess_start*** ==> Führt einen Start des cygserver und vcontrold durch. Desweiteren wird die die alte Ouput_csv mit Timestamp versehen und eine neue mit einer Überschriftenzeile angelegt.
+- ***viess_stop*** ==> beendet cygserver und vcontrold
+
+Da es Werte gibt, die nicht sinnvoll minütlich abgefragt werden müssen bspw. (getBetrVerdichter, getEinschaltungen oder getBetrSpeicherLP) können nun noch weitere Batches mit (bspw. tgl. Aufrufen) in Jet integriert werden. Um eine Synchronisation der einzelnen vclient-Aufrufe zu erreichen sollte die Batch um so erweitert werden, dass nur ein vclient je Lauf aktiv ist:
+
+***:start***
+***tasklist | find /i "vclient.exe">nul && goto warten***
+***(… vclient-Aufruf hier einfügen)***
+***:goto ende***
+
+***:warten***
+***sleep 15***
+***goto start***
+
+***:ende***
+
+Die Konfig in jit könnte dann so aussehen:
+
+![jit.jpg](files/jit.jpg)
+
+_**6. Der Viewer**_
+Der letzte Schritt ist auch gleichzeitig der Einfachste! Die output.csv muss nun nur noch mit dem CSV-Viewer aufgerufen werden. 
+Unter Extras/Einstellungen kann nun noch die Refresh-Zeit eingestellt werden …. fertig
