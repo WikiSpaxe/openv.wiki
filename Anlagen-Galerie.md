@@ -23,5 +23,8 @@ Linux(Ubuntu), FreeBSD
 Mac OS X | Sheevaplug
 512MB DRAM | [Link](http://newgate.radio-do.de/munin/radio-do.de/newgate.radio-do.de/index.html#heizung) | user guest
 pw vitoopen |
-|   |   |   |   |   |   |   |   |
+| hei-zung | 71032 | (1) Vitodens 300-W
+(2) Vitosolic 200 | (1) geplant RS232 Optolink
+(2) seriell von Vitosolic | (1) ? vconnect geplant
+(2) Ruby Visualisierung über LibreOffice ! | noch keine dedizierte Hardware | [Auswertung](http://ubuntuone.com/08sA7WIcsNYePbdRdlp9MJ) |   |
 
