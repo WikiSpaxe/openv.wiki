@@ -57,6 +57,54 @@ Ich habe mit vcontrold meine Anlage ebenfalls auslesen können, jedoch aufgrund 
 
 ## Beispiel Munin 
 ![vito-day-5.png](files/vito-day-5.png) ![vito-week-1.png](files/vito-week-1.png)
+Das Plugin für munin zum Erzeugen der obigen Grafiken ist in Verbindung mit vConnect ein einfaches Shell Script und sieht so aus.
+```
+
+#!/bin/sh
+
+### Host to connect
+VC_HOST=localhost
+### Port as defined with ser2net
+VC_PORT=3000
+
+if [ "$1" = "autoconf" ]; then
+ echo yes;
+ exit 0;
+fi
+
+if [ "$1" = "config" ]; then
+cat <<__EOM
+graph_title Heizung Temperaturen
+graph_args --lower-limit -20 --upper-limit 80
+graph_category Heizung
+graph_vlabel Temp in C
+graph_scale no
+graph_info This graph shows some of the temps
+getTempA.label Aussen
+getTempA.info Aussentemeratur in Grad C
+getTempA.warning 25
+getTempA.critical 30
+getTempWWist.label Warmwasser
+getTempWWist.info Warmwassertemperatur in Grad C
+getTempKist.label Kessel
+getTempKist.info Kesseltemperatur in Grad C
+getTempKol.label Kollektor
+getTempKol.info Kollektortemperatur in Grad C
+getTempKol.warning 90
+getTempKol.critical 120
+getTempSpu.label SolarWW
+getTempSpu.info Speichertemperatur unten in Grad C
+getTempSpu.warning 75
+getTempSpu.critical 85
+__EOM
+exit 0;
+fi
+
+/usr/local/sbin/vConnect $VC_HOST $VC_PORT getTempA getTempWWist getTempKist getTempKol getTempSpu
+exit 0
+
+```
+
 
 Ich werde diese Seite im Laufe der Zeit noch erweitern und nähere Anleitungen hinzufügen. In der Zwischenzeit nutzt das Forum, diskutiert darüber und fragt mich im Zweifelsfall direkt.
 
