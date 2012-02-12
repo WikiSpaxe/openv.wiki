@@ -105,6 +105,21 @@ exit 0
 
 ```
 
+Natürlich kann man auch vclient nutzen. Das Template zur Ausgabe muss dann für munin den in der config Sektion gewählten Parameter um .value und den Wert ergänzen.
+```
+
+getTempA.value -1.2
+
+```
+
+
+Kann ein Wert nicht gelesen werden, muss man U zurückgeben.
+```
+
+getTempA.value U
+
+```
+
 
 Ich werde diese Seite im Laufe der Zeit noch erweitern und nähere Anleitungen hinzufügen. In der Zwischenzeit nutzt das Forum, diskutiert darüber und fragt mich im Zweifelsfall direkt.
 
