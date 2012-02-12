@@ -10,7 +10,7 @@ Factor | Bytes |   | Addr | Value Factor | Bytes |   | Addr | Value
 Factor | Bytes |   | Addr | Value Factor | Bytes |   | Addr | Value
 Factor | Bytes |
 | Gerätekennung |   |   | 0x00F8 | 20B8 | 2 |   | 0x00F8 | 20A0 | 2 |   | 0x00F8 | 20C2 | 2 |   | 0x00F8 | 20A4 | 2 |   | 0x00F8 | 2098 | 2 |   | 0x00F8 | 20C8 | 2 |   | 0x00F8 | 2047 | 2 |   | 0x00F8 | 2046 | 2 |   | 0x00F8 | 2049 | 2 |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Datum/Uhrzeit |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x08E0 |   | 8 |
 | **Temperaturen (Ist-Werte)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Aussentemperatur (Sensor 1) | ATS |   | 0x0800 | / 10 | 2 |   |   |   |   |   |   |   |   |   | 0x0800 | / 10 | 2 |   | 0x0800 | / 10 | 2 |   |   |   |   |   | 0x0101 | / 10 | 2 |   | 0x0101 | /10 | 2 |   | 0x0101 | / 10 | 2 |
 | Kesseltemperatur (Sensor 3) | KTS |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -48,7 +48,7 @@ Factor | Bytes |
 | **Temperaturen (aktuelle Soll-Werte)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlaufsolltemperatur Anlage |   |   | 0x5600 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlaufsolltemperatur A1M1 |   |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   | 0x2544 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Vorlaufsolltemperatur M2 |   |   | 0x3544 | / 10 | 2 |   |   |   |   |   | 0x3544 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | <span style="color: #ff0000;">0x0104</span> (überprüfen) | /10 | 2 |
+| Vorlaufsolltemperatur M2 |   |   | 0x3544 | / 10 | 2 |   |   |   |   |   | 0x3544 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Vorlaufsolltemperatur M3 |   |   | 0x4544 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x1004 | /10 | 2 |   |   |   |   |
 | Rücklaufsolltemperatur Anlage |   |   | 0x56A0 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Kesselsolltemperatur |   |   |   |   |   |   | 0x555A | / 10 | 2 |   | 0x555A | / 10 | 2 |   | 0x555A | / 10 | 2 |   | 0x555A | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -141,19 +141,19 @@ Factor | Bytes |
 | Druck im Kondensator [bar] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0682 | /10 | 2 |   |   |   |   |   | 0x0682 | / 10 | 2 |
 | Temperatur im Verdampfer [°C] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0102 | /10 | 2 |   |   |   |   |   | 0x0102 | / 10 | 2 |
 | Betriebsstunden Verdichter [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0580
-0x05A2 | /3600 | 4 |   | 0x0580 | /3600 | 4 |   |   |   |   |
+0x05A2 | /3600 | 4 |   | 0x0580 | /3600 | 4 |   | 0x0580 | /3600 | 4 |
 | Betriebsstunden Primärquelle [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0582 | /3600 | 4 |   |   |   |   |
-| Betriebsstunden Sekundärquelle [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0584 | /3600 | 4 |   |   |   |   |
-| Betriebsstunden Durchlauferh. Stufe1 [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0588 | /3600 | 4 |   |   |   |   |
+| Betriebsstunden Sekundärquelle [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0584 | /3600 | 4 |   | 0x0584 | /3600 | 4 |
+| Betriebsstunden Durchlauferh. Stufe1 [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0588 | /3600 | 4 |   | 0x0588 | /3600 | 4 |
 | Betriebsstunden Durchlauferh. Stufe2 [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0589 | /3600 | 4 |   |   |   |   |
 | Betriebsstunden Heizkreis A1 [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x058D | /3600 | 4 |   |   |   |   |
 | Betriebsstunden Heizkreis M2 [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x058E | /3600 | 4 |   |   |   |   |
 | Betriebsstunden Heizkreis M3 [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x058F | /3600 | 4 |   |   |   |   |
-| Betriebsstunden Zusatzausgang (Z-Pumpe) [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0590 | /3600 | 4 |   |   |   |   |
+| Betriebsstunden Zusatzausgang (Z-Pumpe) [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0590 | /3600 | 4 |   | 0x0590 | /3600 | 4 |
 | Betriebsstunden Sammelmeldung [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0591 | /3600 | 4 |   |   |   |   |
 | Betriebsstunden Umschaltventil Heizen/Warmw. [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0594 | /3600 | 4 |   |   |   |   |
 | Betriebsstunden Speicherladepumpe [h] |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0596 | /3600 | 4 |   |   |   |   |
-| Anzahl Einschaltungen Verdichter |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0500 |   | 4 |   |   |   |   |
+| Anzahl Einschaltungen Verdichter |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0500 |   | 4 |   | 0x0500 |   | 4 |
 | Anzahl Einschaltungen Primärquelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0502 |   | 4 |   |   |   |   |
 | Anzahl Einschaltungen Sekundärquelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0504 |   | 4 |   |   |   |   |
 | Anzahl Einschaltungen Durchlauferh. Stufe1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0508 |   | 4 |   |   |   |   |
@@ -173,9 +173,9 @@ Primärquelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 | Status Ein/Aus (läuft)
 Sekundärquelle |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0404 | 0..1 | 1 |   |   |   |   |
 | Status Ein/Aus (läuft)
-Durchlauferh. Stufe1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0408 | 0..1 | 1 |   | 0x0408 | 0..1 | 1 |   |   |   |   |
+Durchlauferh. Stufe1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0408 | 0..1 | 1 |   | 0x0408 | 0..1 | 1 |   | 0x0408 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
-Durchlauferh. Stufe2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0409 | 0..1 | 1 |   | 0x0409 | 0..1 | 1 |   |   |   |   |
+Durchlauferh. Stufe2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0409 | 0..1 | 1 |   | 0x0409 | 0..1 | 1 |   | 0x0409 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
 Pumpe Heizkreis A1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x040D | 0..1 | 1 |   |   |   |   |
 | Status Ein/Aus (läuft)
@@ -183,7 +183,7 @@ Pumpe Heizkreis M2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Status Ein/Aus (läuft)
 Pumpe Heizkreis M3 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x040F | 0..1 | 1 |   |   |   |   |
 | Status Ein/Aus (läuft)
-Zusatzausgang (Z-Pumpe) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0410 | 0..1 | 1 |   |   |   |   |
+Zusatzausgang (Z-Pumpe) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0410 | 0..1 | 1 |   | 0x0410 | 0..1 | 1 |
 | Status Ein/Aus (läuft)
 Sammelmeldung |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x0411 | 0..1 | 1 |   |   |   |   |
 | Status Ein/Aus (läuft)
@@ -197,4 +197,4 @@ Speicherladepumpe |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 |----|----|----|
 
 
-<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: -25px; width: 1px;"> **200 WO1B**</span>
+<span style="display: block; height: 1px; left: -40px; overflow-x: hidden; overflow-y: hidden; position: absolute; top: -25px; width: 1px;">**200 WO1B**</span>
