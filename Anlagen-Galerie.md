@@ -26,5 +26,5 @@ pw vitoopen |
 | hei-zung | 71032 | (1) Vitodens 300-W
 (2) Vitosolic 200 | (1) geplant RS232 Optolink
 (2) seriell von Vitosolic | (1) ? vconnect geplant
-(2) Ruby Visualisierung über LibreOffice ! | noch keine dedizierte Hardware | [Auswertung](http://ubuntuone.com/08sA7WIcsNYePbdRdlp9MJ) |   |
+(2) Ruby Visualisierung über LibreOffice ! (Ubuntu) | noch keine dedizierte Hardware | [Auswertung](http://ubuntuone.com/08sA7WIcsNYePbdRdlp9MJ) |   |
 
