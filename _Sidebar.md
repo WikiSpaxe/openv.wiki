@@ -16,12 +16,12 @@
 * [v-control](v-control)
 * [v-commDLL](v-commDLL)
 * [IpSymcon Interface](IpSymcon-Interface)
-* [RS232 Test](RS232-Test)
+* [RS232 Test / VitoTest](RS232-Test)
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
 * [Viess-Data](Viess-Data)
 <span style="color: #0000ff;">**Windows "Daemon"**</span>
-* [vcontrold "lite"](vcontrold-lite)
+* [vcontrold "lite"](openv_vcontrold-lite)
 * [vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
