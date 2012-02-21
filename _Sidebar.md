@@ -33,7 +33,7 @@
 * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 * [vconnect](vconnect)
 **[embedded Linux Systeme](embedded-Linux-Systeme)**
-* [Kompletlösung mit USB Station 2](vcontrold-mit-Synology-USB-Station-2)
+* [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 **[KM-Bus](KM-Bus)**
 * [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
 * [KM-Bus Interface](KM-Bus-Interface)
