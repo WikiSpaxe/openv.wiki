@@ -7,3 +7,7 @@ Mögliche Hardware Plattformen könnten (nicht abschließend) folgende sein:
 * [Raspberry Pi](http://www.raspberrypi.org)
 * [EFIKA MX Smarttop](http://www.genesi-usa.com/products/efika)
 * [ALIX Boards](http://www.alix-board.de/produkte/alix3d2.html)
+* [Seagate Dockstar](http://www.mikrocontroller.net/articles/Dockstar)
+* [MOTOROLA VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710)
+* Bifferboard
+* [OpenWRT kompatible Geräte](http://wiki.openwrt.org/toh/start)
