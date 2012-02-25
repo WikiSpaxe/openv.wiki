@@ -1,21 +1,22 @@
 Dieser Bereich soll Anleitungen für embedded Linux Systeme (auch Plug Computer) sammeln bzw. fertige Installation Packages für diverse Linux Distributionen verlinken.
 
 Mögliche Hardware Plattformen könnten (nicht abschließend) folgende sein:
-| **Gerät** | **OS** | **SoC** | **Architecture** | **Optware** | **CPU (MHz)** | **Flash**
-**(MB)** | **RAM (MB)** | **USB** | **SD/MMC** | **eth** | **wlan** | **Status** | **Links** |
-|----|----|----|:----:|----|----:|----:|----:|----|:----:|----|:----:|:----:|----|
-| [ALIX Boards](http://www.alix-board.de/produkte/alix3d2.html) |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Bifferboard |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| [EFIKA MX Smarttop](http://www.genesi-usa.com/products/efika) |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Linksys NSLU2 |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| [Raspberry Pi](http://www.raspberrypi.org/) | Debian/Fedora | Broadcom BCM2835 | ARM11 |   | 700 | - | 256 | 2x2.0 | 1x | 1x 10/100 | - | ??? | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
-| [Seagate Dockstar](http://www.mikrocontroller.net/articles/Dockstar) | Debian/ OpenWRT | Marvell Kirkwood | ARMv5te |   | 1200 | 256 | 128 | 3x2.0
-1x2.0 | (1x mit Löten) | 1x 10/100/1000 | - | ?? | [Bucht](http://www.ebay.de/sch/i.html) |
-| [Sheeva](https://www.globalscaletechnologies.com/t-sheevaplugdetails.aspx)- / [Guruplug](https://www.globalscaletechnolog/) |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| **Gerät** | **OS** | **SoC** | **Architecture** | **CPU** | **Optware** | **CPU (MHz)** | **Flash**
+**(MB)** | **RAM (MB)** | **USB** | **other** | **eth** | **wlan** | **Status** | **Links** |
+|----|----|----|:----:|----|----|----:|----:|----:|----|:----:|----|:----:|:----:|----|
+| [ALIX Boards](http://www.alix-board.de/produkte/alix3d2.html) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Bifferboard |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| [EFIKA MX Smarttop](http://www.genesi-usa.com/products/efika) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Linksys NSLU2 | unslung | Intel XScale | armeb | IXP420 | nslu2 | 266 | 8 | 32 | 2x2.0 | serial (intern) | 1x 100 | - |   |   |
+| [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| [Raspberry Pi](http://www.raspberrypi.org/) | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 128/256 | 2x2.0 | 1xSD/SDHC | 1x 100 | - | ??? | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
+| [Seagate Dockstar](http://www.mikrocontroller.net/articles/Dockstar) | Debian/ OpenWRT | Marvell Kirkwood | ARMv5te | 88F6281 | cs08q1armel | 1200 | 256/512 | 128 | 3x2.0
+1x2.0 mini | (1xSD mit Löten) | 1x 1000 | - | ?? | [Bucht](http://www.ebay.de/sch/i.html) |
+| [Sheevaplug](https://www.globalscaletechnologies.com/t-sheevaplugdetails.aspx) | Ubuntu 9.04 | Marvell Kirkwood | ARM9E | 88F6281 | cs08q1armel | 1200 | 512 | 512 | 1x2.0 | 1xSD |   |   |   |   |
+| [Guruplug](https://www.globalscaletechnolog/) | Debian | Marvell Kirkwood | ARM9E | 88F6281 | cs08q1armel | 1200 | 512 | 512 | 1x2.0 | Bluetooth 2.1 | 1x 1000 | b/g |   |   |
 | [Synology USB Station 2](openv_vcontrold-mit-Synology-USB-Station-2) | Busybox 1.16.1
-Synology DSM 3.2-1944 | Marvell Kirkwood | ARMv5te | [cs08q1armel](http://ipkg.nslu2-linux.org/feeds/optware/cs08q1armel/cross/stable/syno-mvkw-bootstrap_1.2-7_arm.xsh) | 800 |   | 128 | 2x2.0 | - | 1x 10/100/1000 | - |   | [Bucht](http://www.ebay.de/sch/i.html) [alternate_FW](http://synology.itolosa.com/) |
-| TP-Link [TL-MR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | [OpenWRT (trunk)](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | Atheros AR7240 | ARM?? |   | 400 | 4 | 32 | <span class="notrans">1x2.0</span> | - | <span class="notrans">1x 10/100</span> | 11b/g/n | ??? | [Bucht](http://www.ebay.de/sch/i.html) [Zone](http://www.amazon.de/s/ref=nb_sb_noss)
+Synology DSM 3.2-1944 | Marvell Kirkwood | ARMv5te | 88F6180 | [cs08q1armel](http://ipkg.nslu2-linux.org/feeds/optware/cs08q1armel/cross/stable/syno-mvkw-bootstrap_1.2-7_arm.xsh) | 800 |   | 128 | 2x2.0 | - | 1x 1000 | - |   | [Bucht](http://www.ebay.de/sch/i.html) [alternate_FW](http://synology.itolosa.com/) |
+| TP-Link [TL-MR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | [OpenWRT (trunk)](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | Atheros AR7240 | ARM?? |   |   | 400 | 4 | 32 | <span class="notrans">1x2.0</span> | - | <span class="notrans">1x 100</span> | b/g/n | ??? | [Bucht](http://www.ebay.de/sch/i.html) [Zone](http://www.amazon.de/s/ref=nb_sb_noss)
 [Shop](http://www.google.de/search) [Pixels](http://www.google.de/search) [Web](http://www.google.de/search) |
-| [OpenWRT kompatible Geräte](http://wiki.openwrt.org/toh/start) |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| [OpenWRT kompatible Geräte](http://wiki.openwrt.org/toh/start) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 
