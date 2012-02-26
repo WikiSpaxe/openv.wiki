@@ -4,11 +4,14 @@ Mögliche Hardware Plattformen könnten (nicht abschließend) folgende sein:
 | **Gerät** | **OS** | **SoC** | **Architecture** | **CPU** | **Optware** | **CPU (MHz)** | **Flash**
 **(MB)** | **RAM (MB)** | **USB** | **other** | **eth** | **wlan** | **Status** | **Links** |
 |----|----|----|:----:|----|----|----:|----:|----:|----|:----:|----|:----:|:----:|----|
-| [ALIX Boards](http://www.alix-board.de/produkte/alix3d2.html) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| [ALIX Boards](http://www.alix-board.de/produkte/alix3d2.html) | Debian | AMD Geode | x86 |   |   | 433-500 | - | 128/256 | 2x2.0 | 1x CF/IDE
+MiniPci
+Serial
+(LPT) | (1-3)x 100 | - | working |   |
 | Bifferboard |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | [EFIKA MX Smarttop](http://www.genesi-usa.com/products/efika) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Linksys NSLU2 | unslung | Intel XScale | armeb | IXP420 | nslu2 | 266 | 8 | 32 | 2x2.0 | serial (intern) | 1x 100 | - |   |   |
-| [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   | ATI Xilleon 210 | MIPS |   |   | 300? | 32 | 128 | 1x2.0 | serial (intern) | 1x 100 |   |   |   |
 | [Raspberry Pi](http://www.raspberrypi.org/) | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 128/256 | 2x2.0 | 1xSD/SDHC | 1x 100 | - | ??? | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
 | [Seagate Dockstar](http://www.mikrocontroller.net/articles/Dockstar) | Debian/ OpenWRT | Marvell Kirkwood | ARMv5te | 88F6281 | cs08q1armel | 1200 | 256/512 | 128 | 3x2.0
 1x2.0 mini | (1xSD mit Löten) | 1x 1000 | - | ?? | [Bucht](http://www.ebay.de/sch/i.html) |
