@@ -51,7 +51,7 @@ Kosten Total ohne Viessmann Steuerung: ca. €130.-
 ** Wenn das Laufwerk keine Daten enthält (was zu empfehlen ist) dieses mit dem Dateisystem „ext4“ formatieren
 * Firmware installieren 
 ** Die Firmware und die Anleitung von der angegebenen Homepage holen und auf dem PC speichern (DSM_USB_Station_2_32_1944_iTLS.pat und Install_Guide.pdf)
-** In der DSM unter „Systemsteurung – „DSM Aktualisierung“ – „Manuelle DSM-Aktualisierung“ diese pat Datei installiere
+** In der DSM unter „Systemsteurung – „DSM Aktualisierung“ – „Manuelle DSM-Aktualisierung“ diese Datei installieren
 
 ### 3. Zugang mit PuTTY einrichten 
 Damit die folgenden Einstellungen in der Firmware gemacht werden können, braucht es den SSH Zugang und ein SSH Client wie PuTTY
@@ -63,7 +63,8 @@ Damit die folgenden Einstellungen in der Firmware gemacht werden können, brauch
 * Man landet so in der shell auf der USB Station 2 und hat als Konsole eine Linux „BusyBox“.
 
 ### 4. Paket-Verwaltung (ipkg) installieren 
-In der Anleitung von itolosa ist genau beschrieben, wie ipkg installiert wird (es ist alles da, man muss nur noch ein script starten)ins Verzeichnis /volume1 wechseln mit
+In der Anleitung von itolosa ist genau beschrieben, wie ipkg installiert wird (es ist alles da, man muss nur noch ein script starten).
+Ins Verzeichnis /volume1 wechseln mit:
 <span style="background-color: #c0c0c0; font-family: 'Courier New',Courier,monospace;">cd /volume1</span>
 Dann das script install-ipkg starten:
 ```
@@ -119,7 +120,7 @@ Weitere nützliche ipkg Befehle sind
 
 ### 5. Alternativen Editor installieren (optional) 
 Wer mit dem Linux Editor vi nicht klar kommt, installiert sich z.B. nano.
-Ipkg install nano
+ipkg install nano
 
 Ich verwende auch gern den Midnight Commander „mc“ mit dem man einfach navigieren kann (evtl. mit LearnKeys zuerst die Steuertasten konfigurieren) und der einen integrierten Viewer und Editor enthält.
 ipkg install mc
@@ -151,11 +152,11 @@ Danach sollte die “Datei” /dev/ttyUSB0 existieren.
 Diese Einstellung muss nur einmal gemacht werden und überlebt einen Neustart des Systems.
 
 ### 8. vcontrold installieren 
-Mit Hilfe der Toolchain von Synology, welche [hier unter Marvell 88F6180 Linux 2.6.32](https://sourceforge.net/projects/dsgpl/files/DSM%203.2%20Tool%20Chains/Marvell%2088F6180%20Linux%202.6.32/) erhältlich ist (gcc421_glibc25_88f6180-GPL.tar), habe ich vcontrold unter Ubuntu 10.4 für die „USB Station 2“ mit der CPU 88F6180 und der kernel-Version 2.6.32 erstellt (Cross-Compiling).
+Mit Hilfe der Toolchain von Synology, welche [hier unter Marvell 88F6180 Linux 2.6.32](https://sourceforge.net/projects/dsgpl/files/DSM%203.2%20Tool%20Chains/Marvell%2088F6180%20Linux%202.6.32/) erhältlich ist (gcc421_glibc25_88f6180-GPL.tar), habe ich vcontrold unter Ubuntu 10.04 für die „USB Station 2“ mit der CPU 88F6180 und der kernel-Version 2.6.32 erstellt (Cross-Compiling).
 Noch was Positives: die libxml2 ist auf der „USB Station 2“ bereits vorhanden.
 
-Übrigens habe ich zwei kleine Modifikationen in den Sourcen gemacht, damit bei Fliesskomma-Werten die Rundungsfehler korrigiert werden (statt 23.29999 wird jetzt 23.3 und statt 22.00001 wird jetzt 22 dargestellt). Bei grossen Werten könnte damit aber die Exponitial-Darstellung verwendet werden – wenn das Problem bei jemandem auftaucht bitte hier im wiki oder mit p.m. melden)
-Diese Version inklusive Startup-Script steht hier im Wiki zum Download bereit.[vitoopen_US2_version2.zip](files/vitoopen_US2_version2.zip)
+Übrigens habe ich zwei kleine Modifikationen in den Sourcen gemacht, damit bei Fliesskomma-Werten die Rundungsfehler korrigiert werden (statt 23.29999 wird jetzt 23.3 und statt 22.00001 wird jetzt 22 dargestellt). Bei grossen Werten könnte damit aber die Exponential-Darstellung verwendet werden – wenn das Problem bei jemandem auftaucht bitte hier im wiki oder mit p.m. melden.
+Diese Version inklusive Startup-Script steht im Wiki zum Download bereit.[vitoopen_US2_version2.zip](files/vitoopen_US2_version2.zip)
 
 Nach dem Download werden die Files aus dem Zip ausgepackt und auf das usbshare-Verzeichnis der USB Station 2 kopiert.
 Beispiel:
@@ -176,7 +177,7 @@ cp /volumeUSB1/usbshare/Heizung/S99vcontrol.sh /usr/syno/etc/rc.d/
 ```
 
 
-Das Startup-Script S99vcontro.sh sieht so aus
+Das Startup-Script S99vcontrol.sh sieht so aus
 ```
 
 #!/bin/sh
@@ -202,11 +203,11 @@ fi
 Das Script wird vom System mit dem Parameter „start“ oder „stop“ aufgerufen.
 
 Man kann es auch selber aufrufen, wenn man vcontrold manuell starten oder stoppen will.
-Wie weiter oben beschrieben, werden damit auch die USB-Driver gestartet.
+Wie weiter oben beschrieben ist, werden damit auch die USB-Driver gestartet.
 
 ### 9. vcontrold konfigurieren 
 vcontrold erwartet die XML-Konfigurationsdateien standardmässig im Verzeichnis /etc/vcontrold.
-Diese Dateien (vcontrold.xml und vito.xml) können hier im wiki gezogen werden (siehe )
+Diese Dateien (vcontrold.xml und vito.xml) können hier im wiki gezogen werden (siehe [vcontrold.xml](openv_vcontrold.xml))
 
 Wenn die XML-Dateien wie oben ins Verzeichnis „Heizung“ gestellt werden, dann müssen auf der „USB Station 2“ noch folgende commands ausgeführt werden.
 ```
@@ -236,7 +237,7 @@ Nun muss die Konfiguration der Schnittstelle in vcontrold.xml unter <unix> gemac
 ```
 
 Wichtig ist vor allem, dass die Steuerung richtig konfiguriert ist. (hier ID=“2098“ für die V200 KW2).
-Die zweite „allow ip“ Einstellung muss dem eigenen Netz angepasst werden. Das ist nur nötig, wenn das telnet-Interface von anderen Rechnern aus genutzt werden soll. Es kann auch ein einziger externen PC konfiguriert werden (mit /24 wird allen Rechnern im 192.168.0.* Netz Zugang gewährt).
+Die zweite „allow ip“ Einstellung muss dem eigenen Netz angepasst werden. Das ist nur nötig, wenn das telnet-Interface von anderen Rechnern aus genutzt werden soll. Es kann auch ein einziger externer PC konfiguriert werden (mit /24 wird allen Rechnern im 192.168.0.* Netz Zugang gewährt).
 
 Wer sich das Editieren der Datei mit einfachen Linux-Mitteln ersparen will, macht die Anpassungen vor dem Kopieren auf die „USB Station 2“.
 
@@ -244,7 +245,7 @@ Wer sich das Editieren der Datei mit einfachen Linux-Mitteln ersparen will, mach
 Wenn die obigen Schritte erfolgreich durchgeführt wurden, dann ist nach Aufruf von „/usr/syno/etc/rc.d/S99vcontrol.sh start“ der vcontrold-Server bereit.
 
 Am besten wird das System einmal neu gestartet, damit man sicher ist, dass alles funktioniert.
-Es empfiehlt sich, alle Dateien, welche man für das System angepasst hat über den usbshare auch auf dem Arbeits-PC zu sichern.
+Es empfiehlt sich, alle Dateien, welche man für das System angepasst hat, über den usbshare auch auf dem Arbeits-PC zu sichern.
 Die Einstellungen werden verloren gehen, wenn einmal ein Firmware-Reset gemacht werden muss.
 Auch bei einem Firmware-Update ist damit zu rechnen, dass die Einstellungen verloren gehen.
 
