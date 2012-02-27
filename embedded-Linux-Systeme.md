@@ -3,7 +3,7 @@ Dieser Bereich soll Anleitungen für embedded Linux Systeme (auch Plug Computer)
 Mögliche Hardware Plattformen könnten (nicht abschließend) folgende sein:
 | **Gerät** | **OS** | **SoC** | **Architecture** | **CPU** | **Optware** | **CPU (MHz)** | **Flash**
 **(MB)** | **RAM (MB)** | **USB** | **other** | **eth** | **wlan** | **Status** | **Links** |
-|----|----|----|:----:|----|----|----:|----:|----:|----|:----:|----|:----:|:----:|----|
+|----|----|----|:----:|----|----|----:|----:|----:|:----:|:----:|----|:----:|:----:|----|
 | [ALIX Boards](http://www.alix-board.de/produkte/alix3d2.html) | Debian | AMD Geode | x86 |   |   | 433-500 | - | 128/256 | 2x2.0 | 1x CF/IDE
 MiniPci
 Serial
