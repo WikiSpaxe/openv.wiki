@@ -18,7 +18,9 @@ Serial
 | [Sheevaplug](https://www.globalscaletechnologies.com/t-sheevaplugdetails.aspx) | Ubuntu 9.04 | Marvell Kirkwood | ARM9E | 88F6281 | cs08q1armel | 1200 | 512 | 512 | 1x2.0 | 1xSD |   |   |   | [Bucht](http://shop.ebay.de/) |
 | [Guruplug](https://www.globalscaletechnolog/) | Debian | Marvell Kirkwood | ARM9E | 88F6281 | cs08q1armel | 1200 | 512 | 512 | 1x2.0 | Bluetooth 2.1 | 1x 1000 | b/g |   | [Bucht](http://shop.ebay.de/) |
 | [Synology USB Station 2](openv_vcontrold-mit-Synology-USB-Station-2) | Busybox 1.16.1
-Synology DSM 3.2-1944 | Marvell Kirkwood | ARMv5te | 88F6180 | [cs08q1armel](http://ipkg.nslu2-linux.org/feeds/optware/cs08q1armel/cross/stable/syno-mvkw-bootstrap_1.2-7_arm.xsh) | 800 |   | 128 | 2x2.0 | - | 1x 1000 | - |   | [Bucht](http://www.ebay.de/sch/i.html) [alternate_FW](http://synology.itolosa.com/) |
+Synology DSM 3.2-1944 | Marvell Kirkwood | ARMv5te | 88F6180 | [cs08q1armel](http://ipkg.nslu2-linux.org/feeds/optware/cs08q1armel/cross/stable/syno-mvkw-bootstrap_1.2-7_arm.xsh) | 800 |   | 128 | 2x2.0 | - | 1x 1000 | - |   | [Bucht](http://www.ebay.de/sch/i.html)
+[ämson](http://www.amazon.de/Synology-USB-Station-Geh%C3%A4use-NAS-Server/dp/B00466VR4C)
+[alternate_FW](http://synology.itolosa.com/) |
 | TP-Link [TL-MR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | [OpenWRT (trunk)](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | Atheros AR7240 | ARM?? |   |   | 400 | 4 | 32 | <span class="notrans">1x2.0</span> | - | <span class="notrans">1x 100</span> | b/g/n | ??? | [Bucht](http://www.ebay.de/sch/i.html) [Zone](http://www.amazon.de/s/ref=nb_sb_noss)
 [Shop](http://www.google.de/search) [Pixels](http://www.google.de/search) [Web](http://www.google.de/search) |
 | [OpenWRT kompatible Geräte](http://wiki.openwrt.org/toh/start) |   |   |   |   |   |   |   |   |   |   |   |   |   | [HeisePreis](http://www.heise.de/preisvergleich/) |
