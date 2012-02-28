@@ -12,7 +12,7 @@ Serial
 | [Bifferboard](http://bifferos.co.uk/) | OpenWrt |   | <span style="font-family: arial,sans-serif; font-size: 13px;">486SX</span> | <span style="font-family: arial,sans-serif; font-size: 13px;">S3282</span> |   | 150 | 8 | 32 | 1x2.0 | Serial
 6x Gpio | 1x 100 | - |   | 40€ | [Bucht](http://shop.ebay.de/) [Infos](http://www.mikrocontroller.net/articles/Bifferboard) |
 | [EFIKA MX Smarttop](http://www.genesi-usa.com/products/efika) |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| Linksys NSLU2 | unslung | Intel XScale | armeb | IXP420 | nslu2 | 266 | 8 | 32 | 2x2.0 | serial (intern) | 1x 100 | - | working |   | [Bucht](http://shop.ebay.de/) |
+| Linksys NSLU2 | [unslung](http://www.nslu2-linux.org/) | Intel XScale | armeb | IXP420 | nslu2 | 266 | 8 | 32 | 2x2.0 | serial (intern) | 1x 100 | - | working |   | [Bucht](http://shop.ebay.de/) |
 | [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   | ATI Xilleon 210 | MIPS |   |   | 300? | 32 | 128 | 1x2.0 | serial (intern) | 1x 100 |   |   | [1] | [Bucht](http://shop.ebay.de/) |
 | [Raspberry Pi](http://www.raspberrypi.org/) | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 128/256 | 2x2.0 | 1xSD/SDHC | 1x 100 | - | ??? | 26€ | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
 | [Seagate Dockstar](http://www.mikrocontroller.net/articles/Dockstar) | Debian/ OpenWRT | Marvell Kirkwood | ARMv5te | 88F6281 | cs08q1armel | 1200 | 256/512 | 128 | 3x2.0
