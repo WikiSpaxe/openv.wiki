@@ -11,6 +11,9 @@ Rs232 Optolink Interface | (1) [vcontrold-lite](vcontrold-lite) unter Win XP
 (2) Viess_Data | Toshiba Tecra 8000
 400Mhz, 256 MByte
 17W | nur im Hausnetz |   |
+| lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB Optolink Adapter aus dem Forum | vcontrold
+Messwerte werden in MySQL DB geschrieben und über rrdtool als Grafik ausgegeben | Linksys NSLU2 (für vcontrold / USB Optolink)
+Ubuntu-PC für datenbank/Auswertung | nur im Hausnetz |   |
 | brainhunter | 73434 | Vitodens 200-W + Erweiterungssatz | Selbstbau
 Rs232 Optolink Interface | vcontrold + cacti
 Debian Linux | Alix 1.D
