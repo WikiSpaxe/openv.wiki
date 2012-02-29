@@ -39,17 +39,17 @@ Kosten Total ohne Viessmann Steuerung: ca. €130.-
 ===1. Inbetriebnahme der „USB Station 2“=== 
 * USB Station 2 mit Netzwerkkabel über einen Switch/Router mit dem PC verbinden und mit dem 5V Adapter mit Strom versorgen.
 * Mit „Synology Assistant“ der beiliegenden CD wird die USB Station 2 gefunden und dann konfiguriert.
-> Für die Grundkonfiguration sollte folgendes eingerichtet werden 
+> Für die Grundkonfiguration sollte folgendes eingerichtet werden
 ** Servername (z.B. vitoopen)
 ** fixe IP Adresse einstellen
 ** ein Admin Passwort einrichten
 * Wenn man sich mit der Konfigurationsoberfläche DiskStationManager (DSM) vertraut gemacht hat, ist man bereit für die folgenden Schritte
 
 ### 2. Alternative Firmware installieren 
-* USB Disk (Stick) anschliessen und formatieren 
+* USB Disk (Stick) anschliessen und formatieren
 ** Unter „DSM – Systemsteuerung – Externe Geräte“ wird das USB-Laufwerk dargestellt
 ** Wenn das Laufwerk keine Daten enthält (was zu empfehlen ist) dieses mit dem Dateisystem „ext4“ formatieren
-* Firmware installieren 
+* Firmware installieren
 ** Die Firmware und die Anleitung von der angegebenen Homepage holen und auf dem PC speichern (DSM_USB_Station_2_32_1944_iTLS.pat und Install_Guide.pdf)
 ** In der DSM unter „Systemsteurung – „DSM Aktualisierung“ – „Manuelle DSM-Aktualisierung“ diese Datei installieren
 
@@ -135,10 +135,16 @@ Damit die Driver beim System-Start automatisch gestartet werden, wird dieser Auf
 
 ### 7. Serielle Schnittstelle einrichten 
 Für den ersten Versuch reicht es, die USB Driver wie oben angegeben manuell zu starten.
+(Hierbei kann es durchaus sein, dass auf der Konsole nachstehende Meldung erscheint:
+*insmod: can't insert '/volume1/@misc/drivers/usb/usbserial.ko': File exists*
+*insmod: can't insert '/volume1/@misc/drivers/usb/pl2303.ko': File exists*
+*insmod: can't insert '/volume1/@misc/drivers/usb/ftdi_sio.ko': File exists*
+)
 
 Das OptoLink Interface kann nun am freien USB Port angeschlossen werden.
 Wenn das funktioniert, dann ist im DSM unter „Systeminformationen – Externe Geräte“ folgendes USB-Gerät sichtbar:
 `FT232 USB-Serial (UART) IC – Future Technology Devices International, Ltd`
+(*Diese Anzeige erscheint anscheinend nicht immer - funktioniert aber auch ohne das hier ein Gerät angezeigt wird*)
 
 Damit das Interface als ttyUSB0 angesprochen werden kann, muss es durch zwei Commands konfiguriert werden:
 ```
@@ -239,6 +245,17 @@ Nun muss die Konfiguration der Schnittstelle in vcontrold.xml unter <unix> gemac
 Wichtig ist vor allem, dass die Steuerung richtig konfiguriert ist. (hier ID=“2098“ für die V200 KW2).
 Die zweite „allow ip“ Einstellung muss dem eigenen Netz angepasst werden. Das ist nur nötig, wenn das telnet-Interface von anderen Rechnern aus genutzt werden soll. Es kann auch ein einziger externer PC konfiguriert werden (mit /24 wird allen Rechnern im 192.168.0.* Netz Zugang gewährt).
 
+*Für die ersten Tests ist es sinnvoll in der vcontrold.xml das Logins zu aktivieren*
+
+
+<logging>
+<file>/var/log/vcontrold.log</file>
+<syslog>y</syslog>
+<debug>n</debug>
+</logging> 
+
+Für die ersten Test kann so überprüft werden was vcontrold so anstellt, sprich ob es funktioniert
+
 Wer sich das Editieren der Datei mit einfachen Linux-Mitteln ersparen will, macht die Anpassungen vor dem Kopieren auf die „USB Station 2“.
 
 ### 10. Test 
@@ -282,6 +299,27 @@ Gut:
 rrdtool ist betriebsfertig über ipkg installierbar (`ipkg install rrdtool`).
 Schlecht:
 Der Platz im internen Speicher der „USB Station 2“ ist zu klein, um rrdtool zu installieren - aber es gibt eine Lösung, wie das ganze ipkg auf den externen USB Speicher verschoben werden kann (Anleitung in Französisch unter [syno.haeflinger.com](http://syno.haeflinger.com/index.php/USBStation2#Installation_IPKG_.28sur_support_externe.29)).
+
+### 11.1 kleine Übersetzunghilfe (für nicht Franzosen, auch wenn eigentlich selbsterklärend): 
+1. Falls nicht bereits geschehen USB-Stick wie unter Punkt 2 beschrieben anschließen und formatieren
+2. Starten der optware Software temporär verhindern
+<span style="background-color: #f9f9f9;"> *cd /etc*</span>
+<span style="background-color: #f9f9f9;"> *mv rc.local rc.local-save*</span>
+<span style="background-color: #f9f9f9;">3. Kopieren des optware-Verzeichnisses auf den USB-Stick</span>
+<span style="background-color: #f9f9f9;"> *cp -r /volume1/@optware /volumeUSB1/usbshare*</span>
+<span style="background-color: #f9f9f9;">4. Löschen des optware-Verzeichnisses auf dem internen Speicher</span>
+<span style="background-color: #f9f9f9;"> *cd /volume1*</span>
+<span style="background-color: #f9f9f9;"> *rm -r @optware*</span>
+<span style="background-color: #f9f9f9;">5. Anlegen eines "Symbolik Links" auf den extern kopierten optware-Pfad (für Windowsianer wäre das wie eine Verknüpfung)</span>
+<span style="background-color: #f9f9f9;"> *ln -s /volumeUSB1/usbshare/@optware*</span>
+6. Starten von optware wieder aktivieren
+<span style="background-color: #f9f9f9;"> *cd /etc*</span>
+<span style="background-color: #f9f9f9;"> *mv rc.local-save rc.local*</span>
+<span style="background-color: #f9f9f9;">Da das Mounten des USB-Sticks einige Sekunden dauert, muss das Starten von optware verzögert werden. Bei mir bedeutete dies in das Skript rc.local ein</span>
+<span style="background-color: #f9f9f9;"> *sleep 5*</span>
+<span style="background-color: #f9f9f9;">einzubauen</span>
+<span style="background-color: #f9f9f9;">7. Reboot</span>
+<span style="background-color: #f9f9f9;">*reboot*</span>
 
 So schlecht ist die zweite Nachricht nun doch nicht. Anhand der französischen Anleitung konnte das erfolgreich umgestellt werden und nun sind folgende Module über ipkg installiert:
 ```
