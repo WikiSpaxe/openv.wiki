@@ -24,6 +24,7 @@ pw vitoopen |
 (2) Vitosolic 200 | (1) geplant RS232 Optolink
 (2) seriell von Vitosolic | (1) ? vconnect geplant
 (2) Ruby Visualisierung über LibreOffice ! (Ubuntu) | noch keine dedizierte Hardware | [(2) Auswertung](http://ubuntuone.com/08sA7WIcsNYePbdRdlp9MJ) |   |
+| mimax | 71364 | Vitocal 222-G | Selbstbau USB Optolink | Selfmade-PHP-Anwendung unter einem Win-basierten Apache mit MySQL-DB | Aktuell kleinen Mini-ITX mit Pentium-Proz. mit WinXPSP3, um die 35W | nur geschützer Zugang von außen, Ausw. grafisch,ebenfalls PHP |   |
 | brainhunter | 73434 | Vitodens 200-W + Erweiterungssatz | Selbstbau
 Rs232 Optolink Interface | vcontrold + cacti
 Debian Linux | Alix 1.D
