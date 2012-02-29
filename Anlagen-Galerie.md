@@ -5,7 +5,6 @@ Da sich die Tabellen hier leider nicht sortieren lassen, würde ich vorschlagen 
 
 | **Benutzer** | **Standort** | **Heizungsanlage/Steuerung** | **Interface** | **Software** | **Computer Hardware** | **Auswertungsseite** | **Weiterer Link** |
 |----|----|----|----|----|----|----|----|
-|   | 23456 |   |   |   |   |   |   |
 | warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Selbstbau
 Rs232 Optolink Interface | (1) [vcontrold-lite](vcontrold-lite) unter Win XP
 (2) Viess_Data | Toshiba Tecra 8000
@@ -14,12 +13,6 @@ Rs232 Optolink Interface | (1) [vcontrold-lite](vcontrold-lite) unter Win XP
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB Optolink Adapter aus dem Forum | vcontrold
 Messwerte werden in MySQL DB geschrieben und über rrdtool als Grafik ausgegeben | Linksys NSLU2 (für vcontrold / USB Optolink)
 Ubuntu-PC für datenbank/Auswertung | nur im Hausnetz |   |
-| brainhunter | 73434 | Vitodens 200-W + Erweiterungssatz | Selbstbau
-Rs232 Optolink Interface | vcontrold + cacti
-Debian Linux | Alix 1.D
-500 MHz AMD Geode
-256 MByte
-ca. 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Bilder Link (kommt noch) |
 | fnobis | 59427 | Vitodens 200 WB2A + Vitocell 353
 Vitotronic 200 HO1
 Vitosolic | Viessmann Optolink USB | vconnect + munin
@@ -31,4 +24,10 @@ pw vitoopen |
 (2) Vitosolic 200 | (1) geplant RS232 Optolink
 (2) seriell von Vitosolic | (1) ? vconnect geplant
 (2) Ruby Visualisierung über LibreOffice ! (Ubuntu) | noch keine dedizierte Hardware | [(2) Auswertung](http://ubuntuone.com/08sA7WIcsNYePbdRdlp9MJ) |   |
+| brainhunter | 73434 | Vitodens 200-W + Erweiterungssatz | Selbstbau
+Rs232 Optolink Interface | vcontrold + cacti
+Debian Linux | Alix 1.D
+500 MHz AMD Geode
+256 MByte
+ca. 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Bilder Link (kommt noch) |
 
