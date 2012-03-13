@@ -144,7 +144,7 @@ Für den ersten Versuch reicht es, die USB Driver wie oben angegeben manuell zu 
 Das OptoLink Interface kann nun am freien USB Port angeschlossen werden.
 Wenn das funktioniert, dann ist im DSM unter „Systeminformationen – Externe Geräte“ folgendes USB-Gerät sichtbar:
 `FT232 USB-Serial (UART) IC – Future Technology Devices International, Ltd`
-(*Diese Anzeige erscheint anscheinend nicht immer - funktioniert aber auch ohne das hier ein Gerät angezeigt wird*)
+(Nicht mit "System**steuerung** - Externe Geräte" verwechseln, denn hier werden nur Speichermedien angezeigt!)
 
 Damit das Interface als ttyUSB0 angesprochen werden kann, muss es durch zwei Commands konfiguriert werden:
 ```
@@ -252,7 +252,7 @@ Die zweite „allow ip“ Einstellung muss dem eigenen Netz angepasst werden. Da
 <file>/var/log/vcontrold.log</file>
 <syslog>y</syslog>
 <debug>n</debug>
-</logging> 
+</logging>
 
 Für die ersten Test kann so überprüft werden was vcontrold so anstellt, sprich ob es funktioniert
 
