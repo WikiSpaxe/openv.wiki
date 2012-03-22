@@ -6,10 +6,9 @@ Da sich die Tabellen hier leider nicht sortieren lassen, würde ich vorschlagen 
 | **Benutzer** | **Standort** | **Heizungsanlage/Steuerung** | **Interface** | **Software** | **Computer Hardware** | **Auswertungsseite** | **Weiterer Link** |
 |----|----|----|----|----|----|----|----|
 | warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Selbstbau
-Rs232 Optolink Interface | (1) [vcontrold-lite](vcontrold-lite) unter Win XP
-(2) Viess_Data | Toshiba Tecra 8000
-400Mhz, 256 MByte
-17W | nur im Hausnetz |   |
+Rs232 Optolink Interface | (1) [vcontrold-lite](openv_vcontrold-lite) unter Win XP
+(2) vcontrold in Log und RRDB unter Linux | Test/EWT: XP in einer VirtualBox (Host Mac OS X) 
+Permantes Lesen: Synology USB Station 2 | nur im Hausnetz |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB Optolink Adapter aus dem Forum | vcontrold
 Messwerte werden in MySQL DB geschrieben und über rrdtool als Grafik ausgegeben | Linksys NSLU2 (für vcontrold / USB Optolink)
 Ubuntu-PC für datenbank/Auswertung | nur im Hausnetz |   |
