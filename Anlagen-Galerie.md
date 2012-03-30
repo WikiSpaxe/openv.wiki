@@ -7,7 +7,7 @@ Da sich die Tabellen hier leider nicht sortieren lassen, würde ich vorschlagen 
 |----|----|----|----|----|----|----|----|
 | warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Selbstbau
 Rs232 Optolink Interface | (1) [vcontrold-lite](openv_vcontrold-lite) unter Win XP
-(2) vcontrold in Log und RRDB unter Linux | Test/EWT: XP in einer VirtualBox (Host Mac OS X) 
+(2) vcontrold in Log und RRDB unter Linux | Test/EWT: XP in einer VirtualBox (Host Mac OS X)
 Permantes Lesen: Synology USB Station 2 | nur im Hausnetz |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB Optolink Adapter aus dem Forum | vcontrold
 Messwerte werden in MySQL DB geschrieben und über rrdtool als Grafik ausgegeben | Linksys NSLU2 (für vcontrold / USB Optolink)
@@ -30,4 +30,5 @@ Debian Linux | Alix 1.D
 500 MHz AMD Geode
 256 MByte
 ca. 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Bilder Link (kommt noch) |
+| ramack | 74321 | Vitodens 300W WB3D + ext. Erw. H1 | Viessmann Optolink RS232 | vcontrold + munin (5min) + 1min dumps in eine Mysql DB auf Debian Linux | Ledato Nanos G20(AT91SAM9G20, 400 MHz, 128 MB RAM, < 1W) | nur im Hausnetz |   |
 
