@@ -8,11 +8,16 @@ Installationsvoraussetzung: Win XP(32Bit) SP3 (getestet) .net-Framework 3.5
 Die Programmierumgebung stellt MS zum Download kostenlos zur Verfügung: Visual Studio 2010 C#.
 Programmaufruf: ..\Viess_Data\Viess_Data\bin\Debug\Viess_data.exe
 
-Name: [Viess_Data_02.zip](files_Viess_Data_internet_02.zip)
+Name: [Viess_Data_internet_03.zip](files/Viess_Data_internet_03.zip)
 
 Stand: 24.12.2011: ß1
-Update1:
+
+Update1: File: Viess_Data_Internet_02.zip
 Stand: 28.12.2011; Button "AllesSichern" überarbeitet, Länderspezifische Korrekturen
+
+Update2: File: Viess_Data_Internet_03.zip
+Stand: 19.04.2012; Fehlerkorrektur: Array vergrößert
+
 
 
 
