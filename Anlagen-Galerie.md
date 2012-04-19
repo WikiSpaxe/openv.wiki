@@ -8,7 +8,8 @@ Da sich die Tabellen hier leider nicht sortieren lassen, würde ich vorschlagen 
 | warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Selbstbau
 Rs232 Optolink Interface | (1) [vcontrold-lite](openv_vcontrold-lite) unter Win XP
 (2) vcontrold in Log und RRDB unter Linux | Test/EWT: XP in einer VirtualBox (Host Mac OS X)
-Permantes Lesen: Synology USB Station 2 | nur im Hausnetz |   |
+Permantes Lesen: Synology USB Station 2 | HP ist noch nicht ganz fertig, aber wer mag
+[usbyseg](http://usbyseg.no-ip.org) |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB Optolink Adapter aus dem Forum | vcontrold
 Messwerte werden in MySQL DB geschrieben und über rrdtool als Grafik ausgegeben | Linksys NSLU2 (für vcontrold / USB Optolink)
 Ubuntu-PC für datenbank/Auswertung | nur im Hausnetz |   |
