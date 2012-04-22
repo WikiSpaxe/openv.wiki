@@ -32,4 +32,5 @@ Debian Linux | Alix 1.D
 256 MByte
 ca. 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Bilder Link (kommt noch) |
 | ramack | 74321 | Vitodens 300W WB3D + ext. Erw. H1 | Viessmann Optolink RS232 | vcontrold + munin (5min) + 1min dumps in eine Mysql DB auf Debian Linux | Ledato Nanos G20(AT91SAM9G20, 400 MHz, 128 MB RAM, < 1W) | nur im Hausnetz |   |
+| Cyberandan | 90425 | Vitodens 300W WB3D | Selbstbau mit XPORT | Noch nix | Noch nix | noch nix |   |
 
