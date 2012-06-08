@@ -19,5 +19,20 @@
 * 50m Telefonkabel zur Verbindung der Sende/Empfangseinheit mit dem Server
 
 **Schema**
-Vitotronic 200 KW 2 <---> Sende/Empfangseinheit in die Viessmann-Abdeckklappe integriert <---> 
+![DSC00205.jpg](files/DSC00205.jpg)
+Vitotronic 200 KW 2 <---> Sende/Empfangseinheit in die Viessmann-Abdeckklappe integriert <--->
 50m Telefonkabel (hierüber läuft "3.3V TTL Serial") <---> USB to 3.3 V Serial Adapter <---> USB-Hub, dessen Ports vom Server per Software ein- und ausgeschaltet werden können <---> iomega iConnect mit Debian als Server
+
+
+
+
+
+![DSC00198.jpg](files/DSC00198.jpg)Die Bestandteile der Schaltung. Das farbige Kabel wird in der endgültigen Version durch ein 50m Telefonkabel ersetzt. Das Breadboard mit der
+Sende/Empfangseinheit (links im Bild) wird in die Viessmann-Abdeckung montiert, der USB-Adapter kommt an den Server und versorgt die gesamte Schaltung mit Strom.
+
+
+
+
+
+![DSC00203.jpg](files/DSC00203.jpg)
+Infrarot-LED und Infrarot-Fototransistor werden in die Aussparungen in der Viessmann-Abdeckklappe integriert. Wenn diese geschlossen ist, sieht man von der gesamten Schaltung gar nichts mehr (oberes Bild), nur die grüne Anzeigelampe sieht man bei geschlossener Abdeckung nicht mehr.
