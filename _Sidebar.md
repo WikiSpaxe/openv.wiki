@@ -5,6 +5,7 @@
 * [Bauanleitung RS232](Bauanleitung)
 * [Bauanleitung USB](Bauanleitung-USB)
 * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
+* [Bauanleitung 3.3V Serial](Bauanleitung-3.3V-Serial)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
