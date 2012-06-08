@@ -19,6 +19,7 @@
 > yvonnewindy", [hier](http://www.ebay.de/itm/150802805190))
 * USB to 3.3 V Serial Adapter (aus China per eBay bestellt für 1.90 EUR inkl. Versand,Bezeichnung "PL2303HX USB zu TTL-Konverter/Converter-Modul Adapter", Seller “virtualvillage-de”, [hier](http://www.ebay.de/itm/160772025914))
 * 50m Telefonkabel zur Verbindung der Sende/Empfangseinheit mit dem Server
+* Optional: USB-Hub, dessen einzelne Ports per Software (hub-ctrl) stromfrei geschaltet werden können (z.B. "DELOCK 87445 USB2-Hub" von Reichelt)
 
 **Schema**
 ![DSC00205.jpg](files/DSC00205.jpg)
