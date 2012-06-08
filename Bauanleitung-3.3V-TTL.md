@@ -37,3 +37,16 @@ Sende/Empfangseinheit (links im Bild) wird in die Viessmann-Abdeckung montiert, 
 
 ![DSC00203.jpg](files/DSC00203.jpg)
 Infrarot-LED und Infrarot-Fototransistor werden in die Aussparungen in der Viessmann-Abdeckklappe integriert. Wenn diese geschlossen ist, sieht man von der gesamten Schaltung gar nichts mehr (oberes Bild), nur die grüne Anzeigelampe sieht man bei geschlossener Abdeckung nicht mehr.
+
+
+
+
+
+
+
+**Schaltung**
+Die Schaltung selbst entspricht dem unteren Teil der [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet), lediglich alles was mit Ethernet und der 3,3V-Versorgungsspannung zu tun hat wurde weggelassen bzw. wird vom USB to 3.3 V Serial Adapter übernommen.
+
+**Software**
+Auf dem Server läuft ein Skript, das alle 10 Minuten den entsprechenden Port des USB-Hubs mit Strom versorgt (der 
+USB to 3.3 V Serial Adapter leuchtet dann rot), die relevanten Daten aus der Vitotronic ausliest, den Strom wieder abschaltet (Strom sparen) und dann die Daten zwecks graphischer Auswertung zu cosm.com schickt.
