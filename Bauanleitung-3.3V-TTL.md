@@ -1,6 +1,6 @@
 **Ziel**
 * Anschluss einer Vitotronic 200 KW 2 an ein NAS/Homeserver ("Server", hier: iomega iConnect mit Debian, könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
-* Visualisierung der Daten mit cosm.com
+* Visualisierung der Daten mit <span style="background-color: initial;">[cosm.com](http://cosm.com)</span>
 * Überbrückung von ca. 50 Metern zwischen Heizung und Server
 * Keine Stromversorgung (gesamte Schaltung soll vom Server mit Strom versorgt werden)
 * Kein Löten, alles per Zusammenstecken
@@ -48,5 +48,8 @@ Infrarot-LED und Infrarot-Fototransistor werden in die Aussparungen in der Viess
 Die Schaltung selbst entspricht dem unteren Teil der [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet), lediglich alles was mit Ethernet und der 3,3V-Versorgungsspannung zu tun hat wurde weggelassen bzw. wird vom USB to 3.3 V Serial Adapter übernommen.
 
 **Software**
-Auf dem Server läuft ein Skript, das alle 10 Minuten den entsprechenden Port des USB-Hubs mit Strom versorgt (der 
-USB to 3.3 V Serial Adapter leuchtet dann rot), die relevanten Daten aus der Vitotronic ausliest, den Strom wieder abschaltet (Strom sparen) und dann die Daten zwecks graphischer Auswertung zu cosm.com schickt.
+Auf dem Server läuft ein Skript, das alle 10 Minuten den entsprechenden Port des USB-Hubs mit Strom versorgt (der
+USB to 3.3 V Serial Adapter leuchtet dann rot), die relevanten Daten aus der Vitotronic ausliest, den Strom wieder abschaltet (Strom sparen) und dann die Daten zwecks graphischer Auswertung zu [cosm.com](http://cosm.com) schickt.
+Das Ergebnis sieht dann z.B. so aus:
+
+![Bildschirmfoto](files/Bildschirmfoto)
