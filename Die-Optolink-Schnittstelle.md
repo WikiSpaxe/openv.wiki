@@ -7,6 +7,7 @@ Technisch müssen von einem Adapter PC <-> Vitotronic elektrische Signale in Inf
 Die Stromversorgung des Infrarotadapters erfolgt üblicherweise über die RS232-Schnittstelle des PC. Zusätzlicher Anschluss einer Spannungsquelle ist nur bei der **Schaltung 2** (siehe [Adapter Eigenbau](Adapter-Eigenbau), hier über USB-Anschluss) notwendig. Damit das funktioniert, ist es wichtig, dass Anwendungen beim Öffnen der Schnittstelle die DTR-Leitung ("Data Terminal Ready") aktivieren. Dadurch liegt positive Spannung an DTR und der Adapter ist arbeitsfähig. Ist der RS232-Port geschlossen, gibt es nur negative Spannungen auf den Leitungen.
 Die **Schaltung 3** wurde etwas modifiziert und mit ausführlicher Aufbauanleitung, Dokumentation und Fotos [hier](Bauanleitung) dargestellt.
 **Schaltung 4** verwendet einen USB-Anschluss und stellt einen einen virtuellen COM-Port zur Verfügung. Nach Installation der passenden Treiber ([http://www.ftdi.com](http://www.ftdi.com)) verhält sich die Schaltung wie ein "echter" COM-Port. Sie funktioniert wie die anderen Adapter mit der hier verfügbaren Software.
+**Schaltung 5** funktioniert ähnlich, nutzt aber einen fertig (billig) erhältlichen USB-zu-3,3V-Seriell-Adapter und kommt komplett ohne Löten aus. Sie ist [hier](Bauanleitung-3.3V-TTL) beschrieben.
 
 Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity (gerade Parität) und 2 Stopbits (4800,8,E,2) betrieben.
 
