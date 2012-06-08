@@ -15,8 +15,9 @@
 * BC547A NPN Transistor (z.B. von Reichelt)
 * 2N3906 PNP Transistor (z.B. von Reichelt)
 * 4 Jumper (Computer) zum lötlosen Verbinden von Infrarot-LED und Infrarot-Fototransistor mit den Anschlussleitungen zum Breadboard
-* Kleines Breadboard (aus China per eBay bestellt für 2.37 EUR inkl. Versand)
-* USB to 3.3 V Serial Adapter (aus China per eBay bestellt für 1.90 EUR inkl. Versand, Seller “virtualvillage”)
+* Kleines Breadboard (aus China per eBay bestellt für 2.37 EUR inkl. Versand, Bezeichnung "1PCS, BLACK Solderless Mini Breadboard 170 Tie-point Circuit Test Bread Board", Seller "
+> yvonnewindy", [hier](http://www.ebay.de/itm/150802805190))
+* USB to 3.3 V Serial Adapter (aus China per eBay bestellt für 1.90 EUR inkl. Versand,Bezeichnung "PL2303HX USB zu TTL-Konverter/Converter-Modul Adapter", Seller “virtualvillage-de”, [hier](http://www.ebay.de/itm/160772025914))
 * 50m Telefonkabel zur Verbindung der Sende/Empfangseinheit mit dem Server
 
 **Schema**
