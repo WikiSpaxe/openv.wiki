@@ -1,0 +1,23 @@
+**Ziel**
+* Anschluss einer Vitotronic 200 KW 2 an ein NAS/Homeserver ("Server", hier: iomega iConnect mit Debian, könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
+* Visualisierung der Daten mit cosm.com
+* Überbrückung von ca. 50 Metern zwischen Heizung und Server
+* Keine Stromversorgung (gesamte Schaltung soll vom Server mit Strom versorgt werden)
+* Kein Löten, alles per Zusammenstecken
+* "Unsichtbar", d.h. Sende/Empfangseinheit in die Abdeckungsklappe von Viessmann integriert
+* Minimale Kosten (unter 10 EUR)
+
+**Material**
+* SFH487-2 Infrarot-LED (z.B. von Reichelt)
+* SFH309FA Infrarot-Fototransistor (z.B. von Reichelt)
+* 3 x 10k Ohm Widerstände (z.B. von Reichelt)
+* 1 x 330 Ohm Widerstand (z.B. von Reichelt)
+* BC547A NPN Transistor (z.B. von Reichelt)
+* 2N3906 PNP Transistor (z.B. von Reichelt)
+* Kleines Breadboard (aus China per eBay bestellt für 2.37 EUR inkl. Versand)
+* USB to 3.3 V Serial Adapter (aus China per eBay bestellt für 1.90 EUR inkl. Versand, Seller “virtualvillage”)
+* 50m Telefonkabel zur Verbindung der Sende/Empfangseinheit mit dem Server
+
+**Schema**
+Vitotronic 200 KW 2 <---> Sende/Empfangseinheit in die Viessmann-Abdeckklappe integriert <---> 
+50m Telefonkabel (hierüber läuft "3.3V TTL Serial") <---> USB to 3.3 V Serial Adapter <---> USB-Hub, dessen Ports vom Server per Software ein- und ausgeschaltet werden können <---> iomega iConnect mit Debian als Server
