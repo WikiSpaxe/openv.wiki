@@ -14,6 +14,7 @@
 * 1 x 330 Ohm Widerstand (z.B. von Reichelt)
 * BC547A NPN Transistor (z.B. von Reichelt)
 * 2N3906 PNP Transistor (z.B. von Reichelt)
+* 4 Jumper (Computer) zum lötlosen Verbinden von Infrarot-LED und Infrarot-Fototransistor mit den Anschlussleitungen zum Breadboard
 * Kleines Breadboard (aus China per eBay bestellt für 2.37 EUR inkl. Versand)
 * USB to 3.3 V Serial Adapter (aus China per eBay bestellt für 1.90 EUR inkl. Versand, Seller “virtualvillage”)
 * 50m Telefonkabel zur Verbindung der Sende/Empfangseinheit mit dem Server
