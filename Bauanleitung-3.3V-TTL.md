@@ -1,5 +1,5 @@
 **Ziel**
-* Anschluss einer Vitotronic 200 KW 2 an ein **NAS/Homeserver** ("Server", hier: iomega iConnect mit Debian, könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
+* Anschluss einer Vitotronic 200 KW 2 an ein **NAS/Homeserver** ("Server", hier: [iomega iConnect mit Debian](http://www.congenio.de/infos/iconnect.html), könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
 * Visualisierung der Daten mit <span style="background-color: initial;">[cosm.com](http://cosm.com)</span>
 * Überbrückung von ca. **50 Metern** zwischen Heizung und Server
 * **Keine Stromversorgung** (gesamte Schaltung soll vom Server mit Strom versorgt werden)
