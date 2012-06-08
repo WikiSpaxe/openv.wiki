@@ -1,11 +1,11 @@
 **Ziel**
-* Anschluss einer Vitotronic 200 KW 2 an ein NAS/Homeserver ("Server", hier: iomega iConnect mit Debian, könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
+* Anschluss einer Vitotronic 200 KW 2 an ein **NAS/Homeserver** ("Server", hier: iomega iConnect mit Debian, könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
 * Visualisierung der Daten mit <span style="background-color: initial;">[cosm.com](http://cosm.com)</span>
-* Überbrückung von ca. 50 Metern zwischen Heizung und Server
-* Keine Stromversorgung (gesamte Schaltung soll vom Server mit Strom versorgt werden)
-* Kein Löten, alles per Zusammenstecken
-* "Unsichtbar", d.h. Sende/Empfangseinheit in die Abdeckungsklappe von Viessmann integriert
-* Minimale Kosten (unter 10 EUR)
+* Überbrückung von ca. **50 Metern** zwischen Heizung und Server
+* **Keine Stromversorgung** (gesamte Schaltung soll vom Server mit Strom versorgt werden)
+* **"Unsichtbar"**, d.h. Sende/Empfangseinheit in die Abdeckungsklappe von Viessmann integriert
+* **Kein Löten**, alles per Zusammenstecken
+* Minimale Kosten (**unter 10 EUR**)
 
 **Material**
 * SFH487-2 Infrarot-LED (z.B. von Reichelt)
