@@ -15,8 +15,7 @@
 * BC547A NPN Transistor (z.B. von Reichelt)
 * 2N3906 PNP Transistor (z.B. von Reichelt)
 * 4 Jumper (Computer) zum lötlosen Verbinden von Infrarot-LED und Infrarot-Fototransistor mit den Anschlussleitungen zum Breadboard
-* Kleines Breadboard (aus China per eBay bestellt für 2.37 EUR inkl. Versand, Bezeichnung "1PCS, BLACK Solderless Mini Breadboard 170 Tie-point Circuit Test Bread Board", Seller "
-> yvonnewindy", [hier](http://www.ebay.de/itm/150802805190))
+* Kleines Breadboard (aus China per eBay bestellt für 2.37 EUR inkl. Versand, Bezeichnung "1PCS, BLACK Solderless Mini Breadboard 170 Tie-point Circuit Test Bread Board", Seller "yvonnewindy", [hier](http://www.ebay.de/itm/150802805190))
 * USB to 3.3 V Serial Adapter (aus China per eBay bestellt für 1.90 EUR inkl. Versand,Bezeichnung "PL2303HX USB zu TTL-Konverter/Converter-Modul Adapter", Seller “virtualvillage-de”, [hier](http://www.ebay.de/itm/160772025914))
 * 50m Telefonkabel zur Verbindung der Sende/Empfangseinheit mit dem Server
 * Optional: USB-Hub, dessen einzelne Ports per Software (hub-ctrl) stromfrei geschaltet werden können (z.B. "DELOCK 87445 USB2-Hub" von Reichelt)
@@ -30,6 +29,8 @@ Vitotronic 200 KW 2 <---> Sende/Empfangseinheit in die Viessmann-Abdeckklappe in
 
 
 
+
+
 ![DSC00198.jpg](files/DSC00198.jpg)Die Bestandteile der Schaltung. Das farbige Kabel wird in der endgültigen Version durch ein 50m Telefonkabel ersetzt. Das Breadboard mit der
 Sende/Empfangseinheit (links im Bild) wird in die Viessmann-Abdeckung montiert, der USB-Adapter kommt an den Server und versorgt die gesamte Schaltung mit Strom.
 
@@ -37,8 +38,11 @@ Sende/Empfangseinheit (links im Bild) wird in die Viessmann-Abdeckung montiert, 
 
 
 
+
+
 ![DSC00203.jpg](files/DSC00203.jpg)
 Infrarot-LED und Infrarot-Fototransistor werden in die Aussparungen in der Viessmann-Abdeckklappe integriert. Wenn diese geschlossen ist, sieht man von der gesamten Schaltung gar nichts mehr (oberes Bild), nur die grüne Anzeigelampe sieht man bei geschlossener Abdeckung nicht mehr.
+
 
 
 
