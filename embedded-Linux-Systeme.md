@@ -14,7 +14,7 @@ Serial
 | [EFIKA MX Smarttop](http://www.genesi-usa.com/products/efika) | Ubuntu 10.10 | Freescale | ARM | i.MX515 |   | 800 | 8GB SSD | 512 | 2x2.0 | HDMI, SDHC, Audio, internal Speaker | 1x100 | b/g/n |   | 129€ |   |
 | Linksys NSLU2 | [unslung](http://www.nslu2-linux.org/) | Intel XScale | armeb | IXP420 | nslu2 | 266 | 8 | 32 | 2x2.0 | serial (intern) | 1x 100 | - | working |   | [Bucht](http://shop.ebay.de/) |
 | [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   | ATI Xilleon 210 | MIPS |   |   | 300? | 32 | 128 | 1x2.0 | serial (intern) | 1x 100 |   |   | [1] | [Bucht](http://shop.ebay.de/) |
-| [Raspberry Pi](http://www.raspberrypi.org/) Model A | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 256 | x2.0 | 1xSD/SDHC
+| [Raspberry Pi](http://www.raspberrypi.org/) Model A | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 256 | 1x2.0 | 1xSD/SDHC
 HDMI, GPIO | - | - | ??? | 25$ | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
 | [Raspberry Pi](http://www.raspberrypi.org/) Model B | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 256 | 2x2.0 | 1xSD/SDHC
 HDMI, GPIO | 1x 100 | - | ??? | 35$ | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
