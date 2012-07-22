@@ -21,9 +21,9 @@ Mac OS X | Sheevaplug
 512MB DRAM | [Link](http://newgate.radio-do.de/munin/radio-do.de/newgate.radio-do.de/index.html#heizung) | user guest
 pw vitoopen |
 | hei-zung | 71032 | (1) Vitodens 300-W
-(2) Vitosolic 200 | (1) geplant RS232 Optolink
-(2) seriell von Vitosolic | (1) ? vconnect geplant
-(2) Ruby Visualisierung über LibreOffice ! (Ubuntu) | noch keine dedizierte Hardware | [Visualisierung](http://ubuntuone.com/6YX1wXkAABFjRqt1fG5J9I) |   |
+(2) Vitosolic 200 | (1) USB Optolink Adapter aus dem Forum
+(2) seriell von Vitosolic | (1) vconnect geplant
+(2) Ruby Visualisierung über LibreOffice ! (Ubuntu) | Dell Inspiron 9000 mit Displayitis Bedienung über ssh | [Visualisierung](http://ubuntuone.com/6YX1wXkAABFjRqt1fG5J9I) |   |
 | mimax | 71364 | Vitocal 222-G | Selbstbau USB Optolink | Selfmade-PHP-Anwendung unter einem Win-basierten Apache mit MySQL-DB | Aktuell kleinen Mini-ITX mit Pentium-Proz. mit WinXPSP3, um die 35W | nur geschützer Zugang von außen, Ausw. grafisch,ebenfalls PHP |   |
 | brainhunter | 73434 | Vitodens 200-W + Erweiterungssatz | Selbstbau
 Rs232 Optolink Interface | vcontrold + cacti
