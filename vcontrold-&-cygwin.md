@@ -1,7 +1,9 @@
 **Seite in Bearbeitung - hier entsteht eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
 
 Offene / zu prüfende Punkte in rot.
-**<span style="color: #008000;">Stand 20.01.2012 ceteris paribus</span>**
+**<span style="color: #008000;">Stand 04.10.2012 ceteris paribus</span>**
+**<span style="color: #008000;">04.10.2012 update von vito.xml - Befehl "setUmschaltventil" eingefügt</span>**
+
 **<span style="color: #008000;">20.01.2012 Neue version von vcontrold und vclient.exe (0.98)</span>**
 **<span style="color: #008000;">14.11.2011 update von vito.xml - Befehl "</span>**getKA3_KonfiFrostgrenzeM1_GWG**<span style="color: #008000;">" eingefügt (Codierung 2 Parameter A3)</span>**
 **<span style="color: #008000;"> update von vito.xml - Befehl "</span>**setKA3_KonfiFrostgrenzeM1_GWG**<span style="color: #008000;">" eingefügt (Codierung 2 Parameter A3)</span>**
