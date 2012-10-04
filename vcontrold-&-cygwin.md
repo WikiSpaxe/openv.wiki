@@ -61,7 +61,7 @@ Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinste
 Vitotronic 200 VScotHO1
 [04102012_vito.zip](files/04102012_vito.zip)
 Stand 04.10.2012
-update von vito.xml - Befehl "setUmschaltventil" eingefügt
+update von vito.xml - Befehl "setUmschaltventil" eingefügt [Aufgrund dieses Threads angepasst](57020836#57062850)
 
 [14112011vito.zip](files/14112011vito.zip)
 Stand vom 14.11.2011
