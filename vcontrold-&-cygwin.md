@@ -118,17 +118,52 @@ Bisher nur getestet unter Windows XP, andere sollten auch laufen, vorausgesetzt 
 1. Verzeichnis C:\vcontrold anlegen.
 
 2. die beiden Zip-Dateien von oben:
-* vcontrold-v0.97.zip
-* vito.zip
+* vcontrold-v0.98.zip
+* <DATUM>_vito.zip
 ins Verzeichnis C:\vcontrold entpacken.
 
-<span style="color: #ff0000;"><Adressen / Netzwerksegment in den XML-Dateien anpassen></span>
+**<span style="color: #000000;">die Devices sind ganz oben in der Vito.xml gelistet:</span>**
+<vito>
+<devices>
+<device ID="2098" name="V200KW2" protocol="KW2"/>
+<device ID="2053" name="GWG_VBEM" protocol="GWG"/>
+<span style="color: #0000ff;"><device ID="20CB" name="VScotHO1" protocol="KW2"/></span>
+<device ID="2094" name="V200KW1" protocol="KW2"/>
+</devices>
+
+**<span style="color: #000000;">Adressen / Netzwerksegment und Device in der</span> vcontrold.xml<span style="color: #000000;"> anpassen:</span>**
+
+**vcontrold.xml**
+
+<span style="font-size: 80%;"><config></span>
+<span style="font-size: 80%;"> <serial></span>
+<span style="font-size: 80%;"> <tty>/dev/ttyS0</tty></span>
+<span style="font-size: 80%;"> </serial></span>
+<span style="font-size: 80%;"> <net></span>
+<span style="font-size: 80%;"> <port>3002</port></span>
+<span style="color: #0000ff;"> <allow ip='127.0.0.1'/></span>
+<span style="color: #0000ff;"> <allow ip='192.167.40.0/24'/></span>
+<span style="font-size: 80%;"> </net></span>
+<span style="font-size: 80%;"> <logging></span>
+<span style="font-size: 80%;"> <file>vcontrold.log</file></span>
+<span style="font-size: 80%;"> <syslog>n</syslog></span>
+<span style="font-size: 80%;"> <debug>n</debug></span>
+<span style="font-size: 80%;"> </logging></span>
+<span style="font-size: 80%;"> </span>**<span style="color: #0000ff; font-size: 80%;"> <device ID="20CB"/></span>**
+<span style="font-size: 80%;"> </config></span>
+
+
 
 Funtionstest: Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
 ***cd C:\vcontrold***
 Deamon starten
 Zweites Command-Fenster öffnen und Pfad nach C:\vcontrold setzen:
-vclient.exe starten mit <span style="color: #ff0000;"><Befehlsbeispiel> </span>(<serveradresse> entsprechend anpassen)
+vclient.exe starten mit Befehl:
+
+<span style="font-size: 70%;">vclient -h 127.0.0.1:3002 -c 'getDevType'</span>
+
+(<serveradresse> entsprechend anpassen)
+
 3. [rrdtool runterladen](http://www.gknw.net/mirror/rrdtool/rrdtool-1.2.30-bin-w32.zip)und ins Verzeichnis C:\vcontrold extrahieren.
 
 Im vcontrold-Verzeichnis befinden sich am Ende:
@@ -140,8 +175,8 @@ Im vcontrold-Verzeichnis befinden sich am Ende:
 ** rrdcgi.exe
 
 4. Die Batchdateien für Erzeugung und Betrieb der rrd-Datenbank ins Verzeichnis C:\vcontrold extrahieren.
-<span style="color: #ff0000;"><hier rrdDownload.zip></span>
 
+[readme1st.zip](files/readme1st.zip)
 ## rrd-Datenbank 
 ==Hierzu muß man die Zusammenhänge zwischen den Dateien verstehen.== 
 3 (4) Dateien sind hier wichtig :
@@ -189,9 +224,13 @@ es handelt sich um einen "Einzeiler"
 
 
 3. der batch zum Erzeugen der datenbank selbst
-<span style="color: #ff0000;"><in Bearbeitung></span>
+
+<span style="color: #0000ff;">CreateVitorrd_Step180.bat</span>
+
 4. die dynamisch erzeugte Update-Datei
-<span style="color: #ff0000;"><in Bearbeitung></span>
+
+<span style="color: #0000ff;">update.bat</span>
+
 
 
 
