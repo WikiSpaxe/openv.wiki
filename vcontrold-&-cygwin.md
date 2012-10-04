@@ -149,7 +149,7 @@ ins Verzeichnis C:\vcontrold entpacken.
 <span style="font-size: 80%;"> <syslog>n</syslog></span>
 <span style="font-size: 80%;"> <debug>n</debug></span>
 <span style="font-size: 80%;"> </logging></span>
-<span style="font-size: 80%;"> </span>**<span style="color: #0000ff; font-size: 80%;"> <device ID="20CB"/></span>**
+**<span style="color: #0000ff; font-size: 80%;"> <device ID="20CB"/></span>**
 <span style="font-size: 80%;"> </config></span>
 
 
@@ -309,22 +309,32 @@ Rem Anwendung durchschnittliche Tagestemperatur.Einen Monat lang
 pause
 
 ----
-<span style="color: #ff0000;"><in Bearbeitung></span>
-
-
-
+<span style="color: #ff0000;"><last update 04.10.2012></span>
 
 ## Manuel testen 
 Nachdem die datenbank erzeugt wurde, lässt man einige male den update-batch laufen.
 Je nach Wahl der RRA kann es einge Durchläufe dauern, bis im Diagramm Werte angezeigt und Kurven gezeichnet werden.
-<span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Test-Beispielen , Ergebnisse, Output, debug modus einschalten / ausschalten></span>
+
+
+**<span style="color: #000000;">lesen diverser Werte</span>**
+vclient -h 127.0.0.1:3002 -c 'getNiveauM1'
+vclient -h 127.0.0.1:3002 -c 'getNeigungM1'
+vclient -h 127.0.0.1:3002 -c 'getNeigungM2'
+vclient -h 127.0.0.1:3002 -c 'getNiveauM2'
+vclient -h 127.0.0.1:3002 -c 'getDevType'
+vclient -h 127.0.0.1:3002 -c 'getAnlagenschema'
+vclient -h 127.0.0.1:3002 -c 'getUmschaltventil'
+
+**setzen der WW-SollTemperatur mit debug modus=on**
+vclient -h 127.0.0.1:3002 -c 'detail setTempWWsoll,debug on,setTempWWsoll 52.0'
+<span style="color: #ff0000;"><hier noch geneuere Angaben zu den Ergebnissen, Output></span>
 
 ## automatischen Betrieb mit Scheduler einrichten: 
 Weil man ja nicht die ganze Zeit klicken will, kann man den Betrieb automatisieren.
 Ein freies Tool hierzu ist [System Scheduler Wincron](http://www.splinterware.com/products/wincron.htm).
 
 <span style="color: #ff0000;"><hier noch geneuere Angaben mit spezifischen Beispielen welche Jobs wie oft.></span>
-
+Ich lese alle 1-2 Minuten aus, da muß man probieren, was die Steuerung hergibt.
 
 
 # Visualisierung mit Apachen und rrd einrichten: 
