@@ -59,6 +59,9 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 (getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
 Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
 Vitotronic 200 VScotHO1
+[04102012_vito.zip](files/04102012_vito.zip)
+Stand 04.10.2012
+update von vito.xml - Befehl "setUmschaltventil" eingefügt
 
 [14112011vito.zip](files/14112011vito.zip)
 Stand vom 14.11.2011
