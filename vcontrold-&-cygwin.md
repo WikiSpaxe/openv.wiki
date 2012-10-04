@@ -1,4 +1,5 @@
 **Seite in Bearbeitung - hier entsteht eine Schritt-für-Schritt-Anleitung mit aktuellem build von v-controld.**
+**An dieser Stelle ein ganz herzliches Dankeschön in die Schweiz! Ohne die Hilfe mit den Adressen wäre mancher zusätzliche Abend versaut gewesen ;-)**
 
 Offene / zu prüfende Punkte in rot.
 **<span style="color: #008000;">Stand 04.10.2012 ceteris paribus</span>**
