@@ -62,6 +62,7 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 (getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
 Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
 Vitotronic 200 VScotHO1
+
 [13102012_vito.zip](files/13102012_vito.zip)
 Stand 13.10.2012
 update von vito.xml -<span style="color: #000000;">Set-Befehle für Raumsoll M2 Adressen korrigiert und für M1 eingefügt</span>
