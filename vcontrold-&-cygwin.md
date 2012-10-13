@@ -2,7 +2,9 @@
 **An dieser Stelle ein ganz herzliches Dankeschön in die Schweiz! Ohne die Hilfe mit den Adressen wäre mancher zusätzliche Abend versaut gewesen ;-)**
 
 Offene / zu prüfende Punkte in rot.
-**<span style="color: #008000;">Stand 04.10.2012 ceteris paribus</span>**
+**<span style="color: #008000;">Stand 13.10.2012 ceteris paribus</span>**
+
+**<span style="color: #008000;">13.10.2012 update von vito.xml - Set-Befehle für Raumsoll M2 Adressen korrigiert und für M1 eingefügt</span>**
 **<span style="color: #008000;">04.10.2012 update von vito.xml - Befehl "setUmschaltventil" eingefügt</span>**
 
 **<span style="color: #008000;">20.01.2012 Neue version von vcontrold und vclient.exe (0.98)</span>**
@@ -60,6 +62,10 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 (getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
 Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
 Vitotronic 200 VScotHO1
+[13102012_vito.zip](files/13102012_vito.zip)
+Stand 13.10.2012
+update von vito.xml -<span style="color: #000000;">Set-Befehle für Raumsoll M2 Adressen korrigiert und für M1 eingefügt</span>
+
 [04102012_vito.zip](files/04102012_vito.zip)
 Stand 04.10.2012
 update von vito.xml - Befehl "setUmschaltventil" eingefügt [Aufgrund dieses Threads angepasst](57020836#57062850)
