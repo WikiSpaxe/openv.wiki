@@ -1,6 +1,7 @@
 Nach einiger Bastelarbeit gibt es jetzt einen USB Adapter mit zusätzlichem Ethernet LAN Interface.
 Die Grundschaltung basiert auf Schaltung 4. Der Schaltungsteil, der mit der Steuerung optisch kommuniziert ist gleich geblieben. Im Wesentlichen entspricht auch der USB Teil dem von [Bauanleitung USB](Bauanleitung-USB). Neu hinzugekommen ist das LAN Interface, welches mit Hilfe eines Lantronix XPORT Adapters realisiert ist. Versorgt wird das ganze über die USB Buchse. Entweder vom Rechner oder mittels USB Netzteil. Hier kann jedes Handynetzteil neuerer Generation mit micro-USB Steckverbinder verwendet werden.
 
+**Prototyp**
 ![Optolink Ethernet/USB Kombiadapter](files/optolink_usb_LAN.jpg)
 
 Der Optoelektronik Teil, der mit der Steuerung kommuniziert kann durch absägen der linken Platinenhälfte dicht am Stecker auf eine Größe gebracht werden so, daß er auch auf die neueren Steuerungen passt. Beide Platinen passen in ein handelsübliches Gehäuse der Fa. TEKO, wie man es z.B. auch bei Reichelt kaufen kann.
