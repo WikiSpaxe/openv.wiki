@@ -4,6 +4,7 @@
 * [Adapter Eigenbauschaltungen](Adapter-Eigenbau)
 * [Bauanleitung RS232](Bauanleitung)
 * [Bauanleitung USB](Bauanleitung-USB)
+* [LAN-Ethernet & USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
 * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 **[Protokolle](Protokolle)**
