@@ -8,6 +8,7 @@ Die Stromversorgung des Infrarotadapters erfolgt üblicherweise über die RS232-
 Die **Schaltung 3** wurde etwas modifiziert und mit ausführlicher Aufbauanleitung, Dokumentation und Fotos [hier](Bauanleitung) dargestellt.
 **Schaltung 4** verwendet einen USB-Anschluss und stellt einen einen virtuellen COM-Port zur Verfügung. Nach Installation der passenden Treiber ([http://www.ftdi.com](http://www.ftdi.com)) verhält sich die Schaltung wie ein "echter" COM-Port. Sie funktioniert wie die anderen Adapter mit der hier verfügbaren Software.
 **Schaltung 5** funktioniert ähnlich, nutzt aber einen fertig (billig) erhältlichen USB-zu-3,3V-Seriell-Adapter und kommt komplett ohne Löten aus. Sie ist [hier](Bauanleitung-3.3V-TTL) beschrieben.
+**Schaltung 6** kombiniert Schaltung 4 (**USB**) mit einem **LAN Interface**. Beide Interfaces sind gleichzeitig nutzbar unter der Voraussetzung, daß wenn ein Interface sendet das andere Interface sich still verhalten muss.
 
 Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity (gerade Parität) und 2 Stopbits (4800,8,E,2) betrieben.
 
