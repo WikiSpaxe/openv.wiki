@@ -3,6 +3,6 @@ Die Grundschaltung basiert auf Schaltung 4. Der Schaltungsteil, der mit der Steu
 
 ![Optolink Ethernet/USB Kombiadapter](files/optolink_usb_LAN.jpg)
 
-Der Optoelektronik Teil, der mit der Steuerung kommuniziert kann durch absägen der linken Platinenhälfte dicht am Stecker auf eine Größe gebracht werden so, daß er auch auf die neueren Steuerungen passt. Beide Platinen passen in ein handelsübliches Gehäuse der Fa. TEKO, wie man es z.B. auch bei Reichelt kaufen kann.
+Der Optoelektronik Teil, der mit der Steuerung kommuniziert kann durch absägen der linken Platinenhälfte dicht am Stecker auf eine Größe gebracht werden so, daß er auch auf die neueren Steuerungen passt. Beide Platinen passen in ein handelsübliches Gehäuse der Fa. TEKO, wie man es z.B. auch bei Reichelt kaufen kann. Die Schaltung dazu werde ich in den nächsten Tagen veröffentlichen.
 
-Wie geschrieben, der Adapter ist noch ein Einzelstück, wer Interesse hat kann sich gerne bei mir melden (e-Mail Adresse im Bild), vielleicht gibt es eine Kleinserie.
+Der Adapter ist noch ein Einzelstück, wer Interesse hat kann sich gerne bei mir melden (e-Mail Adresse im Bild), bei genug Interessenten gibt es eine Kleinserie.
