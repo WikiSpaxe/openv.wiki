@@ -9,6 +9,6 @@ Der Optoelektronik Teil, der mit der Steuerung kommuniziert kann durch absägen 
 **Schaltung**
 ![Schematics optolink USB/LAN](files/optolink_USB-LAN-SCH.png)
 
-Den Treiber (COM-Port Redirector) für das LAN Interface findet Ihr hier: [XPORT COM-Redirector](http://www.lantronix.com/device-networking/utilities-tools/com-port-redirector.html).
+Den Treiber (COM-Port Redirector) für das LAN Interface findet Ihr hier: [XPORT COM-Redirector](http://www.lantronix.com/device-networking/utilities-tools/com-port-redirector.html). Den einen Link für den USB Treiber gibt es hier: [Bauanleitung USB](Bauanleitung-USB).
 
 Der Adapter ist noch ein Einzelstück, wer Interesse hat kann sich gerne bei mir melden (e-Mail Adresse im Bild), bei genug Interessenten gibt es eine Kleinserie.
