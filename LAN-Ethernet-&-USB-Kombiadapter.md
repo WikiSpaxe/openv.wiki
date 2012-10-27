@@ -11,4 +11,4 @@ Der Optoelektronik Teil, der mit der Steuerung kommuniziert kann durch absägen 
 
 Den Treiber (COM-Port Redirector) für das LAN Interface findet Ihr hier: [XPORT COM-Redirector](http://www.lantronix.com/device-networking/utilities-tools/com-port-redirector.html). Den einen Link für den USB Treiber gibt es hier: [Bauanleitung USB](Bauanleitung-USB).
 
-Der Adapter ist noch ein Einzelstück, wer Interesse hat kann sich gerne bei mir melden (e-Mail Adresse im Bild), bei genug Interessenten gibt es eine Kleinserie.
+Der Adapter ist noch ein Einzelstück, wer Interesse hat kann sich gerne bei mir melden (e-Mail Adresse im Bild), bei genug Interessenten gibt es eine Kleinserie. Der Stückpreis beträgt ca. 120€, alleine der XPORT LAN Adapter kostet ca. 60€, im Unterschied zum USB Adapter sind es jetzt 2 doppelseitige Leiterplatten.
