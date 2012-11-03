@@ -8,7 +8,7 @@ Da sich die Tabellen hier leider nicht sortieren lassen, würde ich vorschlagen 
 | warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Selbstbau
 Rs232 Optolink Interface | (1) [vcontrold-lite](openv_vcontrold-lite) unter Win XP
 (2) vcontrold in Log und RRDB unter Linux | Test/EWT: XP in einer VirtualBox (Host Mac OS X)
-Permantes Lesen: Synology USB Station 2 | Seite mit Auswertungen und meinen Erfahrungen zur Vitocal 300 - 
+Permantes Lesen: Synology USB Station 2 | Seite mit Auswertungen und meinen Erfahrungen zur Vitocal 300 -
 entgültiger Landeplatz: [warmup.mypump.de](http://warmup.mypump.de/) |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB Optolink Adapter aus dem Forum | vcontrold
 Messwerte werden in MySQL DB geschrieben und über rrdtool als Grafik ausgegeben | Linksys NSLU2 (für vcontrold / USB Optolink)
