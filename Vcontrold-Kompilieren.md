@@ -124,3 +124,5 @@ Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling
 Benötigt wird die libxml2.
 
 Ab Revision 11 lässt sich die Software auch auf FreeBSD und einem Macintosh mit OS X 10.6 übersetzen. Dazu reicht es auf OS X das generische Makefile oder das XCode Projekt zu benutzen. Unter FreeBSD muss der Pfad für die libxml2 auf /usr/local angepasst werden.
+
+Ab Revision 19 wird auch OS X 10.7 und 10.8 unterstützt. Wenn es mit dem XCode Projekt nicht auf Anhieb klappt, meldet Euch an User fnobis.
