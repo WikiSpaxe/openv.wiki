@@ -15,3 +15,5 @@ Eine **Auswertung** der Messwerte mit Hilfe von **RRDB** hist [hier ](Datenauswe
 
 
 **VIESSualize** - Datenauswertung per Weboberfläche (PHP/mySQL)
+
+[OpenV4J](https://sourceforge.net/projects/openv4j/) - eine in Java geschriebene Software zum Loggen via Optolink. Sourcen unter freier Lizenz, leider keine Entwickleraktivität seit 2 Jahren.
