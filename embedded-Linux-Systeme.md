@@ -16,8 +16,9 @@ Serial
 | [Motorola VIP1710](http://www.mikrocontroller.net/articles/MOTOROLA_VIP1710) |   | ATI Xilleon 210 | MIPS |   |   | 300? | 32 | 128 | 1x2.0 | serial (intern) | 1x 100 |   |   | [1] | [Bucht](http://shop.ebay.de/) |
 | [Raspberry Pi](http://www.raspberrypi.org/) Model A | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 256 | 1x2.0 | 1xSD/SDHC
 HDMI, GPIO | - | - | ??? | 25$ | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
-| [Raspberry Pi](http://www.raspberrypi.org/) Model B | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 256 | 2x2.0 | 1xSD/SDHC
-HDMI, GPIO | 1x 100 | - | ??? | 35$ | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
+| [Raspberry Pi](http://www.raspberrypi.org/) Model B | Debian/Fedora | Broadcom | ARM11 | BCM2835 |   | 700 | - | 256
+ab 10.12 512 | 2x2.0 | 1xSD/SDHC
+HDMI, GPIO | 1x 100 | - | working | 35$ | [Pixels](https://www.google.com/search) [Web](https://www.google.com/search) |
 | [Seagate Dockstar](http://www.mikrocontroller.net/articles/Dockstar) | Debian/ OpenWRT | Marvell Kirkwood | ARMv5te | 88F6281 | cs08q1armel | 1200 | 256/512 | 128 | 3x2.0
 1x2.0 mini | (1xSD mit Löten) | 1x 1000 | - | ?? | 60€ | [Bucht](http://www.ebay.de/sch/i.html) |
 | [Sheevaplug](https://www.globalscaletechnologies.com/t-sheevaplugdetails.aspx) | Ubuntu 9.04 | Marvell Kirkwood | ARM9E | 88F6281 | cs08q1armel | 1200 | 512 | 512 | 1x2.0 | 1xSD |   |   |   |   | [Bucht](http://shop.ebay.de/) |
