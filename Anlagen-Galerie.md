@@ -35,6 +35,6 @@ Debian Linux | Alix 1.D
 ca. 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Bilder Link (kommt noch) |
 | ramack | 74321 | Vitodens 300W WB3D + ext. Erw. H1 | Viessmann Optolink RS232 | vcontrold + munin (5min) + 1min dumps in eine Mysql DB auf Debian Linux | Ledato Nanos G20(AT91SAM9G20, 400 MHz, 128 MB RAM, < 1W) | nur im Hausnetz |   |
 | Cyberandan | 90425 | Vitodens 300W WB3D | Selbstbau mit XPORT | Wird wohl ein perl script | Noch nix | noch nix |   |
-| NeillHog | 87484 | <span style="color: #333333; font-family: Verdana; font-size: 12px; vertical-align: baseline;">Vitodens 200-W (Typ: WB2B) / VScotHO1 (ID=20CB, Protokoll=KW)</span> | Viessmann Optolink RS232 | vcontrold, vclient, Visualisierung mit php und mySQL. | ZOTAC ZBox nano running 
-Ubuntu 12.04.1 | [www.hogarth.de/heating](http://http://hogarth.de/heating/index.php) |   |
+| NeillHog | 87484 | <span style="color: #333333; font-family: Verdana; font-size: 12px; vertical-align: baseline;">Vitodens 200-W (Typ: WB2B) / VScotHO1 (ID=20CB, Protokoll=KW)</span> | Viessmann Optolink RS232 | vcontrold, vclient, Visualisierung mit php und mySQL. | ZOTAC ZBox nano running
+Ubuntu 12.04.1 | [www.hogarth.de/heating](http://http://hogarth.de/heating/index.php) | [Beschreibung](http://hogarth.de/heating/data.php) (Englisch) |
 
