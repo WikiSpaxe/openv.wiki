@@ -10,13 +10,13 @@ Optolinkadapter (USB mit FTDI)
 Sheevaplug mit Ubuntu
 ## Software 
 [ser2net](http://ser2net.sourceforge.net/) für die Bereitstellung eines TCP/IP Port zum seriellen Optolink Port
-[vconnect](vconnect) die 300er Implementierung
+[vconnect](vconnect) die 300er Implementierung. Die Befehle sind noch hardcoded auf eine Anlage Type 20C2 eingestellt. Es wird nur lesender Zugriff unterstützt.
 Externer Webserver mit [munin](http://munin-monitoring.org/) zur grafischen Aufbereitung. Nutzt intern das rrdtool.
 
-Download des aktuellen SVN Status.
+Download des aktuellen SVN Status vom 25.12.2012.
 [vconn.tar.bz2](files/vconn.tar.bz2)
 
-Auspacken und kompilieren
+Auspacken und kompilieren. Das Programm wird unter <span style="font-family: 'Courier New',Courier,monospace;">/usr/local/sbin</span> installiert.
 ```
 
 tar xvfz vconn.tar.bz2
