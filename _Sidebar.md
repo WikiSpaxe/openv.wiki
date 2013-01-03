@@ -7,6 +7,7 @@
 * [LAN-Ethernet & USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
 * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
+* [Bauanleitung LEGO](Bauanleitung-LEGO)™
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
