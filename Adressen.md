@@ -121,6 +121,9 @@ Factor | Bytes |
 | Partybetrieb A1M1 |   |   | 0x2303 | 0..1 | 1 |   |   |   |   |   | 0x2303 | 0..1 | 1 |   | 0x2303 | 0..1 | 1 |   | 0x2303 | 0..1 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Partybetrieb M2 |   |   | 0x3303 | 0..1 | 1 |   |   |   |   |   | 0x3303 | 0..1 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Partybetrieb M3 |   |   | 0x4303 | 0..1 | 1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| Raumtemperatur Soll |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x3000  | /10  | 2  |
+| Red. Raumtemperatur Soll |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x3001  | /10  | 2  |
+| Party-Raumtemperatur Soll |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x3022  | /10  |  2 |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 ||||||||||| **Betriebszustand detailliert (read only)**
 **(M2: 0x35.., M3: 0x45.., wo vorhanden)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
@@ -197,4 +200,4 @@ Speicherladepumpe |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 
 |----|----|----|
 
 
-<span style="display: block; height: 1px; left: -40px; overflow-x: hidden; overflow-y: hidden; position: absolute; top: -25px; width: 1px;">**200 WO1B**</span>
+<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: -25px; width: 1px;">**200 WO1B**</span>
