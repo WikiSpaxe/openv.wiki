@@ -21,7 +21,7 @@ Mac OS X | Sheevaplug
 512MB DRAM | [Link](http://newgate.radio-do.de/munin/radio-do.de/newgate.radio-do.de/index.html#heizung) | user guest
 pw vitoopen |
 | diefenbecker | 65510 | VScotHO1, 20CB | USB Optolink Adapter aus dem Forum | Debian-Linux
-vcontrold, rrdb, munin + PHP-Oberfläche | RaspberryPI, Model B | nur im Hausnetz |   |
+vcontrold, rrdb, munin + PHP-Oberfläche | RaspberryPI, Model B | [Link](http://bubux.dyndns.org/) |   |
 | hei-zung | 71032 | (1) Vitodens 300-W
 (2) Vitosolic 200 | (1) USB Optolink Adapter aus dem Forum
 (2) seriell von Vitosolic | (1) vconnect geplant
