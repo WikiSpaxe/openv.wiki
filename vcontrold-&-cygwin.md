@@ -371,6 +371,7 @@ getWWtemp <span style="color: #ff0000;">**<>**</span>getWwtemp<span style="color
 
 §3 Eine Zwangstrennung des Routers erzeugt eine Lücke, wenn vclient.exe über das Netz (z.B. 192.168.178.1) geht anstatt über Loopback-Adresse 127.0.0.1 mit dem Deamon zu kommunizieren.
 
+§4 wenn ein Set-Irgendwas abgesetzt wird, muß dahinter auch das Makro setaddress stehen. get mit getaddress, set mit setaddress. Passiert beim kopieren von Get-Befehlen und anschliessendem umfrickeln zu set schonmal.
 ___
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
