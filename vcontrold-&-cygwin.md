@@ -4,7 +4,7 @@
 Offene / zu prüfende Punkte in rot.
 **<span style="color: #008000;">Stand 14.01.2013 ceteris paribus</span>**
 
-**<span style="color: #008000;">14.01.2013 </span>****<span style="color: #008000;">update von vito.xml - Set-Befehle und Get-Befehle für FAund FB M2 eingefügt</span>**
+**<span style="color: #008000;">14.01.2013 </span>****<span style="color: #008000;">update von vito.xml - Set-Befehle und Get-Befehle für FA und FB M2 eingefügt</span>**
 **getKFAM2 setKFAM2 "**KFA_KonfiUeberhoehungVTSollM2" 0-50%
 **getKFBM2 setKFBM2** "KFB_KonfiDauerUeberhoehungVTSollM2" 0-300 Minuten
 
