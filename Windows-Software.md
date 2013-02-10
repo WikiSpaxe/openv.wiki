@@ -6,5 +6,8 @@
 [RS232 Test](RS232-Test)
 [voIdent - VitoOpen Identifikation](voIdent)
 [VitoGraph - Temperature Monitoring and Logging](VitoGraph)
-[vcontrold & cygwin](vcontrold)
 [Viess-Data](Viess-Data)
+
+**Linux Software unter Windows**
+[vcontrold & cygwin](vcontrold)
+[vcontrold "lite"](openv_vcontrold-lite)
