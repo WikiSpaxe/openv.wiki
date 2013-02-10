@@ -1,11 +1,14 @@
 **V-control**
 
+**<span style="color: #ff0000; font-size: 110%;">Achtung: v-control wird nicht weiter entwickelt und der Source-Code ist nicht verfügbar.</span>**
+Unter Windows kann alternativ v-commDLL für die Kommunikation eingesetzt werden (nur 300er Protokoll) oder vcontrold wird zusammen mit cygwin verwendet (GW und KW Protokoll).
+Weitere Alternativen sind [Vito-Graph](Vito-Graph) (kein Source-Code) und [Viess-Data](Viess-Data) (C# Source vorhanden).
+
 **License: Freeware**
 **Source: No**
 **Download:**
 **Release: [v-control1_2_5.zip](files/v-control1_2_5.zip)**
 **Beta: [v-control1_3_0M.zip](files/v-control1_3_0M.zip)**
-
 
 Features (2.5):
 * Unterstütze Protokolle: [300](Protokoll-300)
