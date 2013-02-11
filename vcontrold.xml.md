@@ -28,7 +28,7 @@ Die Syslog Nutzunh kann durch den Schalter -s unabhängig eingeschaltet werden
 **device:** Definition des Device Typs. Dies referenziert auf die [vito.xml](vito.xml) und legt das verwendete Protokoll und die
 Zur Verfügung stehenden Befehle fest.
 
-### **Beipsiel:**=== 
+### **Beispiel:**=== 
 ```xml
 
 <unix>
