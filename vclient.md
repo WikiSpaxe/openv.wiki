@@ -82,7 +82,7 @@ rrdb Update machen wir mit: update VITODB N:-2.600000:54.299999
 ```
 
 Um Kommunikationsfehler mit der Anlage auszuwerten (z.B. ein vclient Prozess loggt zyklisch Messdaten, in dieser Zeit blockiert ein anderer Client die Kommunikation mit der Schnittstelle), sollte die Fehlervariable des ersten lesenden Befehls abgefangen und ausgwertet werden.
-Biespiel:
+Beispiel:
 ```
 
 #!/bin/sh
