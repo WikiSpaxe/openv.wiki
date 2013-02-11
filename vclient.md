@@ -96,6 +96,6 @@ fi
 
 ```
 
-Wird nun die Verarbeitung im *else* Zweig eingebaut, so stellt man sicher. dass Fehler nicht zu falsch geloggten Daten führen.
+Wird nun die Verarbeitung im *else* Zweig eingebaut, so stellt man sicher, dass Fehler nicht zu falsch geloggten Daten führen.
 
-**Ein auführliches Beispiel zur Visualisierung der Daten mit der RRDB (Round Ronin Database) ist [hier](Datenauswertung-mit-RRDB) beschrieben.**
+**Ein ausführliches Beispiel zur Visualisierung der Daten mit der RRDB (Round Ronin Database) ist [hier](Datenauswertung-mit-RRDB) beschrieben.**
