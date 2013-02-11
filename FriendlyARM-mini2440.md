@@ -1,5 +1,5 @@
 # Optolink Adapter 
-Der angehängte Schaltplan zeigt einen Optolink-Adapter für den direkten Anschluss and ARM9 RXD/TXD PINs.
+Der angehängte Schaltplan zeigt einen Optolink-Adapter für den direkten Anschluss an die ARM9 RXD/TXD PINs.
 
 [Optolink_ARM9_v1.pdf](files/Optolink_ARM9_v1.pdf)
 
