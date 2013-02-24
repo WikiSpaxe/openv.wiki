@@ -12,7 +12,7 @@ Kleines Programm um für Testzwecke Daten an die Optolink Schnittstelle zu sende
 **Download:[VitoTest_V1.7.zip](files/VitoTest_V1.7.zip)**
 
 Für die Kommunikation mit Vitotronic erweiterte Version von RS232Test.
-Neu in Version 1.7 (23.03.2013):
+Neu in Version 1.7 (23.02.2013):
 * Das Senden kann synchronisiert werden (Senden erst beim Empfang von 0x05)
 * Die letzen 10 gesendeten Befehle werden in den Programm-Settings gespeichert
 
