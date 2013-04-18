@@ -20,4 +20,4 @@ Als Anlage (hoffentlich funktioniert das) beigefügt "meine vito_20c8.xml".
 
 Viele Grüße aus dem Frankenland
 
-Franz
+Franz[vito_20c8.xml](files/vito_20c8.xml)
