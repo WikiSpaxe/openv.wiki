@@ -119,11 +119,12 @@ http://www.gnu.org/software/automake/manual/html_node/Cross_002dCompilation.html
 
 ## Raspberry pi 
 Die Installation des vcontrold auf einem Raspberry benötigt noch zusätzliche Pakete die nicht in der Standard Raspian Wheezy Distribution enthalten sind. Deshalb muss zuerst die Entwicklungsumgebung um das automake Tool erweitert werden. Das lässt sich wie folgt bewerkstelligen.
-[code](code)
-<span style="background-color: #f7f9f9; color: #404040; font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 14px;">sudo apt-get install automake </span><span style="background-color: #f7f9f9; color: #404040; font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 14px;">subversion build-essential libxml2-dev</span>
 
-[/code](_code)
-Danach geht es wie bereits oben beschrieben weiter. Eine Diskussion dazu findet Ihr [hier im Wiki](61965966). 
+[code type="bash"](code-type="bash")
+<span style="background-color: #f7f9f9; color: #404040; font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; font-size: 14px;">sudo apt-get install automake subversion build-essential libxml2-dev</span>
+[[](code)[/code]]
+
+Danach geht es wie bereits oben beschrieben weiter. Eine Diskussion dazu findet Ihr [hier im Wiki](61965966).
 ## Weitere Hinweise: 
 
 Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).
