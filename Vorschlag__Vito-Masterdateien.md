@@ -19,5 +19,6 @@ Werden hier weitere Adressen "gefunden", wird die entsprechend ergänzte Datei w
 Als Anlage (hoffentlich funktioniert das) beigefügt "meine vito_20c8.xml".
 
 Viele Grüße aus dem Frankenland
+Franz
 
-Franz[vito_20c8.xml](files/vito_20c8.xml)
+[vito_20c8.xml](files/vito_20c8.xml)
