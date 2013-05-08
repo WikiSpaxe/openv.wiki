@@ -19,7 +19,7 @@ Zuerst suchen wir uns ein Verzeichnis in dem wir die Sourcefiles ablegen. Hier i
 Ein eingeben von
 ```bash
 
-svn checkout svn://svn.code.sf.net/p/vcntrold/code/ vcontrold
+svn checkout svn://svn.code.sf.net/p/vcontrold/code/ vcontrold
 
 ```
 
