@@ -39,5 +39,6 @@ approx 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Image L
 | NeillHog | 87484 | <span style="color: #333333; font-family: Verdana; font-size: 12px; vertical-align: baseline;">Vitodens 200-W (type: WB2B) / VScotHO1 (ID = 20CB, protocol = KW)</span> | Viessmann Optolink RS232 | vcontrold, VCLIENT, visualization with php and mySQL. | Zotac ZBOX nano running
 Ubuntu 12.04.1 | [www.hogarth.de / heating](http://www.hogarth.de/heating/) | [Description](http://hogarth.de/heating/data.php) (English) |
 | sweMon | Sweden | Vitocal 333G, (BWT 331) | Forum USB Optolink | VConnect + rrdtool | Raspberry Pi B | soon |   |
-| smbunn | France | Vitotronic 200KW1 | Forum USB Optolink | vcontrold | Raspberry Pi, Rev. B | work in progress |   |
+| smbunn | 81170
+France | Vitotronic 200KW1 | Forum USB Optolink | vcontrold | Raspberry Pi, Rev. B | work in progress | English (New Zealand) |
 
