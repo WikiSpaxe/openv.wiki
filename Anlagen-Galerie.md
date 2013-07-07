@@ -36,6 +36,7 @@ Debian Linux | Alix 1.D
 approx 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Image Link (coming yet) |
 | ramack | 74321 | Vitodens 300W WB3D + ext. Adults H1 | Viessmann Optolink RS232 | vcontrold + munin (5min) + 1min dumps into a MySQL DB on Debian Linux | Ledato Nanos G20 (AT91SAM9G20, 400 MHz, 128 MB RAM, <1W) | only in home network |   |
 | Cyber ​​andan | 90425 | Vitodens 300W WB3D | DIY with XPORT | Is probably a perl script | Still nothing | still nothing |   |
+| yeti5 | 91054 | Vitotronic 200 KW2 | 3.3V TTL Optolink | Self-made Arduino Code (allows SMS controlled activation/deactivation/Status report) | Arduino Uno Rev.3 + Arduino GSM Shield | - |   |
 | NeillHog | 87484 | <span style="color: #333333; font-family: Verdana; font-size: 12px; vertical-align: baseline;">Vitodens 200-W (type: WB2B) / VScotHO1 (ID = 20CB, protocol = KW)</span> | Viessmann Optolink RS232 | vcontrold, VCLIENT, visualization with php and mySQL. | Zotac ZBOX nano running
 Ubuntu 12.04.1 | [www.hogarth.de / heating](http://www.hogarth.de/heating/) | [Description](http://hogarth.de/heating/data.php) (English) |
 | sweMon | Sweden | Vitocal 333G, (BWT 331) | Forum USB Optolink | VConnect + rrdtool | Raspberry Pi B | soon |   |
