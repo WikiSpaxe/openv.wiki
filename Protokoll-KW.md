@@ -36,5 +36,5 @@ Die Liste der [Steuerungen](Geräte) findet ihr hier.
 
 **Beispiel Heizkreis A1 auf Sparbetrieb setzen (V200KW2)**
 * TX: 01
-* TX: F4 23 03 01 01
+* TX: F4 23 02 01 01
 * RX: 00 = Bestätigung OK
