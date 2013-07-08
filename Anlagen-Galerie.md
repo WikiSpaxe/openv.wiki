@@ -22,7 +22,7 @@ Mac OS X | Sheevaplug
 pw vitoopen |
 | diefenbecker | 65510 | VScotHO1, 20CB | USB optical link adapter from the forum | Debian Linux
 vcontrold, RRDB, munin + PHP interface | RaspberryPI, Model B | [Link](http://bubux.dyndns.org/) |   |
-| mlorch | 70186 | Vitotronic 200KW1 | USB interface | Debian vcontrold | RaspberryPI, Rev. B | work in progress |   |
+| mlorch | 70186 | Vitotronic 200KW4 | USB interface | Ubuntu vcontrold | Ubuntu Server auf Acer 340 | work in progress |   |
 | hei-ing | 71032 | (1) Vitodens 300-W
 (2) Vitosolic 200 | (1) USB Optical Link Adapter from the forum
 (2) serially from Vitosolic | (1) planned VConnect
