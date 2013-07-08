@@ -5,11 +5,10 @@ Because unfortunately not sort the tables here, I would suggest the sort vorzueh
 
 | **User** | **Location** | **Heating system / controls** | **Interface** | **Software** | **Computer Hardware** | **Evaluation page** | **Another link** |
 |----|----|----|----|----|----|----|----|
-| warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | DIY
-RS232 Interface Optolink | (1) [vcontrold-lite](openv_vcontrold-lite) under Win XP
-(2) vcontrold in log and RRDB Linux | Test / EWT: XP in a VirtualBox (Host Mac OS X)
-Permantes reading: Synology USB Station 2 | Page with evaluations and my experiences to Vitocal 300 -
-entgültiger Landing: [warmup.mypump.de](http://warmup.mypump.de/) |   |
+| warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Forum USB Optolink | (1) [vcontrold-lite](openv_vcontrold-lite) under Win XP
+(2) vcontrold in log und RRDB Linux | Test / EWT: XP in a VirtualBox (Host Mac OS X)
+Permant reading: Synology USB Station 2 | Page with evaluations and my experiences to Vitocal 300 -
+Final Landing: [warmup.mypump.de](http://warmup.mypump.de/) |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB optical link adapter from the forum | vcontrold
 measurement values ​​are written to MySQL DB and output from rrdtool as a graphic | Linksys NSLU2 (for vcontrold / USB Optolink)
 Ubuntu PC for database / analysis | only in home network |   |
