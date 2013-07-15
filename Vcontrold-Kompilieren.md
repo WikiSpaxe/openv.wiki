@@ -33,7 +33,7 @@ cd vcontrold/vcontrold
 landen wir im Verzeichniss mit dem Sourcecode.
 
 ### Kompilieren 
-Um vcontrold und vclient zu Kompilieren muss zuerst das Makefile konfiguriert werden (auf dem Raspberry Pi fehlt in der Regel das Paket automake, welches mit aptitude install automake installiert werden kann):
+Um vcontrold und vclient zu Kompilieren muss zuerst das Makefile konfiguriert werden (siehe auch unter Raspberry Pi weiter unten auf der Seite):
 ```bash
 
 chmod +x auto-build.sh
