@@ -41,5 +41,5 @@ Ubuntu 12.04.1 | [www.hogarth.de / heating](http://www.hogarth.de/heating/) | [D
 | sweMon | Sweden | Vitocal 333G, (BWT 331) | Forum USB Optolink | VConnect + rrdtool | Raspberry Pi B | soon |   |
 | smbunn | 81170
 France | Vitotronic 200KW1 | Forum USB Optolink | vcontrold | Raspberry Pi, Rev. B | work in progress | English (New Zealand) |
-| andyyyy1 | A-8322 | Vitocal 222-G | Forum USB Optolink | PHP application from mimax on a Win-based Apache with MySQL DB | Homeserver Win7 | [Link](http://vito.andyyyy.at) |   |
+| andyyyy1 | A-8322 | Vitocal 222-G | Forum USB Optolink | PHP application from mimax on a Win-based Apache with MySQL DB | Homeserver Win7 |   |   |
 
