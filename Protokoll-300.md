@@ -54,11 +54,10 @@ Die Liste der [Steuerungen](Geräte) findet ihr hier.
 
 **Beispiel Vitodens 333 Betriebsart schreiben:**
 * Senden 41 06 00 02 23 23 01 XY xx
-* Empfangen 06 41 06 01 02 23 23 01 XY xx XY:
-* 0 = Abschalten
-* 1 = nur WW
-* 2 = Heizen mit WW
-* 3 = immer Reduziert
-* 4 = immer Normal
-<span style="color: black">
-</span><span style="color: black"> </span>
+* Empfangen 06 41 06 01 02 23 23 01 XY xx
+* XY:
+** 0 = Abschalten
+** 1 = nur WW
+** 2 = Heizen mit WW
+** 3 = immer Reduziert
+** 4 = immer Normal
