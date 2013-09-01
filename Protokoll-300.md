@@ -26,7 +26,7 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 **Antworten von Vitotronic**
 * 0x15 Error
 * 0x05 not init
-* 0x06 init ok (Antwort auf 0x16 0x00 0x00)
+* 0x06 ok (Antwort auf 0x16 0x00 0x00 und auf korrekt empfangene Telegramme)
 
 **Telegrammdetails:**
 
