@@ -9,6 +9,9 @@ Because unfortunately not sort the tables here, I would suggest the sort vorzueh
 (2) vcontrold in log und RRDB Linux | Test / EWT: XP in a VirtualBox (Host Mac OS X)
 Permant reading: Synology USB Station 2 | Page with evaluations and my experiences to Vitocal 300 -
 Final Landing: [warmup.mypump.de](http://warmup.mypump.de/) |   |
+| M-S-R | 35683 | Vitodens 333-F (B3TA) / VScotH01 | Forum USB Optolink | vcontrold + vclient, csv-logging
+Debian Linux
+Ingos-CSV-Viewer on Windows-PC | Raspberry Pi, Rev. B |   |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB optical link adapter from the forum | vcontrold
 measurement values ​​are written to MySQL DB and output from rrdtool as a graphic | Linksys NSLU2 (for vcontrold / USB Optolink)
 Ubuntu PC for database / analysis | only in home network |   |
