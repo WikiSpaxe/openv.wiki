@@ -19,11 +19,11 @@ Zuerst suchen wir uns ein Verzeichnis in dem wir die Sourcefiles ablegen. Hier i
 Ein eingeben von
 ```bash
 
-svn checkout svn://svn.code.sf.net/p/vcontrold/code/ vcontrold
+svn checkout svn://svn.code.sf.net/p/vcontrold/code/trunk/ vcontrold
 
 ```
 
-startet den Download der Sourcefiles, die dann auf der Festplatte liegen. Mit:
+startet den Download der Sourcefiles aus dem Hauptverzeichnis, die dann auf der Festplatte liegen. Mit:
 ```bash
 
 cd vcontrold/vcontrold
@@ -74,11 +74,11 @@ Zuerst suchen wir uns ein Verzeichnis in dem wir die Sourcefiles ablegen. Hier i
 Ein eingeben von
 ```bash
 
-svn checkout svn://svn.code.sf.net/p/vcontrold/code/ vcontrold
+svn checkout svn://svn.code.sf.net/p/vcontrold/code/trunk/ vcontrold
 
 ```
 
-startet den Download der Sourcefiles, die dann auf der Festplatte liegen. Mit
+startet den Download der Sourcefiles aus dem Hauptverzeichnis, die dann auf der Festplatte liegen. Mit
 ```bash
 
 cd vcontrold/vcontrold
