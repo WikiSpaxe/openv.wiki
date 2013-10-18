@@ -128,6 +128,10 @@ sudo apt-get install automake subversion build-essential libxml2-dev
 
 
 Danach geht es wie bereits oben beschrieben weiter. Eine Diskussion dazu findet Ihr [hier im Wiki](61965966).
+
+Für alle die Probleme beim kompilieren haben hier die Executables für ein Raspberry Pi - Whezzy 
+[vcontrold_r53_pi_whezzy.zip](files/vcontrold_r53_pi_whezzy.zip)
+
 ## Weitere Hinweise: 
 
 Es exisitiert ein Makefile für x86 und den NSLU2 unter openwrt (Cross Compiling).
