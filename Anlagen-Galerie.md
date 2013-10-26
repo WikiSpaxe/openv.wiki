@@ -44,5 +44,5 @@ Ubuntu 12.04.1 | [www.hogarth.de / heating](http://www.hogarth.de/heating/) | [D
 | smbunn | 81170
 France | Vitotronic 200KW1 | Forum USB Optolink | vcontrold | Raspberry Pi, Rev. B | work in progress | English (New Zealand) |
 | andyyyy1 | A-8322 | Vitocal 222-G | Forum USB Optolink | PHP application from mimax on a Win-based Apache with MySQL DB | Homeserver Win7 |   |   |
-| miracoolix_VScotHO1 | 931** | Vitodens 300 (VScotHO1, ID=20CB; Protokoll 300) | Forum USB Optolink | vcontrold, vclient, rrdtools, cron, Shellscripts | Raspberry Pi Model B | [Beschreibung](http://energy.michaelpucher.net/cms/) |   |
+| miracoolix_VScotHO1 | 931** | Vitodens 300 (VScotHO1, ID=20CB; Protokoll 300) | Forum USB Optolink | vcontrold, vclient, rrdtools, cron, Shellscripts | Raspberry Pi Model B | [Beschreibung](http://energy.michaelpucher.net/cms/) | Siehe auch meine wiki Profilseite |
 
