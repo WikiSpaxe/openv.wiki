@@ -7,7 +7,7 @@ Because unfortunately not sort the tables here, I would suggest the sort vorzueh
 |----|----|----|----|----|----|----|----|
 | warmup | 35519 | Vitocal 300 A / Vitotronic 200 (W01B) | Forum USB Optolink | (1) [vcontrold-lite](openv_vcontrold-lite) under Win XP
 (2) vcontrold in log und RRDB Linux | Test / EWT: XP in a VirtualBox (Host Mac OS X)
-Permant reading: Synology USB Station 2 | Page with evaluations and my experiences to Vitocal 300 -
+Permant reading: Raspberry PI Rev. B | Page with evaluations and my experiences to Vitocal 300 -
 Final Landing: [warmup.mypump.de](http://warmup.mypump.de/) |   |
 | M-S-R | 35683 | Vitodens 333-F (B3TA) / VScotHO1 | Forum USB Optolink | vcontrold + vclient, rrdtool, lighttpd webserver, php,
 Debian Linux | Raspberry Pi, Rev. B | Website only in home network with active, dayly, weekly and mothly charts and average values |   |
