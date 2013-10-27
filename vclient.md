@@ -1,4 +1,4 @@
-# **vclient-** Client Programm zu Kommunikation mit dem [vcontrold](vcontrold). 
+# **vclient -** Client Programm zu Kommunikation mit dem [vcontrold](vcontrold). 
 
 Das Programm wird durch den Aufruf
 **make vclient**
@@ -6,16 +6,32 @@ Das Programm wird durch den Aufruf
 
 
 **Aufruf:**
-vclient -h <ip:port> [-c <command1,command2,..>] [-f <commandfile>] [-s <csv-Datei>] [-t <Template-Datei>] [-o <outpout Datei> [-x exec-Datei>][-v]
+Mit der Integration des P300 Protokolls wurde auch der Aufruf des vclient überarbeitet. Zum einen spielt die Reihenfolge der Parameter keine Rolle mehr. Zum anderen sind jetzt auch lange Versionen der einzelnen Parameter möglich. Neu hinzugekommen sind die Parameter für Cacti und Munin Formatierung der Ausgabe. Weitere Parameter am Ende werden automatisch als Befehle interpretiert.
 
--h : IP:Port des vcontrold
--c: Liste von auszuführenden Kommandos, durch Komma getrennt
--f: Optional Datei mit Kommandos, pro Zeile ein Kommando
--s: Ausgabe des Ergebnisses im CSV Format zur Weiterverarbeitung
--t: Template, Variablen werden mit zurückgelieferten Werten ersetzt.
--o Output, der stdout Output wird in die angegebene Datei geschrieben
--x Das umgewandelte Template (-t) wird in die angegebene Datei geschrieben und anschließend ausgeführt.
--v: Verbose Modus zum testen
+```
+
+Alte Version:
+usage: vclient -h <ip:port> [-c <command1,command2,..>] [-f <commandfile>] [-s <csv-Datei>]
+ [-t <Template-Datei>] [-o <outpout Datei> [-x <exec-Datei>] [-k] [-m] [-v]
+oder mit langen Parametern:
+usage: vclient --host <ip> --port <port> [--command <command1,command2,..>] [--commandfile <commandfile>]
+ [--cvsfile <csv-Datei>] [--template <Template-Datei>] [--output <outpout Datei>] [--execute <exec-Datei>]
+ [--cacti] [--munin] [--verbose] [command3 [command4] ...]
+
+ -h|--host <IPv4>:<Port> oder <IPv6> des vcontrold
+ -p|--port <Port> des vcontrold bei IPv6
+ -c|--command Liste von auszufuehrenden Kommandos, durch Komma getrennt
+ -f|--commandfile Optional Datei mit Kommandos, pro Zeile ein Kommando
+ -s|--cvsfile Ausgabe des Ergebnisses im CSV Format zur Weiterverarbeitung
+ -t|--template Template, Variablen werden mit zurueckgelieferten Werten ersetzt.
+ -o|--output Output, der stdout Output wird in die angegebene Datei geschrieben
+ -x|--execute Das umgewandelte Template (-t) wird in die angegebene Datei geschrieben und anschliessend ausgefuehrt.
+ -m|--munin Munin Datalogger kompatibles Format; Einheiten und Details zu Fehler gehen verloren.
+ -k|--cacti Cacti Datalogger kompatibles Format; Einheiten und Details zu Fehler gehen verloren.
+ -v|--verbose Verbose Modus zum testen
+
+```
+
 
 ## Template Modus 
 Im Template Modus (-t) wird ein Template eingelesen und die dort enthaltenen Variablen ersetzt. Die Ausgabe erfolgt dann auf stdout.
