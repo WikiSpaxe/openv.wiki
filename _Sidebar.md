@@ -36,6 +36,7 @@
 * [Hinweise XML Konfig](Voraussetzungen)
 * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 * [vconnect](vconnect)
+* [ViTalk](ViTalk)
 **[embedded Linux Systeme](embedded-Linux-Systeme)**
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
