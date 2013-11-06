@@ -35,7 +35,7 @@ Short Help Text:
 ```
 
 
-![paspi-vito.jpg](files/paspi-vito.jpg)Die Parameter kann man alle, in Klassen oder einzeln abfragen. Funktionen zum Schreiben der Parameter sind nur teilweise implementiert, soweit ich das gebraucht habe.
+Die Parameter kann man alle, in Klassen oder einzeln abfragen. Funktionen zum Schreiben der Parameter sind nur teilweise implementiert, soweit ich das gebraucht habe.
 
 ```
 
@@ -88,3 +88,4 @@ OK
 
 
 Bei mir läuft das übrigens auf einem RaspberryPi. Wobei ich mir inzwischen vielleicht lieber mal dieses Beaglebone Teil ansehen würde.
+![paspi-vito.jpg](files/paspi-vito.jpg)
