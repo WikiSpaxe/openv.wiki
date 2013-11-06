@@ -35,7 +35,7 @@ Short Help Text:
 ```
 
 
-Die Parameter kann man alle, in Klassen oder einzeln abfragen. Funktionen zum Schreiben der Parameter sind nur teilweise implementiert, soweit ich das gebraucht habe.
+![paspi-vito.jpg](files/paspi-vito.jpg)Die Parameter kann man alle, in Klassen oder einzeln abfragen. Funktionen zum Schreiben der Parameter sind nur teilweise implementiert, soweit ich das gebraucht habe.
 
 ```
 
