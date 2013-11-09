@@ -19,10 +19,10 @@ usage: vclient --host <ip> --port <port> [--command <command1,command2,..>] [--c
  [--cacti] [--munin] [--verbose] [command3 [command4] ...]
 
  -h|--host <IPv4>:<Port> oder <IPv6> des vcontrold
- -p|--port <Port> des vcontrold bei IPv6
+ -p|--port <Port> des vcontrold bei IPv6 (und IPv4)
  -c|--command Liste von auszufuehrenden Kommandos, durch Komma getrennt
  -f|--commandfile Optional Datei mit Kommandos, pro Zeile ein Kommando
- -s|--cvsfile Ausgabe des Ergebnisses im CSV Format zur Weiterverarbeitung
+ -s|--csvfile Ausgabe des Ergebnisses im CSV Format zur Weiterverarbeitung
  -t|--template Template, Variablen werden mit zurueckgelieferten Werten ersetzt.
  -o|--output Output, der stdout Output wird in die angegebene Datei geschrieben
  -x|--execute Das umgewandelte Template (-t) wird in die angegebene Datei geschrieben und anschliessend ausgefuehrt.
