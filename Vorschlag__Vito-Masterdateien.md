@@ -11,7 +11,7 @@ Simon
 [vito.xml](files/vito.xml)[vcontrold.xml](files/vcontrold.xml)
 
 ----
-
+<span style="background-color: #ffffff;">Hallo liebe Forum-Mitlgieder, </span>
 
 <span style="background-color: #ffffff;">zuerst einmal ein großes Dankeschön für die vielen nützlichen Beiträge hier im Forum, mit deren Hilfe ich nun auch schon meine ersten Erfolgserlebnisse erleben durfte. </span>
 
