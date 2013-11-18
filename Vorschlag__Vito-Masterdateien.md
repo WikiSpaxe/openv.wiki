@@ -1,4 +1,17 @@
-<span style="background-color: #ffffff;">Hallo liebe Forum-Mitlgieder, </span>
+<span style="background-color: #ffffff;">Hello English speaking forum members</span>
+
+<span style="background-color: #ffffff;">I have saved a and vcontrold.xml file in the files area which have English language names for the various tags in a Viessmann Vitola 200 (</span><span style="font-family: 'Segoe UI',Helvetica,Arial,sans-serif; font-size: medium; line-height: 1.5;">V200KW2 ID=2098 Protokoll:KW).</span>
+<span style="background-color: #ffffff;">These are a little easier to use, and have names like getOutsideTemp and setCurrentMode. Use with vclient e.g:</span>
+<span style="background-color: #ffffff;">vclient -h localhost -p 3002 -c getOutsideTemp 'setCurrentMode 5'</span>
+<span style="background-color: #ffffff;">will read the outdoor temperature and set the boiler into standby mode. Note that the single quotes seem to be necessary, otherwise the "5" is seen as another invalid command. maybe one of the moderators here can point out the correct format for writing a command with vclient?</span>
+
+Simon
+
+
+[vito.xml](files/vito.xml)[vcontrold.xml](files/vcontrold.xml)
+
+----
+
 
 <span style="background-color: #ffffff;">zuerst einmal ein großes Dankeschön für die vielen nützlichen Beiträge hier im Forum, mit deren Hilfe ich nun auch schon meine ersten Erfolgserlebnisse erleben durfte. </span>
 
