@@ -63,5 +63,5 @@ mit Vitotronic 200 (HO1) | GWG2004: Gas-Brennwert-Wandgerät mit witterungsgefü
 | VBC550P | 2033 | 300,KW | Vitotronic 200 (FO1) | Heizkessel für Holzpellets mit Regelung
 Vitolig Pelletkessel, Vitoligno 300-P |
 | V200KO2B | 209F |   | Vitotronic 200 (KO2B) | <span style="display: block; text-align: left;">Witterungsgeführte Kessel- u. Heizkreisregelung für gleitend abgesenkte Kesselwassertemperatur mit Regelung für 2 Heizkreise mit Mischer</span> |
-|   |   |   |   |   |
+| Vitotronic 200 | 204D | KW2 | Vitotronic 200 (WO1C) | Wärmepumpenregelung |
 
