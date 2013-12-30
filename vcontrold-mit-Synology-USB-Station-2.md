@@ -65,7 +65,7 @@ Damit die folgenden Einstellungen in der Firmware gemacht werden können, brauch
 ### 4. Paket-Verwaltung (ipkg) installieren 
 In der Anleitung von itolosa ist genau beschrieben, wie ipkg installiert wird (es ist alles da, man muss nur noch ein script starten).
 Ins Verzeichnis /volume1 wechseln mit:
-<span style="background-color: #c0c0c0; font-family: 'Courier New',Courier,monospace;">cd /volume1</span>
+<span style="background-color: #c0c0c0; font-family: "Courier New",Courier,monospace;">cd /volume1</span>
 Dann das script install-ipkg starten:
 ```
 
@@ -111,11 +111,11 @@ Successfully terminated.
 ```
 
 Weitere nützliche ipkg Befehle sind
-| <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">ipkg list_installed</span> | <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">Liste aller installierten ipkg Module </span> |
+| <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">ipkg list_installed</span> | <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">Liste aller installierten ipkg Module </span> |
 |----|----|
-| <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">ipkg list</span> | <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">Liste aller verfügbaren ipkg Module</span> |
-| <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">ipkg upgrade </span> | <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">Upgrade der installierten Module auf die neuste Version</span> |
-| <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">ipkg list | grep rrdtool </span> | <span style="font-family: 'Courier New',Courier,monospace; font-size: 90%;">Zeigt alle Zeilen aus der Liste der Module, welche den Text „rrdtool“ enthalten</span> |
+| <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">ipkg list</span> | <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">Liste aller verfügbaren ipkg Module</span> |
+| <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">ipkg upgrade </span> | <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">Upgrade der installierten Module auf die neuste Version</span> |
+| <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">ipkg list | grep rrdtool </span> | <span style="font-family: "Courier New",Courier,monospace; font-size: 90%;">Zeigt alle Zeilen aus der Liste der Module, welche den Text „rrdtool“ enthalten</span> |
 
 
 ### 5. Alternativen Editor installieren (optional) 
@@ -274,7 +274,7 @@ Bei den Terminal Einstellungen sollte noch die Option „Implicit CR in every LF
 
 Man kann auch den SSH Zugang verwenden und in der BusyBox das Command „telnet localhost 3002“ aufrufen.
 
-Wenn der Kommando-Propmpt `vctrld>` erscheint hat alles geklappt.
+Wenn der Kommando-Prompt `vctrld>` erscheint hat alles geklappt.
 
 Durch Eingabe von `help` werden die gültigen Befehle aufgelistet.
 `version` zeigt die vcontrold Version an.
