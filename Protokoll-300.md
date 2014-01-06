@@ -76,5 +76,3 @@ Also ich bin mit diesem Beispiel nicht ganz einverstanden. Bei mir sieht es so a
 TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51
 RX: Data: 0x41 0x05 0x01 0x02 0x23 0x23 0x01 0x4f
 Auch bei allen anderen Schreiboperationen sieht es so aus, dass die in den Vitodens-Speicher zu schreibenden Daten NICHT wieder mit zurückgegeben werden.
-
-Beim Setzen des Partymodus habe ich als Rückantwort nicht wie erwartet 01 sondern 46 erhalten. Bei der Abfrage des Modus wurde jedoch korrekt 01 zurückgegeben (entsprechend auch beim Löschen des Partymodus....)
