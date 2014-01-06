@@ -29,13 +29,23 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 * 0x06 ok (Antwort auf 0x16 0x00 0x00 und auf korrekt empfangene Telegramme)
 
 **Telegrammdetails:**
-
+Wenn Daten gelesen werden:
 * 41 Telegramm-Start-Byte
-* 05 Länge der Nutzdaten
+* 05 Länge der Nutzdaten (abhängig von der Anzahl der Bytes, die gelesen werden sollen)
 * 00 00 = Anfrage, 01 = Antwort, 03 = Fehler
 * 01 01 = ReadData, 02 = WriteData, 07 = Function Call
 * XX XX 2 byte Adresse der Daten oder Prozedur
 * XX Anzahl der Bytes, die in der Antwort erwartet werden
+* XX Prüfsumme = Summe der Werte ab dem 2 Byte (ohne 41)
+
+Wenn Daten geschrieben werden sollen:
+* 41 Telegramm-Start-Byte
+* 06 Länge der Nutzdaten (abhängig von der Anzahl der Bytes, die geschrieben werden sollen)
+* 00 00 = Anfrage, 01 = Antwort, 03 = Fehler
+* 02 01 = ReadData, 02 = WriteData, 07 = Function Call
+* XX XX 2 byte Adresse der Daten oder Prozedur
+* XX Anzahl der Bytes, die in der geschrieben werden sollen
+* XX Inhalt der geschrieben werden soll
 * XX Prüfsumme = Summe der Werte ab dem 2 Byte (ohne 41)
 
 **Beispiel Aussentemperatur abfragen (Vitotronic 333)**
@@ -66,3 +76,5 @@ Also ich bin mit diesem Beispiel nicht ganz einverstanden. Bei mir sieht es so a
 TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51
 RX: Data: 0x41 0x05 0x01 0x02 0x23 0x23 0x01 0x4f
 Auch bei allen anderen Schreiboperationen sieht es so aus, dass die in den Vitodens-Speicher zu schreibenden Daten NICHT wieder mit zurückgegeben werden.
+
+Beim Setzen des Partymodus habe ich als Rückantwort nicht wie erwartet 01 sondern 46 erhalten. Bei der Abfrage des Modus wurde jedoch korrekt 01 zurückgegeben (entsprechend auch beim Löschen des Partymodus....)
