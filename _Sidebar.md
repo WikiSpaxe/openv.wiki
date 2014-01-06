@@ -38,6 +38,7 @@
 * [vconnect](vconnect)
 * [ViTalk](ViTalk)
 **[embedded Linux Systeme](embedded-Linux-Systeme)**
+* [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
 **[KM-Bus](KM-Bus)**
