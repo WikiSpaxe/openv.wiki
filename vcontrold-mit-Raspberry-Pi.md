@@ -32,7 +32,7 @@ Vor dem Entfernen der Speicherkarte evtl. /boot/config.txt anpassen <span style=
 
 Ich mache auch immer einen Kommentar in die config.txt Datei und setzte ein Disk-Label, damit ich die SD-Karten (es liegen einige solche herum) mit jedem PC identifizieren kann.
 
-Nach dem ersten Start mit der neu ausgesetzten SD Karte die übliche Einstellungen vornehmen mit „sudo raspi-config“:
+Nach dem ersten Start mit der neu aufgesetzten SD Karte die übliche Einstellungen vornehmen mit „sudo raspi-config“:
 * <span style="line-height: 1.5;">Passwort für user pi ändern</span>
 * <span style="line-height: 1.5;">Tastaturlayout und Zeitzone anpassen</span>
 * <span style="line-height: 1.5;">Filesystem expandieren (Neustart nötig)</span>
@@ -175,11 +175,11 @@ Vollständige Konfiguration vcontrold.xml unter <unix>:
 
 ```
 
-Wichtig ist vor allem, dass die richtige Steuerung eingetragen ist. (hier ID=“2098“ für die V200 KW2).
+Wichtig ist vor allem, dass die richtige Steuerung eingetragen ist. (hier ID="2098" für die V200 KW2).
 Die zweite „allow ip“ Einstellung muss dem eigenen Netz angepasst werden. Das ist nur nötig, wenn das telnet-Interface von anderen Rechnern aus genutzt werden soll. Es kann auch ein einziger externer PC konfiguriert werden (mit /24 wird im Beispiel allen Rechnern im 192.168.0.* Netz Zugang gewährt).
 
 ### 6. Service starten (inkl. automatischer Start) 
-Zuerst sollte der vcontrold mit dem Parameter –n (no fork) aufgerufen werden, um zu verifizieren, dass er korrekt starten kann. vcontrold kann nach dem Start mit Ctrl-C abgebrochen werden und bleibt nicht im Speicher.
+Zuerst sollte der vcontrold mit dem Parameter –n (no fork) aufgerufen werden, um zu verifizieren, dass er korrekt starten kann. vcontrold kann danach mit Ctrl-C abgebrochen werden und bleibt nicht im Speicher.
 Startup script "/etc/init.d/vcontrol" erstellen
 Bsp:
 ```bash
