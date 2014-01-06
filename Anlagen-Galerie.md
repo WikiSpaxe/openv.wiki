@@ -47,4 +47,6 @@ France | Vitotronic 200KW2, Vitola 200 | Forum USB Optolink | vcontrold, vclient
 | miracoolix_VScotHO1 | 931** | Vitodens 300 (VScotHO1, ID=20CB; Protokoll 300) | Forum USB Optolink | debian wheezy (raspbian) mit vcontrold, vclient, rrdtools, cron, Shellscripts | Raspberry Pi Model B | [Beschreibung](http://energy.michaelpucher.net/cms/) | Siehe auch meine wiki Profilseite |
 | der_vitti | 57074 | Vitocal 200-S (AWB 201.B) | Forum USB Optolink | vcontrold, vclient, volkszaehler | Raspberry Pi, Rev. B | coming soon |   |
 | Rakon | 61250 | Vitocrossal 300 26kW mit Vitocell 360-M (VScotHO1, ID=20CB; Protokoll 300) | Forum USB Optolink | debian wheezy (raspbian) mit vcontrold, vclient, cron | Raspberry Pi, Rev. B | - |   |
+| hermihome | D56294 | Vitodens 200 / VScotHO1
+ID = 20CM, Protokoll 300 | Viessmann Optolink USB | Pythonscript - learning by doing -- aaaargh ;-) | Raspberry Pi, Rev.B | only local |   |
 
