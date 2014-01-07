@@ -38,8 +38,8 @@ Nach dem ersten Start mit der neu aufgesetzten SD Karte die übliche Einstellung
 * <span style="line-height: 1.5;">Filesystem expandieren (Neustart nötig)</span>
 
 Beim Neustart wird das Filesystem erweitert, so dass die gesamte Grösse der SD Karte genutzt wird.
-Ein Neustart kann auf der Kommandozeile jederzeit mit <span style="font-family: "Courier New",Courier,monospace;">"sudo shutdown –r now"</span> gemacht werden.
-Vor dem Ausschalten muss mit <span style="font-family: "Courier New",Courier,monospace;">"sudo shutdown –h now"</span> das System sauber heruntergefahren werden. Sonst kann es passieren, dass das System nicht mehr hochfährt und auch die Daten nicht wiederhergestellt werden können (Einmaliges Backup des neuen Image und regelmässiges Backup der Daten sind wichtig).
+Ein Neustart kann auf der Kommandozeile jederzeit mit "sudo shutdown –r now" gemacht werden.
+Vor dem Ausschalten muss mit "sudo shutdown –h now" das System sauber heruntergefahren werden. Sonst kann es passieren, dass das System nicht mehr hochfährt und auch die Daten nicht wiederhergestellt werden können (Einmaliges Backup des neuen Image und regelmässiges Backup der Daten sind wichtig).
 
 Nach dem Neustart System aktualisieren mit:
 ```
@@ -133,7 +133,7 @@ usb 1-1.3.1: FTDI USB Serial Device converter now attached to ttyUSB0
 ===4.1 Schnittellenbenennung (optional)=== 
 Sollten mehrere Adapter am PI hängen (also beispielsweise auch eine oder zwei zum Auslesen des Stromzählers), werden diese beim Reboot nicht zwangsläufig in der gleichen Reihenfolge durchnummiert. Hierfür ist es wichtig dem Adapter einen eindeutigen Namen zuzuweisen:
 
-Ausfindig machen der ID_SERIAL_SHORT 
+Ausfindig machen der ID_SERIAL_SHORT
 ```
 
 /sbin/udevadm info --query=all --name=/dev/ttyUSB0
@@ -146,14 +146,14 @@ E: ID_VENDOR_FROM_DATABASE=Future Technology Devices International, Ltd
 ```
 
 
-Nun erweitert man (oder legt die Datei neu an) /etc/udev/rules.d/70-lesekopf.rules 
+Nun erweitert man (oder legt die Datei neu an) /etc/udev/rules.d/70-lesekopf.rules
 ```
 
 SUBSYSTEM=="tty", ATTRS{product}=="FT232R USB UART", ATTRS{serial}=="A701YM8E", NAME="vitoir0"
 
 ```
 
- 
+
 Nach einem Restart des udev
 ```
 
@@ -161,7 +161,7 @@ sudo service udev restart
 
 ```
 
-	
+
 ergibt ein ls auf den Adapter ergibt dann:
 ```
 
@@ -417,24 +417,165 @@ PuTTY Telnet-Session Einstellungen:
 
 Man kann auch den SSH Zugang verwenden und in der Shell des Raspis das Command „telnet localhost 3002“ aufrufen.
 
-Wenn der Kommando-Prompt <span style="font-family: "Courier New",Courier,monospace;">vctrld></span> erscheint, dann hat alles geklappt!
+Wenn der Kommando-Prompt vctrld> erscheint, dann hat alles geklappt!
 
-Durch Eingabe von <span style="font-family: "Courier New",Courier,monospace;">help</span> werden die gültigen Befehle aufgelistet.
+Durch Eingabe von help werden die gültigen Befehle aufgelistet.
 
-<span style="font-family: "Courier New",Courier,monospace;">version</span> zeigt die vcontrold Version an.
-<span style="font-family: "Courier New",Courier,monospace;">device</span> den in vcontrold.xml konfigurierten device.
+version zeigt die vcontrold Version an.
+device den in vcontrold.xml konfigurierten device.
 
-<span style="font-family: "Courier New",Courier,monospace;">commands</span> zeigt alle Befehle für die entsprechende Steuerung an.
+commands zeigt alle Befehle für die entsprechende Steuerung an.
 
-Wenn nun <span style="font-family: "Courier New",Courier,monospace;">getTempA</span> oder <span style="font-family: "Courier New",Courier,monospace;">getDevType</span> funktioniert, dann ist auch die serielle Kommunikation in Ordnung.
+Wenn nun getTempA oder getDevType funktioniert, dann ist auch die serielle Kommunikation in Ordnung.
 
 Gratulation, du hast es geschafft!
 
 [user:vitoopen](user:vitoopen)
 
+### 8. Auswertung mittels RRDB
+====8.1. RRDB anlegen====
+Zuerst einmal muss das RRDB-Paket runter geladen werden.
+
+```
+
+sudo apt-get install rrdtool
+
+```
+
+
+Nun muss eine Datenbank angelegt werden. Für eine Datenbank, in der man einen Monat alle 2 Minuten 16 Werte erfassen möchte würde das folgendermaßen aussehen:
+
+```
+
+rrdtool create vito.rrd --step 120 \
+DS:TempA:GAUGE:300:-50:100 \
+DS:TempLuftVL:GAUGE:300:-50:100 \
+DS:TempLuftRL:GAUGE:300:-50:100 \
+DS:TempSekVL:GAUGE:300:0:100 \
+DS:TempSekRL:GAUGE:300:0:100 \
+DS:TempVerdampfer:GAUGE:300:-50:100 \
+DS:DruckVerdampfer:GAUGE:300:0:100 \
+DS:DruckKondensator:GAUGE:300:0:100 \
+DS:tempWWist:GAUGE:300:0:100 \
+DS:TempSTS1ist:GAUGE:300:0:100 \
+DS:TempM2VList:GAUGE:300:0:100 \
+DS:Speicherladepumpe:GAUGE:300:0:1 \
+DS:Verdichter:GAUGE:300:0:1 \
+DS:Zirkulation:GAUGE:300:0:1 \
+DS:DLE1:GAUGE:300:0:1 \
+DS:DLE2:GAUGE:300:0:1 \
+RRA:AVERAGE:0.5:2:22500 \
+RRA:MIN:0.5:12:4000 \
+RRA:MAX:0.5:12:4000 \
+RRA:AVERAGE:0.5:15:12000
+
+```
+
+
+Zur Erklärung
+Über DS werden die Werte definiert
+Über RRA werden dann die Datenbanken definiert
+```
+
+RRA:AVERAGE:0.5:1:22500 \
+RRA:MIN:0.5:12:4000 \
+RRA:MAX:0.5:12:4000 \
+RRA:AVERAGE:0.5:15:12000
+
+```
+
+heißt es werden in derselben DB gleich vier "Round Robin Archive" verwaltet.
+Im ersten wird pro Intervall (--step 120) ein Wert gespeichert
+
+Bei MIN und MAX wird alle 12 Minuten ein min bzw. max Wert gespeichert.
+Diese beiden Archive sind 2400 Werte groß. 2400  12 Minuten = 20 Tage
+Und bei AVERAGE alle 15 Minuten, 12000 Werte = 125 Tage.
+
+#### 8.2. Das Schreiben in die RRD B
+geschieht dann über die TPL-Datei, in der via cron gesteuert alle 2 Minuten die 16 Werte eingetragen werden
+```
+
+update $rrdb/vito.rrd N:$1:$2:$3:$4:$5:$6:$7:$8:$9:$10:$11:$12:$13:$14:$15:$16
+
+```
+
+====8.3. Die Auswertung====
+geschieht mittels nachstehendem Aufruf - Erklärungen folgen - das Ergebnis sieht so aus http://warmup.mypump.de/Live-Daten/dailyview/g4.png
+
+```
+
+rrdtool graph "graph.png" -a PNG \
+--start "now-24h" --end "now" --width 1400 --height 600 \
+--title "Vito-Messwerte - `date`" \
+--slope-mode \
+DEF:TempA=vito.rrd:TempA:AVERAGE \
+DEF:TempSekVL= vito.rrd:TempSekVL:AVERAGE \
+DEF:TempSekRL= vito.rrd:TempSekRL:AVERAGE \
+DEF:tempWWist= vito.rrd:tempWWist:AVERAGE \
+DEF:DruckVerdampfer= vito.rrd:DruckVerdampfer:AVERAGE \
+DEF:DruckKondensator= vito.rrd:DruckKondensator:AVERAGE \
+DEF:TempVerdampfer= vito.rrd:TempVerdampfer:AVERAGE \
+DEF:TempM2VList= vito.rrd:TempM2VList:AVERAGE \
+DEF:Speicherladepumpe= vito.rrd:Speicherladepumpe:AVERAGE \
+DEF:DLE= vito.rrd:DLE2:AVERAGE \
+DEF:Zirk= vito.rrd:Zirkulation:AVERAGE \
+DEF:Verdichter= vito.rrd:Verdichter:AVERAGE \
+CDEF:SL=Speicherladepumpe,5,* \
+CDEF:VD=Verdichter,10,* \
+CDEF:DE=DLE,2,* \
+CDEF:ZI=Zirk,0.5,* \
+HRULE:-20#AAAAAA HRULE:-10#AAAAAA HRULE:0#AAAAAA HRULE:10#AAAAAA \
+HRULE:20#AAAAAA \
+HRULE:30#AAAAAA HRULE:40#AAAAAA HRULE:50#AAAAAA HRULE:60#AAAAAA \
+AREA:VD#CCCCCC:"Verdichter" \
+AREA:SL#AAAAAA:"Warmw. Ladepumpe" \
+AREA:DE#CBCEFC:"Zusatzheizung" \
+AREA:ZI#FCCBCE:"Zirkulation" \
+LINE1:TempA#000000:"Aussen [C]" \
+LINE1:TempSekVL#FF4500:"Sek VL [C]" \
+LINE1:TempSekRL#3A5FCD:"Sek RL [C]" \
+LINE2:TempM2VList#FF0000:"FBH Vl [C]" \
+LINE2:tempWWist#FFA500:"Warmw. [C]" \
+LINE1:DruckVerdampfer#008B00:"Verdampfer [bar]" \
+LINE1:DruckKondensator#00FF00:"Kondensator [bar]" \
+LINE1:TempVerdampfer#00FFAA:"Verdampfer [C]" \
+VDEF:tempAkt=TempA,AVERAGE \
+VDEF:tempAmax=TempA,MAXIMUM \
+VDEF:tempAmin=TempA,MINIMUM \
+VDEF:tempWWAkt=tempWWist,LAST \
+VDEF:tempWWmax=tempWWist,MAXIMUM \
+VDEF:tempWWmin=tempWWist,MINIMUM \
+VDEF:DruckKondensatorMax=DruckKondensator,MAXIMUM \
+VDEF:tempVerdampferMin=TempVerdampfer,MINIMUM \
+COMMENT:"\l" COMMENT:" " COMMENT:"\l" \
+COMMENT:"\t\t\tmin.\t\t  max.\t\tdurch." \
+COMMENT:"\l" \
+COMMENT:"Aussen\:  " \
+GPRINT:tempAmin:"\t%03.1lf C" \
+GPRINT:tempAmax:"\t%03.1lf C" \
+GPRINT:tempAkt:"\t%03.1lf C" \
+COMMENT:"\l" \
+COMMENT:"Warmwasser\:   " \
+GPRINT:tempWWmin:"%03.1lf C" \
+GPRINT:tempWWmax:"\t%03.1lf C" \
+GPRINT:tempWWAkt:"\t%03.1lf C" \
+COMMENT:"\l" \
+COMMENT:"Kondensator\:  " \
+GPRINT:DruckKondensatorMax:"%03.1lf bar" \
+COMMENT:"\l" \
+COMMENT:"Verdampfer\:  " \
+GPRINT:tempVerdampferMin:"%03.1lf C" \
+COMMENT:"\l"
+
+```
+
+
+Vielen Dank an Vitoopen für den  Anfang - wollte da seit Wochen schon ran
+Gruß [user:warmup](user:warmup)
+
 ----
 TODO:
-* <span style="line-height: 1.5;">Beschreibung der Datenauswertung mit rrdtool</span>
+
 * <span style="line-height: 1.5;">Webserver auf dem Raspberry Pi mit Website zur Darstellung der Daten</span>
 * <span style="line-height: 1.5;">Auswertung mit munin</span>
 * <span style="line-height: 1.5;">Messdaten in Datenbank speichern</span>
