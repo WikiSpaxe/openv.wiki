@@ -31,7 +31,7 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 **Telegrammdetails:**
 Wenn Daten gelesen werden:
 * 41 Telegramm-Start-Byte
-* 05 Länge der Nutzdaten (abhängig von der Anzahl der Bytes, die gelesen werden sollen)
+* 05 Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
 * 00 00 = Anfrage, 01 = Antwort, 03 = Fehler
 * 01 01 = ReadData, 02 = WriteData, 07 = Function Call
 * XX XX 2 byte Adresse der Daten oder Prozedur
@@ -40,7 +40,7 @@ Wenn Daten gelesen werden:
 
 Wenn Daten geschrieben werden sollen:
 * 41 Telegramm-Start-Byte
-* 06 Länge der Nutzdaten (abhängig von der Anzahl der Bytes, die geschrieben werden sollen)
+* 06 Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
 * 00 00 = Anfrage, 01 = Antwort, 03 = Fehler
 * 02 01 = ReadData, 02 = WriteData, 07 = Function Call
 * XX XX 2 byte Adresse der Daten oder Prozedur
