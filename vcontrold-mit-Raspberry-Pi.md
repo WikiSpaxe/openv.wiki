@@ -432,8 +432,8 @@ Gratulation, du hast es geschafft!
 
 [user:vitoopen](user:vitoopen)
 
-### 8. Auswertung mittels RRDB
-====8.1. RRDB anlegen====
+### 8. Auswertung mittels RRDB 
+====8.1. RRDB anlegen==== 
 Zuerst einmal muss das RRDB-Paket runter geladen werden.
 
 ```
@@ -488,18 +488,18 @@ heißt es werden in derselben DB gleich vier "Round Robin Archive" verwaltet.
 Im ersten wird pro Intervall (--step 120) ein Wert gespeichert
 
 Bei MIN und MAX wird alle 12 Minuten ein min bzw. max Wert gespeichert.
-Diese beiden Archive sind 2400 Werte groß. 2400  12 Minuten = 20 Tage
+Diese beiden Archive sind 2400 Werte groß. 2400 12 Minuten = 20 Tage
 Und bei AVERAGE alle 15 Minuten, 12000 Werte = 125 Tage.
 
-#### 8.2. Das Schreiben in die RRD B
+#### 8.2. Das Schreiben in die RRDB 
 geschieht dann über die TPL-Datei, in der via cron gesteuert alle 2 Minuten die 16 Werte eingetragen werden
 ```
 
-update $rrdb/vito.rrd N:$1:$2:$3:$4:$5:$6:$7:$8:$9:$10:$11:$12:$13:$14:$15:$16
+update vito.rrd N:$1:$2:$3:$4:$5:$6:$7:$8:$9:$10:$11:$12:$13:$14:$15:$16
 
 ```
 
-====8.3. Die Auswertung====
+====8.3. Die Auswertung==== 
 geschieht mittels nachstehendem Aufruf - Erklärungen folgen - das Ergebnis sieht so aus http://warmup.mypump.de/Live-Daten/dailyview/g4.png
 
 ```
@@ -570,7 +570,7 @@ COMMENT:"\l"
 ```
 
 
-Vielen Dank an Vitoopen für den  Anfang - wollte da seit Wochen schon ran
+Vielen Dank an Vitoopen für den Anfang - wollte da seit Wochen schon ran
 Gruß [user:warmup](user:warmup)
 
 ----
