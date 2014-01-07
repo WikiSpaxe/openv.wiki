@@ -53,6 +53,7 @@ Falls Pakete als “not upgraded” aufgezählt werden, können diese mit sudo a
 
 Weitere Tipps:
 * <span style="line-height: 1.5;">Um den Raspi mit SSH (PuTTY) zu administrieren oder generell um ihn im Netz zu finden empfiehlt sich eine fixe IP Adresse zu vergeben. Am besten wird im DHCP Server (Router) eine feste Adresse eingestellt (die MAC Adresse, wenn nicht im Router ersichtlich) kann im Raspi mit ifconfig auf der Kommandozeile ermittelt werden (HWaddr).</span>
+* <span style="line-height: 1.5;">Für den Da<span style="line-height: 1.5;">tei-Zugriff vom normalem Rechner (z.B. log-Dateien, xml-Dateien usw.) empfiehlt sich die Installation des Samba-Servers. Dann kann man den Raspi </span>z.B. als Netzwerklaufwerk am Windows-Rechner anmelden.</span>
 * <span style="line-height: 1.5;">Unter Windows kann mit dem Win32DiskImager auch ein Image von einer SD Karte erstellt werden.</span>
 
 ### 2. Zusätzliche Software installieren 
