@@ -38,8 +38,8 @@ Nach dem ersten Start mit der neu aufgesetzten SD Karte die übliche Einstellung
 * <span style="line-height: 1.5;">Filesystem expandieren (Neustart nötig)</span>
 
 Beim Neustart wird das Filesystem erweitert, so dass die gesamte Grösse der SD Karte genutzt wird.
-Ein Neustart kann auf der Kommandozeile jederzeit mit <span style="font-family: 'Courier New',Courier,monospace;">"sudo shutdown –r now"</span> gemacht werden.
-Vor dem Ausschalten muss mit <span style="font-family: 'Courier New',Courier,monospace;">"sudo shutdown –h now"</span> das System sauber heruntergefahren werden. Sonst kann es passieren, dass das System nicht mehr hochfährt und auch die Daten nicht wiederhergestellt werden können (Einmaliges Backup des neuen Image und regelmässiges Backup der Daten sind wichtig).
+Ein Neustart kann auf der Kommandozeile jederzeit mit <span style="font-family: "Courier New",Courier,monospace;">"sudo shutdown –r now"</span> gemacht werden.
+Vor dem Ausschalten muss mit <span style="font-family: "Courier New",Courier,monospace;">"sudo shutdown –h now"</span> das System sauber heruntergefahren werden. Sonst kann es passieren, dass das System nicht mehr hochfährt und auch die Daten nicht wiederhergestellt werden können (Einmaliges Backup des neuen Image und regelmässiges Backup der Daten sind wichtig).
 
 Nach dem Neustart System aktualisieren mit:
 ```
@@ -130,6 +130,49 @@ usb 1-1.3.1: FTDI USB Serial Device converter now attached to ttyUSB0
 
 ```
 
+===4.1 Schnittellenbenennung (optional)=== 
+Sollten mehrere Adapter am PI hängen (also beispielsweise auch eine oder zwei zum Auslesen des Stromzählers), werden diese beim Reboot nicht zwangsläufig in der gleichen Reihenfolge durchnummiert. Hierfür ist es wichtig dem Adapter einen eindeutigen Namen zuzuweisen:
+
+Ausfindig machen der ID_SERIAL_SHORT 
+```
+
+/sbin/udevadm info --query=all --name=/dev/ttyUSB0
+[...]
+P: /devices/platform/bcm2708_usb/usb1/1-1/1-1.3/1-1.3.3/1-1.3.3:1.0/ttyUSB0/tty/ttyUSB0
+E: ID_SERIAL_SHORT=A701YM8E
+E: ID_VENDOR_FROM_DATABASE=Future Technology Devices International, Ltd
+[...]
+
+```
+
+
+Nun erweitert man (oder legt die Datei neu an) /etc/udev/rules.d/70-lesekopf.rules 
+```
+
+SUBSYSTEM=="tty", ATTRS{product}=="FT232R USB UART", ATTRS{serial}=="A701YM8E", NAME="vitoir0"
+
+```
+
+ 
+Nach einem Restart des udev
+```
+
+sudo service udev restart
+
+```
+
+	
+ergibt ein ls auf den Adapter ergibt dann:
+```
+
+ls -l /dev/serial/{by-path,by-id}/*
+lrwxrwxrwx 1 root root 15 Jan  1  1970 /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A701YM8E-if00-port0 -> ../../vitoir0
+lrwxrwxrwx 1 root root 15 Jan  1  1970 /dev/serial/by-path/platform-bcm2708_usb-usb-0:1.3.3:1.0-port0 -> ../../vitoir0
+
+```
+
+
+Nun kann der Adapter in der vcontrold.xml immer über /dev/vitoir0 angesprochen werden
 
 ### 5. vcontrold konfigurieren 
 Konfiguration der Schnittstelle in vcontrold.xml unter <unix> eintragen (hier für ttyUSB0):
@@ -374,16 +417,16 @@ PuTTY Telnet-Session Einstellungen:
 
 Man kann auch den SSH Zugang verwenden und in der Shell des Raspis das Command „telnet localhost 3002“ aufrufen.
 
-Wenn der Kommando-Prompt <span style="font-family: 'Courier New',Courier,monospace;">vctrld></span> erscheint, dann hat alles geklappt!
+Wenn der Kommando-Prompt <span style="font-family: "Courier New",Courier,monospace;">vctrld></span> erscheint, dann hat alles geklappt!
 
-Durch Eingabe von <span style="font-family: 'Courier New',Courier,monospace;">help</span> werden die gültigen Befehle aufgelistet.
+Durch Eingabe von <span style="font-family: "Courier New",Courier,monospace;">help</span> werden die gültigen Befehle aufgelistet.
 
-<span style="font-family: 'Courier New',Courier,monospace;">version</span> zeigt die vcontrold Version an.
-<span style="font-family: 'Courier New',Courier,monospace;">device</span> den in vcontrold.xml konfigurierten device.
+<span style="font-family: "Courier New",Courier,monospace;">version</span> zeigt die vcontrold Version an.
+<span style="font-family: "Courier New",Courier,monospace;">device</span> den in vcontrold.xml konfigurierten device.
 
-<span style="font-family: 'Courier New',Courier,monospace;">commands</span> zeigt alle Befehle für die entsprechende Steuerung an.
+<span style="font-family: "Courier New",Courier,monospace;">commands</span> zeigt alle Befehle für die entsprechende Steuerung an.
 
-Wenn nun <span style="font-family: 'Courier New',Courier,monospace;">getTempA</span> oder <span style="font-family: 'Courier New',Courier,monospace;">getDevType</span> funktioniert, dann ist auch die serielle Kommunikation in Ordnung.
+Wenn nun <span style="font-family: "Courier New",Courier,monospace;">getTempA</span> oder <span style="font-family: "Courier New",Courier,monospace;">getDevType</span> funktioniert, dann ist auch die serielle Kommunikation in Ordnung.
 
 Gratulation, du hast es geschafft!
 
