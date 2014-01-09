@@ -188,10 +188,10 @@ Konfiguration der Schnittstelle in vcontrold.xml unter <unix> eintragen (hier f√
 
 ```
 
-Die beiden XML-Konfigurationsdateien ins Verzeichnis /etc/vcontrold kopieren:
+Die beiden XML-Konfigurationsdateien von <span style="line-height: 1.5;">~/openv/vcontrold-code/xml-32/xml ins Verzeichnis /etc/vcontrold kopieren:</span>
 ```
 
-sudo mkdir /etc/vcontrold
+mkdir /etc/vcontrold
 sudo cp vito.xml /etc/vcontrold/
 sudo cp vcontrold.xml /etc/vcontrold/
 
