@@ -1,5 +1,5 @@
 **Adressen um Werte abzufragen oder zu setzen (**[etwas übersichtlicher als Google Doc](https://docs.google.com/spreadsheet/ccc)**)**
-|   |   |   ||||| V333MW1 |   ||||| V100GC1 |   ||||| VDensHO1 |   ||||| V200GW1 |   ||||| V200KW2 |   ||||| VPlusH01 |   ||||| Vitocal 300A |   ||||| Vitocal 300G |   ||||| Vitocal 350A / 
+|   |   |   ||||| V333MW1 |   ||||| V100GC1 |   ||||| VDensHO1 |   ||||| V200GW1 |   ||||| V200KW2 |   ||||| VPlusH01 |   ||||| Vitocal 300A |   ||||| Vitocal 300G |   ||||| Vitocal 350A /
 V200WO1B |   ||||| VScotHO1 |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 |   |   |   | Addr | Values
@@ -12,7 +12,7 @@ Factor | Bytes |   | Addr | Value Factor | Bytes |   | Addr | Value
 Factor | Bytes |   | Addr | Value
 Factor | Bytes |
 | Gerätekennung |   |   | 0x00F8 | 20B8 | 2 |   | 0x00F8 | 20A0 | 2 |   | 0x00F8 | 20C2 | 2 |   | 0x00F8 | 20A4 | 2 |   | 0x00F8 | 2098 | 2 |   | 0x00F8 | 20C8 | 2 |   | 0x00F8 | 2047 | 2 |   | 0x00F8 | 2046 | 2 |   | 0x00F8 | 2049 | 2 |   | 0x00F8 | 20CB | 2 |
-| Datum/Uhrzeit |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x08E0 |   | 8 |   |   |   |   |
+| Datum/Uhrzeit |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   | 0x08E0 |   | 8 |   | 0x088E |   | 8 |
 | **Temperaturen (Ist-Werte)** |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | Aussentemperatur (Sensor 1) | ATS |   | 0x0800 | / 10 | 2 |   |   |   |   |   |   |   |   |   | 0x0800 | / 10 | 2 |   | 0x0800 | / 10 | 2 |   |   |   |   |   | 0x0101 | / 10 | 2 |   | 0x0101 | /10 | 2 |   | 0x0101 | / 10 | 2 |   |   |   |   |
 | Kesseltemperatur (Sensor 3) | KTS |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |   | 0x0802 | / 10 | 2 |   | 0x0802 | / 10 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
