@@ -117,6 +117,9 @@ Es ergeben sich so vier auszuführende Befehle:
 Die RRDB wird mit dem Befehl
 **rrdtool create** (siehe [Dokumentation](http://oss.oetiker.ch/rrdtool/doc/rrdcreate.en.html))
 konfiguriert.
+Wer das rrdtool noch nicht hat, kann es über den Paketmanager des Vertrauens nachinstallieren. Auf einem RaspberryPi z.B. mit
+<span style="background-color: #e0e0e0; font-family: 'Courier New',Courier,monospace;">apt-get install rrdtool</span>
+
 Für jede zu speichernde Größe müssen folgende Punkte festgelegt werden:
 * Typ
 * Timeout
