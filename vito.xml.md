@@ -5,7 +5,7 @@
 Diese Konfiguratinsdatei dient zur programm-unabhängigen Definition von Kommandos für die Vitotronic [Protokolle](Protokolle).
 Da es sowohl protokoll- als auch anlagespezifischen Unterschiede gibt, wurde hier ein flexibler Ansatz gewählt.
 
-Möchte eine Programm dieses Format nutzen, finden sich [hier](Voraussetzungen) weitere Infomationen.
+Möchte ein Programm dieses Format nutzen, finden sich [hier](Voraussetzungen) weitere Infomationen.
 
 
 ## Abschnitte: 
@@ -37,7 +37,7 @@ Die einzelnen Befehle unterscheiden sich sowohl vom Anlagentyp (<device>), als a
 Da nicht alle Befehle lesend und schreibend genutzt werden können, wird jeder Befehl explizit für lesend oder schreibend definiert. Dies geschieht durch Angabe des Protokoll-Kommandos (s.u.)
 
 Ein **command** hat folgende Attribute:
-**name**: Mit diesem Namen wird der Befehl angesprochen
+**name**: Mit diesem Namen wird der Befehl angesprochen (wenn man den Einsatz einer RRDB zur Datenspeicherung in Betracht zieht, dann sollten die Command-Namen nicht länger als 19 Zeichen sein und keine Punkte enthalten. Das mag das RRDTool nicht.)
 **protocmd:** Das benutzte interne Protokollkommando (*getaddr* oder *setaddr*)
 
 Die Definiton eines Befehls besteht aus der Angabe der Adresse, der Anzahl der Bytes und die Art der Interpretation dieses Wertes.
