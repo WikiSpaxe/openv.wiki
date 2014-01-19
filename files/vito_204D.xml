@@ -1,0 +1,380 @@
+<vito>
+        <devices>
+                <device ID="204D" name="V200-S" protocol="P300"/>
+        </devices>
+        <commands>
+                <command name="Betriebsart" protocmd="getaddr">
+                        <addr>B000</addr>
+                        <len>1</len>
+                        <unit>BA</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 0 - 4</description>
+                </command>
+                <command name="Raumsolltemperaturnormal" protocmd="getaddr">
+                        <addr>2000</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 10 - 30</description>
+                </command>
+                <command name="RaumsolltemperaturreduzierterBetrieb" protocmd="getaddr">
+                        <addr>2001</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 10 - 30</description>
+                </command>
+                <command name="NeigungderHeizkennlinie" protocmd="getaddr">
+                        <addr>2007</addr>
+                        <len>2</len>
+                        <unit>UN</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 0 - 3,5</description>
+                </command>
+                <command name="NiveauderHeizkennlinie" protocmd="getaddr">
+                        <addr>2006</addr>
+                        <len>2</len>
+                        <unit>UN</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich -15 - 40</description>
+                </command>
+                <command name="PartySolltemperatur" protocmd="getaddr">
+                        <addr>2022</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 10 - 30</description>
+                </command>
+                <command name="NiveauKuehlkennlinie" protocmd="getaddr">
+                        <addr>7110</addr>
+                        <len>2</len>
+                        <unit>UN</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich -15 - 40</description>
+                </command>
+                <command name="NeigungKuehlkennlinie" protocmd="getaddr">
+                        <addr>7111</addr>
+                        <len>2</len>
+                        <unit>UN</unit>
+                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 0 - 3,5</description>
+                </command>
+				<command name="Warmwassersolltemperatur" protocmd="getaddr">
+                        <addr>6000</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Bedienung WW Betriebsdaten WW Wertebereich 10 - 60 (95)</description>
+                </command>
+                <command name="1xWW-Bereitung" protocmd="getaddr">
+                        <addr>B020</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Bedienung WW Betriebsdaten WW Wertebereich 0 - 1</description>
+                </command>
+                <command name="ZweiterSollwert" protocmd="getaddr">
+                        <addr>600C</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Bedienung WW Betriebsdaten WW Wertebereich 10 - 60 (95)</description>
+                </command>
+                <command name="Außentemperatur" protocmd="getaddr">
+                        <addr>01C1</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Allgemein Wertebereich -40 - 70</description>
+                </command>
+                <command name="Pufferspeichertemperatur" protocmd="getaddr">
+                        <addr>01CB</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Allgemein Wertebereich 0 - 95</description>
+                </command>
+                <command name="Anlagenvorlauftemperatur" protocmd="getaddr">
+                        <addr>01CA</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Allgemein Wertebereich 0 - 95</description>
+                </command>
+                <command name="gueltigeRaumsolltemperaturHK1" protocmd="getaddr">
+                        <addr>1180</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 0 - 30</description>
+                </command>
+                <command name="RaumsolltemperaturHK1vonFB" protocmd="getaddr">
+                        <addr>01DB</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 10 - 30</description>
+                </command>
+                <command name="RaumtemperaturHK1" protocmd="getaddr">
+                        <addr>01D6</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 0 - 40</description>
+                </command>
+                <command name="Heizkreispumpe" protocmd="getaddr">
+                        <addr>048D</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 0 - 1</description>
+                </command>
+                <command name="VorlauftemperaturSekundaer1" protocmd="getaddr">
+                        <addr>01C5</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 0 - 95</description>
+                </command>
+                <command name="KuehlungfuerHK1" protocmd="getaddr">
+                        <addr>096C</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 0 - 1</description>
+                </command>
+                <command name="VorlauftemperaturKuehlkreis1" protocmd="getaddr">
+                        <addr>01D9</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Heizkreis HK1 Wertebereich 0 - 95</description>
+                </command>
+              
+                <command name="Warmwassertemperaturoben" protocmd="getaddr">
+                        <addr>01CD</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Warmwasser Wertebereich 0 - 95</description>
+                </command>
+                <command name="Warmwassertemperaturunten" protocmd="getaddr">
+                        <addr>01CE</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Information Warmwasser Wertebereich 0 - 95</description>
+                </command>
+                <command name="Speicherladepumpe" protocmd="getaddr">
+                        <addr>0496</addr>
+                        <len>1-Bit</len>
+                        <unit>UT</unit>
+                        <description>Information Warmwasser Wertebereich 0 - 1</description>
+                </command>
+                <command name="Zirkulationspumpe" protocmd="getaddr">
+                        <addr>0490</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Information Warmwasser Wertebereich 0 - 1</description>
+                </command>
+                <command name="Mischerext.WaermeerzeugerStatus" protocmd="getaddr">
+                        <addr>0603</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Allgemein Wertebereich 0 (OK) - 1 (NV)</description>
+                </command>
+                <command name="RelaisAnsteuerungext.Waermeerzeuger" protocmd="getaddr">
+                        <addr>048B</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Allgemein Wertebereich 0 - 1</description>
+                </command>
+                <command name="VorlaufsolltemperaturHK1" protocmd="getaddr">
+                        <addr>1800</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Heizkreis HK1 Wertebereich 0 - 95</description>
+                </command>
+                <command name="VorlaufsolltemperaturHK2" protocmd="getaddr">
+                        <addr>1801</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Heizkreis HK2 Wertebereich 0 - 95</description>
+                </command>
+                <command name="VorlaufsolltemperaturHK3" protocmd="getaddr">
+                        <addr>1802</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Heizkreis HK3 Wertebereich 0 - 95</description>
+                </command>
+                <command name="RaumsolltemperaturKuehlkreis" protocmd="getaddr">
+                        <addr>1183</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Kuehlkreis Wertebereich 0 - 30</description>
+                </command>
+                <command name="3-W-VentilHeizenWW1" protocmd="getaddr">
+                        <addr>0494</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Waermepumpe Wertebereich 0 (Heizen) - 1 (WW)</description>
+                </command>
+                <command name="3-W-VentilHeizenWW2" protocmd="getaddr">
+                        <addr>0495</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Waermepumpe Wertebereich 0 (Heizen) - 1 (WW)</description>
+                </command>
+                <command name="Solltemperatur2Warmwasser" protocmd="getaddr">
+                        <addr>1185</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Warmwasser Wertebereich 0 - 60 (95)</description>
+                </command>
+                <command name="SolarertragReglermethoden" protocmd="getaddr">
+                        <addr>190A</addr>
+                        <len>4</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Solar Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="VorlauftemperaturPrimaerquelle" protocmd="getaddr">
+                        <addr>01C3</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich -20 - 95</description>
+                </command>
+                <command name="RuecklauftemperaturPrimaerquelle" protocmd="getaddr">
+                        <addr>01C4</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich -20 - 95</description>
+                </command>
+                <command name="VorlauftemperaturSekundaer1" protocmd="getaddr">
+                        <addr>01C5</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 95</description>
+                </command>
+                <command name="RuecklauftemperaturSekundaer1" protocmd="getaddr">
+                        <addr>01C6</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 95</description>
+                </command>
+                <command name="Sekundaerpumpe1" protocmd="getaddr">
+                        <addr>0484</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 1</description>
+                </command>
+                <command name="Verdichter1(Schuetz)" protocmd="getaddr">
+                        <addr>0480</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 1</description>
+                </command>
+                <command name="Primaerquelle1(Vent.oderPrimaerpumpe)" protocmd="getaddr">
+                        <addr>0482</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 1</description>
+                </command>
+                <command name="RuecklauftemperaturSekundaer2" protocmd="getaddr">
+                        <addr>01C7</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 95</description>
+                </command>
+                <command name="Verdichter2(Schuetz)" protocmd="getaddr">
+                        <addr>0481</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 1</description>
+                </command>
+                <command name="Primaerquelle2(Primaerpumpe)" protocmd="getaddr">
+                        <addr>0483</addr>
+                        <len>1</len>
+                        <unit>RT</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 1</description>
+                </command>
+                <command name="Soll-LeistungVerdichter1" protocmd="getaddr">
+                        <addr>5030</addr>
+                        <len>1</len>
+                        <unit>CO</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 100</description>
+                </command>
+                <command name="Soll-LeistungVerdichter2" protocmd="getaddr">
+                        <addr>5130</addr>
+                        <len>1</len>
+                        <unit>CO</unit>
+                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 100</description>
+                </command>
+                <command name="BetriebsstundenPumpeHK1" protocmd="getaddr">
+                        <addr>058D</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="BetriebsstundenPumpeHK2" protocmd="getaddr">
+                        <addr>058E</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="BetriebsstundenPumpeHK3" protocmd="getaddr">
+                        <addr>058F</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="BetriebsstundenSpeicherladepumpe" protocmd="getaddr">
+                        <addr>0596</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="BetriebsstundenActiveCooling" protocmd="getaddr">
+                        <addr>058C</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="BetriebsstundenSpeichernachheizung" protocmd="getaddr">
+                        <addr>058A</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
+                </command>
+                <command name="Jahresarbeitszahl" protocmd="getaddr">
+                        <addr>1680</addr>
+                        <len>2</len>
+                        <unit>CO</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 10</description>
+                </command>
+                <command name="JahresarbeitszahlHeizen" protocmd="getaddr">
+                        <addr>1681</addr>
+                        <len>2</len>
+                        <unit>CO</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 10</description>
+                </command>
+                <command name="JahresarbeitszahlWW" protocmd="getaddr">
+                        <addr>1682</addr>
+                        <len>2</len>
+                        <unit>CO</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 10</description>
+                </command>
+                <command name="COPHeizbetrieb" protocmd="getaddr">
+                        <addr>1690</addr>
+                        <len>2</len>
+                        <unit>CO</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 10</description>
+                </command>
+                <command name="COPWW-Betrieb" protocmd="getaddr">
+                        <addr>1691</addr>
+                        <len>2</len>
+                        <unit>CO</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 10</description>
+                </command>
+                <command name="mittleresek.Vorlauftemperatur" protocmd="getaddr">
+                        <addr>16B2</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 95</description>
+                </command>
+                <command name="mittleresek.TemperaturRL1" protocmd="getaddr">
+                        <addr>16B3</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 95</description>
+                </command>
+                <command name="mittleresek.TemperaturRL2" protocmd="getaddr">
+                        <addr>16B4</addr>
+                        <len>2</len>
+                        <unit>UT</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 95</description>
+                </command>
+                <command name="ElektroenergiePV" protocmd="getaddr">
+                        <addr>1678</addr>
+                        <len>4</len>
+                        <unit>CO</unit>
+                        <description>Statistik Energiebilanz Wertebereich 0 - 1150000</description>
+                </command>
+        </commands>
+</vito>
