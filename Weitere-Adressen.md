@@ -2,6 +2,11 @@
 [Optolink_Datenpunkte_Logger_v4](http://heizmon.homeip.net/Optolink_Datenpunkte_Logger_v4.htm)
 Enthaelt viele Erweiterungen (pastellgruen) fuer VScotHO1 (z.B. Vitodens 200 mit Viototronic 200)
 <span style="color: #008000;">Danke an hgy fuer die Starthilfe.</span>
+
+<span style="color: #008000;">Also take a look at </span>
+http://www.viessmann.de/de/software/vitogate-200-eib-info/vitogate-200-eib_en.html
+This is the official Viessmann documentation on addresses in almost all of their boilers.
+
 ----
 
 **Meine Vorgehensweise**:
