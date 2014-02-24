@@ -59,7 +59,7 @@ mit Vitotronic 200 (HO1) | GWG2004: Gas-Brennwert-Wandgerät mit witterungsgefü
 <span style="color: #00ff00;">Es steht BWT331 aus "type" und</span><span style="color: #00ff19;"> ID 204B - EXTID 0403 aus voIdent.</span> |
 | VBC702-AW |   |   | Vitocal 2xx-G / 3xx-G mit Vitotronic 200 (WO1) | Sole/Wasser-Wärmepume mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
 | VBC702-AW/
-VT200WO1AB | 2049 | 300 | Vitocal 3xx mit Vitotronic 200 (Typ WO1B) (ab 08/2010) | Reversible Luft/Wasser Wärmepume mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
+VT200WO1AB | 2049 | 300 | Vitocal 300-A mit Vitotronic 200 (Typ WO1B) (ab 08/2010) | Reversible Luft/Wasser Wärmepume mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
 | VBC702-S |   |   | Vitocal 200-S mit Vitotronic 200 (WO1) | Luft/Wasser-Wärmepumpe in Split-Ausführung mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und 1 Heizkreis mit Mischer |
 | VBC550S | 2032 |   |   | Vitolig Scheitholzkessel |
 | VBC550P | 2033 | 300,KW | Vitotronic 200 (FO1) | Heizkessel für Holzpellets mit Regelung
