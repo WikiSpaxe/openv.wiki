@@ -1,12 +1,66 @@
 Ich möchte mich zunächst sehr herzlich bei dem Author von Viess-Data bedanken. Er hat hervorragende Arbeit geleistet, die nutzen konnte, um das Programm auf das Protokoll 300 umzustellen und einige Funktionen hinzuzufügen:
 
-* Protokoll 300 
+* Protokoll 300
 * Graph auf -20 bis 100 verschoben
 * Alle wichtigen Daten auf der Übersichtsseite
 * Schreiben der wichtigsten Codierungen, Schaltzeiten und Solltemperaturen
 * Bei Thermen mit Volumenstromsensor kann die Rücklauftemperatur berechnet werden
 * Gasverbrauch wird berechnet
+* Fenstergröße kann verändert werden, Graphgröße passt sich an
+* Automatisches Starten der Abfrageschleife mit -a Kommandozeilen-Option
 
-Ich habe alle Adressen sehr eigennützig an meine Vitodens 300W, B3HA, eingegeben, aber ich bin sicher mit wenigen Modifikationen kann Viess-Data 2.0 auch für andere Thermen verwendet werden.
+Ich habe alle Adressen und Codierungen sehr eigennützig an meine Vitodens 300W, B3HA, mit einem Heizkreis angepasst, aber ich bin sicher, mit wenigen Modifikationen kann Viess-Data 2.0 auch für andere Thermen verwendet werden.
 
-Hier eine Kurzanleitung:
+_Hier eine Kurzanleitung:_
+
+<span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
+<span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
+
+Zunächst die Steuerleiste:
+<span style="line-height: 1.5;">Ganz links der Button "Alles Speichern", braucht man nur, wenn Adressen oder Graph-Einstellungen geändert wurden.</span>
+<span style="line-height: 1.5;">Dann der Button "Alles lesen", kann benutzt werden, um ALLE Adressen zu lesen, nicht nur die, die zur Speicherung oder Anzeige selektiert sind.</span>
+<span style="line-height: 1.5;">Im nächsten Pull-Down kann man bestimmen, nach welcher Zeit ein neues Lesen der Adressen angestoßen wird.</span>
+<span style="line-height: 1.5;">Hier nun der wichtigste Button, mit dem Dreieck nach rechts. Damit stößt man das periodische Lesen über die Optolink Schnittstelle an. Man kann das auch bei Programmstart automatisieren, indem man in der Kommandozeile viessdata.exe -a angibt.</span>
+<span style="line-height: 1.5;">Im nächsten Pulldown stellt man den Vergrößerungsfaktor für den Graphen ein.</span>
+<span style="line-height: 1.5;">Die nächsten Felder sind nur zur Information, während des Auslesens.</span>
+
+Daten:
+<span style="line-height: 1.5;">Dies ist die unterste Ebene des Programms, in der angezeigt wird, welche Adressen aus der Optolink-Schnittstelle der Therme ausgelesen werden, welche Daten ankommen und wie sie interpretiert werden. Jede Adresse steht in einer Zeile.</span>
+<span style="line-height: 1.5;">Diese Tabelle würde ich zunächst nicht verändern. Jedes Häkchen und jeder Eintrag hat seinen Sinn. Wenn Sie etwas ändern, wird an anderen Stellen im Programm evtl. etwas nicht mehr richtig angezeigt oder geloggt.</span>
+<span style="line-height: 1.5;">In der ersten Spalte "Akt." kann man angeben, ob die jeweilige Adresse bei jedem Durchlauf ausgelesen werden soll oder nicht. Das ist notwendig, um z.B. die aktuellen Temperaturen im System immer aktualisiert anzuzeigen.</span>
+<span style="line-height: 1.5;">Die nächste Spalte bestimmt, ob die Daten in einer Datei gespeichert werden. Um die Daten an der Adresse im Graph anzuzeigen, muss bei "Akt." und hier der Haken gesetzt sein.</span>
+Dann kommt die Bezeichnung, die Adresse, die ausgelesenen Bytes in verschiedenen Schreibweisen, die laufende Nummer, die Anzahl der ausgelesenen Bytes, der Einheits-/Umrechenfaktor und einige andere.
+Auf der rechten Seite werden die Daten für die serielle Schnittstelle angezeigt.
+<span style="line-height: 1.5;">Bitte die Buttons unten nicht benutzen, sie leeren oder verändern die Tabelle.</span>
+Wenn Veränderungen der Tabelle notwendig werden, legen Sie vorher eine Sicherheitskopie der .xml Dateien im Verzeichnis an, damit Sie auf eine funktionierende Konfiguration zurückgreifen können.
+
+
+Übersicht:
+<span style="line-height: 1.5;">Hier werden die ausgelesenen Daten und Konfigurationsparameter angezeigt.</span>
+<span style="line-height: 1.5;">Links stehen Betriebsmodus und Solltemperaturen, in der Mitte die wichtigsten Konfigurationsparameter und ganz rechts die aktuellen Temperaturen, Brenner- und Pumpenwerte.</span>
+<span style="line-height: 1.5;">Der Betriebsmodus, die Solltemperaturen und Parameter können einfach durch Klicken in ein Feld überschrieben werden. Wichtig: Bei Verlassen des Eingabekästchens mit "Tab", Klick auf einen anderen Ort im Fenster, oder Taste "Enter", wird der geänderte Wert überprüft und wenn ok, zur Therme geschickt. Das Übernehmen des Wertes klappt nicht immer, besonders, wenn Viessdata mit Auslesen beschäftigt ist, kollidiert das Senden des geänderten Wertes eventuell mit dem Auslesen. Ich empfehle daher, mit dem Senden zu warten, bis das Auslesen abgeschlossen ist. Wurde der neue Wert gesendet, wird ein Lesen ALLER Adressen angestoßen, um zu sehen, ob der neue Wert korrekt von der Therme empfangen und gespeichert wurde. In der Steuerungsleiste gibt es den Button "Alle Werte lesen". Es schadet nichts, diesen ab und zu zu betätigen, um alle Adressen nochmals zu aktualisieren.</span>
+<span style="line-height: 1.5;">Manche Eingabefelder sind Pull-down Menüs, um nicht im Servicemanual nachsehen zu müssen, welche Werte welche Bedeutung haben, und um Fehler zu vermeiden.</span>
+<span style="line-height: 1.5;">Hier gilt Gleiches: Wert wird geschrieben, sobald Pull-down Menü losgelassen wird. Dann erst mal das Lesen aller Adressen abwarten, und überprüfen, ob die Übertragung funktioniert hat.</span>
+
+Zeitprogramme:
+<span style="line-height: 1.5;">Hier werden die aktuellen Schaltzeiten angezeigt. Nun kann man sie auch verändern, und mit dem Button Sende Tabelle an die Therme schicken. Wieder gilt hier, besser abwarten, bis das regelmäßige Lesen abgeschlossen ist, dann klappt es ohne Probleme.</span>
+
+Graph:
+<span style="line-height: 1.5;">Hier werden die periodisch gelesenen Werte graphisch angezeigt. Mit dem Pulldown Menü "Graph" in der Steuerleiste kann man die Vergrößerung der Zeitachse einstellen. Mit linke Maustaste gedrückt halten kann man den Graph recht/links verschieben. Indem man mit der Maus über den Graphen fährt, kann man an eine bestimmte Zeit fahren, dann werden in der obersten Graphzeile die entsprechenden Werte zu dieser Zeit angezeigt. Mit rechter Maustaste kann man Graphlinien ausblenden, neue Farben einstellen, etc. Wenn es beim nächsten Start wieder so angezeigt werden soll, "Alles speichern" in der Steuerleiste drücken.</span>
+
+
+Statistik:
+<span style="line-height: 1.5;">Hier werden die wichtigsten statistischen Werte errechnet und dargestellt.</span>
+<span style="line-height: 1.5;">Je nach Therme können manche Werte hier fehlen, z.B. Verbrauch kann nur berechnet werden, wenn die Therme einen Volumenstromsensor hat und der maximale Verbrauch der Therme auf der Seite Übersicht eingegeben ist.. </span>
+Hier kann auch eine ältere Wochendatendatei geöffnet werden, um sie anzuzeigen. Nicht vergessen, danach wieder auf die aktuelle Datei zu wechseln.
+In der untersten Zeile werden evtl. Programmfehlermeldungen angezeigt.
+
+
+Ich stelle zunächst keine Sourcecodes zur Verfügung, muss erst mal etwas aufräumen ;^)
+Wer Interesse an den Sourcen hat, bitte bei mir melden.
+
+Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.
+
+Viel Spass beim Loggen!
+
+P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. Optolink ist selbstgebaut mit China-USB-Seriell-Konverter. Ich greife mit TightVNC, einem exzellenten Remote-Desktop Protokoll über WLAN auf diesen Rechner zu. Es gibt Clients für Windows, und viele andere Betriebssysteme, sogar Android.
