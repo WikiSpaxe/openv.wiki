@@ -1,10 +1,10 @@
-Ich möchte mich zunächst sehr herzlich bei dem Author von Viess-Data bedanken. Er hat hervorragende Arbeit geleistet, die nutzen konnte, um das Programm auf das Protokoll 300 umzustellen und einige Funktionen hinzuzufügen:
+Ich möchte mich zunächst sehr herzlich bei dem Author von Viess-Data bedanken. Er hat hervorragende Arbeit geleistet, die ich nutzen konnte, um das Programm auf das Protokoll 300 umzustellen und einige Funktionen hinzuzufügen:
 
-* Protokoll 300
+* Protokoll 300, dadurch fehlergesicherte Übertragung zur Therme
 * Graph auf -20 bis 100 verschoben
 * Alle wichtigen Daten auf der Übersichtsseite
 * Schreiben der wichtigsten Codierungen, Schaltzeiten und Solltemperaturen
-* Bei Thermen mit Volumenstromsensor kann die Rücklauftemperatur berechnet werden
+* Bei Thermen mit Volumenstromsensor wird die Rücklauftemperatur berechnet
 * Gasverbrauch wird berechnet
 * Fenstergröße kann verändert werden, Graphgröße passt sich an
 * Automatisches Starten der Abfrageschleife mit -a Kommandozeilen-Option
@@ -33,7 +33,7 @@ Dann kommt die Bezeichnung, die Adresse, die ausgelesenen Bytes in verschiedenen
 Auf der rechten Seite werden die Daten für die serielle Schnittstelle angezeigt.
 <span style="line-height: 1.5;">Bitte die Buttons unten nicht benutzen, sie leeren oder verändern die Tabelle.</span>
 Wenn Veränderungen der Tabelle notwendig werden, legen Sie vorher eine Sicherheitskopie der .xml Dateien im Verzeichnis an, damit Sie auf eine funktionierende Konfiguration zurückgreifen können.
-
+Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C24 stehen bleiben. Bitte tragen Sie in der Zeile Volumenstrom in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
 
 Übersicht:
 <span style="line-height: 1.5;">Hier werden die ausgelesenen Daten und Konfigurationsparameter angezeigt.</span>
@@ -47,7 +47,6 @@ Zeitprogramme:
 
 Graph:
 <span style="line-height: 1.5;">Hier werden die periodisch gelesenen Werte graphisch angezeigt. Mit dem Pulldown Menü "Graph" in der Steuerleiste kann man die Vergrößerung der Zeitachse einstellen. Mit linke Maustaste gedrückt halten kann man den Graph recht/links verschieben. Indem man mit der Maus über den Graphen fährt, kann man an eine bestimmte Zeit fahren, dann werden in der obersten Graphzeile die entsprechenden Werte zu dieser Zeit angezeigt. Mit rechter Maustaste kann man Graphlinien ausblenden, neue Farben einstellen, etc. Wenn es beim nächsten Start wieder so angezeigt werden soll, "Alles speichern" in der Steuerleiste drücken.</span>
-
 
 Statistik:
 <span style="line-height: 1.5;">Hier werden die wichtigsten statistischen Werte errechnet und dargestellt.</span>
