@@ -54,6 +54,7 @@ Statistik:
 Hier kann auch eine ältere Wochendatendatei geöffnet werden, um sie anzuzeigen. Nicht vergessen, danach wieder auf die aktuelle Datei zu wechseln.
 In der untersten Zeile werden evtl. Programmfehlermeldungen angezeigt.
 
+[viessdata20.zip](files/viessdata20.zip)
 
 Ich stelle zunächst keine Sourcecodes zur Verfügung, muss erst mal etwas aufräumen ;^)
 Wer Interesse an den Sourcen hat, bitte bei mir melden.
