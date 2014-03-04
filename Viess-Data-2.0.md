@@ -8,6 +8,7 @@ Ich möchte mich zunächst sehr herzlich bei dem Author von Viess-Data bedanken.
 * Bei Thermen mit Volumenstromsensor wird die Rücklauftemperatur berechnet
 * Gasverbrauch wird berechnet
 * Fenstergröße kann verändert werden, Graphgröße passt sich an
+* Minimierung von Datenverlusten, dennoch flexible Einstellung der Abfragefrequenz
 * Automatisches Starten der Abfrageschleife mit -a Kommandozeilen-Option
 
 Ich habe alle Adressen und Codierungen sehr eigennützig an meine Vitodens 300W, B3HA, mit einem Heizkreis angepasst, aber ich bin sicher, mit wenigen Modifikationen kann Viess-Data 2.0 auch für andere Thermen verwendet werden.
