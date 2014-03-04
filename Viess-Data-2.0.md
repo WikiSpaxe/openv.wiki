@@ -63,11 +63,12 @@ In der untersten Zeile werden evtl. Programmfehlermeldungen angezeigt.
 
 [viessdata20.zip](files/viessdata20.zip)
 
-Ich stelle zunächst keine Sourcecodes zur Verfügung, muss erst mal etwas aufräumen ;^)
+Ich stelle zunächst keine Sourcecodes zur Verfügung, muss erst mal etwas aufräumen ;^)![optolink.gif](files/openv_optolink.gif)
 Wer Interesse an den Sourcen hat, bitte bei mir melden.
 
 Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.
 
 Viel Spass beim Loggen!
 
-P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. Optolink ist selbstgebaut mit China-USB-Seriell-Konverter. Ich greife mit TightVNC, einem exzellenten Remote-Desktop Protokoll über WLAN auf diesen Rechner zu. Es gibt Clients für Windows, und viele andere Betriebssysteme, sogar Android.
+P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. Optolink ist selbstgebaut mit China-USB-Seriell-Konverter. 
+Ich greife mit TightVNC, einem exzellenten Remote-Desktop Protokoll über WLAN auf diesen Rechner zu. Es gibt Clients für Windows, und viele andere Betriebssysteme, sogar Android.
