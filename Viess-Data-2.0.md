@@ -1,5 +1,6 @@
 Ich möchte mich zunächst sehr herzlich bei dem Author von Viess-Data bedanken. Er hat hervorragende Arbeit geleistet, die ich nutzen konnte, um das Programm auf das Protokoll 300 umzustellen und einige Funktionen hinzuzufügen:
 
+* Vermeidung der kryptischen Fehlermeldungen durch Fokus auf Vitodens 300W
 * Protokoll 300, dadurch fehlergesicherte Übertragung zur Therme
 * Graph auf -20 bis 100 verschoben
 * Alle wichtigen Daten auf der Übersichtsseite
@@ -15,6 +16,7 @@ _Hier eine Kurzanleitung:_
 
 <span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
 <span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
+
 
 Zunächst die Steuerleiste:
 <span style="line-height: 1.5;">Ganz links der Button "Alles Speichern", braucht man nur, wenn Adressen oder Graph-Einstellungen geändert wurden.</span>
