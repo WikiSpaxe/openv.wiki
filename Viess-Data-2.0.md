@@ -18,6 +18,7 @@ _Hier eine Kurzanleitung:_
 <span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
 <span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
 
+![Uebersicht.GIF](files/Uebersicht.GIF)
 
 Zunächst die Steuerleiste:
 <span style="line-height: 1.5;">Ganz links der Button "Alles Speichern", braucht man nur, wenn Adressen oder Graph-Einstellungen geändert wurden.</span>
@@ -50,6 +51,9 @@ Zeitprogramme:
 
 Graph:
 <span style="line-height: 1.5;">Hier werden die periodisch gelesenen Werte graphisch angezeigt. Mit dem Pulldown Menü "Graph" in der Steuerleiste kann man die Vergrößerung der Zeitachse einstellen. Mit linke Maustaste gedrückt halten kann man den Graph recht/links verschieben. Indem man mit der Maus über den Graphen fährt, kann man an eine bestimmte Zeit fahren, dann werden in der obersten Graphzeile die entsprechenden Werte zu dieser Zeit angezeigt. Mit rechter Maustaste kann man Graphlinien ausblenden, neue Farben einstellen, etc. Wenn es beim nächsten Start wieder so angezeigt werden soll, "Alles speichern" in der Steuerleiste drücken.</span>
+
+![Graph.GIF](files/Graph.GIF)
+
 
 Statistik:
 <span style="line-height: 1.5;">Hier werden die wichtigsten statistischen Werte errechnet und dargestellt.</span>
