@@ -72,5 +72,5 @@ Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefah
 
 Viel Spass beim Loggen!
 
-P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. [Optolink ist selbstgebaut mit China-USB-Seriell-Konverter](Bauanleitung-3.3V-TTL).
+P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. Optolink ist selbstgebaut mit China-USB-Seriell-Konverter, Schaltplan, wie [hier im Wiki](Bauanleitung-3.3V-TTL), nur sieht mein Aufbau etwas anders aus, siehe Bild nebenan.
 Ich greife mit TightVNC, einem exzellenten Remote-Desktop Protokoll über WLAN auf diesen Rechner zu. Es gibt Clients für Windows, und viele andere Betriebssysteme, sogar Android.
