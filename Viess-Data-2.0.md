@@ -62,12 +62,22 @@ Statistik:
 Hier kann auch eine ältere Wochendatendatei geöffnet werden, um sie anzuzeigen. Nicht vergessen, danach wieder auf die aktuelle Datei zu wechseln.
 In der untersten Zeile werden evtl. Programmfehlermeldungen angezeigt.
 
+Basis Version 2.0:
+
 [viessdata20.zip](files/viessdata20.zip)
 
 
+Version 2.01:
+
+[viessdata201.zip](files/viessdata201.zip)
+
 ![optolink.gif](files/openv_optolink.gif)
-Ich stelle zunächst keine Sourcecodes zur Verfügung, muss erst mal etwas aufräumen ;^)
-Wer Interesse an den Sourcen hat, bitte bei mir melden.
+- Sourcecodes inbegriffen
+- Dateien für Vitodens 300W Therme ohne Volumenstromsensor inbegriffen
+- Fehler bei Abfragefrequenz-Pulldown beseitigt
+- Falscher Skalierungsfaktor bei Brennerleistung bei nicht-englischer Ländereinstellung berichtigt
+
+
 
 Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.
 
