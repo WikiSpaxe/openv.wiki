@@ -25,6 +25,7 @@ Zunächst die Steuerleiste:
 <span style="line-height: 1.5;">Dann der Button "Alles lesen", kann benutzt werden, um ALLE Adressen zu lesen, nicht nur die, die zur Speicherung oder Anzeige selektiert sind.</span>
 <span style="line-height: 1.5;">Im nächsten Pull-Down kann man bestimmen, nach welcher Zeit ein neues Lesen der Adressen angestoßen wird.</span>
 <span style="line-height: 1.5;">Hier nun der wichtigste Button, mit dem Dreieck nach rechts. Damit stößt man das periodische Lesen über die Optolink Schnittstelle an. Man kann das auch bei Programmstart automatisieren, indem man in der Kommandozeile viessdata.exe -a angibt.</span>
+<span style="line-height: 1.5;">Das nächste Feld ist grün, wenn gerade über Optolink abgefragt wird, sonst rot.</span>
 <span style="line-height: 1.5;">Im nächsten Pulldown stellt man den Vergrößerungsfaktor für den Graphen ein.</span>
 <span style="line-height: 1.5;">Die nächsten Felder sind nur zur Information, während des Auslesens.</span>
 
