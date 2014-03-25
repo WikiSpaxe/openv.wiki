@@ -89,4 +89,5 @@ OK
 
 
 Bei mir läuft das übrigens auf einem RaspberryPi. Wobei ich mir inzwischen vielleicht lieber mal dieses Beaglebone Teil ansehen würde.
-![paspi-vito.jpg](files/paspi-vito.jpg)
+<span style="display: block; text-align: center;">![paspi-vito.jpg](files/paspi-vito.jpg)![heatcontrol-echtzeit-anon.jpg](files/heatcontrol-echtzeit-anon.jpg)</span><span style="display: block; text-align: center;">![heatcontrol-heizung-anon.jpg](files/heatcontrol-heizung-anon.jpg)
+</span>
