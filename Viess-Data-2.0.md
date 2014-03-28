@@ -58,7 +58,7 @@ Graph:
 
 Statistik:
 <span style="line-height: 1.5;">Hier werden die wichtigsten statistischen Werte errechnet und dargestellt.</span>
-<span style="line-height: 1.5;">Je nach Therme können manche Werte hier fehlen, z.B. Verbrauch kann nur berechnet werden, wenn die Therme einen Volumenstromsensor hat und der maximale Verbrauch der Therme auf der Seite Übersicht eingegeben ist.. </span>
+<span style="line-height: 1.5;">Je nach Therme können manche Werte hier fehlen, z.B. Verbrauch kann nur berechnet werden, wenn der maximale Verbrauch der Therme auf der Seite Übersicht korrekt eingegeben ist.. </span>
 Hier kann auch eine ältere Wochendatendatei geöffnet werden, um sie anzuzeigen. Nicht vergessen, danach wieder auf die aktuelle Datei zu wechseln.
 In der untersten Zeile werden evtl. Programmfehlermeldungen angezeigt.
 
@@ -77,6 +77,15 @@ Version 2.01:
 - Fehler bei Abfragefrequenz-Pulldown beseitigt
 - Falscher Skalierungsfaktor bei Brennerleistung bei nicht-englischer Ländereinstellung berichtigt
 
+
+Version 2.02:
+
+
+- Bugfix: Letzter Datenpunkt wird jetzt korrekt gelesen
+- Bugfix: Min. und max. Temperatur auf der Statistikseite wird nun richtig berechnet
+- Datenpunkte wurden überarbeitet und zur Verbesserung der Übersichtlichkeit nach Adresse sortiert
+- Raumtemperatur für HK1 der Vitotrol kann jetzt auf der Seite Übersicht angezeigt werden
+- Frostschutzmodus wird nun aus Therme ausgelesen
 
 
 Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.
