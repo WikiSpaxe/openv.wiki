@@ -81,10 +81,11 @@ Version 2.01:
 Version 2.02:
 
 
+
 - Bugfix: Letzter Datenpunkt wird jetzt korrekt gelesen
 - Bugfix: Min. und max. Temperatur auf der Statistikseite wird nun richtig berechnet
 - Datenpunkte wurden überarbeitet und zur Verbesserung der Übersichtlichkeit nach Adresse sortiert
-- Raumtemperatur für HK1 der Vitotrol kann jetzt auf der Seite Übersicht angezeigt werden
+- Raumtemperatur HK1 der Vitotrol kann jetzt auf der Seite Übersicht angezeigt und als Graph angezeigt werden
 - Frostschutzmodus wird nun aus Therme ausgelesen
 
 
