@@ -71,7 +71,6 @@ Version 2.01:
 
 [viessdata201.zip](files/viessdata201.zip)
 
-![optolink.gif](files/openv_optolink.gif)
 - Sourcecodes inbegriffen
 - Dateien für Vitodens 300W Therme ohne Volumenstromsensor inbegriffen
 - Fehler bei Abfragefrequenz-Pulldown beseitigt
@@ -79,17 +78,15 @@ Version 2.01:
 
 
 Version 2.02:
+![optolink.gif](files/openv_optolink.gif)
 
 [Viessdata202.zip](files/Viessdata202.zip)
-
 - Bugfix: Letzter Datenpunkt wird jetzt korrekt gelesen
 - Bugfix: Min. und max. Temperatur auf der Statistikseite wird nun richtig berechnet
 - Datenpunkte wurden überarbeitet und zur Verbesserung der Übersichtlichkeit nach Adresse sortiert
 - Raumtemperatur HK1 der Vitotrol kann jetzt auf der Seite Übersicht angezeigt und als Graph angezeigt werden
 - Frostschutzmodus wird nun aus Therme ausgelesen
-
-
-Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.
+<span style="line-height: 1.5;">Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.</span>
 
 Viel Spass beim Loggen!
 
