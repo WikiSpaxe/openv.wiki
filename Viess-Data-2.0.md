@@ -79,7 +79,6 @@ Version 2.01:
 
 Version 2.02:
 ![optolink.gif](files/openv_optolink.gif)
-
 [Viessdata202.zip](files/Viessdata202.zip)
 
 - Bugfix: Letzter Datenpunkt wird jetzt korrekt gelesen
