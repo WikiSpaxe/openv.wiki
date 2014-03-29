@@ -78,8 +78,8 @@ Version 2.01:
 
 
 Version 2.02:
-![optolink.gif](files/openv_optolink.gif)
 [Viessdata202.zip](files/Viessdata202.zip)
+![optolink.gif](files/openv_optolink.gif)
 
 - Bugfix: Letzter Datenpunkt wird jetzt korrekt gelesen
 - Bugfix: Min. und max. Temperatur auf der Statistikseite wird nun richtig berechnet
@@ -88,9 +88,7 @@ Version 2.02:
 - Frostschutzmodus wird nun aus Therme ausgelesen
 - Übersichtsseite überarbeitet
 
-
 <span style="line-height: 1.5;">Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.</span>
-
 Viel Spass beim Loggen!
 
 P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. [Optolink ist selbstgebaut mit China-USB-Seriell-Konverter](Bauanleitung-3.3V-TTL), Schaltplan, wie [hier im Wiki](files/opto_usb.png), siehe Bild nebenan.
