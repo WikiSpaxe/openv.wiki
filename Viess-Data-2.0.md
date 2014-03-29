@@ -80,7 +80,7 @@ Version 2.01:
 
 Version 2.02:
 
-
+[Viessdata202.zip](files/Viessdata202.zip)
 
 - Bugfix: Letzter Datenpunkt wird jetzt korrekt gelesen
 - Bugfix: Min. und max. Temperatur auf der Statistikseite wird nun richtig berechnet
