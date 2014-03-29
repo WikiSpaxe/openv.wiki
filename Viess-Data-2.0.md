@@ -87,6 +87,7 @@ Version 2.02:
 - Datenpunkte wurden überarbeitet und zur Verbesserung der Übersichtlichkeit nach Adresse sortiert
 - Raumtemperatur HK1 der Vitotrol kann jetzt auf der Seite Übersicht angezeigt und als Graph angezeigt werden
 - Frostschutzmodus wird nun aus Therme ausgelesen
+- Übersichtsseite überarbeitet
 
 
 <span style="line-height: 1.5;">Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.</span>
