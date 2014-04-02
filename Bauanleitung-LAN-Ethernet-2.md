@@ -17,5 +17,6 @@ Die Platine wird nach links unter die Schiebetür geschoben und anschließend di
 Dadurch ist ein super Halt gewährleistet.
 ![Vitodens_200-2.JPG](files/Vitodens_200-2.JPG)
 
+ 
 Hier nochmal ein Bild der Anlage.
 ![Vitodens_200-1.JPG](files/Vitodens_200-1.JPG)
