@@ -1,8 +1,8 @@
 Basierend auf der "[Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)" habe ich noch etwas angepasst.
 
 ![Schaltplan.png](files/Schaltplan.png)
-  1. Ich direkt ein 3V Steckernetzteil verwendet
-  1. Die Empfangsseite etwas angepasst. Signale waren damit störungsfrei. Besonders für meinen zusätzlichen SystaAqua II-Empfänger.
+  1. Ich verwende direkt ein 3V Steckernetzteil
+  1. Die Empfangsseite wurde etwas angepasst. Signale waren damit störungsfrei. Besonders für mit meinen zusätzlichen SystaAqua II-Empfänger.
 
 ![Viessmann-Systa-Interface-4.JPG](files/Viessmann-Systa-Interface-4.JPG) ![Viessmann-Systa-Interface-5.JPG](files/Viessmann-Systa-Interface-5.JPG)
 Für diese Wiki ist natürlich nur die linke Seite (Viessmann) interessant.
