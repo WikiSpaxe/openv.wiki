@@ -574,12 +574,160 @@ COMMENT:"\l"
 Vielen Dank an Vitoopen für den Anfang - wollte da seit Wochen schon ran
 Gruß [user:warmup](user:warmup)
 
+### 9. Daten in MySQL speichern 
+
+Die Speicherung der Daten in einer MySQL-Datenbank ist nicht Raspberry PI spezifisch und kann natürlich auch auf anderen Rechnern/Geräten genutzt werden.
+
+#### 9.1 Installation von MySQL 
+
+Installation der Datenbank:
+```notranslate
+
+sudo apt-get install mysql-server
+
+```
+
+Um auf die Daten in der Datenbank später auch per PHP zugreifen zu können muss noch das MySQL-PHP-Modul installiert werden:
+```notranslate
+
+sudo apt-get install php5-mysql
+
+```
+
+
+#### 9.2 Tabellen anlegen 
+
+Die Tabellenstrukturen sind nur Beispiele und müssen ggf. je nach "*commands*" angepaßt werden falls zusätzliche oder weniger Werte gespeichert werden sollen:
+
+Tabellenstruktur für Tabelle **brenner**
+```
+
+CREATE TABLE IF NOT EXISTS `brenner` (
+   `timestamp` datetime NOT NULL,
+   `brennerstarts` float NOT NULL,
+   `brennerstunden` float NOT NULL,
+   `brennerstatus` int(11) NOT NULL,
+   KEY `timestamp` (`timestamp`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+```
+
+
+Tabellenstruktur für Tabelle **solar**
+```
+
+CREATE TABLE IF NOT EXISTS `solar` (
+   `timestamp` datetime NOT NULL,
+   `solarstunden` float NOT NULL,
+   `solarleistung` float NOT NULL,
+   `solarpumpe` int(11) NOT NULL,
+   KEY `timestamp` (`timestamp`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+```
+
+
+Tabellenstruktur für Tabelle **temperaturen**
+```
+
+CREATE TABLE IF NOT EXISTS `temperaturen` (
+   `timestamp` datetime NOT NULL,
+   `aussentemperatur` float NOT NULL,
+   `warmwasser` float NOT NULL,
+   `speicher_unten` float NOT NULL,
+   `kollektor` float NOT NULL,
+   `vorlaufsolltemperaturM2` float NOT NULL,
+   KEY `timestamp` (`timestamp`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+```
+
+
+Tabellenstruktur für Tabelle **snapshot**
+```
+
+CREATE TABLE IF NOT EXISTS `snapshot` (
+   `timestamp` datetime NOT NULL,
+   `brennerstatus` float NOT NULL,
+   `brennerstarts` float NOT NULL,
+   `brennerstunden` float NOT NULL,
+   `solarstunden` float NOT NULL,
+   `solarleistung` float NOT NULL,
+   `aussentemperatur` float NOT NULL,
+   `warmwasser` float NOT NULL,
+   `speicher_unten` float NOT NULL,
+   `kollektor` float NOT NULL,
+   `kesseltemperatur` float NOT NULL,
+   `vorlauftemperaturM2` float NOT NULL,
+   `vorlaufsolltemperaturM2` float NOT NULL,
+   `raumsolltemperaturM1` float NOT NULL,
+   `raumsolltemperaturM2` float NOT NULL,
+   `raumsolltemperaturredM1` float NOT NULL,
+   `raumsolltemperaturredM2` float NOT NULL,
+   `warmwassersoll` float NOT NULL,
+   `kesseltemperatursoll` float NOT NULL,
+   `pumpestatusM1` float NOT NULL,
+   `pumpestatusSP` float NOT NULL,
+   `pumpestatussolar` float NOT NULL,
+   `statusstoerung` varchar(100) CHARACTER SET latin1 COLLATE latin1_german1_ci NOT NULL,
+   `systemzeit` varchar(100) CHARACTER SET latin1 COLLATE latin1_german1_ci NOT NULL,
+   `error0` varchar(500) CHARACTER SET latin1 COLLATE latin1_german1_ci NOT NULL,
+   `BetriebArt` varchar(20) NOT NULL,
+   `BetriebArtM2` varchar(20) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+```
+
+<span style="color: #dd0000;">Die snapshot-Tabelle soll im Beispiel keine Historie enthalten, sondern immer nur eine Zeile mit den alle zwei Minuten ausgelesen Werten.</span>
+<span style="color: #dd0000;">Das hat sich nach ein paar Monaten Betrieb als sinnvoll erwiesen, da der Raspberry doch ganz schön ackern muss um aus einer Tabelle mit > 150.000 Zeilen (und wachsend) die aktuellen Werte auf einer Webseite anzuzeigen.</span>
+
+#### 9.3 Daten von vcontrold in MySQL-Datenbank speichern 
+
+Das Speichern der Daten in der MySQL-Datenbank setzt dort an, wo auch die Daten in der rrdb geschrieben werden wie unter 8.2 beschrieben.
+Anstatt, oder auch _zusätzlich_ zu der Speicherung in der rrdb was mit dem Aufruf
+```
+
+update vito.rrd N:$1:$2:$3:$4:$5:$6:$7:$8:$9:$10:$11:$12:$13:$14:$15:$16
+
+```
+
+geschieht, sind dür die Speicherung der Daten in einer MySQL-Datenbank folgende Zeilen an das Ende der TPL-Datei einzufügen.
+Dazu wird der Aufruf des Kommandozeilentools “mysql” welches bei der Installation der Datenbank enthalten ist genutzt.
+In dem Befehl sind <passwort>, <dbname> und <benutzer> durch die entsprechenden Werte zu ersetzen.
+```
+
+mysql --user=<benutzer> --password=<passwort> <dbname> -e "INSERT INTO temperaturen (timestamp, aussentemperatur, warmwasser, kollektor, speicher_unten, vorlaufsolltemperaturM2)  values (CURRENT_TIMESTAMP,$1,$2,$4,$5,$13);"
+
+```
+
+```
+
+mysql --user=<benutzer> --password=<passwort> <dbname> -e "INSERT INTO solar (timestamp, solarstunden, solarleistung) values (CURRENT_TIMESTAMP,$9,$10);"
+
+```
+
+```
+
+mysql --user=<benutzer> --password=<passwort> <dbname> -e "INSERT INTO brenner (timestamp, brennerstarts, brennerstunden, brennerstatus) values (CURRENT_TIMESTAMP,$6,$7,IFNULL('$19',0));"
+
+```
+
+
+Die letzte SQL-Befehl ist, wie oben bei der Tabellenstruktur der Tabelle "snapshot" schon beschrieben eine Besonderheit, da anstelle des INSERT ein UPDATE vorgenommen wird.
+```
+
+mysql --user=<benutzer> --password=<benutzer> <dbname> -e "UPDATE snapshot SET timestamp=CURRENT_TIMESTAMP, aussentemperatur=$1, warmwasser=$2, kollektor=$4, speicher_unten=$5, solarstunden=$9, solarleistung=$10, brennerstarts=$6, brennerstunden=$7, kesseltemperatur=$12, vorlauftemperaturM2=$13, vorlaufsolltemperaturM2=$14, raumsolltemperaturM1=$15, raumsolltemperaturM2=$16, raumsolltemperaturredM1=$17, raumsolltemperaturredM2=$18, brennerstatus=IFNULL('$19',0), warmwassersoll=$20, kesseltemperatursoll=$21, pumpestatusM1='$22', pumpestatussp='$23', pumpestatussolar='$24', statusstoerung='$R25', systemzeit='', error0='$R27', BetriebArt='$R29', BetriebArtM2='$R30';"
+
+```
+
+
+Gruß [user:diefenbecker](user:diefenbecker)
+
 ----
 TODO:
 
 * <span style="line-height: 1.5;">Webserver auf dem Raspberry Pi mit Website zur Darstellung der Daten</span>
 * <span style="line-height: 1.5;">Auswertung mit munin</span>
-* <span style="line-height: 1.5;">Messdaten in Datenbank speichern</span>
 * <span style="line-height: 1.5;">...</span>
 
 Bei Bedarf kann diese Anleitung von jedermann erweitert werden.
