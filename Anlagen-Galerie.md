@@ -53,4 +53,5 @@ ID = 20CM, Protokoll 300 | Viessmann Optolink USB | Pythonscript - learning by d
 Remote Desktop mit TightVNC | HP Netbook |   |   |   |
 | OVRalf | 21218 | Vitodens200 with Vitotronic 200 (HO1), Protokoll 300 | Lan-Ethernet | IP-Symcon with adapted scripts from [Coyote](http://www.ip-symcon.de/forum/threads/8810-Abfrage-amp-Steuerung-von-Viessmann-Heizungen) | Thinkpad Z61t | only local | [Anlage](Bauanleitung-LAN-Ethernet-2#Anlage) |   |
 | deathrattle | 52152 | Vitocal 300 G / Vitotronic 200 (W01B) | Forum RS-232 Optolink | vcontrold | Raspberry Pi B | work in progress |   |   |
+| stevestrong | 81739 | Vitocal 300-A + Vitotronic 200 (WO1B) | Forum RS232 Optolink | Self-made js/php/cron-scripts for Apache/PHP/sqlLite running on a FB7240 | HLK-RM04 WiFi-UART module communicating with FB7240 (TCP/IP) | not public |   |   |
 
