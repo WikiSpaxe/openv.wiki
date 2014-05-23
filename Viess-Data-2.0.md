@@ -18,9 +18,10 @@ _Hier eine Kurzanleitung:_
 <span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
 <span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
 
-![Uebersicht.GIF](files/Uebersicht.GIF)
+![viessdata203.gif](files/openv_viessdata203.gif)
 
-Zunächst die Steuerleiste:
+
+<span style="line-height: 1.5;">Zunächst die Steuerleiste:</span>
 <span style="line-height: 1.5;">Ganz links der Button "Alles Speichern", braucht man nur, wenn Adressen oder Graph-Einstellungen geändert wurden.</span>
 <span style="line-height: 1.5;">Dann der Button "Alles lesen", kann benutzt werden, um ALLE Adressen zu lesen, nicht nur die, die zur Speicherung oder Anzeige selektiert sind.</span>
 <span style="line-height: 1.5;">Im nächsten Pull-Down kann man bestimmen, nach welcher Zeit ein neues Lesen der Adressen angestoßen wird.</span>
