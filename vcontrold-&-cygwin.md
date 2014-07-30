@@ -73,7 +73,12 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
 Vitotronic 200 VScotHO1
 
-
+[30072014_vito.zip](files/30072014_vito.zip)
+Stand 30.07.2014 update von vito.xml - Set-Befehle und Get-Befehle für
+KA6 Erweiterte Sparschaltung
+KA7 Mischersparfunktion
+KA8 Heizkreis mit Mischer M2 bewirkt Anforderung auf interne Umwälzpumpe
+eingefügt
 
 [14012013vito.zip](files/14012013vito.zip)
 Stand 14.01.2013 update von vito.xml - Set-Befehle und Get-Befehle für FAund FB M2 eingefügt
