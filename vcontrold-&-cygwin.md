@@ -2,7 +2,13 @@
 **An dieser Stelle ein ganz herzliches Dankeschön in die Schweiz! Ohne die Hilfe mit den Adressen wäre mancher zusätzliche Abend versaut gewesen ;-)**
 
 Offene / zu prüfende Punkte in rot.
-**<span style="color: #008000;">Stand 14.01.2013 ceteris paribus</span>**
+**<span style="color: #008000;">Stand 30.07.2014 ceteris paribus</span>**
+**<span style="color: #008000;">30.07.2014</span>**
+
+**<span style="color: #008000;">30.07.2014 update von vito.xml - Set-Befehle und Get-Befehle für KA6 und KA7 und KA8 eingefügt</span>**
+KA6 Erweiterte Sparschaltung
+KA7 Mischersparfunktion
+KA8 Heizkreis mit Mischer M2 bewirkt Anforderung auf interne Umwälzpumpe
 
 **<span style="color: #008000;">14.01.2013 </span>****<span style="color: #008000;">update von vito.xml - Set-Befehle und Get-Befehle für FA und FB M2 eingefügt</span>**
 **getKFAM2 setKFAM2 "**KFA_KonfiUeberhoehungVTSollM2" 0-50%
