@@ -72,6 +72,9 @@ Der Standardpfad für diese Dateien ist der Ordner, in dem auch die vcontrold.ex
 (getestet bei Vitotronic 200 VScotHO1und Vitotronic 200KW1)
 Achtung richtiges Device muss in vcontrold.xml manuell gesetzt werden, Voreinstellung derzeit 20CB =
 Vitotronic 200 VScotHO1
+
+
+
 [14012013vito.zip](files/14012013vito.zip)
 Stand 14.01.2013 update von vito.xml - Set-Befehle und Get-Befehle für FAund FB M2 eingefügt
 **getKFAM2 setKFAM2 "**KFA_KonfiUeberhoehungVTSollM2" 0-50%
