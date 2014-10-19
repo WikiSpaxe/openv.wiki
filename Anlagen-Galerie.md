@@ -22,7 +22,7 @@ Mac OS X | Sheevaplug
 512MB DRAM | [Link](http://newgate.radio-do.de/munin/radio-do.de/newgate.radio-do.de/index.html#heizung) | user guest
 pw vitoopen |
 | diefenbecker | 65510 | VScotHO1, 20CB | USB optical link adapter from the forum | Debian Linux
-vcontrold, RRDB, munin + PHP interface | RaspberryPI, Model B | [Link](http://bubux.dyndns.org/) |   |
+vcontrold, RRDB, munin + PHP interface | RaspberryPI, Model B | [Link zum Blog](http://blog.bubux.de/) |   |
 | mlorch | 70186 | Vitotronic 200KW4 | USB interface | Ubuntu vcontrold | Ubuntu Server auf Acer 340 | work in progress |   |
 | hei-ing | 71032 | (1) Vitodens 300-W
 (2) Vitosolic 200 | (1) USB Optical Link Adapter from the forum
