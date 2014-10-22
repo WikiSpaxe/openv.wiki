@@ -18,7 +18,7 @@ _Hier eine Kurzanleitung:_
 <span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
 <span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
 
-![viessdata203.gif](files/openv_viessdata203.gif)
+![Viessdata204.GIF](files/Viessdata204.GIF)
 
 
 <span style="line-height: 1.5;">Zunächst die Steuerleiste:</span>
@@ -97,6 +97,16 @@ Version 2.03:
 - Indikatoren zeigen aktive Sparschaltungen an
 
 ![optolink.gif](files/openv_optolink.gif)
+
+Version 2.04:
+[Viessdata204.zip](files/Viessdata204.zip)
+
+- Korrektur der Anzeige für aktive Sparschaltung HK-Pumpe. Diese ist nämlich abhängig von der aktuellen Soll-Raumtemperatur
+- Anzeige der aktuellen Soll-Raumtemperatur
+- Party- und Spar-Betrieb können nun auf der Übersicht-Seite aktiviert und deaktiviert werden
+- Diverse Änderungen von Texten
+- Kleinere Bug-Fixes und Änderungen in der Daten-Adresstabelle
+
 
 <span style="line-height: 1.5;">Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.</span>
 Viel Spass beim Loggen!
