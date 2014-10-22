@@ -18,7 +18,7 @@ _Hier eine Kurzanleitung:_
 <span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
 <span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
 
-![Viessdata204.GIF](files/Viessdata204.GIF)
+![Viessdata204.JPG](files/Viessdata204.JPG)
 
 
 <span style="line-height: 1.5;">Zunächst die Steuerleiste:</span>
