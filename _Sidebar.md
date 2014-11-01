@@ -24,7 +24,7 @@
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
 * [Viess-Data](Viess-Data)
-<span style="color: #0000ff;">**Windows "Daemon"**</span>
+**[Windows "Daemon"](Windows-Software)**
 * [vcontrold "lite"](openv_vcontrold-lite)
 * [vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
