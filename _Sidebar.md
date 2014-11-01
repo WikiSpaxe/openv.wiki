@@ -1,10 +1,9 @@
 **[Einführung](home)**
-**[Motivation](Motivation)**
 **[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
-* [Adapter Eigenbauschaltungen](Adapter-Eigenbau)
+* [Adapter Eigenbau](Adapter-Eigenbau)
 * [Bauanleitung RS232](Bauanleitung)
 * [Bauanleitung USB](Bauanleitung-USB)
-* [LAN-Ethernet & USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
+* [LAN/USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
 * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 * [Bauanleitung LEGO](Bauanleitung-LEGO)™
@@ -31,13 +30,13 @@
 * [vcontrold](vcontrold)
 * [Konfig vcontrold](vcontrold.xml)
 * [vclient](vclient)
-* [Datenauswertung mit RRDB](Datenauswertung-mit-RRDB)
+* [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
 * [Hinweise XML Konfig](Voraussetzungen)
 * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 * [vconnect](vconnect)
 * [ViTalk](ViTalk)
-**[embedded Linux Systeme](embedded-Linux-Systeme)**
+**[Embedded Linux Systeme](embedded-Linux-Systeme)**
 * [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
@@ -45,7 +44,6 @@
 * [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
 * [KM-Bus Interface](KM-Bus-Interface)
 **[AVR-LAN-Interface](AVR-LAN-Interface)**
-
 **[Anlagen Galerie](Anlagen-Galerie)**
-
+**[Motivation](Motivation)**
 **[Links](Links)**
