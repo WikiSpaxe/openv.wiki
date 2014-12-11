@@ -22,7 +22,7 @@
 * [RS232 Test / VitoTest](RS232-Test)
 * [voIdent](voIdent)
 * [VitoGraph](VitoGraph)
-* [Viess-Data](Viess-Data)
+* [Viess-Data](Viess-Data), [Viess-Data 2.0](viess-data-2.0)
 **[Windows "Daemon"](Windows-Software)**
 * [vcontrold "lite"](openv_vcontrold-lite)
 * [vcontrold & cygwin](vcontrold-&-cygwin)
