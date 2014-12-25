@@ -55,6 +55,7 @@ mit Vitotronic 200 (HO1) | GWG2004: Gas-Brennwert-Wandgerät mit witterungsgefü
 | VBC700_AW | 2047 | 300,KW | Vitocal 300-A mit WPR 300 | Reversible Luft/Wasser Wärmepumpe mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
 | VBC700_BW_WW | 2046 |   | Vitocal 300-G mit WPR 300 | Sole/Wasser-Wärmepume mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
 | V200WO1 | 2048 |   | Vitocal 222 / 242 G mit Vitotronic 200 (WO1) Vitocal 333 / 343 G mit Vitotronic 200 (WO1) | Wärmepumen-Kompaktgerät mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
+| VBC702-BW | 2048 | 300,KW | Vitocal 2xx-G / 3xx-G mit Vitotronic 200 (Typ WO1B) | Sole/Wasser-Wärmepume mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
 |   | 204B | 300, KW | Vitocal 333 G | evtl. ist das die VBC702-AW - <span style="color: #ff5f00;">könnte das bitte jemand verifizieren? </span>
 <span style="color: #00ff00;">Es steht BWT331 aus "type" und</span><span style="color: #00ff19;"> ID 204B - EXTID 0403 aus voIdent.</span> |
 | VBC702-AW |   |   | Vitocal 2xx-G / 3xx-G mit Vitotronic 200 (WO1) | Sole/Wasser-Wärmepume mit witterungsgeführter Regelung für 1 Heizkreis ohne Mischer und bis zu 2 Heizkreise mit Mischer |
