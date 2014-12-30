@@ -35,7 +35,7 @@ usage: vclient --host <ip> --port <port> [--command <command1,command2,..>] [--c
 
 ## Template Modus 
 Im Template Modus (-t) wird ein Template eingelesen und die dort enthaltenen Variablen ersetzt. Die Ausgabe erfolgt dann auf stdout.
-Damt ist es einfach möglich, die Messwerte der Heizung auszulesen und direkt in eine Datenbank zu schreiben.
+Damit ist es einfach möglich, die Messwerte der Heizung auszulesen und direkt in eine Datenbank zu schreiben.
 
 | **Variable** | **Funktion** |
 |----|----|
@@ -57,7 +57,7 @@ INSERT INTO messwerte values (CURRENT_DATE,$1,$2);
 Aufruf:
 ```
 
-./vclient -h 127.0.0.1:1234 -t sql.tmpl -c gettempA,gettempWW
+./vclient -h 127.0.0.1:1234 -t sql.tmpl -c getTempA,getTempWWist
 INSERT INTO messwerte values (CURRENT_DATE,-2.600000,54.299999);
 
 
@@ -68,12 +68,12 @@ Diese Werte können nun direkt über ein DB-cli in die Datenbank geschrieben wer
 Die Ausgabe von stderr sollte dafür umgeleitet werden:
 ```
 
-./vclient -h 127.0.0.1:1234 -t sql.tmpl -c gettempA,gettempWW 2>/dev/null  |mysql -D vito
+./vclient -h 127.0.0.1:1234 -t sql.tmpl -c getTempA,getTempWWist 2>/dev/null  |mysql -D vito
 
 ```
 
 Dies lässt sich mitt der Option -x noch eleganter lösen.
-Der generierte Output wird in die angegebene Dateu geschrieben und diese wird anschließend ausgeführt. Der Return Wert von vclient wird vom Return Wert des generierten Scriptes übernommen.
+Der generierte Output wird in die angegebene Datei geschrieben und diese wird anschließend ausgeführt. Der Return Wert von vclient wird vom Return Wert des generierten Scriptes übernommen.
 ```
 
 cat sh-example.tmpl
@@ -85,19 +85,19 @@ echo "rrdb Update machen wir mit: update \$db N:$1:$2"
 ```
 
 Der \ bewirkt, dass die Variable nicht betrachtet wird.
-Nun setzen wir auf Shell Ebene die Variable $db und führen vlient mit dem Schalter -x aus:
+Nun setzen wir auf Shell Ebene die Variable $db und führen vclient mit dem Schalter -x aus:
 ```
 
 export db='VITODB'
 
-./vclient -h 127.0.0.1:1234 -c gettempA,gettempWW -t sh-example.tmpl -x sh-example.sh
+./vclient -h 127.0.0.1:1234 -c getTempA,getTempWWist -t sh-example.tmpl -x sh-example.sh
 Das ist ein Beispiel eines ausfuehrbaren Scriptes
 Kommando 1: gettempA Kommando 2: gettempWW
 rrdb Update machen wir mit: update VITODB N:-2.600000:54.299999
 
 ```
 
-Um Kommunikationsfehler mit der Anlage auszuwerten (z.B. ein vclient Prozess loggt zyklisch Messdaten, in dieser Zeit blockiert ein anderer Client die Kommunikation mit der Schnittstelle), sollte die Fehlervariable des ersten lesenden Befehls abgefangen und ausgwertet werden.
+Um Kommunikationsfehler mit der Anlage auszuwerten (z.B. ein vclient Prozess loggt zyklisch Messdaten, in dieser Zeit blockiert ein anderer Client die Kommunikation mit der Schnittstelle), sollte die Fehlervariable des ersten lesenden Befehls abgefangen und ausgewertet werden.
 Beispiel:
 ```
 
@@ -114,4 +114,4 @@ fi
 
 Wird nun die Verarbeitung im *else* Zweig eingebaut, so stellt man sicher, dass Fehler nicht zu falsch geloggten Daten führen.
 
-**Ein ausführliches Beispiel zur Visualisierung der Daten mit der RRDB (Round Ronin Database) ist [hier](Datenauswertung-mit-RRDB) beschrieben.**
+**Ein ausführliches Beispiel zur Visualisierung der Daten mit der RRDB (Round Robin Database) ist [hier](Datenauswertung-mit-RRDB) beschrieben.**
