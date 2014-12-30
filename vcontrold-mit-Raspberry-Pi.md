@@ -37,7 +37,7 @@ Nach dem ersten Start mit der neu aufgesetzten SD Karte die übliche Einstellung
 * <span style="line-height: 1.5;">Tastaturlayout und Zeitzone anpassen</span>
 * <span style="line-height: 1.5;">Filesystem expandieren (Neustart nötig)</span>
 
-Beim Neustart wird das Filesystem erweitert, so dass die gesamte Grösse der SD Karte genutzt wird.
+Beim Neustart wird das Filesystem erweitert, so dass die gesamte Größe der SD Karte genutzt wird.
 Ein Neustart kann auf der Kommandozeile jederzeit mit "sudo shutdown –r now" gemacht werden.
 Vor dem Ausschalten muss mit "sudo shutdown –h now" das System sauber heruntergefahren werden. Sonst kann es passieren, dass das System nicht mehr hochfährt und auch die Daten nicht wiederhergestellt werden können (Einmaliges Backup des neuen Image und regelmässiges Backup der Daten sind wichtig).
 
@@ -108,7 +108,7 @@ Wenn alles erfolgreich durchgeführt wurde, dann sind die ausführbaren Dateien 
 vcontrold und vclient sind in /usr/local/bin kopiert worden und deshalb von überall her ausführbar
 
 ### 4. Schnittstelle prüfen 
-Den Optolink Adapter anschliessen und mit lsusb prüfen, ob er erkannt worden ist, z.B:
+Den Optolink Adapter anschließen und mit lsusb prüfen, ob er erkannt worden ist, z.B.:
 ```
 
 pi@raspberrypi ~/openv/vcontrold-code/vcontrold $ lsusb
@@ -132,7 +132,7 @@ usb 1-1.3.1: FTDI USB Serial Device converter now attached to ttyUSB0
 ```
 
 ===4.1 Schnittellenbenennung (optional)=== 
-Sollten mehrere Adapter am PI hängen (also beispielsweise auch eine oder zwei zum Auslesen des Stromzählers), werden diese beim Reboot nicht zwangsläufig in der gleichen Reihenfolge durchnummiert. Hierfür ist es wichtig dem Adapter einen eindeutigen Namen zuzuweisen:
+Sollten mehrere Adapter am PI hängen (also beispielsweise auch eine oder zwei zum Auslesen des Stromzählers), werden diese beim Reboot nicht zwangsläufig in der gleichen Reihenfolge durchnummeriert. Hierfür ist es wichtig dem Adapter einen eindeutigen Namen zuzuweisen:
 
 Ausfindig machen der ID_SERIAL_SHORT
 ```
@@ -394,13 +394,14 @@ Startup script registrieren:
 ```
 
 cd /etc/init.d/
+sudo chmod u+x vcontrol
 sudo update-rc.d vcontrol start 99 2 3 4 5 . stop 99 0 1 6 .
 
 ```
 
 
 ### 7. Test 
-Wenn die obigen Schritte erfolgreich durchgeführt wurden, dann ist nach Aufruf von "/etc/init.d/vcontrol start" der vcontrold-Server bereit.
+Wenn die obigen Schritte erfolgreich durchgeführt wurden, dann ist nach Aufruf von "sudo /etc/init.d/vcontrol start" der vcontrold-Server bereit.
 
 Am besten wird das System einmal neu gestartet, damit man sicher ist, dass alles funktioniert.
 Es empfiehlt sich, alle Dateien, welche man für das System angepasst hat auf dem Arbeits-PC zu sichern.
@@ -597,7 +598,7 @@ sudo apt-get install php5-mysql
 
 #### 9.2 Tabellen anlegen 
 
-Die Tabellenstrukturen sind nur Beispiele und müssen ggf. je nach "*commands*" angepaßt werden falls zusätzliche oder weniger Werte gespeichert werden sollen:
+Die Tabellenstrukturen sind nur Beispiele und müssen ggf. je nach "*commands*" angepasst werden falls zusätzliche oder weniger Werte gespeichert werden sollen:
 
 Tabellenstruktur für Tabelle **brenner**
 ```
@@ -731,3 +732,4 @@ TODO:
 * <span style="line-height: 1.5;">...</span>
 
 Bei Bedarf kann diese Anleitung von jedermann erweitert werden.
+<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: 6922.5px; width: 1px;"><span style="font-family: "Times New Roman"; font-size: 12pt;">durchnummeriert</span></span>
