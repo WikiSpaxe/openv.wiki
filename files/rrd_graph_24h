@@ -1,0 +1,42 @@
+#!/bin/bash
+rrdtool graph /home/pi/rrd/Vito_24h.png -c MGRID#333333 \
+-x MINUTE:30:MINUTE:30:HOUR:2:0:%X -y 1:10 --start now-24h --end now -a PNG --width 1000 --height 500 --title 'Temperaturverlauf' \
+DEF:AT=/mnt/pi/rrd/vito.rrd:AT:AVERAGE \
+LINE1:AT#000000:"AT" \
+DEF:VorlaufSekundaer=/mnt/pi/rrd/vito.rrd:VorlaufSekundaer:AVERAGE \
+LINE1:VorlaufSekundaer#FF0000:"VL Sekundaer" \
+DEF:RuecklaufSekundaer=/mnt/pi/rrd/vito.rrd:RuecklaufSekundaer:AVERAGE \
+LINE1:RuecklaufSekundaer#0000FF:"RL Sekundaer" \
+DEF:WW-Temp=/mnt/pi/rrd/vito.rrd:WW-Temp:AVERAGE \
+LINE1:WW-Temp#5555FF:"WW-Temp" \
+DEF:VorlaufSollHK1=/mnt/pi/rrd/vito.rrd:VorlaufSollHK1:AVERAGE \
+LINE1:VorlaufSollHK1#AAAA00:"VorlaufSollHK1" \
+DEF:NLOAD=/mnt/pi/rrd/vito.rrd:NLOAD:AVERAGE \
+CDEF:NLOADH=NLOAD,12.7,/,5,* \
+LINE1:NLOADH#707070:"NLOAD":dashes=2,2 \
+DEF:Temp=/home/pi/rrd/temp.rrd:Temp1:AVERAGE \
+CDEF:Temp1=Temp,10,/ \
+LINE1:Temp1#55FF55:"Temperature":dashes=2,6 \
+DEF:Humid=/home/pi/rrd/temp.rrd:Humid1:AVERAGE \
+CDEF:Humid1=Humid,10,/ \
+LINE1:Humid1#5555FF:"Humidity":dashes=2,6 
+# DEF:LZVerdichterStufe1=/home/pi/rrd/vito.rrd:LZVerdichterStufe1:AVERAGE \
+# VDEF:LZVerd1Min=LZVerdichterStufe1,MINIMUM \
+# CDEF:LZVerd1H=LZVerdichterStufe1,LZVerd1Min,-,6,* \
+# LINE1:LZVerd1H#00FF00:"Verd1":dashes=3,2,1,2 \
+# DEF:LZVerdichterStufe2=/home/pi/rrd/vito.rrd:LZVerdichterStufe2:AVERAGE \
+# VDEF:LZVerd2Min=LZVerdichterStufe2,MINIMUM \
+# CDEF:LZVerd2H=LZVerdichterStufe2,LZVerd2Min,-,6,* \
+# LINE1:LZVerd2H#00FF44:"Verd2":dashes=3,2,1,2,1,2 \
+# DEF:LZVerdichterStufe3=/home/pi/rrd/vito.rrd:LZVerdichterStufe3:AVERAGE \
+# VDEF:LZVerd3Min=LZVerdichterStufe3,MINIMUM \
+# CDEF:LZVerd3H=LZVerdichterStufe3,LZVerd3Min,-,6,* \
+# LINE1:LZVerd3H#00FF88:"Verd3":dashes=3,2,1,2,1,2,1,2 \
+# DEF:LZVerdichterStufe4=/home/pi/rrd/vito.rrd:LZVerdichterStufe4:AVERAGE \
+# VDEF:LZVerd4Min=LZVerdichterStufe4,MINIMUM \
+# CDEF:LZVerd4H=LZVerdichterStufe4,LZVerd4Min,-,6,* \
+# LINE1:LZVerd4H#00FFBB:"Verd4":dashes=3,2,1,2,1,2,1,2,1,2 \
+# DEF:LZVerdichterStufe5=/home/pi/rrd/vito.rrd:LZVerdichterStufe5:AVERAGE \
+# VDEF:LZVerd5Min=LZVerdichterStufe5,MINIMUM \
+# CDEF:LZVerd5H=LZVerdichterStufe5,LZVerd5Min,-,6,* \
+# LINE1:LZVerd5H#00FFFF:"Verd5":dashes=3,2,1,2,1,2,1,2,1,2,1,2 
