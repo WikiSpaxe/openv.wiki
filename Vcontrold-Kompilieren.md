@@ -129,7 +129,7 @@ sudo apt-get install automake subversion build-essential libxml2-dev
 
 Danach geht es wie bereits oben beschrieben weiter. Eine Diskussion dazu findet Ihr [hier im Wiki](61965966).
 
-Für alle die Probleme beim kompilieren haben hier die Executables für ein Raspberry Pi - Whezzy 
+Für alle die Probleme beim kompilieren haben hier die Executables für ein Raspberry Pi - Whezzy
 [vcontrold_r53_pi_whezzy.zip](files/vcontrold_r53_pi_whezzy.zip)
 
 ## Weitere Hinweise: 
@@ -140,3 +140,5 @@ Benötigt wird die libxml2.
 Ab Revision 11 lässt sich die Software auch auf FreeBSD und einem Macintosh mit OS X 10.6 übersetzen. Dazu reicht es auf OS X das generische Makefile oder das XCode Projekt zu benutzen. Unter FreeBSD muss der Pfad für die libxml2 auf /usr/local angepasst werden.
 
 Ab Revision 19 wird auch OS X 10.7 und 10.8 unterstützt. Wenn es mit dem XCode Projekt nicht auf Anhieb klappt, meldet Euch bei User fnobis.
+## Binaries für OpenWrt 
+Auf [GitHub](https://github.com/probonopd/vcontrold-for-openwrt) gibt es einen Feed (Makefile) und Binaries für OpenWrt.
