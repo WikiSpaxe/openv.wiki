@@ -7,7 +7,7 @@ Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclie
 
 Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **[SVN](http://sourceforge.net/p/vcontrold/code/HEAD/tree/)**
 Eine Anleitung zum Kompilieren findet man [hier.](Vcontrold-Kompilieren)
-
+Auf [GitHub](https://github.com/probonopd/vcontrold-for-openwrt) gibt es einen Feed (Makefile) und Binaries für OpenWrt.
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
@@ -15,8 +15,6 @@ Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 Der Standardpfad für diese Dateien ist /etc/vcontrold.
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
-
-
 
 Aufruf:
 vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n] [-i] [-g]
