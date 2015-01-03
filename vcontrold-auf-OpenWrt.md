@@ -35,25 +35,7 @@ opkg install kmod-usb-serial-pl2303
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Als nächstes muss sichergestellt werden, dass das richtige Gerät ausgewählt ist, wie <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><device ID="2098"/></span> für eine Vitotronic 200 KW 2.</span></span>
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">**Wichtiger Sicherheitshinweis:** Wenn die Heizungsanlage nicht aus dem gesamten LAN erreichbar sein soll, ist die Zeile entfernen <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><allow ip='192.168.1.0/24'/></span> zu entfernen.</span></span>
-<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Nun <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;">/etc/init.d/vcontrold disable</span> aufrufen und das <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;">/etc/init.d/vcontrold</span> Init-Skript bearbeiten, da das mitgelieferte nicht auf OpenWrt funktioniert:</span></span>
-```
-
-#!/bin/sh /etc/rc.common
-
-START=90
-DAEMON=/usr/sbin/vcontrold
-
-start() {
-        service_start $DAEMON
-}
-
-stop() {
-        service_stop $DAEMON
-}
-
-```
-
-<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Danach kann vcontrold gestartet werden:</span></span>
+<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Nun kann vcontrold zum Autostart eingestellt und gestartet werden:</span></span>
 ```
 
 /etc/init.d/vcontrold enable
@@ -61,7 +43,9 @@ stop() {
 
 ```
 
+<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Dadurch wird beim Booten wird vcontrold automatisch gestartet.</span></span>
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Schließlich können Befehle an die Viessmann Heizung geschickt und Antworten empfangen werden:</span></span>
+
 ```
 
 root@OpenWrt:~# vclient -h 127.0.0.1:3002 -c getTempA
@@ -70,3 +54,14 @@ getTempA:
 
 ```
 
+
+## <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 1.75em;"><span class="notranslate">Graphische Oberfläche</span></span> 
+
+<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Eine graphische Benutzeroberfläche für OpenWrt ist in der Entwicklung. Sie befindet sich im OpenWrt Administrations-Bereich unter "Heizung". Aktuell ist sie auf die Vitotronic 200 KW 2 hartcodiert und kann lediglich Daten auslesen, nicht schreiben.</span></span>
+
+
+<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span style="color: #4183c4; text-decoration: none;">![luci gui](https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)(@https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)</span></span>
+
+## <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 1.75em;"><span style="color: #4183c4; text-decoration: none;"> </span><span class="notranslate">Hilfe</span></span> 
+
+<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Bei Fragen oder Wünschen bitte ein [Issue](https://github.com/probonopd/vcontrold-for-openwrt/issues) auf GitHub öffnen.</span></span>
