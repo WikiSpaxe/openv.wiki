@@ -29,6 +29,10 @@ Synology DSM 3.2-1944 | Marvell Kirkwood | ARMv5te | 88F6180 | [cs08q1armel](htt
 [alternate_FW](http://synology.itolosa.com/) |
 | TP-Link [TL-MR3020](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | [OpenWRT (trunk)](http://wiki.openwrt.org/toh/tp-link/tl-mr3020) | Atheros AR7240 | ARM?? |   |   | 400 | 4 | 32 | <span class="notrans">1x2.0</span> | - | <span class="notrans">1x 100</span> | b/g/n | ??? | €35 | [Bucht](http://www.ebay.de/sch/i.html) [Zone](http://www.amazon.de/s/ref=nb_sb_noss)
 [Shop](http://www.google.de/search) [Pixels](http://www.google.de/search) [Web](http://www.google.de/search) |
-| [OpenWRT kompatible Geräte](http://wiki.openwrt.org/toh/start) |   |   |   |   |   |   |   |   |   |   |   |   |   |   | [HeisePreis](http://www.heise.de/preisvergleich/) |
+| TP-Link [TL-WR710N](http://wiki.openwrt.org/toh/tp-link/tl-wr710n) | OpenWrt
+14.07
+Barrier Breaker | Atheros AR9331 | <span style="display: block; text-align: center;">ar71xx</span> | AR9331 | [ar71xx](https://github.com/probonopd/vcontrold-for-openwrt/releases) | <span style="display: block; text-align: right;">400</span> | <span style="display: block; text-align: right;">8</span> | <span style="display: block; text-align: right;">32</span> | <span style="display: block; text-align: center;">1x2.0</span> | <span style="display: block; text-align: center;">WLAN, Ethernet</span> | 1x 100 | <span style="display: block; text-align: center;">b/g/n</span> | [working](https://github.com/probonopd/vcontrold-for-openwrt) | €23 | [HeisePreis](http://www.heise.de/preisvergleich/tp-link-tl-wr710n-a944471.html) |
+| [OpenWRT kompatible Geräte](http://wiki.openwrt.org/toh/start) | OpenWrt 14.07
+Barrier Breaker |   |   |   | [ar71xx, kirkwood, lantiq, ramips_24kec](https://github.com/probonopd/vcontrold-for-openwrt/releases) |   | 8 |   |   |   |   |   |   |   | [HeisePreis](http://www.heise.de/preisvergleich/) |
 
 [1]: Ehemals 5€ bei Pollin. Inzwischen Ausverkauft.
