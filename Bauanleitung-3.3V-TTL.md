@@ -1,5 +1,5 @@
 **Ziel**
-* Anschluss einer Vitotronic 200 KW 2 an ein **NAS/Homeserver** ("Server", hier: [iomega iConnect mit Debian](http://www.congenio.de/infos/iconnect.html), kostet 50 EUR und braucht unter 5W Strom, könnte aber auch z.B. eine Fritz!Box sein) und darüber ans Internet
+* Anschluss einer Vitotronic 200 KW 2 an ein **NAS/Homeserver** ("Server", hier: [iomega iConnect mit Debian](http://www.congenio.de/infos/iconnect.html), kostet 50 EUR und braucht unter 5W Strom, könnte aber auch z.B. eine Fritz!Box sein) (Update 01/2015: Läuft jetzt auf einem [TP-Link TL-WR710N mit OpenWrt](http://wiki.openwrt.org/toh/tp-link/tl-wr710n); kostet 25 EUR und braucht unter 2W Strom) und darüber ans Internet
 * Visualisierung der Daten mit <span style="background-color: initial;">[cosm.com](http://cosm.com)</span>
 * Überbrückung von ca. **50 Metern** zwischen Heizung und Server
 * **Keine Stromversorgung** (gesamte Schaltung soll vom Server mit Strom versorgt werden)
