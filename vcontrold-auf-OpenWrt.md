@@ -13,22 +13,23 @@
 * <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">1x 170 tie-Punkt-Circuit-Test Steckbrett (eBay/China unter 2 EUR frei Haus)</span></span>
 * <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">1x PL2303HX USB-RS232-TTL-Umsetzer (die meisten arbeiten mit 5V, eBay/China unter 2 EUR frei Haus)</span></span>
 * <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Verbindungsdrähte</span></span>
-<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span style="color: #4183c4; text-decoration: none;">![opto_usb](https://cloud.githubusercontent.com/assets/2480569/5601516/441d5e36-9304-11e4-82c3-bec1304da5fc.png)(@https://cloud.githubusercontent.com/assets/2480569/5601516/441d5e36-9304-11e4-82c3-bec1304da5fc.png)</span></span>
+<span style="color: #4183c4; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px; text-decoration: none;">![opto_usb](https://cloud.githubusercontent.com/assets/2480569/5601516/441d5e36-9304-11e4-82c3-bec1304da5fc.png)(@https://cloud.githubusercontent.com/assets/2480569/5601516/441d5e36-9304-11e4-82c3-bec1304da5fc.png)</span>
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Ich habe einen 330 Ohm Widerstand statt des 100 Ohm Widerstands auf dem Bild verwendet. Falls mit 5 V statt 3,3 V gearbeitet wird (einige PL2303HX Adapter haben nur einen 5V-Pin), dann sollten drei 15k-Ohm Widerstände anstatt der drei 10k-Ohm-Widerstände auf dem Bild verwerndet werden (noch nicht verifiziert).</span></span>
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Als nächstes muss der USB-Seriell-Adapter-Treiber auf dem OpenWrt System installiert werden. Für Prolific-basierte Adapter wie dem PL2303HX geht dies mit</span></span>
 ```
 
-<span style="background-color: #f7f7f7; color: #333333; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><span style="background-color: transparent; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace;">opkg update ; opkg install kmod-usb-serial-pl2303</span></span>
+opkg update
+opkg install kmod-usb-serial-pl2303
 
 ```
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Nun wird <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;">/etc/vcontrold/vcontrold.xml</span> bearbeitet, so dass der richtige serielle Anschluss verwendet wird. Falls nur ein USB-Seriell-Adapter am OpenWrt-System angeschlossen ist, ist dies in der Regel <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;">/dev/ttyUSB0</span>:</span></span>
 ```
 
-<span style="background-color: #f7f7f7; color: #333333; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><span style="background-color: transparent; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace;"><serial>
+<serial>
     <tty>/dev/ttyUSB0</tty>
-</serial></span></span>
+</serial>
 
 ```
 
@@ -37,7 +38,7 @@
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Nun <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;">/etc/init.d/vcontrold disable</span> aufrufen und das <span style="background-color: rgba(0,0,0,0.0392157); font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;">/etc/init.d/vcontrold</span> Init-Skript bearbeiten, da das mitgelieferte nicht auf OpenWrt funktioniert:</span></span>
 ```
 
-<span style="background-color: #f7f7f7; color: #333333; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><span style="background-color: transparent; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace;">#!/bin/sh /etc/rc.common
+#!/bin/sh /etc/rc.common
 
 START=90
 DAEMON=/usr/sbin/vcontrold
@@ -48,24 +49,24 @@ start() {
 
 stop() {
         service_stop $DAEMON
-}</span></span>
+}
 
 ```
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Danach kann vcontrold gestartet werden:</span></span>
 ```
 
-<span style="background-color: #f7f7f7; color: #333333; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><span style="background-color: transparent; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace;">/etc/init.d/vcontrold enable
-/etc/init.d/vcontrold restart</span></span>
+/etc/init.d/vcontrold enable
+/etc/init.d/vcontrold restart
 
 ```
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Schließlich können Befehle an die Viessmann Heizung geschickt und Antworten empfangen werden:</span></span>
 ```
 
-<span style="background-color: #f7f7f7; color: #333333; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace; font-size: 14px;"><span style="background-color: transparent; font-family: Consolas,'Liberation Mono',Menlo,Courier,monospace;">root@OpenWrt:~# vclient -h 127.0.0.1:3002 -c getTempA
+root@OpenWrt:~# vclient -h 127.0.0.1:3002 -c getTempA
 getTempA:
-2.600000 Grad Celsius</span> </span>
+2.600000 Grad Celsius
 
 ```
 
