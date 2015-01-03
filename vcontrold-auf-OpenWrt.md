@@ -59,9 +59,8 @@ getTempA:
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Eine graphische Benutzeroberfläche für OpenWrt ist in der Entwicklung. Sie befindet sich im OpenWrt Administrations-Bereich unter "Heizung". Aktuell ist sie auf die Vitotronic 200 KW 2 hartcodiert und kann lediglich Daten auslesen, nicht schreiben.</span></span>
 
+<span style="color: #4183c4; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px; text-decoration: none;">![luci gui](https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)(@https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)</span>
 
-<span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span style="color: #4183c4; text-decoration: none;">![luci gui](https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)(@https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)</span></span>
-
-## <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 1.75em;"><span style="color: #4183c4; text-decoration: none;"> </span><span class="notranslate">Hilfe</span></span> 
+## <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 1.75em;"><span class="notranslate">Hilfe</span></span> 
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Bei Fragen oder Wünschen bitte ein [Issue](https://github.com/probonopd/vcontrold-for-openwrt/issues) auf GitHub öffnen.</span></span>
