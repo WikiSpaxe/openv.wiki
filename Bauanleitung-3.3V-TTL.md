@@ -54,6 +54,8 @@ Infrarot-LED und Infrarot-Fototransistor werden in die Aussparungen in der Viess
 Die Schaltung selbst entspricht dem unteren Teil der [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet), lediglich alles was mit Ethernet und der 3,3V-Versorgungsspannung zu tun hat wurde weggelassen bzw. wird vom USB to 3.3 V Serial Adapter übernommen (eingespart wurden die Bauteile Lantronix, Netzteil, LM2937ET-3.3, 100nF, 100uF, 4k7, Lochrasterplatine, Gehäuse).
 
 **Software**
+Software für OpenWrt auf 
+[https://github.com/probonopd/vcontrold-for-openwrt](https://github.com/probonopd/vcontrold-for-openwrt/issues)
 Auf dem Server läuft ein Skript, das alle 10 Minuten den entsprechenden Port des USB-Hubs mit Strom versorgt (der
 USB to 3.3 V Serial Adapter leuchtet dann rot), die relevanten Daten aus der Vitotronic ausliest, den Strom wieder abschaltet (Strom sparen) und dann die Daten zwecks graphischer Auswertung zu [cosm.com](http://cosm.com) schickt.
 Das Ergebnis sieht dann z.B. so aus:
