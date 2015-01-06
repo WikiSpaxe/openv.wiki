@@ -52,6 +52,8 @@ Infrarot-LED und Infrarot-Fototransistor werden in die Aussparungen in der Viess
 
 ![c78dcd5c-95a5-11e4-8e85-4c21cc175d70.jpg](https://cloud.githubusercontent.com/assets/2480569/5628327/c78dcd5c-95a5-11e4-8e85-4c21cc175d70.jpg)
 
+![d56e61c6-95a4-11e4-920e-d2d1d3ea9ee5.jpg](https://cloud.githubusercontent.com/assets/2480569/5628244/d56e61c6-95a4-11e4-920e-d2d1d3ea9ee5.jpg)
+
 **Schaltung**
 Die Schaltung selbst entspricht dem unteren Teil der [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet), lediglich alles was mit Ethernet und der 3,3V-Versorgungsspannung zu tun hat wurde weggelassen bzw. wird vom USB to 3.3 V Serial Adapter übernommen (eingespart wurden die Bauteile Lantronix, Netzteil, LM2937ET-3.3, 100nF, 100uF, 4k7, Lochrasterplatine, Gehäuse).
 
