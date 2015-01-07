@@ -109,6 +109,13 @@ Version 2.04:
 - Kleinere Bug-Fixes und Änderungen in der Daten-Adresstabelle
 
 
+Version 2.05:
+[Viessdata205.zip](files/Viessdata205.zip)
+
+- Kleinere Bugfixes, z.B. korrekte Darstellung von negativen Außentemperaturen
+
+
+
 <span style="line-height: 1.5;">Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.</span>
 Viel Spass beim Loggen!
 
