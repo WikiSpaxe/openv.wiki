@@ -40,6 +40,7 @@ Auf der rechten Seite werden die Daten für die serielle Schnittstelle angezeigt
 <span style="line-height: 1.5;">Bitte die Buttons unten nicht benutzen, sie leeren oder verändern die Tabelle.</span>
 Wenn Veränderungen der Tabelle notwendig werden, legen Sie vorher eine Sicherheitskopie der .xml Dateien im Verzeichnis an, damit Sie auf eine funktionierende Konfiguration zurückgreifen können.
 Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C24 stehen bleiben. Bitte tragen Sie in der Zeile Volumenstrom in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
+Alle Datenpunkte und zugehörigen Informationen werden in der Datei vito_DP.xml abgespeichert. Sollen neue Adressen ausgelesen werden, einfach die Datei vito_DP.xml mit einem Texteditor erweitern.
 
 Übersicht:
 <span style="line-height: 1.5;">Hier werden die ausgelesenen Daten und Konfigurationsparameter in verständlicher und übersichtlicher Form angezeigt.</span>
@@ -54,6 +55,7 @@ Zeitprogramme:
 
 Graph:
 <span style="line-height: 1.5;">Hier werden die periodisch gelesenen Werte graphisch angezeigt. Mit dem Pulldown Menü "Graph" in der Steuerleiste kann man die Vergrößerung der Zeitachse einstellen. Mit linke Maustaste gedrückt halten kann man den Graph recht/links verschieben. Indem man mit der Maus über den Graphen fährt, kann man an eine bestimmte Zeit fahren, dann werden in der obersten Graphzeile die entsprechenden Werte zu dieser Zeit angezeigt. Mit rechter Maustaste kann man Graphlinien ausblenden, neue Farben einstellen, etc. Wenn es beim nächsten Start wieder so angezeigt werden soll, "Alles speichern" in der Steuerleiste drücken.</span>
+<span style="line-height: 1.5;">Alle im Graph dargestellten Datenpunkte werden in der Datei vito_Config.xml abgespeichert. Soll die Reihenfolge geändert werden oder neue Datenpunkte im Graph dargestellt werden, einfach vito_Config.xml mit einem Texteditor erweitern. Beachte: Weitere analoge Daten, wie Temperaturen sollten _vor_ den digitalen Datenpunkten, z.B. Zirkupumpe ein/aus, eingefügt werden.</span>
 
 ![Graph.GIF](files/Graph.GIF)
 
