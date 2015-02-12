@@ -12,8 +12,8 @@ Für das KW2 und GWG Protokoll sind schon etliche Befehle definiert worden (sieh
 
 Eine **Auswertung** der Messwerte mit Hilfe von **RRDB** hist [hier ](Datenauswertung-mit-RRDB)beschrieben.
 
-
-
 **VIESSualize** - Datenauswertung per Weboberfläche (PHP/mySQL)
+
+Ein anderer [blog](http://blog.bubux.de/) zeigt auch eine PHP / mySQL Implementierung.
 
 [OpenV4J](https://sourceforge.net/projects/openv4j/) - eine in Java geschriebene Software zum Loggen via Optolink. Sourcen unter freier Lizenz, leider keine Entwickleraktivität seit 2 Jahren.
