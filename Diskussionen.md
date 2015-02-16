@@ -17,7 +17,7 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 [Bauanleitung LEGO](Bauanleitung-LEGO) |
 | Protokolle | [300](Protokoll-300) |
 | Geräte |   |
-| [Adressen](Adressen) |   |
+| [Adressen](Adressen) | [Vito-Masterdateien](Vorschlag__Vito-Masterdateien) |
 | Windows-Software | [v-control](v-control)
 [v-commDLL](v-commDLL)
 [VitoGraph](VitoGraph)
