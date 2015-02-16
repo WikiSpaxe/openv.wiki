@@ -15,7 +15,7 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 [Bauanleitung LEGO](Bauanleitung-LEGO) |
 | Protokolle | [300](Protokoll-300) |
-| Geräte | keine Diskussionen |
+| Geräte | - |
 | Adressen | [Adressen](Adressen) |
 | Windows-Software | [v-control](v-control)
 [v-commDLL](v-commDLL)
@@ -32,4 +32,7 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 [vconnect](vconnect)
 [ViTalk](ViTalk) |
+| [Embedded Linux Systeme](embedded-Linux-Systeme) | [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
+[Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2) |
+| [Links](Links) | (ein Thema, das wohl irrtümlich hier gelandet ist) |
 
