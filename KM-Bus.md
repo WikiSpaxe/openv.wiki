@@ -61,7 +61,9 @@ Der Slave sendet durch Änderung der Stromaufnahme.
 Für den M-Bus (und damit auch für die elektrische Schnittstelle des KM-Bus) gibt es spezielle Bausteine, z.B. [TSS721A](http://www.ti.com/product/tss721a)
 
 
-Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 8 Datenbit, gerade Parität, 1 Stopp-Bit)
+Kommuniziert wird auf dem KM-Bus mit 12008E1 (1200 bps, 1, Start-Bit (low), 8 Datenbit, gerade Parität, 1 Stopp-Bit (high))
+Die Kommunikation entspricht der des M-Bus. Hier gibt es eine gute Doku mit erläuternden Bildern: 
+[http://www.m-bus.com/files/w4a21021.pdf](http://www.m-bus.com/files/w4a21021.pdf)
 
 
 ----
