@@ -8,6 +8,7 @@
 * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 * [Bauanleitung LEGO](Bauanleitung-LEGO)™
+* [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
