@@ -55,4 +55,6 @@ Remote Desktop mit TightVNC | HP Netbook |   |   |   |
 | deathrattle | 52152 | Vitocal 300 G / Vitotronic 200 (W01B) | Forum RS-232 Optolink | vcontrold | Raspberry Pi B | work in progress |   |   |
 | stevestrong | 81739 | Vitocal 300-A / Vitotronic 200 (WO1B) | Forum RS232 Optolink | Self-made js/php/cron-scripts for Apache/PHP/sqlLite running on a FB7240 | HLK-RM04 WiFi-UART module communicating with FB7240 (TCP/IP) | not public |   |   |
 | kauer_jr | 61209 | Vitocal 200-S (AWS-AC201.B13) | Forum USB Optolink | vcontrold, vclient | Ubuntu 14.04 Server Intel Core2Duo |   |   |   |   |
+| heat7 | 09224 | VScotHO1, ID=20CB; Protokoll 300 | Optolink | vcontrol, vclient, rrdtool, lighttpd, php, fusioncharts, freeboard,
+Angstrom Linux | beaglebone | privat web site |   |   |   |
 
