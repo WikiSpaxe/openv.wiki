@@ -41,7 +41,7 @@ approx 7W | [Link](http://brainhunter.dyndns.org/cacti/graph_view.php) | Image L
 | NeillHog | 87484 | <span style="color: #333333; font-family: Verdana; font-size: 12px; vertical-align: baseline;">Vitodens 200-W (type: WB2B) / VScotHO1 (ID = 20CB, protocol = KW)</span> | Viessmann Optolink RS232 | vcontrold, VCLIENT, visualization with php and mySQL. | Zotac ZBOX nano running
 Ubuntu 12.04.1 | [www.hogarth.de / heating](http://www.hogarth.de/heating/) | [Description](http://hogarth.de/heating/data.php) (English) |
 | sweMon | Sweden | Vitocal 333G, (BWT 331) | Forum USB Optolink | VConnect + rrdtool | Raspberry Pi B | soon |   |
-| [smbunn](mailto:smbunn@orcon.net.nz) | F-81170
+| [smbunn](mailto:smbunn@orcon.net.nz) | FR-81170
 France | Vitotronic 200KW2, Vitola 200 | Forum USB Optolink | vcontrold, vclient, apache2, munin | Raspberry Pi, Rev. B | Working, vito.xml and vcontrold.xml in English [Graphs](http://smbunn.redirectme.net/munin) XML files available on GitHub | [Viessmann-Control (github)](https://github.com/smbunn/Viessmann-Control/commit/c89472a963843d2c63cef6cc00010e2a701493eb) |
 | andyyyy1 | A-8322 | Vitocal 222-G | Forum USB Optolink | PHP application from mimax on a Win-based Apache with MySQL DB | Homeserver Win7 |   |   |
 | miracoolix_VScotHO1 | 931 | Vitodens 300 (VScotHO1, ID=20CB; Protokoll 300) | Forum USB Optolink | debian wheezy (raspbian) mit vcontrold, vclient, rrdtools, cron, Shellscripts | Raspberry Pi Model B | [Beschreibung](http://energy.michaelpucher.net/cms/) | Siehe auch meine wiki Profilseite |
@@ -57,6 +57,6 @@ Remote Desktop mit TightVNC | HP Netbook |   |   |   |
 | kauer_jr | 61209 | Vitocal 200-S (AWS-AC201.B13) | Forum USB Optolink | vcontrold, vclient | Ubuntu 14.04 Server Intel Core2Duo |   |   |   |   |
 | heat7 | 09224 | VScotHO1, ID=20CB; Protokoll 300 | Optolink | vcontrol, vclient, rrdtool, lighttpd, php, fusioncharts, freeboard,
 Angstrom Linux | beaglebone | privat web site |   |   |   |
-| mqu31 | F-31270 | Vitodens 222-W, Vitotronic 200H01B** | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) first snapshot ; work in progress. |   |   |
+| mqu31 | FR-31270 | Vitodens 222-W, Vitotronic 200H01B** | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) first snapshot ; work in progress. |   |   |
 |   |   |   |   |   |   |   |   |   |   |
 
