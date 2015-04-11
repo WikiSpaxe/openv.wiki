@@ -57,6 +57,7 @@ Remote Desktop mit TightVNC | HP Netbook |   |   |   |
 | kauer_jr | 61209 | Vitocal 200-S (AWS-AC201.B13) | Forum USB Optolink | vcontrold, vclient | Ubuntu 14.04 Server Intel Core2Duo |   |   |   |   |
 | heat7 | 09224 | VScotHO1, ID=20CB; Protokoll 300 | Optolink | vcontrol, vclient, rrdtool, lighttpd, php, fusioncharts, freeboard,
 Angstrom Linux | beaglebone | privat web site |   |   |   |
-| mqu31 | FR-31270 | Vitodens 222-W, Vitotronic 200H01B** | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) first snapshot ; work in progress. |   |   |
+| mqu31 | FR-31270 | Vitodens 222-W, Vitotronic 200H01B, 
+<span style="background-color: #ffffff;">VScotHO1, 20CB</span> | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) first snapshot ; work in progress. |   |   |
 |   |   |   |   |   |   |   |   |   |   |
 
