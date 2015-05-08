@@ -15,7 +15,8 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 [Bauanleitung RS232](Bauanleitung)
 [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 [Bauanleitung LEGO](Bauanleitung-LEGO) |
-| Protokolle | [300](Protokoll-300) |
+| Protokolle | [GWG](Protokoll-GWG)
+[300](Protokoll-300) |
 | Geräte |   |
 | [Adressen](Adressen) | [Vito-Masterdateien](Vorschlag__Vito-Masterdateien) |
 | Windows-Software | [v-control](v-control)
@@ -35,5 +36,6 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 [ViTalk](ViTalk) |
 | [Embedded Linux Systeme](embedded-Linux-Systeme) | [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
 [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2) |
+| KM-Bus | [KM-Bus Interface](KM-Bus-Interface) |
 | [Links](Links) | (ein Thema, das wohl irrtümlich hier gelandet ist) |
 
