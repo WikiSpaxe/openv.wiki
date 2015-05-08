@@ -13,6 +13,7 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 |----|----|
 | <span style="line-height: 1.5;">[Optolink-Schnittstelle](Die-Optolink-Schnittstelle)</span> | <span style="line-height: 1.5;">[Adapter Eigenbau](Adapter-Eigenbau)</span>
 [Bauanleitung RS232](Bauanleitung)
+[Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 [Bauanleitung LEGO](Bauanleitung-LEGO) |
 | Protokolle | [GWG](Protokoll-GWG)
