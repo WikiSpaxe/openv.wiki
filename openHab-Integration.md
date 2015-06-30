@@ -10,7 +10,7 @@ Eine Übersicht über die Gesamtarchitektur bietet folgedes Bild:
 
 # Funktionsweise 
 
-Das Programm vMon liest die Daten über das vControl Telnet Interface aus und schreibt sie über das REST Interface an openHAB. Über den commands Befehl werden beim Start von vMon alle möglichen Kommandos abgefragt und dann zyklisch aufgerufen. Die Ergebnisse werden dann als REST-Post eine beliebige REST-Schnittstelle gesendet.Die Ressource - im Falle von OpenHAB das Item - heißt dabei so wie das vcontrold Kommando. 
+Das Programm vMon liest die Daten über das vControl Telnet Interface aus und schreibt sie über das REST Interface an openHAB. Über den commands Befehl werden beim Start von vMon alle möglichen Kommandos abgefragt und dann zyklisch aufgerufen. Die Ergebnisse werden dann als REST-Post eine beliebige REST-Schnittstelle gesendet.Die Ressource - im Falle von OpenHAB das Item - heißt dabei so wie das vcontrold Kommando.
 
 ## Ablauf 
 
@@ -29,22 +29,25 @@ Der Ablauf kann also so aussehen:
 ===Items=== 
 In Openhab werden für die einzelnen Temperatur-Werte sog. Items angelegt. Dafür gibt es eine eigene config Datei, in diesem Fall vMon.items:
 
-[code format=php](code-format=php)
+```
+
 Number getTempKist "Kessel ist [%.1f °C]" <temperature>
 Number getTempA "Aussen [%.1f °C]" <temperature>
 <span style="line-height: 1.5;">Number getTempWWist "Warmwasser [%.1f °C]" <temperature></span>
 <span style="line-height: 1.5;">Number getBrennerH "Brennertunden [%f] h"</span>
+
 ```
 
 ===Sitemap=== 
 Mit Hilfe einer Sitemap lässt sich dann die Darstellung definieren. In diesem Fall heizung.sitemap:
-[[code format=text]]
+```
+
 sitemap heizung label="Heizung"
 {
 <span style="line-height: 1.5;"> Frame label="Heizung" </span>
 <span style="line-height: 1.5;"> {</span>
 <span style="line-height: 1.5;"> Text item=getTempKist</span>
- Text item=getTempA 
+ Text item=getTempA
  Text item=getTempWWist
  Text item=getBrennerH
  Text item=getBrennerStarts
@@ -60,7 +63,8 @@ Das würde dann so aussehen:
 ### Datenbank 
 OpenHAB bietet eine Anbindung von Mysql an. Dazu muss das Mysql Bindung installiert werden, was [hier](https://github.com/openhab/openhab/wiki/MySQL-Persistence) sehr gut erklärt ist. Nach der Installation des Bindings muss noch definiert werden, was in die DB geschrieben wird und wann. Für eine einfache Auswertung reicht es, wenn jeder Werte bei einer Änderung in die DB geschrieben wird. Das wird inder Datei mysql.perist beschrieben. Für diesen Fall sieht die Datei so aus:
 
-[code format=text](code-format=text)
+```
+
 Strategies {
  everyHour : "0 0 * * * ?"
  everyDay : "0 0 0 * * ?"
@@ -69,14 +73,18 @@ default = everyChange
 Items {
 * : strategy = everyChange, everyDay, restoreOnStartup
 }
-[code](code)
+
+```
+
 
 Dabei bekommt jedes Item eine eigene Table. In der Table 'Items' ist die Zuordnung beschrieben.
 
 ### Darstellung als Zeitreihe 
-Um die Entwicklung der Werte zu beobachten bietet sich die Darstellung als Zeireihe an. In diesem Beispiel wird dazu die Kesseltemperatur, die Außentemperatur und der Brenner-Zustand (an/aus) über der Zeit aufgetragen. 
+Um die Entwicklung der Werte zu beobachten bietet sich die Darstellung als Zeireihe an. In diesem Beispiel wird dazu die Kesseltemperatur, die Außentemperatur und der Brenner-Zustand (an/aus) über der Zeit aufgetragen.
 Der Brennerzustand lässt sich nicht direkt abfragen. Aber in der Table des Item getBrennerH stehen nur Werte mit Zeitstempeln bei denen sich die Laufzeit des Brenners verändert hat - also Zeiten zu denen der Brenner lief. Zu diesen Zeitpunkten wird einfach eine horizontale Linie aufgetragen.
-Die Darstellung im Browser erfolgt mit [canvas.js](http://canvasjs.com/), die Daten werden per PHP aus der Datenbank gelesen. Das Script plotHeizung.php findet sich im Anhang. 
+Die Darstellung im Browser erfolgt mit [canvas.js](http://canvasjs.com/), die Daten werden per PHP aus der Datenbank gelesen. Das Script plotHeizung.php findet sich im Anhang.
+So sieht es dann aus:
+![heizungMonitor.png](files/heizungMonitor.png)
 
 # ToDo 
 Das ist alles in allem ein erster Schuss. Folgende Dinge stehen nun an:
@@ -84,7 +92,7 @@ Das ist alles in allem ein erster Schuss. Folgende Dinge stehen nun an:
   1. Einrichtung eines GitHub Projektes für vMon.jar
   1. Setzen von Parametern implementieren
   1. Aktives Filtern von vcontrold Lesefiltern
-  1. Bugfixes 
+  1. Bugfixes
 
 # Dateien 
 
