@@ -155,10 +155,39 @@ SUBSYSTEM=="tty", ATTRS{product}=="FT232R USB UART", ATTRS{serial}=="A701YM8E", 
 ```
 
 
+### 4.1.1 Alternative um an eine funktionierende udev-rule zu kommen 
+
+Annahme: Der Adapter wurde in Schritt4 als ttyUSB0 erkannt.
+```
+
+sudo <span style="font-family: arial,helvetica,sans-serif; line-height: 1.5;">udevadm info --name=/dev/ttyUSB0 --attribute-walk</span>
+
+```
+
+Es werden verschiedene "parent devices aufgelistst". Den Filter der neuen udev-rule passt man nun so an, dass er in einem Block "parent device" zieht. Am Besten dort, wo 
+ATTRS{product}=="FT232R USB UART" und ATTRS{serial}=="AIXYZXYZ" **gemeinsam** vorkommen. Achtung auch auf den Unterschied SUBSYSTEM vs SUBSYSTEM**S**.
+
+Nun erweitert man (oder legt die Datei neu an) /etc/udev/rules.d/70-lesekopf.rules
+```
+
+<span style="font-family: arial,helvetica,sans-serif; line-height: 1.5;">SUBSYSTEMS=="usb", ATTRS{serial}=="AIXYZXYZ", SYMLINK+="vitoir0"</span>
+
+```
+
+Sauberer ist es auch, mit dem Attribut SYMLINK zu arbeiten, anstatt NAME.
+
 Nach einem Restart des udev
 ```
 
 sudo service udev restart
+
+```
+
+bzw spätestens nach einem 
+
+```
+
+sudo udevadm trigger
 
 ```
 
@@ -172,8 +201,18 @@ lrwxrwxrwx 1 root root 15 Jan  1  1970 /dev/serial/by-path/platform-bcm2708_usb-
 
 ```
 
+bzw. wenn das Attribut NAME in der Rule verwendet wurde:
 
-Nun kann der Adapter in der vcontrold.xml immer über /dev/vitoir0 angesprochen werden
+```
+
+ls -l /dev/vitoir0
+lrwxrwxrwx 1 root root 15 Jan  1  1970 /dev/vitoir0 -> ttyUSB0
+
+
+```
+
+
+Nun kann der Adapter in der vcontrold.xml immer über /dev/vitoir0 angesprochen werden, und genau der Adapter mit der gefilterten Serien-Nummer wird in Zukunft immer als /dev/vitoir0 erreichbar sein, egal ob er initial als ttyUSB0 oder ttyUSB1 eingeordnet wurde.
 
 ### 5. vcontrold konfigurieren 
 Konfiguration der Schnittstelle in vcontrold.xml unter <unix> eintragen (hier für ttyUSB0):
@@ -732,4 +771,4 @@ TODO:
 * <span style="line-height: 1.5;">...</span>
 
 Bei Bedarf kann diese Anleitung von jedermann erweitert werden.
-<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: 6922.5px; width: 1px;"><span style="font-family: "Times New Roman"; font-size: 12pt;">durchnummeriert</span></span>
+<span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: 6922.5px; width: 1px;">durchnummeriert</span>
