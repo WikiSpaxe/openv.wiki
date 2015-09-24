@@ -164,7 +164,7 @@ sudo <span style="font-family: arial,helvetica,sans-serif; line-height: 1.5;">ud
 
 ```
 
-Es werden verschiedene "parent devices aufgelistst". Den Filter der neuen udev-rule passt man nun so an, dass er in einem Block "parent device" zieht. Am Besten dort, wo 
+Es werden verschiedene "parent devices aufgelistst". Den Filter der neuen udev-rule passt man nun so an, dass er in einem Block "parent device" zieht. Am Besten dort, wo
 ATTRS{product}=="FT232R USB UART" und ATTRS{serial}=="AIXYZXYZ" **gemeinsam** vorkommen. Achtung auch auf den Unterschied SUBSYSTEM vs SUBSYSTEM**S**.
 
 Nun erweitert man (oder legt die Datei neu an) /etc/udev/rules.d/70-lesekopf.rules
@@ -183,7 +183,7 @@ sudo service udev restart
 
 ```
 
-bzw spätestens nach einem 
+bzw spätestens nach einem
 
 ```
 
@@ -215,7 +215,7 @@ lrwxrwxrwx 1 root root 15 Jan  1  1970 /dev/vitoir0 -> ttyUSB0
 Nun kann der Adapter in der vcontrold.xml immer über /dev/vitoir0 angesprochen werden, und genau der Adapter mit der gefilterten Serien-Nummer wird in Zukunft immer als /dev/vitoir0 erreichbar sein, egal ob er initial als ttyUSB0 oder ttyUSB1 eingeordnet wurde.
 
 ### 5. vcontrold konfigurieren 
-Konfiguration der Schnittstelle in vcontrold.xml unter <unix> eintragen (hier für ttyUSB0):
+Konfiguration der Schnittstelle in vcontrold.xml unter <unix> eintragen (hier für /dev/ttyUSB0 oder /dev/vitoir0, falls du Schritt 4 ausgeführt hast):
 ```html4strict
 
 <config>
