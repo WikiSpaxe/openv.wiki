@@ -160,7 +160,7 @@ SUBSYSTEM=="tty", ATTRS{product}=="FT232R USB UART", ATTRS{serial}=="A701YM8E", 
 Annahme: Der Adapter wurde in Schritt4 als ttyUSB0 erkannt.
 ```
 
-sudo udevadm info --name=/dev/ttyUSB0 --attribute-walk</span>
+sudo udevadm info --name=/dev/ttyUSB0 --attribute-walk
 
 ```
 
@@ -170,7 +170,7 @@ ATTRS{product}=="FT232R USB UART" und ATTRS{serial}=="AIXYZXYZ" **gemeinsam** vo
 Nun erweitert man (oder legt die Datei neu an) /etc/udev/rules.d/70-lesekopf.rules
 ```
 
-SUBSYSTEMS=="usb", ATTRS{serial}=="AIXYZXYZ", SYMLINK+="vitoir0"</span>
+SUBSYSTEMS=="usb", ATTRS{serial}=="AIXYZXYZ", SYMLINK+="vitoir0"
 
 ```
 
