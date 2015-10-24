@@ -6,25 +6,8 @@ Um das dann alles auf eine Platine zu bringen und richtig anzuordnen, habe ich m
 
 Auf dem Raspberry Pi hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.
 
-Hier mal der Anfang von meinem /etc/vcontrold/vcontrold.xml :
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"><?xml version="1.0"?></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <unix></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <config></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <serial></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <tty>/dev/ttyAMA0</tty></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> </serial></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <net></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <port>3002</port></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <allow ip='127.0.0.1'/></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <allow ip='192.168.0.0/16'/></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> </net></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <logging></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <file>/var/log/vcontrold.log</file></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <syslog>n</syslog></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <debug>n</debug></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> </logging></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> <device ID="20CB"/></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> </config></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;"> </unix></span>
-<span style="background-color: #d6d6d6; display: block; font-family: "Courier New",Courier,monospace; font-size: 90%; text-align: left;">[...]</span>
+In der Datei "/boot/cmdline.txt" entfernt man den Eintrag "console=ttyAMA0,115200".
+In der Datei "/etc/inittab" entfernt man alle Zeilen die ttyAMA0 enthalten.
+
+Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml :
+<span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?></span><span style="background-color: #d6d6d6; display: block;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span><span style="background-color: #d6d6d6; display: block;"><unix></span><span style="background-color: #d6d6d6; display: block;"><config></span><span style="background-color: #d6d6d6; display: block;"><serial><tty>/dev/ttyAMA0</tty></serial></span><span style="background-color: #d6d6d6; display: block;"><net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net></span><span style="background-color: #d6d6d6; display: block;"><logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging></span><span style="background-color: #d6d6d6; display: block;"><device ID="20CB"/></span><span style="background-color: #d6d6d6; display: block;"></config></span><span style="background-color: #d6d6d6; display: block;"></unix></span><span style="background-color: #d6d6d6; display: block;">[...]</span>
