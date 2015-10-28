@@ -4,7 +4,7 @@ Ich hab die Stromversorgung (die kommt jetzt vom Pi) entfernt und dann alles mit
 
 Um das dann alles auf eine Platine zu bringen und richtig anzuordnen, habe ich mich dann weitestgehend wieder an die Bauanleitungen für den [LAN-Ethernet-Adapter](Bauanleitung-LAN-Ethernet) gehalten. Die hat gut funktioniert. Später hat mir dann ein Kumpel aus einem Plastikblock eine Front mit eine "V" und den passenden Löchern für die Sender und Empfänger gefräst. Das ist auch eine feine Sache.
 
-Auf dem Raspberry Pi hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen aus liest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.
+Auf dem Raspberry Pi (mit [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)) hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.
 
 Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen. Die Schnittstelle ist immer: /dev/ttyAMA0
 
