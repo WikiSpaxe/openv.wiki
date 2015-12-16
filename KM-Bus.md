@@ -145,9 +145,9 @@ Eine andere Variante ist das Empfangene Telegramm ohne die 2 CRC Bytes zu testen
 die Empfangene CRC zu vergleichen.
 
 _**Nützliche Tools:**_
-[http://www.lammertbies.nl/comm/info/crc-calculation.html](KM-Bus-Interface)
+[http://www.lammertbies.nl/comm/info/crc-calculation.html](http://www.lammertbies.nl/comm/info/crc-calculation.html)
 
-[http://www.zorc.breitbandkatze.de/crc.html](KM-Bus-Interface)
+[http://www.zorc.breitbandkatze.de/crc.html](http://www.zorc.breitbandkatze.de/crc.html)
 
 
 
