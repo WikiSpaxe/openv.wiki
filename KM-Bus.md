@@ -124,11 +124,32 @@ Kommuniziert wird mit Telegrammen. Ein Telegramm ist wie folgt aufgebaut:
 | CRC1 | Low Byte CRC16 |
 | CRC2 | High Byte CRC16 |
 
-Die CRC wird über das gesammte Telegramm gebildet. Das "Polynom" ist 0x8408.
+
+Die CRC wird über das gesamte Telegramm gebildet. Die CRC ist vom Typ <span style="background-color: #ffffff; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 13.3333px;">CRC-CCITT (Kermit).</span>
+
+_**<span style="background-color: #ffffff; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 13.3333px;">Daten</span>**_
+<span style="background-color: #ffffff; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 13.3333px;">Polynom: 0X1021</span>
+
+<span style="background-color: #ffffff; font-family: monospace; font-size: medium;">Init: 0x0000</span>
+
+<span style="background-color: #ffffff; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 13.3333px;">Ref In: True</span>
+<span style="background-color: #ffffff; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 13.3333px;">Ref Out: True</span>
+Xor Out: 0x0000
+<span style="background-color: #ffffff; font-family: Verdana,Arial,Helvetica,sans-serif; font-size: 13.3333px;">Länge: 16bit</span>
+
+
 
 **Vorteil bei dieser CRC:**
-Beim Empfang wird die CRC über das gesammte Telegram (inkl.CRC Bytes) gebildet.
-Bei einem korrekten Telegramm ist die CRC über alles 0.
+Zur Kontrolle kann die CRC über die gesamte Telegramm länge gebildet werden, hierbei muss das Ergebnis = 0x00 sein.
+Eine andere Variante ist das Empfangene Telegramm ohne die 2 CRC Bytes zu testen und danach die generierte CRC und
+die Empfangene CRC zu vergleichen.
+
+_**Nützliche Tools:**_
+[http://www.lammertbies.nl/comm/info/crc-calculation.html](KM-Bus-Interface)
+
+[http://www.zorc.breitbandkatze.de/crc.html](KM-Bus-Interface)
+
+
 
 _**Mögliche Busteilnehmer**_
 
