@@ -22,7 +22,6 @@
 * Änderung von Steuerungsparameter (Codier Ebenen, Service Parameter)
 * Steuerung der Brennerleistung und Raumtemperatur durch den PC
 
-
 *4. Sicherheit und Schutz:*
 * Passwortschutz; Freigabe für Änderung von Anlageparameter erforderlich
 * Normalbetrieb bei Ausfall der Verbindung zum PC
