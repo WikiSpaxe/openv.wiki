@@ -24,7 +24,8 @@ Nur die Seiten mit Diskussionsbeiträgen sind hier aufgeführt.
 [v-commDLL](v-commDLL)
 [VitoGraph](VitoGraph)
 [Viess-Data](Viess-Data)
-[Viess-Data 2.0](Viess-Data-2.0) |
+[Viess-Data 2.0](Viess-Data-2.0)
+[Vies-sion Monitor](Vies-sion) |
 | Windows "Daemon" | [vcontrold "lite"](vcontrold-lite)
 [vcontrold & cygwin](vcontrold-&-cygwin) |
 | [Linux Software](Linux-Software) | [vcontrold](vcontrold) <- viele Diskussionen
