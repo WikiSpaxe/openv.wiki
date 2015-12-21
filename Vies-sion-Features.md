@@ -1,12 +1,12 @@
-# Überblick über die Funktionalität von Vies-sion 
+# Überblick über die Funktionalität von Vies-sion V1.0 
 
-*1. Anzeige - Graphische Darstellung des Zustands der Anlage*
+***1. Anzeige - Graphische Darstellung des Zustands der Anlage***
 * Überblick über alle wesentlichen Parameter am Hauptschirm (RT, AT, WW, Brenner, Pumpe...)
 * Statistik für Verbrauch, Außen- und Raumtemperatur
 * Kategorien zur Anzeige von Anlagenparameter (Allgemein, Kessel, Solar, WW, HK, Timer...)
 * Anpassung der graphischen Darstellung an den Anlagentyp (z.B.: Solar, Wärmetauscher...)
 
-*2. Aufzeichnung von Daten*
+***2. Aufzeichnung von Daten***
 * Dynamische Werte (Sensoren...) werden in einstellbaren Zeitintervallen aufgezeichnet
 * Statische Anlagen Parameter werden zu Monatsbeginn od. nach Bedarf aufgezeichnet
 * Statistik Werte werden einmal am Ende des Tages od. nach Bedarf aufgezeichnet
@@ -16,25 +16,26 @@
 * Weiterverarbeitung der Daten mit Excel
 * Archivierung von Dateien
 
-*3. Steuerung - manuelle/automatische Änderung von Anlagenparameter*
-* Zeitsynchronisation mit dem PC (Zeitserver)
+***3. Steuerung - manuelle/automatische Änderung von Anlagenparameter***
 * Fernbedienung (RT, Ferienmodus, Anlagenstatus...)
-* Änderung von Steuerungsparameter (Codier Ebenen, Service Parameter)
+* Sonn- und Feiertagsprogramm (Feiertagskalender)
+* Änderung von Steuerungsparameter aus dem Service Handbuch (Codier Ebenen, Service Parameter)
 * Steuerung der Brennerleistung und Raumtemperatur durch den PC
+* Zeitsynchronisation mit dem PC (Zeitserver)
 
-*4. Sicherheit und Schutz:*
+***4. Sicherheit und Schutz:***
 * Passwortschutz; Freigabe für Änderung von Anlageparameter erforderlich
 * Normalbetrieb bei Ausfall der Verbindung zum PC
 * Alarmierung per E-Mail
 
-*5. Einstellungen:*
+***5. Einstellungen:***
 * Grundeinstellung (Passwortschutz, Steuerung, Farbcodes, Simulation...)
 * Heizungs- und Gebäudekennwerte
 * Datenspeicherung
 * Mail Einstellungen
 * Kommunikationsparameter für Optolink
 
-*6. Optionen:*
+***6. Optionen:***
 * Simulationsmodus
 * Erweiterte Protokollierung für Analysen (Debug)
 * Anlagensteuerung durch PC
