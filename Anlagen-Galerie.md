@@ -60,4 +60,5 @@ Angstrom Linux | beaglebone | privat web site |   |   |   |
 | mqu31 | FR-31270 | Vitodens 222-W, Vitotronic 200H01B,
 <span style="background-color: #ffffff;">VScotHO1, 20CB</span> | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) first snapshot ; work in progress. |   |   |
 | lanvezhon | FR-35830 | vitodens 300-w, vitronic 200-H01A id=20CB | Optolink +serial/usb | vcontrold, vclient, cron, sqlite | rasberry pi | graph private web |   |   |   |
+| whwh | A-2522 | Vitodens300 with Vitotronic 200 (HO1), ZE-ID: CB, Protokoll 300 | Forum USB Optolink | [Vies-sion ](Vies-sion)Eigenbau auf Windows 8.1 | Dell Venue 7 Tablet | local network |   |   |   |
 
