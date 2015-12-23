@@ -1,4 +1,4 @@
-In ein paar Tagen werde ich hier die Applikation Vies-sion zur Verfügung stellen, die ich seit etwa 2 Jahren einsetze. Im Moment nutze ich die paar Urlaubstage um den letzten Schliff am User Interface zu machen. Hier ist schon einmal eine [Features List](openv_Vies-sion-Features) und im Anhang das [Help-File](files_Viess-ion-%28Monitor%29.chm).
+In ein paar Tagen werde ich hier die Applikation Vies-sion zur Verfügung stellen, die ich seit etwa 2 Jahren einsetze. Im Moment nutze ich die paar Urlaubstage um den letzten Schliff am User Interface zu machen. Hier ist schon einmal eine [Features List](openv_Vies-sion-Features).
 
 Der Help-File wird am neuesten Stand gehalten - unabhängig von der SW-Version. Nach dem Entpacken der SW sollte der inkludierte File mit diesem [Help-File](files/Viess-ion-(Monitor).chm) ersetzt werden
 
