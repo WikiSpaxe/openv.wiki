@@ -6,4 +6,4 @@
 * Timer (B): Die Timer werden nicht auf 'FFFFFFFFFFFFFFFF' zurückgesetzt, wenn ('Ein' Zeit >= 'Aus' Zeit) (W): In Kategorie 'Ändern' den Wert auslesen, händisch korrigieren und zurückschreiben
 * Komfortzeit (B): Die bei derAuslieferung eingetragenen Default Zeiten funktionieren nicht (W): Alle Zeiten ändern, anschließend speichern, wieder zurückändern, speichern
 * Feiertage (B): Es wird immer der nächst-folgende Feiertag für die Berechnung verwendet (W): kein, next Release.
-* Feiertage (I): So-, Feiertags Funktion wird NUR gemeinsam mit Komfortzeit angewendet!
+* Feiertage (I,R): So-, Feiertags Funktion wird NUR gemeinsam mit Komfortzeit angewendet!
