@@ -20,3 +20,13 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 **Bild 3: Alternative Abdeckung aus 2 mm Birkensperrholz mit direkt aufgeklebter Platine**
 
 Das "V" ist aus Modellbauleisten und geht durch die Platine.
+
+Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL Model selbst gedruckt werden. Abhängig von der Toleranz des verwendeten Drucker müssen am "V" noch Nacharbeiten erfolgen.
+
+[Viessmann_Gehaese.zip](files/Viessmann_Gehaese.zip)
+
+Das fertig ausgedruckte Gehäuse sieht dann wie folgt aus:
+![Ansicht_mit_Elektronik_01.png](files/Ansicht_mit_Elektronik_01.png)
+**Bild 4: Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker (Vorlage siehe Viessmann_Gehaeuse.zip)**
+![Ansicht_ohne_Elektronik_01.png](files/Ansicht_ohne_Elektronik_01.png)
+**Bild 5: Mit 3D-Drucker erstelltes Gehäuse, Vorlage siehe Viessmann_Gehaeuse.zip**
