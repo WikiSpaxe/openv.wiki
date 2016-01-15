@@ -15,6 +15,8 @@ Ich habe alle Adressen und Codierungen sehr eigennützig an meine Vitodens 300W,
 
 _Hier eine Kurzanleitung:_
 
+Starten Sie Viessdata im Verzeichnis Viess_data/bin/Release. In diesem Verzeichnis liegen alle Konfigurationsdateien, auch die gelogten Daten werden hier in .csv Dateien abgelegt.
+
 <span style="line-height: 1.5;">Viessdata hat ein Programmfenster, eine obere Steuerleiste und eine Registerseite mit verschiedenen Reitern.</span>
 <span style="line-height: 1.5;">Mit der Fenstergröße skaliert sich jetzt auch der Graph.</span>
 
@@ -34,13 +36,13 @@ Daten:
 <span style="line-height: 1.5;">Dies ist die unterste Ebene des Programms, in der angezeigt wird, welche Adressen aus der Optolink-Schnittstelle der Therme ausgelesen werden, welche Daten ankommen und wie sie interpretiert werden. Jede Adresse steht in einer Zeile.</span>
 <span style="line-height: 1.5;">Diese Tabelle würde ich zunächst nicht verändern. Jedes Häkchen und jeder Eintrag hat seinen Sinn. Wenn Sie etwas ändern, wird an anderen Stellen im Programm evtl. etwas nicht mehr richtig angezeigt oder geloggt.</span>
 <span style="line-height: 1.5;">In der ersten Spalte "Akt." kann man angeben, ob die jeweilige Adresse bei jedem Durchlauf ausgelesen werden soll oder nicht. Das ist notwendig, um z.B. die aktuellen Temperaturen im System immer aktualisiert anzuzeigen.</span>
-<span style="line-height: 1.5;">Die nächste Spalte bestimmt, ob die Daten in einer Datei gespeichert werden. Um die Daten an der Adresse im Graph anzuzeigen, muss bei "Akt." und hier der Haken gesetzt sein.</span>
+<span style="line-height: 1.5;">Die nächste Spalte bestimmt, ob die Daten in einer Datei gespeichert werden. Um die Daten an der Adresse im Graph anzuzeigen, muss bei "Akt." und "Sp." der Haken gesetzt sein.</span>
 Dann kommt die Bezeichnung, die Adresse, die ausgelesenen Bytes in verschiedenen Schreibweisen, die laufende Nummer, die Anzahl der ausgelesenen Bytes, der Einheits-/Umrechenfaktor und einige andere.
 Auf der rechten Seite werden die Daten für die serielle Schnittstelle angezeigt.
 <span style="line-height: 1.5;">Bitte die Buttons unten nicht benutzen, sie leeren oder verändern die Tabelle.</span>
 Wenn Veränderungen der Tabelle notwendig werden, legen Sie vorher eine Sicherheitskopie der .xml Dateien im Verzeichnis an, damit Sie auf eine funktionierende Konfiguration zurückgreifen können.
-Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C24 stehen bleiben. Bitte tragen Sie in der Zeile Volumenstrom in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
-Alle Datenpunkte und zugehörigen Informationen werden in der Datei vito_DP.xml abgespeichert. Sollen neue Adressen ausgelesen werden, einfach die Datei vito_DP.xml mit einem Texteditor erweitern.
+Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C24 stehen bleiben. Bitte tragen Sie in der Zeile, wo die Abfrage keine Daten mehr liest, in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
+Alle Datenpunkte und zugehörigen Informationen werden in der Datei vito_DP.xml abgespeichert. Sollen neue Adressen ausgelesen werden, einfach die Datei vito_DP.xml mit einem Texteditor um Einträge erweitern.
 
 Übersicht:
 <span style="line-height: 1.5;">Hier werden die ausgelesenen Daten und Konfigurationsparameter in verständlicher und übersichtlicher Form angezeigt.</span>
@@ -117,9 +119,19 @@ Version 2.05:
 - Kleinere Bugfixes, z.B. korrekte Darstellung von negativen Außentemperaturen
 
 
+Version 2.06:
+
+
+- Rücklauftemperatur wurde nun auf Adresse 0x0C20 umgestellt. Wenn diese Adresse bei Ihnen nicht existiert, bitte len auf 0 setzen, dann wird die Rücklauftemperatur, wenn möglich, berechnet
+- Gasverbrauch wird nun mit Brennermodulation 0x55D3 berechnet, nachdem ich gelernt habe, dass die Brennerleistung nicht der Brennermodulation entspricht. Im Graphen kann beides angezeigt werden.
+- Gas Brennwert und Zustandszahl können nun eingegeben werden, um den Gasverbrauch exakter zu berechnen. Beide Werte werden mit "Alles speichern" gesichert.
+- Eingabefeldreihenfolge auf Übersichts- und Zeitprogramme-Seite wurde berichtigt.
+- Probleme mit Log-Dateinamen bei Jahresübergang sollten nun behoben sein.
+
+
 
 <span style="line-height: 1.5;">Und zuguterletzt, wie immer bei Hobbyprogrammierern, Verwendung auf eigene Gefahr, es wird keinerlei Haftung für Schäden oder Folgen jedweder Art übernommen.</span>
 Viel Spass beim Loggen!
 
 P.S. Bei mir steht der Rechner, auf dem Viessdata läuft, im Keller neben der Therme. [Optolink ist selbstgebaut mit China-USB-Seriell-Konverter](Bauanleitung-3.3V-TTL), Schaltplan, wie [hier im Wiki](files/opto_usb.png), siehe Bild nebenan.
-Ich greife mit TightVNC, einem exzellenten Remote-Desktop Protokoll über WLAN auf diesen Rechner zu. Es gibt Clients für Windows, und viele andere Betriebssysteme, sogar Android.
+Ich greife mit TightVNC, einem exzellenten Remote-Desktop Protokoll über WLAN auf diesen Rechner zu. Es gibt Clients für Windows, und viele andere Betriebssysteme, sogar Android.+-
