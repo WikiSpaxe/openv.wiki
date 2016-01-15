@@ -41,7 +41,7 @@ Dann kommt die Bezeichnung, die Adresse, die ausgelesenen Bytes in verschiedenen
 Auf der rechten Seite werden die Daten für die serielle Schnittstelle angezeigt.
 <span style="line-height: 1.5;">Bitte die Buttons unten nicht benutzen, sie leeren oder verändern die Tabelle.</span>
 Wenn Veränderungen der Tabelle notwendig werden, legen Sie vorher eine Sicherheitskopie der .xml Dateien im Verzeichnis an, damit Sie auf eine funktionierende Konfiguration zurückgreifen können.
-Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C24 stehen bleiben. Bitte tragen Sie in der Zeile, wo die Abfrage keine Daten mehr liest, in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
+Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C20 und 0C24 stehen bleiben. Bitte tragen Sie in der Zeile, wo die Abfrage keine Daten mehr liest, in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
 Alle Datenpunkte und zugehörigen Informationen werden in der Datei vito_DP.xml abgespeichert. Sollen neue Adressen ausgelesen werden, einfach die Datei vito_DP.xml mit einem Texteditor um Einträge erweitern.
 
 Übersicht:
@@ -53,7 +53,7 @@ Alle Datenpunkte und zugehörigen Informationen werden in der Datei vito_DP.xml 
 <span style="line-height: 1.5;">Wichtig: Das Feld max. Leistung der Therme ist ein Eingabefeld. Hier muss vom Benutzer der richtige Wert eingegeben werden, damit die Gasverbrauchswerte in Statistik richtig berechnet werden.</span>
 
 Zeitprogramme:
-<span style="line-height: 1.5;">Hier werden die aktuellen Schaltzeiten angezeigt. Nun kann man sie auch verändern, und mit dem Button Sende Tabelle an die Therme schicken. Wieder gilt hier, besser abwarten, bis das regelmäßige Lesen abgeschlossen ist, dann klappt es ohne Probleme.</span>
+<span style="line-height: 1.5;">Hier werden die aktuellen Schaltzeiten angezeigt. Nun kann man sie auch verändern, und mit dem Button Sende Tabelle an die Therme schicken. Wieder gilt hier abwarten, bis das regelmäßige Lesen abgeschlossen ist, dann klappt es ohne Probleme.</span>
 
 Graph:
 <span style="line-height: 1.5;">Hier werden die periodisch gelesenen Werte graphisch angezeigt. Mit dem Pulldown Menü "Graph" in der Steuerleiste kann man die Vergrößerung der Zeitachse einstellen. Mit linke Maustaste gedrückt halten kann man den Graph recht/links verschieben. Indem man mit der Maus über den Graphen fährt, kann man an eine bestimmte Zeit fahren, dann werden in der obersten Graphzeile die entsprechenden Werte zu dieser Zeit angezeigt. Mit rechter Maustaste kann man Graphlinien ausblenden, neue Farben einstellen, etc. Wenn es beim nächsten Start wieder so angezeigt werden soll, "Alles speichern" in der Steuerleiste drücken.</span>
