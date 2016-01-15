@@ -121,12 +121,14 @@ Version 2.05:
 
 Version 2.06:
 [Viessdata206.zip](files/Viessdata206.zip)
+[xml_ohneVS.zip](files/xml_ohneVS.zip)
 
 - Rücklauftemperatur wurde nun auf Adresse 0x0C20 umgestellt. Wenn diese Adresse bei Ihnen nicht existiert, bitte len auf 0 setzen, dann wird die Rücklauftemperatur, wenn möglich, berechnet
 - Gasverbrauch wird nun mit Brennermodulation 0x55D3 berechnet, nachdem ich gelernt habe, dass die Brennerleistung nicht der Brennermodulation entspricht. Im Graphen kann beides angezeigt werden.
 - Gas Brennwert und Zustandszahl können nun eingegeben werden, um den Gasverbrauch exakter zu berechnen. Beide Werte werden mit "Alles speichern" gesichert.
 - Eingabefeldreihenfolge auf Übersichts- und Zeitprogramme-Seite wurde berichtigt.
 - Probleme mit Log-Dateinamen bei Jahresübergang sollten nun behoben sein.
+- Ich hänge auch xml Dateien für Thermen ohne Volumenstrom- und Rücklauftemperatursensor an
 
 
 
