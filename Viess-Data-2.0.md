@@ -120,7 +120,7 @@ Version 2.05:
 
 
 Version 2.06:
-
+[Viessdata206.zip](files/Viessdata206.zip)
 
 - Rücklauftemperatur wurde nun auf Adresse 0x0C20 umgestellt. Wenn diese Adresse bei Ihnen nicht existiert, bitte len auf 0 setzen, dann wird die Rücklauftemperatur, wenn möglich, berechnet
 - Gasverbrauch wird nun mit Brennermodulation 0x55D3 berechnet, nachdem ich gelernt habe, dass die Brennerleistung nicht der Brennermodulation entspricht. Im Graphen kann beides angezeigt werden.
