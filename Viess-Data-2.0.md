@@ -42,6 +42,7 @@ Auf der rechten Seite werden die Daten für die serielle Schnittstelle angezeigt
 <span style="line-height: 1.5;">Bitte die Buttons unten nicht benutzen, sie leeren oder verändern die Tabelle.</span>
 Wenn Veränderungen der Tabelle notwendig werden, legen Sie vorher eine Sicherheitskopie der .xml Dateien im Verzeichnis an, damit Sie auf eine funktionierende Konfiguration zurückgreifen können.
 Bei Thermen ohne Volumenstromsensor wird die Abfrage bei der Adresse 0C20 und 0C24 stehen bleiben. Bitte tragen Sie in der Zeile, wo die Abfrage keine Daten mehr liest, in der Spalte "len" 0 ein, dann wird diese Adresse nicht mehr gelesen. Danach "Alles speichern".
+Der Volumenstrom wird mit einer Skalierung 0,1 eingelesen, damit der große Wert in den Wertebereich des Graphen passt.
 Alle Datenpunkte und zugehörigen Informationen werden in der Datei vito_DP.xml abgespeichert. Sollen neue Adressen ausgelesen werden, einfach die Datei vito_DP.xml mit einem Texteditor um Einträge erweitern.
 
 Übersicht:
