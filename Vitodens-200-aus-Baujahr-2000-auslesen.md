@@ -9,5 +9,7 @@ Mechanisch habe ich das "V" an meiner Heizung vermessen und ein **3D Modell** er
 Als Beispiel habe ich meine Installationshistorie und Konfigurationsdateien gezippt und den Inhalt kurz in der **README.txt** beschrieben.
 [Vitodens200-vcontrold-shared rev01.zip](files/Vitodens200-vcontrold-shared-rev01.zip)
 
+Bilder folgen....
+
 Gruß,
 V200logger
