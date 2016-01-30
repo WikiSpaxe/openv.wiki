@@ -63,4 +63,10 @@ Angstrom Linux | beaglebone | privat web site |   |   |   |
 | lanvezhon | FR-35830 | vitodens 300-w, vitronic 200-H01A id=20CB | Optolink +serial/usb | vcontrold, vclient, cron, sqlite | rasberry pi | graph private web |   |   |   |
 | whwh | A-2522 | Vitodens300 with Vitotronic 200 (HO1), ZE-ID: CB, Protokoll 300 | Forum USB Optolink | [Vies-sion ](Vies-sion)Eigenbau auf Windows 8.1 | Dell Venue 7 Tablet | local network |   |   |   |
 | Rainer_R | 91083 | Vitotronic 200KW2, Vitola 100 | Eigenbau TTL Optolink | VVT-Manager (HW-SW-Eigenbau) | Arduino Mega + Ethernet Shield | Alle Werte werden im Hausnetz z.V gestellt über Lan + Wlan | [VVT-Manager](http://www.rainer-rebhan.de/proj_vvt_manager.html) |   |   |
+| Springdream | 90610 | Vitodend 333-F, Vitronik 200, VScotHO1 | Own Raspery Pi
+Viessmann Optolink 
+USB remote via
+Virtualhere | vcontrold/vclient transfer via Dropbox
+vclient logging into files
+selfmade vito.xml and vcontrol.xml | Raspberry Pi | only local |   |   |   |
 
