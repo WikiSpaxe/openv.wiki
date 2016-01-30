@@ -4,10 +4,42 @@ Der Help-File wird am neuesten Stand gehalten - unabhängig von der SW-Version. 
 
 ![Vies-sion](files/Vies-sion)
 <span style="display: block; text-align: center;">
-</span><span style="display: block; text-align: left;">Die erste Version ist jetzt bereit. Die Features List und das Help-File sind jetzt am letzten Stand. Zur Installation **das neue Help-File** aus dem .zip extrahieren und nach Anleitung installieren!
+</span><span style="display: block; text-align: left;">Die erste Version ist jetzt bereit. Die Features List und das Help-File sind jetzt am letzten Stand. Zur Installation **das neue Help-File** aus dem .zip extrahieren und nach Anleitung installieren! System Voraussetzungen sind unter 'Erste Schritte - PC und Optolink'.
+</span><span style="display: block; text-align: left;">
+</span><span style="display: block; text-align: left;">
+ <span class="rvts14">Hardware und Betriebssystem</span>
+
+<span class="rvts20">System Anforderungen:</span>
+** <span class="rvts6">Windows 7, Windows 8.1, Windows 10</span>
+** <span class="rvts6">.NET Framework 4.5.2</span>
+
+** <span class="rvts6">Min. 2 GB Hauptspeicher</span>
+** <span class="rvts6">Min. 50 MB Disk space (C:) für </span><span class="rvts21">Vies-sion </span><span class="rvts6">+ Daten</span>
+
+<span class="rvts20">Eingesetzte Hardware für </span><span class="rvts32">Vies-sion</span><span class="rvts20"> (Beispiel):</span>
+** <span class="rvts6">Optolink Adapter (USB), Nachbau aus dem Internet (ca. 30€)</span>
+** <span class="rvts6">Dell Venue 8 Pro incl. Windows 8.1 (99€), Tablet od. Notebook von Vorteil, da Stromausfälle überbrückt werden</span>
+** <span class="rvts6">Dell 470-ABES Micro USB Dongle (20€), </span><span class="rvts34">gleichzeitiger</span><span class="rvts20"> Anschluß von Optolink und einem Ladegerät notwendig</span><span class="rvts6">!</span>
+
+<span class="rvts20">Remote Access (Optional):</span>
+<span class="rvts6">Für Remote Access (zB: TightVNC, TeamViewer...) sind die Sicherheitseinstellungen für alle Komponenten bis inklusive dem Internetanschluß zu überprüfen und einzustellen. </span><span class="rvts20">Es sind alle drei Ebenen (Netzwerk/Internetanschluß, PC und Applikation) abzusichern! </span><span class="rvts6">Einschlägige Artikel (Firewall, Port Forwarding...) sind dazu im Internet zu finden. </span>
 </span><span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">**[Vies-sion Version 1.0](files/Vies-sion_V1.0.zip)**
 </span><span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">**[Known Errors and Restrictions V1.0](Vies-sion-Bugs-Restrictions)**
 </span><span style="display: block; text-align: left;">----------------------------------------------------------
+</span><span style="display: block; text-align: left;">Release 1.1 ist im Test.
+</span><span style="display: block; text-align: left;">
+</span><span style="display: block; text-align: left;">Change log:
+</span><span style="display: block; text-align: left;">
+* User Interface Updates:
+** Options Kennwerte: Neu angeordnet, neue Parameter addiert, zusätzliches Komfortzeit-Berechnungsmodell (linear) für Radiatorheizung hinzugefügt.
+*** Gebäude Kennwerte werden für Komfortzeitberechnung verwendet
+** Options Kommunikation: Parameter für serial Port addiert
+** Options Anzeige (früher Steuerung): Addresseingabe neu
+* Fehler Behebung (Known Errors und Restrictions V1.0):
+** Timer (B): UPDATE Die Timer werden nicht richtig zurückgesetzt,... Fehler behoben
+** Feiertage (B): Es wird immer der nächst-folgende Feiertag ... Fehler behoben
+** Feiertage (B): Die Default Feiertage werden nicht richtig verarbeitet ... Fehler behoben
+** Timer Änderung führt zu Exception: Fehler behoben
 </span>
