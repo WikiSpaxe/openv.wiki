@@ -1,15 +1,31 @@
 Hallo,
 
-**Vielen Dank an alle, die zu dieser umfangreichen Informationssammlung "OPENV" beigetragen haben!** Nachdem ich die Überwachung unserer alten Vidodens 200 Heizung (Bj. 2000) mit Hilfe dieser Seite aufbauen konnte, möchte ich das Ergebnis kurz vorstellen, damit es vielleicht anderen Nutzern hilft schneller zu einem lauffähigen Heizungslogger zu kommen. Ich hoffe auf Feedback und Tipps, um die Steuerung weiter zu verbessern.
+**Vielen Dank an alle, die zu dieser umfangreichen Informationssammlung "OPENV" beigetragen haben!** Nachdem ich die Überwachung unserer alten Vidodens 200 Heizung (Bj. 2000) mit Hilfe dieser Seite aufbauen konnte, möchte ich das Ergebnis kurz als Beispiel vorstellen, damit es vielleicht anderen Nutzern hilft schneller zu einem lauffähigen Heizungslogger zu kommen. Ich hoffe auf Feedback und Tipps, um die Steuerung weiter zu verbessern.
+
+![20160114_204736_(c)_V200logger.jpg](files/20160114_204736_(c)_V200logger.jpg)
 
 Grundlage ist die [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi), bei der ich jedoch die IR-LED SFH4546 verwende. Die Schaltung ist auf einem kleinen Stück **Lochrasterplatine** aufgebaut.
+![20160114_203442b_(c)_V200logger.jpg](files/20160114_203442b_(c)_V200logger.jpg)
 
 Mechanisch habe ich das "V" an meiner Heizung vermessen und ein **3D Modell** erzeugt. Als CAD Programm habe ich [Onshape](http://www.onshape.com) benutzt - ein Cloud CAD Programm, welches man ohne Installation per Browser benutzen kann und für Hobbyisten bisher kostenlos ist. Meinen [V_adapter teile ich dort öffentlich](https://cad.onshape.com/documents/66645bf35fd8411abba97b46/w/55aae95fe2234df196941294). Wenn ihn jemand verbessern möchte, so kann ich ihm Änderungsrechte zuweisen - bitte einfach eine kurze Email schicken. Anschließend als 3D-Druck bei einem Dienstleister bestellt (ich empfehle das genauere SLS-Verfahren zu verwenden).
+
+![20160114_204219b_(c)_V200logger.jpg](files/20160114_204219b_(c)_V200logger.jpg)
+![20160114_204131b_(c)_V200logger.jpg](files/20160114_204131b_(c)_V200logger.jpg)
+![20160114_204041b_(c)_V200logger.jpg](files/20160114_204041b_(c)_V200logger.jpg)
+![20160114_204552_(c)_V200logger.jpg](files/20160114_204552_(c)_V200logger.jpg)
 
 Als Beispiel habe ich meine Installationshistorie und Konfigurationsdateien gezippt und den Inhalt kurz in der **README.txt** beschrieben.
 [Vitodens200-vcontrold-shared rev01.zip](files/Vitodens200-vcontrold-shared-rev01.zip)
 
-Bilder folgen....
+Mit dieser Konfiguration kann ich verschiedene Darstellungen auf einer Webseite z.B. mit dem Smartphone abrufen. Bei einem Heizungsfehler bekomme ich eine Email mit den aktuellen Rücklesewerten und der grafischen Darstellung zugesandt. Hier ist ein Beispiel in dem der Heizungsfehler 14 (hexadezimal = 20 dezimal) nachts aufgetreten ist: 
+![Beispiel](files/Beispiel)
+
+Offene Fragen:
+- Wie bekommt man es hin, dass der Graph die exakten Werte darstellt? Derzeit wird immer ein Mittelwert aus den letzten beiden Rücklesungen gebildet.
+- Mit welchem Befehl kann ich die Heizung entstören/zurücksetzen?
+- Man sieht das einige Daten Fehlerhafte Rücklesungen enthalten - kann das jemand bei seiner Heizung auch sehen?
 
 Gruß,
 V200logger
+
+PS: Dieser Artikel mit seinen Daten ist lediglich als Beispiel gedacht und alle Angaben sind ohne Gewähr, denn ich übernehme keine Haftung für etwaige Fehler.
