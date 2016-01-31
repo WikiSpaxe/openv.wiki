@@ -7,17 +7,20 @@ Hallo,
 Grundlage ist die [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi), bei der ich jedoch die IR-LED SFH4546 verwende. Die Schaltung ist auf einem kleinen Stück **Lochrasterplatine** aufgebaut.
 ![20160114_203442b_(c)_V200logger.jpg](files/20160114_203442b_(c)_V200logger.jpg)
 
-Mechanisch habe ich das "V" an meiner Heizung vermessen und ein **3D Modell** erzeugt. Als CAD Programm habe ich [Onshape](http://www.onshape.com) benutzt - ein Cloud CAD Programm, welches man ohne Installation per Browser benutzen kann und für Hobbyisten bisher kostenlos ist. Meinen [V_adapter teile ich dort öffentlich](https://cad.onshape.com/documents/66645bf35fd8411abba97b46/w/55aae95fe2234df196941294). Wenn ihn jemand verbessern möchte, so kann ich ihm Änderungsrechte zuweisen - bitte einfach eine kurze Email schicken. Anschließend als 3D-Druck bei einem Dienstleister bestellt (ich empfehle das genauere SLS-Verfahren zu verwenden).
+Mechanisch habe ich das "V" an meiner Heizung vermessen und ein **3D Modell** erzeugt. Als CAD Programm habe ich [Onshape](http://www.onshape.com) benutzt - ein Cloud CAD Programm, welches man ohne Installation per Browser benutzen kann und für Hobbyisten bisher kostenlos ist. Meinen [V_adapter teile ich dort öffentlich](https://cad.onshape.com/documents/66645bf35fd8411abba97b46/w/55aae95fe2234df196941294). Wenn ihn jemand verbessern möchte, so kann ich ihm Änderungsrechte zuweisen - bitte einfach eine kurze Email schicken. Anschließend als 3D-Druck bei einem Dienstleister im SLS-Druckverfahren bestellt.
 
 ![20160114_204219b_(c)_V200logger.jpg](files/20160114_204219b_(c)_V200logger.jpg)
 ![20160114_204131b_(c)_V200logger.jpg](files/20160114_204131b_(c)_V200logger.jpg)
 ![20160114_204041b_(c)_V200logger.jpg](files/20160114_204041b_(c)_V200logger.jpg)
+
+Nach einem Feinschliff passte der Adapter dann auch - auf Onshape habe ich die Dimensionen fürs nächste Mal bereits entsprechend angepasst:
+![20160114_204252b_(c)_V200logger.jpg](files/20160114_204252b_(c)_V200logger.jpg)
 ![20160114_204552_(c)_V200logger.jpg](files/20160114_204552_(c)_V200logger.jpg)
 
 Als Beispiel habe ich meine Installationshistorie und Konfigurationsdateien gezippt und den Inhalt kurz in der **README.txt** beschrieben.
 [Vitodens200-vcontrold-shared rev01.zip](files/Vitodens200-vcontrold-shared-rev01.zip)
 
-Mit dieser Konfiguration kann ich verschiedene Darstellungen auf einer Webseite z.B. mit dem Smartphone abrufen. Bei einem Heizungsfehler bekomme ich eine Email mit den aktuellen Rücklesewerten und der grafischen Darstellung zugesandt. Hier ist ein Beispiel in dem der Heizungsfehler 14 (hexadezimal = 20 dezimal) nachts aufgetreten ist: 
+Mit dieser Konfiguration kann ich verschiedene Darstellungen auf einer Webseite z.B. mit dem Smartphone abrufen. Bei einem Heizungsfehler bekomme ich eine Email mit den aktuellen Rücklesewerten und der grafischen Darstellung zugesandt. Hier ist ein Beispiel in dem der Heizungsfehler 14 (hexadezimal = 20 dezimal) nachts aufgetreten ist:
 ![Beispiel](files/Beispiel)
 
 Offene Fragen:
