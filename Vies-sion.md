@@ -37,8 +37,8 @@ _<span class="rvts20">Remote Access (Optional):</span>_
 ** Options Kommunikation: Parameter für serial Port addiert
 ** Options Anzeige (früher Steuerung): Adresseingabe neues User-Interface
 * Fehler Behebung (Known Errors und Restrictions V1.0):
-** Timer (B): UPDATE Die Timer werden nicht richtig zurückgesetzt,... Fehler behoben
-** Feiertage (B): Es wird immer der nächst-folgende Feiertag ... Fehler behoben
-** Feiertage (B): Die Default Feiertage werden nicht richtig verarbeitet ... Fehler behoben
-** Timer Änderung führt zu Exception: Fehler behoben
+** Timer (B): UPDATE Die Timer werden nicht richtig zurückgesetzt,... **Fehler behoben**
+** Feiertage (B): Es wird immer der nächst-folgende Feiertag ... **Fehler behoben**
+** Feiertage (B): Die Default Feiertage werden nicht richtig verarbeitet ... **Fehler behoben**
+** Timer Änderung führt zu Exception: **Fehler behoben**
 </span>
