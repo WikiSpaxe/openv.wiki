@@ -52,3 +52,13 @@ Den get Befehl fuer WWSoll muss man zeitverzoegert ausfuehren. Es funktioniert m
 <span style="color: #0000ff;">*pause*</span>
 <span style="color: #0000ff;">*vclient -h 127.0.0.1:3002 -c 'detail getTempWWsoll'*</span>
 <span style="color: #0000ff;">*vclient -h 127.0.0.1:3002-c 'detail getTempKOffset'*</span>
+<span style="color: #0000ff;"> </span>
+----
+Anbei die Adressliste meiner Anlage aus dem Abnahmeprotokoll mit Werten. VT200 W01C ID: 204D Wärmepumpensteuerung.
+Vielleicht findet Ihr ja ein paar Werte, die man gebrauchen kann.
+<span style="color: #0000ff;">
+</span>
+[Adressen VT200 W01C Wärmepumpe.txt](files/Adressen-VT200-W01C-Wärmepumpe.txt)
+
+
+<span style="color: #0000ff;"> </span>
