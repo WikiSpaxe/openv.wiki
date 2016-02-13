@@ -32,13 +32,37 @@ _<span class="rvts20">Remote Access (Optional):</span>_
 </span><span style="display: block; text-align: left;">_Change log:_
 </span><span style="display: block; text-align: left;">
 * User Interface Updates:
-** Options Kennwerte: Neu angeordnet, neue Parameter addiert, zusätzliches Brennerleistungs-Berechnungsmodell (linear) für Radiatorheizung (und geringer Wärmekapazität) hinzugefügt.
+** Options Kennwerte: Neu angeordnet, neue Parameter addiert, 
+*** Brennerleistungs-Berechnungsmodell (linear) für Radiatorheizung (und geringer Wärmekapazität) hinzugefügt.
 *** Gebäude Kennwerte werden jetzt für Leistungsbedarfsrechnung verwendet
+*** Anpassungen am Model um starke AT Schwankungen zu kompensieren
 ** Options Kommunikation: Parameter für serial Port addiert
 ** Options Anzeige (früher Steuerung): Adresseingabe neues User-Interface
+** Options Einstellungen: Automatische Lernfunktion ist noch nicht aktiviert, Tests laufen noch
+** Options Kennwerte:
 * Fehler Behebung (Known Errors und Restrictions V1.0):
 ** Timer (B): UPDATE Die Timer werden nicht richtig zurückgesetzt,... **Fehler behoben**
 ** Feiertage (B): Es wird immer der nächst-folgende Feiertag ... **Fehler behoben**
 ** Feiertage (B): Die Default Feiertage werden nicht richtig verarbeitet ... **Fehler behoben**
 ** Timer Änderung führt zu Exception: **Fehler behoben**
+** Nach einer Neu-installation kann es beim ersten Aufruf zu einer Exception kommen. Das liegt an einem fehlenden Default Wert. Das sollte nach einmaligen Abspeichern behoben sein. **Fehler nicht behoben**
+** Help kann unter Win 10 nicht aufgerufen werden: Security Feature von Microsoft - Änderungen notwendig. **In Planung**
+
+**[Vies-sion Version 1.1](files/Vies-sion_V1.1.zip)**
+
+_System Anforderung (neu):_
+** Win 7, 8.1, 10
+** .net 4.6.1 (nur unter Win 10 vorhanden - auf anderen Win Versionen ist das Package händisch nachzuinstallieren)
+
+_Information, Tipps:_ 
+**.net** kann in jeder Version nachinstalliert werden! Es können gleichzeitig mehrere Versionen davon installiert sein. Es ist nicht notwendig eine Version zu deinstallieren! Unter Win 10 sind bereits eine Menge an .net Versionen vorinstalliert, jedoch sind sie nicht aktiviert. (Control Panel - Programs and Features - Turn Windows features on or off). Für Win 7 und 8.1 gibt es packages zum nachinstallieren - ist nicht automatisch!
+
+**Microsoft Help files** (.chm) können lt. Microsoft aus Sicherheitsgründen nicht mehr verwendet werden (ab Win 10, IE 10). Eine alternative sind Standard HTML files. Bis ich das umgesetzt habe, funktioniert die Helpfunktion nicht. Im .zip file gibt es nun ein .pdf file.
+
+**Autoupdate** abdrehen und auf 'Benachrichtigung' umstellen. Mit Win 10 werden die reboots nämlich automatisch in der Nacht durchgeführt. Danach läuft die Anlage ohne *Vies-sion!* Keine Aufzeichnung, keine Komfortzeiten - also Standard Einstellungen. Ärgerlich ist es, wenn das während des Urlaubs passiert.
+
+
+
+
+fgf
 </span>
