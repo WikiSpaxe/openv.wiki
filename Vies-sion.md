@@ -1,6 +1,11 @@
 In ein paar Tagen werde ich hier die Applikation *Vies-sion* zur Verfügung stellen, die ich seit etwa 2 Jahren einsetze. Im Moment nutze ich die paar Urlaubstage um den letzten Schliff am User Interface zu machen. Hier ist schon einmal eine [Features List](openv_Vies-sion-Features).
 
-Der Help-File wird am neuesten Stand gehalten - unabhängig von der SW-Version. Nach dem Entpacken der SW sollte der inkludierte File mit diesem [Help-File](files/Viess-ion-(Monitor).chm) ersetzt werden
+Der Help-File wird am neuesten Stand gehalten - unabhängig von der SW-Version. Nach dem Entpacken der SW sollte der inkludierte File mit diesem [Help-File](files/Viess-ion-(Monitor).chm) ersetzt werden. Da unter Win10 bzw. IE10 die Verwendung eingeschränkt/verhindert wird, gibt es zusätzlich ein [PDF-Manual.](files/Vies-sion-(Monitor).pdf)
+
+Die mir heute bekannten Adressen von Anlage-Parameter habe ich einer Liste zusammengestellt. **<span style="color: #181a18;">Grüne</span>** Felder sind verifiziert, **rote** sind unbekannt, werden aber im Betrieb verändert (Sensoren, Timer, Stellwerte, Status...). **Gelb** bedeutet, das die Information ziemlich sicher stimmt, die **restlichen Farben** haben keine Bedeutung. Erweiterungen sind willkommen.
+
+** [Vitodens 300](files/ParameterV300.xlsx)
+
 
 ![Vies-sion](files/Vies-sion)
 <span style="display: block; text-align: center;">
@@ -60,7 +65,7 @@ _Information, Tipps:_
 
 **Microsoft Help files** (.chm) können lt. Microsoft aus Sicherheitsgründen nicht mehr verwendet werden (ab Win 10, IE 10). Eine alternative sind Standard HTML files. Bis ich das umgesetzt habe, funktioniert die Helpfunktion nicht. Im .zip file gibt es nun ein .pdf file.
 
-**Autoupdate** abdrehen und auf 'Benachrichtigung' umstellen. Mit Win 10 werden die reboots nämlich automatisch in der Nacht durchgeführt. Danach läuft die Anlage ohne *Vies-sion!* Keine Aufzeichnung, keine Komfortzeiten - also Standard Einstellungen. Ärgerlich ist es, wenn das während des Urlaubs passiert.
+**Autoupdate** (Windows) abdrehen und auf 'Benachrichtigung' umstellen. Mit Win 10 werden die reboots nämlich automatisch in der Nacht durchgeführt. Danach läuft die Anlage ohne *Vies-sion!* Keine Aufzeichnung, keine Komfortzeiten - also Standard Einstellungen. Ärgerlich ist es, wenn das während des Urlaubs passiert.
 
 
 
