@@ -2,7 +2,7 @@ In ein paar Tagen werde ich hier die Applikation *Vies-sion* zur Verfügung stel
 
 Der Help-File wird am neuesten Stand gehalten - unabhängig von der SW-Version. Nach dem Entpacken der SW sollte der inkludierte File mit diesem [Help-File](files/Viess-ion-(Monitor).chm) ersetzt werden. Da unter Win10 bzw. IE10 die Verwendung eingeschränkt/verhindert wird, gibt es zusätzlich ein [PDF-Manual.](files/Vies-sion-(Monitor).pdf)
 
-Die mir heute bekannten Adressen von Anlage-Parameter habe ich einer Liste zusammengestellt. **<span style="color: #181a18;">Grüne</span>** Felder sind verifiziert, **rote** sind unbekannt, werden aber im Betrieb verändert (Sensoren, Timer, Stellwerte, Status...). **Gelb** bedeutet, das die Information ziemlich sicher stimmt, die **restlichen Farben** haben keine Bedeutung. Erweiterungen sind willkommen.
+Die mir heute bekannten Adressen von Anlage-Parameter habe ich einer Liste zusammengestellt. <span style="background-color: #04fb05;">Grüne </span>Felder sind verifiziert, <span style="background-color: #f8061e; color: #ffffff;">rote</span> sind unbekannt, werden aber im Betrieb verändert (Sensoren, Timer, Stellwerte, Status...). <span style="background-color: #dff61a;">Gelb </span>bedeutet, das die Information ziemlich sicher stimmt, die **restlichen Farben** haben keine Bedeutung. Erweiterungen sind willkommen.
 
 ** [Vitodens 300](files/ParameterV300.xlsx)
 
