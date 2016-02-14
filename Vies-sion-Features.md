@@ -1,4 +1,4 @@
-# Überblick über die Funktionalität von Vies-sion V1.0 
+# Überblick über die Funktionalität von Vies-sion 
 
 ***1. Anzeige - Graphische Darstellung des Zustands der Anlage***
 * Überblick über alle wesentlichen Parameter am Hauptschirm (RT, AT, WW, Brenner, Pumpe...)
@@ -10,7 +10,7 @@
 * Dynamische Werte (Sensoren...) werden in einstellbaren Zeitintervallen aufgezeichnet
 * Statische Anlagen Parameter werden zu Monatsbeginn od. nach Bedarf aufgezeichnet
 * Statistik Werte werden einmal am Ende des Tages od. nach Bedarf aufgezeichnet
-* Ausgewählte Parameter werden in regelmäßigen Intervallen überprüft, bei Änderung werden alle dynamischen Werte (Sensor) aufgezeichnet
+* Überwachung von bis zu 10 ausgewählten Parametern, bei Änderung werden alle dynamischen Werte (Sensor) aufgezeichnet
 * Bei Über/Unterschreitung von Max/Min-Werten wird die Hintergrundfarbe des Parameters geändert (Optional: Alarm Mail)
 * Protokolldatei für Aufzeichnung von wichtigen Ereignissen (Optional: Alarm Mail)
 * Weiterverarbeitung der Daten mit Excel
@@ -18,9 +18,10 @@
 
 ***3. Steuerung - manuelle/automatische Änderung von Anlagenparameter***
 * Fernbedienung (RT, Ferienmodus, Anlagenstatus...)
-* Sonn- und Feiertagsprogramm (Feiertagskalender)
+* Sonn- und Feiertagsprogramm (Feiertagskalender) (<span style="color: #fb0610;">erweitert</span>)
 * Änderung von Steuerungsparameter aus dem Service Handbuch (Codier Ebenen, Service Parameter)
 * Steuerung der Brennerleistung und Raumtemperatur durch den PC
+* Komfortzeit Programm (<span style="color: #f61f0b;">erweitert</span>)
 * Zeitsynchronisation mit dem PC (Zeitserver)
 
 ***4. Sicherheit und Schutz:***
@@ -30,10 +31,10 @@
 
 ***5. Einstellungen:***
 * Grundeinstellung (Passwortschutz, Steuerung, Farbcodes, Simulation...)
-* Heizungs- und Gebäudekennwerte
+* Heizungs- und Gebäudekennwerte (<span style="color: #fc0404;">erweitert</span>)
 * Datenspeicherung
 * Mail Einstellungen
-* Kommunikationsparameter für Optolink
+* Kommunikationsparameter für Optolink (<span style="color: #fc0727;">erweitert</span>) 
 
 ***6. Optionen:***
 * Simulationsmodus
