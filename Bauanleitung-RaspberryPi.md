@@ -4,7 +4,29 @@ Ich hab die Stromversorgung (die kommt jetzt vom Pi) entfernt und dann alles mit
 
 Um das dann alles auf eine Platine zu bringen und richtig anzuordnen, habe ich mich dann weitestgehend wieder an die Bauanleitungen für den [LAN-Ethernet-Adapter](Bauanleitung-LAN-Ethernet) gehalten. Die hat gut funktioniert. Später hat mir dann ein Kumpel aus einem Plastikblock eine Front mit eine "V" und den passenden Löchern für die Sender und Empfänger gefräst. Das ist auch eine feine Sache.
 
-Auf dem Raspberry Pi (mit [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)) hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.
+----
+
+<span style="line-height: 1.5;">An dieser Stelle eine kleine Ergänzung: Ein „normaler“ Schaltplan sieht so aus:</span>
+![Raspberry_Pi_Streifenplatine.png](files/Raspberry_Pi_Streifenplatine.png)(@file:Raspberry_Pi_Streifenplatine.pdf)
+Folgende Bauteile werden benötigt:
+
+* <span style="line-height: 1.5;">3 x Widerstand 10 kΩ</span>
+* <span style="line-height: 1.5;">1 x Widerstand 180 Ω</span>
+* <span style="line-height: 1.5;">1 x Kondensator 100 nF</span>
+* <span style="line-height: 1.5;">1 x Elektroly-Kondensator 100 µF</span>
+* <span style="line-height: 1.5;">1 x Transistor 2 N 3906</span>
+* <span style="line-height: 1.5;">1 x Transistor BC 547 B</span>
+* <span style="line-height: 1.5;">1 x IR-Emitter SFH 487-2</span>
+* <span style="line-height: 1.5;">1 x Phototransistor SFH 309 FA</span>
+
+Dazu eine Lochrasterplatine (durchgezogene Streifen bieten sich an, der Schaltplan ist so gezeichnet, dass er 1:1 auf eine Lochrasterplatine mit durchgezogenen Kupferstreifen gelötet werden kann – man muss nur noch die Unterbrechungen an der richtigen Stelle machen) und ein Verbindungskabel. Ich habe eine Vierfach-Steckbuchse mit Litze genommen und einfach die einzelnen Kabel samt Stecker aus dem Plastikgehäuse gezogen<span style="line-height: 1.5;">.</span>
+
+<span style="line-height: 1.5;">Und so sieht das Ganze dann aus:</span>
+![Rasperry_Pi_Adapter_Streifenplatine.jpg](files/Rasperry_Pi_Adapter_Streifenplatine.jpg)
+
+----
+
+<span style="line-height: 1.5;">Auf dem Raspberry Pi (mit </span><span style="line-height: 1.5;">[Raspbian](https://www.raspberrypi.org/downloads/raspbian/)</span><span style="line-height: 1.5;">) hab ich dann </span><span style="line-height: 1.5;">[vcontrold](vcontrold)</span><span style="line-height: 1.5;"> installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit </span><span style="line-height: 1.5;">[gnuplot](http://de.wikipedia.org/wiki/Gnuplot)</span><span style="line-height: 1.5;"> lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.</span>
 
 Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen. Die Schnittstelle ist immer: /dev/ttyAMA0
 
