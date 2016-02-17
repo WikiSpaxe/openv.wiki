@@ -8,6 +8,7 @@ Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclie
 Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **[SVN](http://sourceforge.net/p/vcontrold/code/HEAD/tree/)**
 Eine Anleitung zum Kompilieren findet man [hier.](Vcontrold-Kompilieren)
 Auf [GitHub](https://github.com/probonopd/vcontrold-for-openwrt) gibt es einen Feed (Makefile) und Binaries für OpenWrt.
+Gentoo-User können ein ebuild samt init-Script unter [Bug #574964](https://bugs.gentoo.org/show_bug.cgi) finden.
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
 [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
