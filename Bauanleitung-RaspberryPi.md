@@ -13,8 +13,8 @@ Folgende Bauteile werden benötigt:
 * <span style="line-height: 1.5;">3 x Widerstand 10 kΩ</span>
 * <span style="line-height: 1.5;">1 x Widerstand 180 Ω</span>
 * <span style="line-height: 1.5;">1 x Kondensator 100 nF</span>
-* <span style="line-height: 1.5;">1 x Elektroly-Kondensator 100 µF</span>
-* <span style="line-height: 1.5;">1 x Transistor 2 N 3906</span>
+* <span style="line-height: 1.5;">1 x Elektrolyt-Kondensator 100 µF</span>
+* <span style="line-height: 1.5;">1 x Transistor 2 N 3906 (hier gibt es verschiedene Versionen, das betrifft vermutlich aber nur die Gehäuseform?)</span>
 * <span style="line-height: 1.5;">1 x Transistor BC 547 B</span>
 * <span style="line-height: 1.5;">1 x IR-Emitter SFH 487-2</span>
 * <span style="line-height: 1.5;">1 x Phototransistor SFH 309 FA</span>
@@ -26,7 +26,7 @@ Dazu eine Lochrasterplatine (durchgezogene Streifen bieten sich an, der Schaltpl
 
 ----
 
-<span style="line-height: 1.5;">Auf dem Raspberry Pi (mit </span><span style="line-height: 1.5;">[Raspbian](https://www.raspberrypi.org/downloads/raspbian/)</span><span style="line-height: 1.5;">) hab ich dann </span><span style="line-height: 1.5;">[vcontrold](vcontrold)</span><span style="line-height: 1.5;"> installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit </span><span style="line-height: 1.5;">[gnuplot](http://de.wikipedia.org/wiki/Gnuplot)</span><span style="line-height: 1.5;"> lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.</span>
+<span style="line-height: 1.5;">Auf dem Raspberry Pi (mit [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)) hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.</span>
 
 Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen. Die Schnittstelle ist immer: /dev/ttyAMA0
 
