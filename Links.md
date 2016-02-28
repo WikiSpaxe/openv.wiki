@@ -8,6 +8,7 @@
 * http://www.nacht-der-stimmen.de/Heizung/viessman/viessmann.html
 * http://vitoopen.tripod.com/page002.html
 * https://github.com/planetk/homebridge-vcontrold (homekit integration)
+* http://www.rainer-rebhan.de/proj_vvt_manager.html
 
 **Internet Shops die den original Optolink Adapter anbieten:**
 * [Löbbeshop](http://www.loebbeshop.de/viessmann/pd2014575903.htm)
