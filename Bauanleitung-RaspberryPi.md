@@ -7,7 +7,8 @@ Um das dann alles auf eine Platine zu bringen und richtig anzuordnen, habe ich m
 ----
 
 <span style="line-height: 1.5;">An dieser Stelle eine kleine Ergänzung: Ein „normaler“ Schaltplan sieht so aus:</span>
-![Raspberry_Pi_Streifenplatine.png](files/Raspberry_Pi_Streifenplatine.png)(@file:Raspberry_Pi_Streifenplatine.pdf)
+<span style="line-height: 0px; overflow: hidden;">![Raspberry_Pi_Streifenplatine.png](files/Raspberry_Pi_Streifenplatine.png)(@file:Raspberry_Pi_Streifenplatine.pdf)</span>
+
 Folgende Bauteile werden benötigt:
 
 * <span style="line-height: 1.5;">3 x Widerstand 10 kΩ</span>
@@ -19,10 +20,9 @@ Folgende Bauteile werden benötigt:
 * <span style="line-height: 1.5;">1 x IR-Emitter SFH 487-2</span>
 * <span style="line-height: 1.5;">1 x Phototransistor SFH 309 FA</span>
 
-Dazu eine Lochrasterplatine (durchgezogene Streifen bieten sich an, der Schaltplan ist so gezeichnet, dass er 1:1 auf eine Lochrasterplatine mit durchgezogenen Kupferstreifen gelötet werden kann – man muss nur noch die Unterbrechungen an der richtigen Stelle machen) und ein Verbindungskabel. Ich habe eine Vierfach-Steckbuchse mit Litze genommen und einfach die einzelnen Kabel samt Stecker aus dem Plastikgehäuse gezogen<span style="line-height: 1.5;">.</span>
+Dazu eine Lochrasterplatine. Durchgezogene Streifen bieten sich an, der Schaltplan ist so gezeichnet, dass er 1:1 auf eine Lochrasterplatine mit durchgezogenen Kupferstreifen gelötet werden kann – man muss nur noch die Unterbrechungen an der richtigen Stelle machen. Wenn man die Bauteile richtig anordnet, dann passt die Platine hinterher auch in das hier oft verwendete Gehäuse Teco 10006. <span style="line-height: 1.5;">Das sieht dann so aus:</span>
+<span style="line-height: 1.5;">![Rasperry_Pi_Adapter_Streifenplatine.jpg](files/Rasperry_Pi_Adapter_Streifenplatine.jpg)</span>
 
-<span style="line-height: 1.5;">Und so sieht das Ganze dann aus:</span>
-![Rasperry_Pi_Adapter_Streifenplatine.jpg](files/Rasperry_Pi_Adapter_Streifenplatine.jpg)
 
 ----
 
