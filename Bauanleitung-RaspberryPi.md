@@ -15,7 +15,7 @@ Folgende Bauteile werden benötigt:
 * <span style="line-height: 1.5;">1 x Widerstand 180 Ω</span>
 * <span style="line-height: 1.5;">1 x Kondensator 100 nF</span>
 * <span style="line-height: 1.5;">1 x Elektrolyt-Kondensator 100 µF</span>
-* <span style="line-height: 1.5;">1 x Transistor 2 N 3906 (hier gibt es verschiedene Versionen, das betrifft vermutlich aber nur die Gehäuseform?)</span>
+* <span style="line-height: 1.5;"><span style="line-height: 1.5;">1 x Transistor 2 N 3906 (hier gibt es verschiedene Versionen, das betrifft vermutlich aber nur die Gehäuseform? Die genaue Bezeichnung des hier Verwendeten ist „<span style="line-height: 1.5;">2 N 3906 BU TO92 FSC</span></span>“)</span>
 * <span style="line-height: 1.5;">1 x Transistor BC 547 B</span>
 * <span style="line-height: 1.5;">1 x IR-Emitter SFH 487-2</span>
 * <span style="line-height: 1.5;">1 x Phototransistor SFH 309 FA</span>
