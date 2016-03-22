@@ -781,76 +781,76 @@ npm install jsonrequest fs dateformat math suncalc
 // Data Interpolation sub function. Taken from somewhere.
 
 exports.createInterpolant = function(xs, ys) {
-	var i, length = xs.length;
+    var i, length = xs.length;
 
-	// Deal with length issues
-	if (length != ys.length) { throw 'Need an equal count of xs and ys.'; }
-	if (length === 0) { return function(x) { return 0; }; }
-	if (length === 1) {
-		// Impl: Precomputing the result prevents problems if ys is mutated later and allows garbage collection of ys
-		// Impl: Unary plus properly converts values to numbers
-		var result = +ys[0];
-		return function(x) { return result; };
-	}
+    // Deal with length issues
+    if (length != ys.length) { throw 'Need an equal count of xs and ys.'; }
+    if (length === 0) { return function(x) { return 0; }; }
+    if (length === 1) {
+        // Impl: Precomputing the result prevents problems if ys is mutated later and allows garbage collection of ys
+        // Impl: Unary plus properly converts values to numbers
+        var result = +ys[0];
+        return function(x) { return result; };
+    }
 
-	// Rearrange xs and ys so that xs is sorted
-	var indexes = [];
-	for (i = 0; i < length; i++) { indexes.push(i); }
-	indexes.sort(function(a, b) { return xs[a] < xs[b] ? -1 : 1; });
-	var oldXs = xs, oldYs = ys;
-	// Impl: Creating new arrays also prevents problems if the input arrays are mutated later
-	xs = []; ys = [];
-	// Impl: Unary plus properly converts values to numbers
-	for (i = 0; i < length; i++) { xs.push(+oldXs[indexes[i]]); ys.push(+oldYs[indexes[i]]); }
+    // Rearrange xs and ys so that xs is sorted
+    var indexes = [];
+    for (i = 0; i < length; i++) { indexes.push(i); }
+    indexes.sort(function(a, b) { return xs[a] < xs[b] ? -1 : 1; });
+    var oldXs = xs, oldYs = ys;
+    // Impl: Creating new arrays also prevents problems if the input arrays are mutated later
+    xs = []; ys = [];
+    // Impl: Unary plus properly converts values to numbers
+    for (i = 0; i < length; i++) { xs.push(+oldXs[indexes[i]]); ys.push(+oldYs[indexes[i]]); }
 
-	// Get consecutive differences and slopes
-	var dys = [], dxs = [], ms = [];
-	for (i = 0; i < length - 1; i++) {
-		var dx = xs[i + 1] - xs[i], dy = ys[i + 1] - ys[i];
-		dxs.push(dx); dys.push(dy); ms.push(dy/dx);
-	}
+    // Get consecutive differences and slopes
+    var dys = [], dxs = [], ms = [];
+    for (i = 0; i < length - 1; i++) {
+        var dx = xs[i + 1] - xs[i], dy = ys[i + 1] - ys[i];
+        dxs.push(dx); dys.push(dy); ms.push(dy/dx);
+    }
 
-	// Get degree-1 coefficients
-	var c1s = [ms[0]];
-	for (i = 0; i < dxs.length - 1; i++) {
-		var m = ms[i], mNext = ms[i + 1];
-		if (m*mNext <= 0) {
-			c1s.push(0);
-		} else {
-			var dx_ = dxs[i], dxNext = dxs[i + 1], common = dx_ + dxNext;
-			c1s.push(3*common/((common + dxNext)/m + (common + dx_)/mNext));
-		}
-	}
-	c1s.push(ms[ms.length - 1]);
+    // Get degree-1 coefficients
+    var c1s = [ms[0]];
+    for (i = 0; i < dxs.length - 1; i++) {
+        var m = ms[i], mNext = ms[i + 1];
+        if (m*mNext <= 0) {
+            c1s.push(0);
+        } else {
+            var dx_ = dxs[i], dxNext = dxs[i + 1], common = dx_ + dxNext;
+            c1s.push(3*common/((common + dxNext)/m + (common + dx_)/mNext));
+        }
+    }
+    c1s.push(ms[ms.length - 1]);
 
-	// Get degree-2 and degree-3 coefficients
-	var c2s = [], c3s = [];
-	for (i = 0; i < c1s.length - 1; i++) {
-		var c1 = c1s[i], m_ = ms[i], invDx = 1/dxs[i], common_ = c1 + c1s[i + 1] - m_ - m_;
-		c2s.push((m_ - c1 - common_)*invDx); c3s.push(common_*invDx*invDx);
-	}
+    // Get degree-2 and degree-3 coefficients
+    var c2s = [], c3s = [];
+    for (i = 0; i < c1s.length - 1; i++) {
+        var c1 = c1s[i], m_ = ms[i], invDx = 1/dxs[i], common_ = c1 + c1s[i + 1] - m_ - m_;
+        c2s.push((m_ - c1 - common_)*invDx); c3s.push(common_*invDx*invDx);
+    }
 
-	// Return interpolant function
-	return function(x) {
-		// The rightmost point in the dataset should give an exact result
-		var i = xs.length - 1;
-		if (x == xs[i]) { return ys[i]; }
+    // Return interpolant function
+    return function(x) {
+        // The rightmost point in the dataset should give an exact result
+        var i = xs.length - 1;
+        if (x == xs[i]) { return ys[i]; }
 
-		// Search for the interval x is in, returning the corresponding y if x is one of the original xs
-		var low = 0, mid, high = c3s.length - 1;
-		while (low <= high) {
-			mid = Math.floor(0.5*(low + high));
-			var xHere = xs[mid];
-			if (xHere < x) { low = mid + 1; }
-			else if (xHere > x) { high = mid - 1; }
-			else { return ys[mid]; }
-		}
-		i = Math.max(0, high);
+        // Search for the interval x is in, returning the corresponding y if x is one of the original xs
+        var low = 0, mid, high = c3s.length - 1;
+        while (low <= high) {
+            mid = Math.floor(0.5*(low + high));
+            var xHere = xs[mid];
+            if (xHere < x) { low = mid + 1; }
+            else if (xHere > x) { high = mid - 1; }
+            else { return ys[mid]; }
+        }
+        i = Math.max(0, high);
 
-		// Interpolate
-		var diff = x - xs[i], diffSq = diff*diff;
-		return ys[i] + c1s[i]*diff + c2s[i]*diffSq + c3s[i]*diff*diffSq;
-	};
+        // Interpolate
+        var diff = x - xs[i], diffSq = diff*diff;
+        return ys[i] + c1s[i]*diff + c2s[i]*diffSq + c3s[i]*diff*diffSq;
+    };
 };
 
 ```
@@ -873,84 +873,111 @@ var ip = require('/home/pi/Wetter/interpolate.js');
 
 // Main function to transfer forecast data to controll function
 function controll_vito(x){
-    JsonRequest("http://api.openweathermap.org/data/2.5/forecast/city?q=mauerstetten&APPID=5e36e7f32117c4d77432b144121c4133",
-    function (err, data) {
-	console.log(data.list[0].main.temp);
-	console.log(err);
-	set_new_setpoint(data,x)}
-	)
+  JsonRequest("http://api.openweathermap.org/data/2.5/forecast/city?q=berlin&APPID=xxxxxxx", \\ use own city and get APPID from OWM
+  function (err, data) {
+  console.log(data.list[0].main.temp);
+  console.log(err);
+  set_new_setpoint(data,x)}
+  )
 };
+
 // Subfunction to calculate new setpoint
-function set_new_setpoint(data,x){ // Weather forecast in x hours
+function set_new_setpoint(data,x){                           // Weather forecast in x hours
   var d = [];
   var temp =[];
   var clouds = [];
   var wind = [];
-  for (var i =0; i <= 6; i++) { 					// read the Weather data
-    				d[i] = new Date(data.list[i].dt);
-    				temp[i] = data.list[i].main.temp;
-    				clouds[i] = data.list[i].clouds.all;
-    				wind[i] = data.list[i].wind.speed;
-    				}
-  var temp_fc = ip.createInterpolant(d, temp);
-  var clouds_fc = ip.createInterpolant(d, clouds);
-  var wind_fc = ip.createInterpolant(d, wind);
-  var now = new Date().getTime()/1000;
-  var delta_temp_xh = temp_fc(now + x * 3600)-temp_fc(now); // temperature difference from now to x hours in the future
-  var clouds_xh = clouds_fc(now + x * 3600);
-  var wind_xh = wind_fc(now + x * 3600);
-	var hours = new Date().getHours();
-	var formatted_dat= dateFormat(new Date().getTime(), "dd.mm.yyyy HH:MM:ss");
-	var cmd = String("vclient -h localhost -p 3002 -c getTempSekRL");
-	child_process.exec(cmd,function(error,stdout,stderr){
-      		stdout = stdout.replace("\n"," ");
-      		stdout = stdout.replace("Degrees Celsius","");
-                stdout = stdout.replace("getTempSekRL: ","");
-		var RTsoll = 22;
-		var rueckl = parseInt(stdout);
-		var sonne = math.max(((100-clouds_fc(now))/100*sunheat(0)),((100-clouds_xh)/100*sunheat(x))); // sunheat times clouds 
-                var setpoint = math.round(RTsoll-delta_temp_xh*0.4-sonne);             // Concept: when temp is higher in x h, the RTsoll should be
-		console.log("Berechneter Setpoint " + setpoint + "Tempreduktion durch Sonne" +sonne);	   // reduced (0.4 is the slope of Heat curve);
-							if (rueckl > 26 && rueckl < 30) {setpoint--}; // when heat return  is too high reduce setpoint 
-                                                        if (rueckl > 27 && rueckl <30) {setpoint--};    
-							if (setpoint < 16) {setpoint = 16};		// controll min is 16°C
-							if (setpoint > 24) {setpoint = 24};		// controll max is 24°C
-							console.log(setpoint + " " + rueckl);	// verify what is done
+  for (var i =0; i <= 6; i++) {                              // read the Weather data from Json
+       d[i] = new Date(data.list[i].dt);
+       temp[i] = data.list[i].main.temp;
+       clouds[i] = data.list[i].clouds.all;
+       wind[i] = data.list[i].wind.speed;
+       }
+ var temp_fc = ip.createInterpolant(d, temp);
+ var clouds_fc = ip.createInterpolant(d, clouds);
+ var wind_fc = ip.createInterpolant(d, wind);
+ var now = new Date().getTime()/1000;
+ var delta_temp_xh = temp_fc(now + x * 3600)-temp_fc(now);  // temperature difference from now to x hours in the future
+ var clouds_xh = clouds_fc(now + x * 3600);
+ var wind_xh = wind_fc(now + x * 3600);
+ var hours = new Date().getHours();
+ var formatted_dat= dateFormat(new Date().getTime(), "dd.mm.yyyy HH:MM:ss");
+ var cmd = String("vclient -h localhost -p 3002 -c getTempSekRL");
+ child_process.exec(cmd,function(error,stdout,stderr){
+   stdout = stdout.replace("\n"," ");
+   stdout = stdout.replace("Degrees Celsius","");
+   stdout = stdout.replace("getTempSekRL: ","");
+   var RTsoll = 22;
+   var rueckl = parseInt(stdout);
+   var sonne = math.max(((100-clouds_fc(now))/100*sunheat(0)),((100-clouds_xh)/100*sunheat(x)));
+   var setpoint = math.round(RTsoll-delta_temp_xh*0.4-sonne);          // Concept: when temp is higher in x h, the RTsoll should be
+                                                                       // reduced (0.4 is the slope of the heat curve
+                                                                       // sonne is the sun heat at the location and time
+   console.log("Berechneter Setpoint " + setpoint + "Tempreduktion durch Sonne" +sonne);
+                            if (rueckl > 26 && rueckl < 30) {setpoint--};   // when heat return is too high reduce setpoint
+                            if (rueckl > 27 && rueckl <30) {setpoint--};    // or even far too high
+                            if (setpoint < 16) {setpoint = 16};             // controll min is 16°C
+                            if (setpoint > 24) {setpoint = 24};             // controll max is 24°C
+                            console.log(setpoint + " " + rueckl);           // verify what is done
+
 // log time and setpoint in file
-							fs.appendFile('/home/pi/log/Regelung.txt', formatted_dat + " Raumtemperatursoll " + setpoint + "\n", function (err) {
-									if (err) return console.log(err)
-									});
-							var cmd = String("vclient -h localhost -p 3002 -c setRT"+setpoint);			// set the setpoint to vclient
-							child_process.exec(cmd,function(error,out,err){
-									console.log(out||err)
-									});
-							});
+       fs.appendFile('/home/pi/log/Regelung.txt', formatted_dat + " Raumtemperatursoll " + setpoint + "\n", function (err) {
+           if (err) return console.log(err)
+           });
+// write the setpoint via vclient to Vitotronic
+       var cmd = String("vclient -h localhost -p 3002 -c setRT"+setpoint);
+                            child_process.exec(cmd,function(error,out,err){
+                               console.log(out||err)
+                               });
+   });
 }
 
-// Ermittelung der Temperaturreduzierung aufgrund der Sonneneinstrahlung: Höchststand Sonne = 9K
+// Determine the sun heat related to the sun position and location: in this case highest point of sun in summer returns a
+// heating temperature reduction of 9K. In winter this corresponds to 3K at noon, if there are no clouds
 
 function sunheat(x){
    var now = new Date().getTime();
-   var times = SunCalc.getTimes(now, 47.2873419,11.4050252);  // use own koordinates e.g. from google maps
+   var times = SunCalc.getTimes(now, 47.2873419,11.4050252);         // use own koordinates e.g. from google maps
    var sunrise = times.sunrise.getHours() + ':' + times.sunrise.getMinutes();
    var sunset = times.sunset.getHours() + ':' + times.sunset.getMinutes();
    // console.log("heute " + sunrise + " " + sunset);
    var zeit = now + x*3600000;
-   var position = SunCalc.getPosition(zeit,47.2873419,11.4050252); // use own koordinates e.g. from google maps
+   var position = SunCalc.getPosition(zeit,47.2873419,11.4050252);  // use own koordinates e.g. from google maps
    if (now > times.sunrise && now < times.sunset) {
    var strahlung = math.sin(position.altitude)*10;
        }
-   else {strahlung = 0}; 
+   else {strahlung = 0};
    return strahlung;
 }
 
-// funtion call
-controll_vito(4); 	// Controll of Room Temperature looking at the weather 4 h ahead
+// main funtion call: e.g. look at the weather in 4h
+controll_vito(4);
 
 
 ```
 
+Das setzt natürlich noch die richtigen vito.xml und vcontrold.xml voraus. In meinem Fall:
 
+[vcontrold.xml](files/vcontrold.xml)
+[vito.xml](files/vito.xml)
+
+Das node.js-File sollte die Temperatur ändern und keinen Fehler mehr zurückliefern.
+Wenn dies der Fall ist, lässt man Cronjob den Rest erledigen:
+```
+
+crontab -e
+
+----
+0,30 * * * * node /home/pi/Wetter/Regelung.js
+
+mit ":w" und ":q" schreiben und beenden.
+
+```
+
+Jetzt startet Cronjob die Regelung halbstündlich. So... das wars erstmal. Wenn ich es weiterverbessert habe gibts mehr :)
+
+Grüsse
+Konni100000
 
 ----
 TODO:
