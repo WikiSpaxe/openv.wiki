@@ -763,6 +763,18 @@ mysql --user=<benutzer> --password=<benutzer> <dbname> -e "UPDATE snapshot SET t
 
 Gruß [user:diefenbecker](user:diefenbecker)
 
+### 10. Regelung der Vitotronic auf Basis von Wettervorhersage 
+
+Die Regelung nutzt die Möglichkeit des Raspberry Pi mittels Node.js-Script die Wettervorhersage aus Openweathermap.org bzw. Wunderground.com einzulesen und aufgrund den Daten aus zukünftiger Temperatur und Wolkenbedeckung die Heizung mittels VCLIENT anzupassen. Mittels Cronjob kann das Script dann z.B. stündlich aufgerufen werden. Nach Installation von node.js auf dem Raspi müssen die einzelnen Packages mit npm installiert werden.
+
+```
+
+sudo apt-get install node.js
+sudo apt-get install npm
+
+```
+
+
 ----
 TODO:
 
@@ -771,4 +783,6 @@ TODO:
 * <span style="line-height: 1.5;">...</span>
 
 Bei Bedarf kann diese Anleitung von jedermann erweitert werden.
+
+
 <span style="display: block; height: 1px; left: -40px; overflow: hidden; position: absolute; top: 6922.5px; width: 1px;">durchnummeriert</span>
