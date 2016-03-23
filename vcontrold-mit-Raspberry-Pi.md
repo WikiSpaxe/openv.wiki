@@ -765,8 +765,11 @@ Gruß [user:diefenbecker](user:diefenbecker)
 
 ### 10. Regelung der Vitotronic auf Basis von Wettervorhersage 
 
-Die Regelung nutzt die Möglichkeit des Raspberry Pi mittels Node.js-Script die Wettervorhersage aus Openweathermap.org bzw. Wunderground.com einzulesen und aufgrund den Daten aus zukünftiger Temperatur und Wolkenbedeckung die Heizung mittels VCLIENT anzupassen. Mittels Cronjob kann das Script dann z.B. stündlich aufgerufen werden. Nach Installation von node.js auf dem Raspi müssen die einzelnen Packages mit npm installiert werden.
+Wenn Ihr wie ich eine Wärmepumpe mit Fussbodenheizung in einem gut isoliertem Haus habt, kennt ihr ja die Probleme damit: sehr träges System und die Heizung arbeitet je kälter es draussen wird mehr und ineffektiver. Ausserdem heizt die Sonne an sonnigen Tagen die Wohnung innerhalb kurzer Zeit enorm auf. Darum hab ich mir überlegt, eine Wettervorhersage für die nächsten Stunden zusammen mit der Ansteuermöglichkeit der Heizung mittels Raspberry Pi zu nutzen.
+Ich habe übrigens eine Vitocal 200-S, Bj 2013 und eine Vitocell 100 als Warmwasserspeicher.
+Die Regelung nutzt die Möglichkeit des Raspberry Pi mittels Node.js-Script die Wettervorhersage aus Openweathermap.org bzw. Wunderground.com einzulesen und aufgrund den Daten aus zukünftiger Temperatur und Wolkenbedeckung die Heizung mittels VCLIENT anzupassen. Das Node.js Script wird dann mittels Cronjob z.B. stündlich aufgerufen. Anbei erkläre ich kurz die Schritte zum nachmachen:
 
+1) Nach Installation von node.js auf dem Raspi müssen die einzelnen Packages mit npm installiert werden:
 ```
 
 sudo apt-get install nodejs
@@ -774,8 +777,7 @@ npm install jsonrequest fs dateformat math suncalc
 
 ```
 
-...fast bereit. Ich hab jetzt noch eine Hilfsroutine ausgegliedert und in interpolate.js gespeichert:
-
+2) ...fast bereit. Ich hab jetzt noch eine Hilfsroutine ausgegliedert und in interpolate.js im Verzeichnis /home/pi/Wetter gespeichert. Diese Funktion macht die Nutzung der Wettervorhersage einfacher, da die Wetterdaten damit kontinuierlich, d.h. zu jeder Zeit quasi zur Verfügung stehen.
 ```
 
 // Data Interpolation sub function. Taken from somewhere.
@@ -856,7 +858,7 @@ exports.createInterpolant = function(xs, ys) {
 ```
 
 
-und dann kann man bereits das folgende Regel-Script laufen lassen:
+3) Das eigentliche Steuerscript sieht nun wie folgt aus und habe ich unter /home/pi/Wetter als Regelung.js abgespeichert:
 
 ```
 
@@ -956,13 +958,18 @@ controll_vito(4);
 
 ```
 
-Das setzt natürlich noch die richtigen vito.xml und vcontrold.xml voraus. In meinem Fall:
+4) Das Script nutzt definierte Commants aus der vito.xml und vcontrold.xml. Meine Dateien hab ich Euch hier angehängt:
 
 [vcontrold.xml](files/vcontrold.xml)
 [vito.xml](files/vito.xml)
 
-Das node.js-File sollte die Temperatur ändern und keinen Fehler mehr zurückliefern.
-Wenn dies der Fall ist, lässt man Cronjob den Rest erledigen:
+5) Das node.js-File sollte jetzt bei Aufruf
+
+node /home/pi/Regelung.js
+
+die Raumtemperatur-Soll ändern und keinen Fehler mehr zurückliefern.
+
+6) Wenn dies der Fall ist, lässt man Cronjob den Rest automatisch erledigen:
 ```
 
 crontab -e
@@ -974,7 +981,10 @@ mit ":w" und ":q" schreiben und beenden.
 
 ```
 
-Jetzt startet Cronjob die Regelung halbstündlich. So... das wars erstmal. Wenn ich es weiterverbessert habe gibts mehr :)
+Jetzt startet Cronjob die Regelung halbstündlich. Auch wenn der Pi aus und wieder eingeschalten wird funktioniert die Regelung automatisch wieder.
+Zu meiner Erfahrung: Das obige System läuft jetzt bei mir seit Ende Januar ohne Ausfall und wir mussten bislang noch nicht frieren ;). Tatsächlich sehe ich an bewölken Tagen mit kaum Aussentemperaturänderung kaum einen Eingriff meiner Regelung. Hingegen an sonnigen Tagen mit starker Temperaturschwankung greift die Regelung z.T. drastisch ein und sorgt auch für den gewünschten Effekt. Für meinen Standort habe ich mit für Openweathermap.org als Wettervorhersage entschieden. Zwar passen hier auch die tatsächlichen Temperaturen nicht immer, allerdings wird in der Regelung lediglich die Temperaturänderung berücksichtigt, da hier ja lediglich die Raumsolltemperatur geändert wird. Die Vorlauftemperatur wird immer noch von der Viessmansteuerung auf Basis der gemessenen Aussentemperatur direkt ermittelt.
+
+So... das wars erstmal. Wenn ich es weiterverbessert habe, gibts mehr :) Ich würde mich auch über Eure Ideen freuen.
 
 Grüsse
 Konni100000
