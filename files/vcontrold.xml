@@ -3,19 +3,19 @@
   <unix>
      <config>
 	<serial>
-		<tty>127.0.0.1:3000</tty>
+		<tty>/dev/ttyUSB0</tty>
 	</serial>
 	<net>
 		<port>3002</port>
 		<allow ip='127.0.0.1'/>
-		<allow ip='192.168.2.0/24'/>
+		<allow ip='192.168.1.0/24'/>
 	</net>
 	<logging>
-		<file>/dev/null</file>
-		<syslog>y</syslog>
-		<debug>n</debug>
+		<file>/var/log/vcontrold.log</file>
+		<syslog>n</syslog>
+		<debug>y</debug>
 	</logging>
-	<device ID="2098"/>
+	<device ID="204D"/>
      </config>
   </unix>
   <units>
@@ -30,7 +30,7 @@
 	   <calc get='V/10' set='V*10'/>
 	   <type>short</type>
 	   <entity></entity>
-	</unit>	
+	</unit>
 	<unit name='Temperatur 1Byte'>
           <abbrev>UT1</abbrev>
           <calc get='V/2' set='V*2'/>
@@ -88,19 +88,23 @@
 	   <type>enum</type>
 	   <enum bytes='00' text='0'/>
 	   <enum bytes='01' text='1'/>
+           <enum bytes='02' text='EIN'/>
 	   <enum text='NOT OK'/>
 	</unit>
 	<unit name='BetriebsArt'>
 	   <abbrev>BA</abbrev>
 	   <type>enum</type>
-	   <enum bytes='00' text='WW'/>
-	   <enum bytes='01' text='RED'/>
-	   <enum bytes='02' text='NORM'/>
-	   <enum bytes='03' text='H+WW'/>
-	   <enum bytes='04' text='H+WW'/>
-	   <enum bytes='05' text='Standby'/>
+	   <enum bytes='00' text='Abschaltbetrieb'/>
+	   <enum bytes='01' text='Warmwasser'/>
+	   <enum bytes='02' text='Heizen und Warmwasser'/>
+	   <enum bytes='03' text='3'/>
+	   <enum bytes='04' text='dauernd reduziert'/>
+	   <enum bytes='05' text='dauernd normal'/>
+	   <enum bytes='06' text='normal Abschalt'/>
+ 	   <enum bytes='07' text='nur Kuehlen'/>
+
 	   <enum text='UNKNOWN'/>
-	</unit>	   
+	</unit>
 	 <unit name='SetReturnStatus'>
            <abbrev>SR</abbrev>
            <type>enum</type>
@@ -188,9 +192,7 @@
 	<unit name='DeviceType'>
            <abbrev>DT</abbrev>
            <type>enum</type>
-           <enum bytes='20 53 01 2B' text='V200WB2 ID=2053 Protokoll:GWG_VBEM'/>
-	         <enum bytes='20 98' text='V200KW2 ID=2098 Protokoll:KW'/>
-	         <enum bytes='20 C2' text='VDensHO1 ID=20C2 Protokoll:KW,P300'/>
+		       <enum bytes='20 4D' text='V200-S ID=204D Protokoll:P300'/>
            <enum text='UNKNOWN'/>
 	</unit>
 	<unit name='Brenner Stunden'>
@@ -198,19 +200,6 @@
            <type>uchar</type>
 	   <calc get='(B1 * 100)+B0'/>
 	   <entity>h</entity>
-	</unit>
-	<unit name='ErrorStateGWG'>
-	   <abbrev>ESG</abbrev>
-	   <type>enum</type>
-	   <enum bytes='00' text='Keine Stoerung'/>
-	   <enum bytes='02' text='Fehler Sicherheitskette'/>
-	   <enum bytes='04' text='Brennerstoerung 04'/>
-	   <enum bytes='05' text='Brennerstoerung 05'/>
-	   <enum bytes='07' text='Brennerstoerung 07'/>
-	   <enum bytes='08' text='Brennerstoerung 09'/>
-	   <enum bytes='08' text='Brennerstoerung 09'/>
-	   <enum bytes='0A' text='Brennerstoerung 10'/>
-	   <enum  text='UNKNOWN'/>
 	</unit>
 	<unit name='Bitstatus'>
            <abbrev>BST</abbrev>
@@ -236,151 +225,56 @@
                 <macro name='GETADDR'>
                     <command>SEND 00 01</command>
                 </macro>
-                <macro name='SETADDR'>
-                    <command>SEND 01 F4</command>
-                </macro>
           </macros>
           <commands>
                 <command name="getaddr">
                      <send>GETADDR $addr $hexlen;RECV $len $unit</send>
                 </command>
                 <command name="setaddr">
-                     <send>SETADDR $addr $hexlen;SEND BYTES $unit;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen BYTES;RECV 1 SR</send>
                 </command>
-                <command name="gettestaddr">
-                     <send></send>
+                <command name="setaddr0">
+                     <send>SEND 00 02 $addr $hexlen 00;RECV 1 SR</send>
                 </command>
-        
-          </commands>
+                <command name="setaddr1">
+                     <send>SEND 00 02 $addr $hexlen 01;RECV 1 SR</send>
+                </command>
+                <command name="setaddr2">
+                     <send>SEND 00 02 $addr $hexlen 02;RECV 1 SR</send>
+                </command>
+                <command name="setaddr16">
+                     <send>SEND 00 02 $addr $hexlen A0 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr17">
+                     <send>SEND 00 02 $addr $hexlen AA 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr18">
+                     <send>SEND 00 02 $addr $hexlen B4 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr19">
+                     <send>SEND 00 02 $addr $hexlen BE 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr20">
+                     <send>SEND 00 02 $addr $hexlen C8 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr21">
+                     <send>SEND 00 02 $addr $hexlen D2 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr22">
+                     <send>SEND 00 02 $addr $hexlen DC 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr23">
+                     <send>SEND 00 02 $addr $hexlen E6 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr24">
+                     <send>SEND 00 02 $addr $hexlen F0 00;RECV 1 SR</send>
+                </command>
+                <command name="setaddr25">
+                     <send>SEND 00 02 $addr $hexlen FA 00;RECV 1 SR</send>
+                </command>
+            </commands>
       </protocol>
-      <protocol name='KW2'>
-	  <macros>
-		<macro name='SYNC'>
-		    <command>SEND 04;WAIT 05</command>
-		</macro>
-		<macro name='GETADDR'>
-		    <command>SEND 01 F7</command>
-		</macro>
-		<macro name='SETADDR'>
-		    <command>SEND 01 F4</command>
-		</macro>
-	  </macros>
-	  <commands>
-		<command name="getaddr">
-		     <send>SYNC;GETADDR $addr $hexlen;RECV $len $unit</send>
-		</command>
-		<command name="setaddr">
-		     <send>SYNC;SETADDR $addr $hexlen;SEND BYTES $unit;RECV 1 SR</send>
-		</command>
-	  </commands>
-      </protocol>
-      <protocol name='GWG'>
-	  <macros>
-		<macro name='SYNC'>
-		    <command>SEND 04;WAIT 05</command>
-		</macro>
-		<macro name='GETADDR'>
-		    <command>SEND 01 CB</command>
-		</macro>
-                <macro name='GETBADDR'>
-                    <command>SEND 01 9E</command>
-                </macro>
-		<macro name='GETVADDR'>
-                    <command>SEND 01 C7</command>
-                </macro>
-                <macro name='GETPADDR'>
-                    <command>SEND 01 6E</command>
-                </macro>
-                <macro name='GETEADDR'>
-                    <command>SEND 01 AE</command>
-                </macro>
-                <macro name='GETXADDR'>
-                    <command>SEND 01 C5</command>
-                </macro>
-                <macro name='GETKMADDR'>
-                    <command>SEND 01 43</command>
-                </macro>
-	  </macros>
-	  <commands>
-		<command name="getaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-	   	     <send>SYNC;GETADDR $addr $hexlen 04;RECV $len $unit</send>
-		</command>
-		<command name="gettestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-	   	     <send>SYNC;GETADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-		</command>
-		<command name="getbaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETBADDR $addr $hexlen 04;RECV $len $unit</send>
-                </command>
-                <command name="getbtestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETBADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-                </command>
-               <command name="getpaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETPADDR $addr $hexlen 04;RECV $len $unit</send>
-                </command>
-                <command name="getptestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETPADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-                </command>
-		 <command name="getvaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETVADDR $addr $hexlen 04;RECV $len $unit</send>
-                </command>
-		<command name="getvtestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-	   	     <send>SYNC;GETVADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-		</command>
-		 <command name="geteaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETEADDR $addr $hexlen 04;RECV $len $unit</send>
-                </command>
-		<command name="getetestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-	   	     <send>SYNC;GETEADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-		</command>
-		 <command name="getxaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                     <send>SYNC;GETXADDR $addr $hexlen 04;RECV $len $unit</send>
-                </command>
-		<command name="getxtestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-	   	     <send>SYNC;GETXADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-		</command>
-		 <command name="getkmaddr">
-                     <send>SYNC;GETKMDDR $addr $hexlen 04;RECV $len $unit</send>
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-                </command>
-		<command name="getkmtestaddr">
-		     <retry>3</retry>
-		     <recvTimeout>150</recvTimeout>
-	   	     <send>SYNC;GETKMADDR;SEND BYTES;SEND 01 04;RECV 1</send>
-		</command>
-                <command name="init">
-                     <send>SEND 16 00 00;PAUSE 100;SEND 16 00 00;PAUSE 100;SEND 16 00 00;PAUSE 100;SEND 16 00 00;PAUSE 100</send>
-                </command>
-		<command name="setaddr">
-		     <send>SYNC;RECV 1</send>
-		</command>
-	  </commands>
-      </protocol>
-  </protocols>
+    </protocols>
   <extern xmlns:xi="http://www.w3.org/2003/XInclude">
      <xi:include href="vito.xml" parse="xml"/>
   </extern>
