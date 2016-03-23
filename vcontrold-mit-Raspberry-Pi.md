@@ -987,7 +987,7 @@ Zu meiner Erfahrung: Das obige System läuft jetzt bei mir seit Ende Januar ohne
 So... das wars erstmal. Wenn ich es weiterverbessert habe, gibts mehr :) Ich würde mich auch über Eure Ideen freuen.
 
 Grüsse
-Konni100000
+[user:konni100000](user:konni100000)
 
 ----
 TODO:
