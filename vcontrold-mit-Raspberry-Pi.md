@@ -981,8 +981,9 @@ mit ":w" und ":q" schreiben und beenden.
 
 ```
 
-Jetzt startet Cronjob die Regelung halbstündlich. Auch wenn der Pi aus und wieder eingeschalten wird funktioniert die Regelung automatisch wieder.
-Zu meiner Erfahrung: Das obige System läuft jetzt bei mir seit Ende Januar ohne Ausfall und wir mussten bislang noch nicht frieren ;). Tatsächlich sehe ich an bewölken Tagen mit kaum Aussentemperaturänderung kaum einen Eingriff meiner Regelung. Hingegen an sonnigen Tagen mit starker Temperaturschwankung greift die Regelung z.T. drastisch ein und sorgt auch für den gewünschten Effekt. Für meinen Standort habe ich mit für Openweathermap.org als Wettervorhersage entschieden. Zwar passen hier auch die tatsächlichen Temperaturen nicht immer, allerdings wird in der Regelung lediglich die Temperaturänderung berücksichtigt, da hier ja lediglich die Raumsolltemperatur geändert wird. Die Vorlauftemperatur wird immer noch von der Viessmansteuerung auf Basis der gemessenen Aussentemperatur direkt ermittelt.
+Jetzt startet Cronjob die Regelung halbstündlich. Auch wenn der Pi aus- und wieder eingeschalten wird, funktioniert die Regelung automatisch wieder.
+Zu meiner Erfahrung: Das obige System läuft jetzt bei mir seit Ende Januar ohne Ausfall und bislang mussten wir noch nicht frieren ;). Tatsächlich sehe ich an bewölken Tagen mit wenig Außentemperaturänderung kaum einen Eingriff der Regelung. Hingegen greift an sonnigen Tagen mit starker Temperaturschwankung die Regelung z.T. drastisch ein und sorgt auch für den gewünschten Effekt. 
+Für meinen Standort habe ich mich für Openweathermap.org als Wettervorhersage entschieden, nachdem ich auch Wunderground.com ausprobiert haben. Zwar passen hier auch die tatsächlichen Temperaturen nicht immer, allerdings wird in der Regelung lediglich die Temperaturänderung berücksichtigt, da hier ja lediglich die Raumsolltemperatur geändert wird. Die Vorlauftemperatur wird immer noch von der Viessmansteuerung auf Basis der gemessenen Außentemperatur direkt ermittelt.
 
 So... das wars erstmal. Wenn ich es weiterverbessert habe, gibts mehr :) Ich würde mich auch über Eure Ideen freuen.
 
