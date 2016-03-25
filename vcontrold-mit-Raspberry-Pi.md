@@ -982,12 +982,87 @@ mit ":w" und ":q" schreiben und beenden.
 ```
 
 Jetzt startet Cronjob die Regelung halbstündlich. Auch wenn der Pi aus- und wieder eingeschalten wird, funktioniert die Regelung automatisch wieder.
-Zu meiner Erfahrung: Das obige System läuft jetzt bei mir seit Ende Januar ohne Ausfall und bislang mussten wir noch nicht frieren ;). Tatsächlich sehe ich an bewölken Tagen mit wenig Außentemperaturänderung kaum einen Eingriff der Regelung. Hingegen greift an sonnigen Tagen mit starker Temperaturschwankung die Regelung z.T. drastisch ein und sorgt auch für den gewünschten Effekt. 
+Zu meiner Erfahrung: Das obige System läuft jetzt bei mir seit Ende Januar ohne Ausfall und bislang mussten wir noch nicht frieren ;). Tatsächlich sehe ich an bewölken Tagen mit wenig Außentemperaturänderung kaum einen Eingriff der Regelung. Hingegen greift an sonnigen Tagen mit starker Temperaturschwankung die Regelung z.T. drastisch ein und sorgt auch für den gewünschten Effekt.
 Für meinen Standort habe ich mich für Openweathermap.org als Wettervorhersage entschieden, nachdem ich auch Wunderground.com ausprobiert haben. Zwar passen hier auch die tatsächlichen Temperaturen nicht immer, allerdings wird in der Regelung lediglich die Temperaturänderung berücksichtigt, da hier ja lediglich die Raumsolltemperatur geändert wird. Die Vorlauftemperatur wird immer noch von der Viessmansteuerung auf Basis der gemessenen Außentemperatur direkt ermittelt.
 
-So... das wars erstmal. Wenn ich es weiterverbessert habe, gibts mehr :) Ich würde mich auch über Eure Ideen freuen.
+7) Bereiten des Warmwassers zur besten Tageszeit auf Basis der Wettervorhersage:
+Bislang hab ich mich noch nicht an das Schreiben in die Zeitregister herangetraut. Aber es gibt ja einen rel. einfachen Steuerbefehl in der Vitotronic: "1xWW". Hierbei wird der Warmwasserspeicher einmalig durchgeheizt. Sinn hiervon ist natürlich nicht die tägliche Warmwasserbereitung, sondern das hygienisieren des Warmwasserspeichers auf 60°C. Diese Funktion ist wohl lediglich bei Mehrfamilienhäusern von Bedeutung. Wenn man allerdings die maximale Warmwassertemperatur auf die gewünschte Warmwassertemperatur stellt (z.B. 48°C), kann man die Funktion rel. einfach für das tägliche Aufwärmen des Warmwasserspeichers nutzen. Dafür nutze ich ein separates Script, dass einmalig am Tag aufgerufen wird (z.B. 7:00 Uhr morgens). Das Script schreibt dann die günstigste Tageszeit in eine Datei, die dann von einem anderen Script alle 30min überprüft wird. Ist die Zeit gekommen, sendet das Script den "1xWW" Befehl an die Vitotronic. In meinem Fall habe ich einen um 20% günstigeren Nachttarif zwischen 20:00Uhr und 7:00Uhr morgens. Typischerweise ist um 20Uhr die wärmste Zeit im Nachttarif und somit die günstigste Tageszeit, um das Warmwasser zu erwärmen. Allerdings kann die Temperatur, v.a. im Sommer untertags deutlich wärmer werden und somit eine effizientere Erwärmung erlauben. Dies wird von dem Script geprüft. Bei Euch kann das natürlich ganz anders sein und muss wohl angepasst werden.
 
-Grüsse
+Script zum Finden der Besten Tageszeit (waterheating.js):
+```
+
+var JsonRequest = require("jsonrequest");
+var fs = require("fs");
+var dateFormat = require('dateformat');
+var math = require('math');
+var child_process = require('child_process');
+var ip = require('/home/pi/Wetter/interpolate.js');
+
+// Main function to call forecast data and call subfunction
+// to get best heating time within the next 24 hours
+
+function waterheating(){
+  JsonRequest("http://api.openweathermap.org/data/2.5/forecast/city?q=moscow&APPID=xxxx",
+  function (err, data) {set_new_time(data)} )};
+
+function set_new_time(data){
+ var besthour = 20; // from 20:00 there is night tarif and it is the warmest time in the night Tarif
+ var tempdiffmax = 6; // difference when heating in the high tarif during the day is cheaper
+ var d = [];
+ var temp =[];
+ var maxtemp = 0;
+ for (var i =0; i <= 7; i++) { // get the warmest time for the next 24hours
+   d[i] = data.list[i].dt;
+   temp[i] = data.list[i].main.temp;
+   if (temp[i]>maxtemp){maxtemp = temp[i];var maxtime=d[i]}
+   }
+ var temp_fc = ip.createInterpolant(d, temp);
+ var now = new Date().getTime()/1000;
+ var hours = new Date().getHours(); var todaysbesthour = now + 3600*(besthour-hours);
+ tempdiff = temp_fc(maxtime)-temp_fc(todaysbesthour); // from 20:00 there is the night tarif if (tempdiff< tempdiffmax) {var wwDate = todaysbesthour} else {var wwDate = maxtime};
+ var heatingtime = new Date(wwDate*1000); // just for logging
+ console.log("heating of water today @ " + heatingtime + " with a air temp of "
+    + math.round((temp_fc(wwDate)-273.15)*100)/100 + "C \n");
+ fs.writeFile('/home/pi/log/WW.txt', wwDate, function(err){console.log(err)} );
+}
+
+// funtion call
+waterheating();
+
+
+```
+
+und hier das 2. Script zum Setzen des Steuerbefehls:
+```
+
+function waterheating(){
+  var now = new Date().getTime()/1000;
+  fs.readFile("/home/pi/log/WW.txt","utf8",function(error,data) {
+  if ((data-now)<0 && (data-now)>-1800){                    // check if time has come to set heating
+      var cmd = String("vclient -h localhost -p 3002 -c set1xWWein");          // set 1xWW
+      child_process.exec(cmd,function(error,out,err){console.log(out||err)});
+      fs.appendFile('/home/pi/log/1xWW.txt', formatted_dat + " 1xWW " + "\n", function (err) {
+         if (err) return console.log(err)
+         });
+      }
+  else {
+    if ((data - now) < 0) {console.log("Letzte 1xWW vor " + math.round((data-now)/3600) + " Stunden")}
+    else {console.log("Dauert noch: " + (data-now) + "sec");}
+      }
+});
+}
+
+waterheating();
+
+
+```
+
+
+So. Das mit der Warmwassererhitzung hab ich zwar getestet, läuft allerdings noch nicht wirklich lange. Ich denke aber, das das funktionieren sollte.
+
+Wenn ihr Feedback oder eigene Verbesserungen/Erfahrungen habt, bitte melden. Würde mich natürlich sehr freuen :)
+
+Grüße
 [user:konni100000](user:konni100000)
 
 ----
