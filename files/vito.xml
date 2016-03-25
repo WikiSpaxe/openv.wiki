@@ -610,6 +610,18 @@
          <unit>UT</unit>
          <description>Bedienung WW - Betriebsdaten WW: Zweiter Sollwert (10..60 (95))</description>
      </command>
+     <command name="setTempWWSoll2_55" protocmd="setaddr55">
+         <addr>600C</addr>
+         <len>2</len>
+         <unit>UT</unit>
+         <description>Bedienung WW - Betriebsdaten WW: Zweiter Sollwert (10..60 (95))</description>
+     </command>
+     <command name="setTempWWSoll2_45" protocmd="setaddr45">
+         <addr>600C</addr>
+         <len>2</len>
+         <unit>UT</unit>
+         <description>Bedienung WW - Betriebsdaten WW: Zweiter Sollwert (10..60 (95))</description>
+     </command>
      <command name="getKKLNiveau" protocmd="getaddr">
          <addr>7110</addr>
          <len>2</len>
