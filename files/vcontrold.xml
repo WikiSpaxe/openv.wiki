@@ -243,35 +243,42 @@
                      <send>SEND 00 02 $addr $hexlen 02;RECV 1 SR</send>
                 </command>
                 <command name="setaddr16">
-                     <send>SEND 00 02 $addr $hexlen A0 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen A0 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr17">
-                     <send>SEND 00 02 $addr $hexlen AA 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen AA 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr18">
-                     <send>SEND 00 02 $addr $hexlen B4 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen B4 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr19">
-                     <send>SEND 00 02 $addr $hexlen BE 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen BE 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr20">
-                     <send>SEND 00 02 $addr $hexlen C8 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen C8 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr21">
-                     <send>SEND 00 02 $addr $hexlen D2 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen D2 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr22">
-                     <send>SEND 00 02 $addr $hexlen DC 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen DC 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr23">
-                     <send>SEND 00 02 $addr $hexlen E6 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen E6 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr24">
-                     <send>SEND 00 02 $addr $hexlen F0 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen F0 00;RECV 2 SR</send>
                 </command>
                 <command name="setaddr25">
-                     <send>SEND 00 02 $addr $hexlen FA 00;RECV 1 SR</send>
+                     <send>SEND 00 02 $addr $hexlen FA 00;RECV 2 SR</send>
                 </command>
+                <command name="setaddr45">
+                     <send>SEND 00 02 $addr $hexlen C2 01;RECV 2 SR</send>
+                </command>
+                <command name="setaddr55">
+                     <send>SEND 00 02 $addr $hexlen 26 02;RECV 2 SR</send>
+                </command>
+
             </commands>
       </protocol>
     </protocols>
