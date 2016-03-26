@@ -958,7 +958,7 @@ controll_vito(4);
 
 ```
 
-4) Das Script nutzt definierte Commants aus der vito.xml und vcontrold.xml. Meine Dateien hab ich Euch hier angehängt:
+4) Das Script nutzt definierte Commands aus der vito.xml und vcontrold.xml. Meine Dateien hab ich Euch hier angehängt:
 
 [vito.xml](files/vito.xml)
 
