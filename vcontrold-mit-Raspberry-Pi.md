@@ -863,7 +863,7 @@ exports.createInterpolant = function(xs, ys) {
 ```
 
 // Node.js File to Controll Room Setpoint Temperature of Vitotronic related to weather forecast
-// Author: Konrad Weidendorfer 22/03/2016
+// Author: konni100000 22/03/2016
 
 var JsonRequest = require("jsonrequest");
 var fs = require("fs");
