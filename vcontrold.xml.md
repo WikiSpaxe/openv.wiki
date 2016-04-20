@@ -22,7 +22,7 @@ Diese Konfiguration wird durch den Kommandozeilenschalter -p überschrieben
 **file:** Name der Log-Datei
 Dieser Wert wird durch den Kommandozeilenschalter -l überschrieben
 **syslog:** Nutzung syslog y=yes, n=no
-Die Syslog Nutzunh kann durch den Schalter -s unabhängig eingeschaltet werden
+Die Syslog Nutzung kann durch den Schalter -s unabhängig eingeschaltet werden
 **debug:** Ausgabe von Debug Meldungen y=yes, n=no
 
 **device:** Definition des Device Typs. Dies referenziert auf die [vito.xml](vito.xml) und legt das verwendete Protokoll und die
