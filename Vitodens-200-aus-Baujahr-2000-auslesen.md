@@ -18,7 +18,8 @@ Nach einem Feinschliff passte der Adapter dann auch - auf Onshape habe ich die D
 ![20160114_204552_(c)_V200logger.jpg](files/20160114_204552_(c)_V200logger.jpg)
 
 Als Beispiel habe ich meine Installationshistorie und Konfigurationsdateien gezippt und den Inhalt kurz in der **README.txt** beschrieben.
-[Vitodens200-vcontrold-shared rev01.zip](files/Vitodens200-vcontrold-shared-rev01.zip)
+[Vitodens200-vcontrold-shared rev02.zip](files/Vitodens200-vcontrold-shared-rev02.zip)
+
 
 Mit dieser Konfiguration kann ich verschiedene Darstellungen auf einer Webseite z.B. mit dem Smartphone abrufen. Bei einem Heizungsfehler bekomme ich eine Email mit den aktuellen Rücklesewerten und der grafischen Darstellung zugesandt. Hier ist ein Beispiel in dem der Heizungsfehler 14 (hexadezimal = 20 dezimal) nachts aufgetreten ist:
 ![Beispiel](files/Beispiel)
