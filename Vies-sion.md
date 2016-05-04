@@ -67,19 +67,18 @@ _Information, Tipps:_
 
 **Autoupdate** (Windows) abdrehen und auf 'Benachrichtigung' umstellen. Mit Win 10 werden die reboots nämlich automatisch in der Nacht durchgeführt. Danach läuft die Anlage ohne *Vies-sion!* Keine Aufzeichnung, keine Komfortzeiten - also Standard Einstellungen. Ärgerlich ist es, wenn das während des Urlaubs passiert.
 
-
-
-**----------Neue Version 5.5.2016------------**
+----
+**<span style="font-size: 140%;">----------Neue Version 5.5.2016------------</span>**
 
 **[Vies-sion Version 1.2](files/Vies-sion_V1.2.zip)** und</span><span style="display: block; text-align: left;">
 **[Vies-sion Graph Version 1.0](files/Vies-sion-Graph_V1.0.zip)**
 
 Viel Spass damit</span><span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">
-Windows Help (.chm) funktioniert wieder seit dem letzten update von Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.</span><span style="display: block; text-align: left;">
+Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.</span><span style="display: block; text-align: left;">
 **Verbesserungen:**
 * Komfortzeit: Modell (Differenzial Regelung) verbessert, höhere Brennerleistung wenn RTsoll im Komfortwindow nicht erreicht ist
-* Kalkulation: RT Wert stabilisiert, damit es nicht zu Taktung kommt
+* Kalkulation: RTist Wert stabilisiert, damit es nicht zu Taktung kommt
 * Fernbedienung: Spar wird nicht mehr zur Steuerung verwendet - nur noch max. Brennerleistung und RTsoll
 * Sicherheit: Transparenter Lockscreen um Fehlbedienung zu vermeiden
 * Optionen: Parameter neu sortiert und gruppiert
