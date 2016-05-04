@@ -69,13 +69,14 @@ _Information, Tipps:_
 
 
 
-----------Neue Version 5.5.2016------------
+**----------Neue Version 5.5.2016------------**
 
-**Vies-sion Version 1.2**
+**[Vies-sion Version 1.2](files/Vies-sion_V1.2.zip)** und</span><span style="display: block; text-align: left;">
+**[Vies-sion Graph Version 1.0](files/Vies-sion-Graph_V1.0.zip)**
 
-Windows Help (.chm) funktioniert seit dem letzten update in Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.
-
-
+Viel Spass damit</span><span style="display: block; text-align: left;">
+</span><span style="display: block; text-align: left;">
+Windows Help (.chm) funktioniert wieder seit dem letzten update von Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.</span><span style="display: block; text-align: left;">
 **Verbesserungen:**
 * Komfortzeit: Modell (Differenzial Regelung) verbessert, höhere Brennerleistung wenn RTsoll im Komfortwindow nicht erreicht ist
 * Kalkulation: RT Wert stabilisiert, damit es nicht zu Taktung kommt
@@ -87,8 +88,8 @@ Windows Help (.chm) funktioniert seit dem letzten update in Windows 10. Der Aufr
 * Komfortzeit: Lineares Modell hinzugefügt
 * Lernfunktion: automatisches nachjustieren der Vorheizzeit
 * Kalender: Berechnung der Osterfeiertage auch nach dem Julianischen Kalender
-* Steuerung: Aktivierung der Steuerungsfunktionen nach bis zu 15 min nach einem Neustart oder der Unterbrechung der Kommunikation (zB: Stromausfall)
-* Graphik: Zusatzprogramm - 'Vies-sion Graph' - CSV-Viewer für Daten von Vies-sion (Monitor)
+* Steuerung: Aktivierung der Steuerungsfunktionen bis zu 15 min nach einem Neustart oder der Unterbrechung der Kommunikation (zB: Stromausfall)
+* **Graphik: Zusatzprogramm - 'Vies-sion Graph' - CSV-Viewer für Daten von Vies-sion (Monitor)**
 
 **Fehlerbehebung:**
 * Zeitsynchronisation: wird nur durchgeführt wenn 'Steuerung' aktiviert ist
