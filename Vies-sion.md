@@ -69,4 +69,30 @@ _Information, Tipps:_
 
 
 
+----------Neue Version 5.5.2016------------
+
+**Vies-sion Version 1.2**
+
+Windows Help (.chm) funktioniert seit dem letzten update in Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.
+
+
+**Verbesserungen:**
+* Komfortzeit: Modell (Differenzial Regelung) verbessert, höhere Brennerleistung wenn RTsoll im Komfortwindow nicht erreicht ist
+* Kalkulation: RT Wert stabilisiert, damit es nicht zu Taktung kommt
+* Fernbedienung: Spar wird nicht mehr zur Steuerung verwendet - nur noch max. Brennerleistung und RTsoll
+* Sicherheit: Transparenter Lockscreen um Fehlbedienung zu vermeiden
+* Optionen: Parameter neu sortiert und gruppiert
+
+**Neuheiten:**
+* Komfortzeit: Lineares Modell hinzugefügt
+* Lernfunktion: automatisches nachjustieren der Vorheizzeit
+* Kalender: Berechnung der Osterfeiertage auch nach dem Julianischen Kalender
+* Steuerung: Aktivierung der Steuerungsfunktionen nach bis zu 15 min nach einem Neustart oder der Unterbrechung der Kommunikation (zB: Stromausfall)
+* Graphik: Zusatzprogramm - 'Vies-sion Graph' - CSV-Viewer für Daten von Vies-sion (Monitor)
+
+**Fehlerbehebung:**
+* Zeitsynchronisation: wird nur durchgeführt wenn 'Steuerung' aktiviert ist
+* Kalender: Anzeige des nächsten Feiertags erst nach dem Ende des aktuellen
+
+
 </span>
