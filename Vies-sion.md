@@ -20,6 +20,7 @@ Die mir heute bekannten Adressen von Anlage-Parameter habe ich einer Liste zusam
  **<span class="rvts14">Hardware und Betriebssystem</span>**
 
 <span class="rvts20">_System Anforderungen_:</span>
+</span>
 ** <span class="rvts6">Windows 7, Windows 8.1, Windows 10</span>
 ** <span class="rvts6">.NET Framework 4.5.2</span>
 
@@ -33,7 +34,7 @@ _<span class="rvts20">Eingesetzte Hardware für </span>*<span class="rvts32">Vie
 
 _<span class="rvts20">Remote Access (Optional):</span>_
 <span class="rvts6">Für Remote Access (zB: TightVNC, TeamViewer...) sind die Sicherheitseinstellungen für alle Komponenten bis inklusive dem Internetanschluss zu überprüfen und einzustellen. </span><span class="rvts20">Es sind alle drei Ebenen (Netzwerk/Internetanschluss, PC und Applikation) abzusichern! </span><span class="rvts6">Einschlägige Artikel (Firewall, Port Forwarding...) sind dazu im Internet zu finden. </span>
-</span><span style="display: block; text-align: left;">
+<span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">**[Vies-sion Version 1.0](files/Vies-sion_V1.0.zip)**
 </span><span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">**[Known Errors and Restrictions V1.0](Vies-sion-Bugs-Restrictions)**
@@ -42,6 +43,7 @@ _<span class="rvts20">Remote Access (Optional):</span>_
 </span><span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">_Change log:_
 </span><span style="display: block; text-align: left;">
+</span>
 * User Interface Updates:
 ** Options Kennwerte: Neu angeordnet, neue Parameter addiert,
 *** Brennerleistungs-Berechnungsmodell (linear) für Radiatorheizung (und geringer Wärmekapazität) hinzugefügt.
@@ -58,11 +60,12 @@ _<span class="rvts20">Remote Access (Optional):</span>_
 ** Timer Änderung führt zu Exception: **Fehler behoben**
 ** Nach einer Neu-installation kann es beim ersten Aufruf zu einer Exception kommen. Das liegt an einem fehlenden Default Wert. Das sollte nach einmaligen Abspeichern behoben sein. **Fehler nicht behoben**
 ** Help kann unter Win 10 nicht aufgerufen werden: Security Feature von Microsoft - Änderungen notwendig. **In Planung**
-</span><span style="display: block; text-align: left;">
+<span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">**----------Neue Version 13.2.2016------------**</span><span style="display: block; text-align: left;">
 **[Vies-sion Version 1.1](files/Vies-sion_V1.1.zip)**
 
 _System Anforderung (neu):_
+</span>
 ** Win 7, 8.1, 10
 ** .net 4.6.1 (nur unter Win 10 vorhanden - auf anderen Win Versionen ist das Package händisch nachzuinstallieren)
 
@@ -76,13 +79,14 @@ _Information, Tipps:_
 ----
 **<span style="font-size: 140%;">----------Neue Version 5.5.2016------------</span>**
 
-**[Vies-sion Version 1.2](files/Vies-sion_V1.2.zip)** und</span><span style="display: block; text-align: left;">
+**[Vies-sion Version 1.2](files/Vies-sion_V1.2.zip)** und<span style="display: block; text-align: left;">
 **[Vies-sion Graph Version 1.0](files/Vies-sion-Graph_V1.0.zip)**
 
 Viel Spass damit</span><span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">
 Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.</span><span style="display: block; text-align: left;">
 **Verbesserungen:**
+</span>
 * Komfortzeit: Modell (Differenzial Regelung) verbessert, höhere Brennerleistung wenn RTsoll im Komfortwindow nicht erreicht ist
 * Kalkulation: RTist Wert stabilisiert, damit es nicht zu Taktung kommt
 * Fernbedienung: Spar wird nicht mehr zur Steuerung verwendet - nur noch max. Brennerleistung und RTsoll
@@ -99,6 +103,3 @@ Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10. 
 **Fehlerbehebung:**
 * Zeitsynchronisation: wird nur durchgeführt wenn 'Steuerung' aktiviert ist
 * Kalender: Anzeige des nächsten Feiertags erst nach dem Ende des aktuellen
-
-
-</span>
