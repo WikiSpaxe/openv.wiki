@@ -1,17 +1,39 @@
-In ein paar Tagen werde ich hier die Applikation *Vies-sion* zur Verfügung stellen, die ich seit etwa 2 Jahren einsetze. Im Moment nutze ich die paar Urlaubstage um den letzten Schliff am User Interface zu machen. Hier ist schon einmal eine [Features List](openv_Vies-sion-Features).
+----
+----
+**Aktuelle Version: <span style="color: #f6062b; font-size: 150%;">[Vies-sion V1.2](files/Vies-sion_V1.2.zip) </span>**<span style="font-size: 150%;">und</span> **<span style="color: #f6062b; font-size: 150%;">[Vies-sion Graph V1.0](files/Vies-sion-Graph_V1.0.zip)</span>**
 
-Der Help-File wird am neuesten Stand gehalten - unabhängig von der SW-Version. Nach dem Entpacken der SW sollte der inkludierte File mit diesem [Help-File](files/Viess-ion-(Monitor).chm) ersetzt werden. Da unter Win10 bzw. IE10 die Verwendung eingeschränkt/verhindert wird, gibt es zusätzlich ein [PDF-Manual.](files/Vies-sion-(Monitor).pdf)
+**Release Date:** **<span style="font-size: 120%;">5.Mai 2016</span>**
+
+**Dokumentation:** [Help-File](javascript:void(0)), [PDF-Manual](files/openv_Vies-sion-(Monitor).pdf), [Features List](openv_Vies-sion-Features).
+
+**<span style="font-size: 120%;">Wichtig</span>**:
+**Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10 (1511). Der Aufruf des Help-files aus dem Programm ist wieder möglich.**
+
+**Verbesserungen**:
+* Komfortzeit: Modell (Differenzial Regelung) verbessert, höhere Brennerleistung wenn RTsoll im Komfortwindow nicht erreicht ist
+* Kalkulation: RTist Wert stabilisiert, damit es nicht zu Taktung kommt
+* Fernbedienung: Spar wird nicht mehr zur Steuerung verwendet - nur noch max. Brennerleistung und RTsoll
+* Sicherheit: Transparenter Lockscreen um Fehlbedienung zu vermeiden
+* Optionen: Parameter neu sortiert und gruppiert
+
+**Neuheiten**:
+* Komfortzeit: Lineares Modell hinzugefügt
+* Lernfunktion: automatisches nachjustieren der Vorheizzeit
+* Kalender: Berechnung der Osterfeiertage auch nach dem Julianischen Kalender
+* Steuerung: Aktivierung der Steuerungsfunktionen bis zu 15 min nach einem Neustart oder der Unterbrechung der Kommunikation (zB: Stromausfall)
+* Graphik: Zusatzprogramm - 'Vies-sion Graph' - CSV-Viewer für Daten von Vies-sion (Monitor)
+
+**Fehlerbehebung**:
+* Zeitsynchronisation: wird nur durchgeführt wenn 'Steuerung' aktiviert ist
+* Kalender: Anzeige des nächsten Feiertags erst nach dem Ende des aktuellen
+
+----
+----
 
 Die mir heute bekannten Adressen von Anlage-Parameter habe ich einer Liste zusammengestellt. <span style="background-color: #04fb05;">Grüne </span>Felder sind verifiziert, <span style="background-color: #f8061e; color: #ffffff;">rote</span> sind unbekannt, werden aber im Betrieb verändert (Sensoren, Timer, Stellwerte, Status...). <span style="background-color: #dff61a;">Gelb </span>bedeutet, das die Information ziemlich sicher stimmt, die **restlichen Farben** haben keine Bedeutung. Erweiterungen sind willkommen.
 
-** [Vitodens 300](files/ParameterV300.xlsx)
+[Vitodens 300](files/openv_ParameterV300.xlsx)
 
-----
-----
-**Aktuelle Version: <span style="color: #f6062b; font-size: 150%;">Vies-sion V1.2 + Vies-sion Graph V1.0</span>**
-**Release Date:** **<span style="font-size: 120%;">5.Mai 2016</span>**
-----
-----
 
 ![Vies-sion](files/Vies-sion)
 <span style="display: block; text-align: center;">
@@ -77,29 +99,3 @@ _Information, Tipps:_
 **Autoupdate** (Windows) abdrehen und auf 'Benachrichtigung' umstellen. Mit Win 10 werden die reboots nämlich automatisch in der Nacht durchgeführt. Danach läuft die Anlage ohne *Vies-sion!* Keine Aufzeichnung, keine Komfortzeiten - also Standard Einstellungen. Ärgerlich ist es, wenn das während des Urlaubs passiert.
 
 ----
-**<span style="font-size: 140%;">----------Neue Version 5.5.2016------------</span>**
-
-**[Vies-sion Version 1.2](files/Vies-sion_V1.2.zip)** und<span style="display: block; text-align: left;">
-**[Vies-sion Graph Version 1.0](files/Vies-sion-Graph_V1.0.zip)**
-
-Viel Spass damit</span><span style="display: block; text-align: left;">
-</span><span style="display: block; text-align: left;">
-Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10. Der Aufruf des Help-files aus dem Programm ist wieder möglich.</span><span style="display: block; text-align: left;">
-**Verbesserungen:**
-</span>
-* Komfortzeit: Modell (Differenzial Regelung) verbessert, höhere Brennerleistung wenn RTsoll im Komfortwindow nicht erreicht ist
-* Kalkulation: RTist Wert stabilisiert, damit es nicht zu Taktung kommt
-* Fernbedienung: Spar wird nicht mehr zur Steuerung verwendet - nur noch max. Brennerleistung und RTsoll
-* Sicherheit: Transparenter Lockscreen um Fehlbedienung zu vermeiden
-* Optionen: Parameter neu sortiert und gruppiert
-
-**Neuheiten:**
-* Komfortzeit: Lineares Modell hinzugefügt
-* Lernfunktion: automatisches nachjustieren der Vorheizzeit
-* Kalender: Berechnung der Osterfeiertage auch nach dem Julianischen Kalender
-* Steuerung: Aktivierung der Steuerungsfunktionen bis zu 15 min nach einem Neustart oder der Unterbrechung der Kommunikation (zB: Stromausfall)
-* **Graphik: Zusatzprogramm - 'Vies-sion Graph' - CSV-Viewer für Daten von Vies-sion (Monitor)**
-
-**Fehlerbehebung:**
-* Zeitsynchronisation: wird nur durchgeführt wenn 'Steuerung' aktiviert ist
-* Kalender: Anzeige des nächsten Feiertags erst nach dem Ende des aktuellen
