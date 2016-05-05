@@ -6,6 +6,13 @@ Die mir heute bekannten Adressen von Anlage-Parameter habe ich einer Liste zusam
 
 ** [Vitodens 300](files/ParameterV300.xlsx)
 
+----
+----
+
+**Aktuelle Version: <span style="color: #f6062b; font-size: 150%;">Vies-sion V1.2 + Vies-sion Graph V1.0</span>**
+**Release Date:** **<span style="font-size: 120%;">5.Mai 2016</span>**
+----
+----
 
 ![Vies-sion](files/Vies-sion)
 <span style="display: block; text-align: center;">
