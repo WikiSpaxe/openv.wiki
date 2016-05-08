@@ -4,7 +4,7 @@
 
 **Release Date:** **<span style="font-size: 120%;">5.Mai 2016</span>**
 
-**Dokumentation:** [Help-File](javascript:void(0)), [PDF-Manual](files/openv_Vies-sion-(Monitor).pdf), [Features List](openv_Vies-sion-Features).
+**Dokumentation:** [Help-File](files/Viess-ion-(Monitor).chm), [PDF-Manual](files/openv_Vies-sion-(Monitor).pdf), [Features List](openv_Vies-sion-Features).
 
 **<span style="font-size: 120%;">Wichtig</span>**:
 **Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10 (1511). Der Aufruf des Help-files aus dem Programm ist wieder möglich.**
