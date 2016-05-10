@@ -4,6 +4,8 @@
 
 **Release Date:** **<span style="font-size: 120%;">5.Mai 2016</span>**
 
+**[Known Errors and Restrictions](Vies-sion-Bugs-Restrictions)**
+
 **Dokumentation:** [Help-File](files/Viess-ion-(Monitor).chm), [PDF-Manual](files/openv_Vies-sion-(Monitor).pdf), [Features List](openv_Vies-sion-Features).
 
 **<span style="font-size: 120%;">Wichtig</span>**:
@@ -59,7 +61,6 @@ _<span class="rvts20">Remote Access (Optional):</span>_
 <span style="display: block; text-align: left;">
 </span><span style="display: block; text-align: left;">**[Vies-sion Version 1.0](files/Vies-sion_V1.0.zip)**
 </span><span style="display: block; text-align: left;">
-</span><span style="display: block; text-align: left;">**[Known Errors and Restrictions V1.0](Vies-sion-Bugs-Restrictions)**
 </span><span style="display: block; text-align: left;">----------------------------------------------------------
 </span><span style="display: block; text-align: left;">**Release 1.1 ist im Test.**
 </span><span style="display: block; text-align: left;">
