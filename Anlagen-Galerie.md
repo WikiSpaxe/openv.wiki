@@ -64,9 +64,10 @@ Angstrom Linux | beaglebone | privat web site |   |   |   |
 | whwh | A-2522 | Vitodens300 with Vitotronic 200 (HO1), ZE-ID: CB, Protokoll 300 | Forum USB Optolink | [Vies-sion ](Vies-sion)Eigenbau auf Windows 8.1 | Dell Venue 7 Tablet | local network |   |   |   |
 | Rainer_R | 91083 | Vitotronic 200KW2, Vitola 100 | Eigenbau TTL Optolink | VVT-Manager (HW-SW-Eigenbau) | Arduino Mega + Ethernet Shield | Alle Werte werden im Hausnetz z.V gestellt über Lan + Wlan | [VVT-Manager](http://www.rainer-rebhan.de/proj_vvt_manager.html) |   |   |
 | Springdream | 90610 | Vitodend 333-F, Vitronik 200, VScotHO1 | Own Raspery Pi
-Viessmann Optolink 
+Viessmann Optolink
 USB remote via
 Virtualhere | vcontrold/vclient transfer via Dropbox
 vclient logging into files
 selfmade vito.xml and vcontrol.xml | Raspberry Pi | only local |   |   |   |
+| solar_dens | 84036 | Vitodens 200, Vitocell 300, Solartrol, Bj. 2001 | Raspberry Optolink adapter mit dem V-Adapter von v200logger | vcontrold/vclient per Shell script logfile für FHEM. FHEM Vcontrol module unterstützt die alten GWG Steuerungen anscheinend noch nicht. | Raspberry Pi 3 | Werte werden über FHEM angezeigt. |   |   |   |
 
