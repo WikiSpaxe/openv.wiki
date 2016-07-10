@@ -4,7 +4,7 @@ Hallo,
 
 ![20160114_204736_(c)_V200logger.jpg](files/20160114_204736_(c)_V200logger.jpg)
 
-Grundlage ist die [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi), bei der ich jedoch die IR-LED SFH4546 verwende. Die Schaltung ist auf einem kleinen Stück **Lochrasterplatine** aufgebaut.
+Grundlage ist die [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi), bei der ich jedoch die IR-LED SFH4546 verwende. Die Schaltung ist auf einem kleinen Stück **Lochrasterplatine** aufgebaut. Ich verwende einen Raspberry Pi 2 mit Raspbian Jessie (beim Raspberry Pi 3 muss man die serielle Schnittstelle leicht anders konfigurieren, danke an solar_dens für den Hinweis).
 ![20160114_203442b_(c)_V200logger.jpg](files/20160114_203442b_(c)_V200logger.jpg)
 
 Mechanisch habe ich das "V" an meiner Heizung vermessen und ein **3D Modell** erzeugt. Als CAD Programm habe ich [Onshape](http://www.onshape.com) benutzt - ein Cloud CAD Programm, welches man ohne Installation per Browser benutzen kann und für Hobbyisten bisher kostenlos ist. Meinen [V_adapter teile ich dort öffentlich](https://cad.onshape.com/documents/66645bf35fd8411abba97b46/w/55aae95fe2234df196941294). Wenn ihn jemand verbessern möchte, so kann ich ihm Änderungsrechte zuweisen - bitte einfach eine kurze Email schicken. Anschließend als 3D-Druck bei einem Dienstleister im SLS-Druckverfahren bestellt - das Modell enthält zwei Adapter in unterschiedlichen Orientierungen, da der 3D-Druck nicht in allen Dimensionen gleich gut ist; so kann man sich den besseren Adapter aussuchen.
