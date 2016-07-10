@@ -25,7 +25,7 @@ Ab Rev03 funktioniert jetzt auch das Setzen einiger Werte (setTempSollWW, setTem
 vclient -h localhost -p 3002 -c getTempRaumSollTag
 vclient -h localhost -p 3002 -c 'setTempRaumSollTag 13.0000'
 
-Mit dieser Konfiguration kann ich verschiedene Darstellungen auf einer Webseite z.B. mit dem Smartphone abrufen. Bei einem Heizungsfehler bekomme ich eine Email mit den aktuellen Rücklesewerten und der grafischen Darstellung zugesandt. Hier ist ein Beispiel in dem der Heizungsfehler 14 (hexadezimal = 20 dezimal) nachts aufgetreten ist:
+Da ich eh einen Apache-Webserver auf dem Raspberry Pi laufen habe, kann man die Bilder mit einer sehr kurzen index.html-Datei im Browser darstellen lassen (die Datei ist ebenfalls im ZIP-Paket enthalten). Mit dieser Konfiguration kann man verschiedene Darstellungen auf einer Webseite z.B. mit dem Smartphone abrufen. Bei einem Heizungsfehler bekomme ich eine Email mit den aktuellen Rücklesewerten und der grafischen Darstellung zugesandt. Hier ist ein Beispiel in dem der Heizungsfehler 14 (hexadezimal = 20 dezimal) nachts aufgetreten ist:
 ![Beispiel](files/Beispiel)
 
 Das RRDTool erzeugt eine schlanke round-robin Datenbank, konsolidiert die Daten aber neu und damit bekommt man nicht die exakten Rücklesewerte, sondern meist einen Mittelwert der beiden letzten. Hier gibt es sicher bessere Lösungen, aber ich kann damit leben.
