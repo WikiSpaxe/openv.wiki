@@ -66,5 +66,5 @@ VT200WO1AB | 2049 | 300 | Vitocal 300-A mit Vitotronic 200 (Typ WO1B) (ab 08/201
 | VBC550P | 2033 | 300,KW | Vitotronic 200 (FO1) | Heizkessel für Holzpellets mit Regelung
 Vitolig Pelletkessel, Vitoligno 300-P |
 | V200KO2B | 209F | 300,KW | Vitotronic 200 (KO2B) | <span style="display: block; text-align: left;">Witterungsgeführte Kessel- u. Heizkreisregelung für gleitend abgesenkte Kesselwassertemperatur mit Regelung für 2 Heizkreise mit Mischer</span> |
-| Vitotronic 200 | 204D | KW2 | Vitotronic 200 (WO1C) | Wärmepumpenregelung |
+| Vitotronic 200 | 204D | 300, KW2 | Vitotronic 200 (WO1C) | Wärmepumpenregelung (Vitocal 2xx-G/3xx-G mit Vitotronic 200 (Typ WO1C) |
 
