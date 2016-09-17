@@ -1044,19 +1044,17 @@ function waterheating(){
 // set 1xWW with a temp 45C
       var cmd = String("vclient -h localhost -p 3002 -c set1xWWein setTempWWSoll2_45");
       child_process.exec(cmd,function(error,out,err){console.log(out||err)});
+      var formatted_dat= dateFormat(new Date().getTime(), "dd.mm.yyyy HH:MM:ss");
       fs.appendFile('/home/pi/log/1xWW.txt', formatted_dat + " 1xWW " + "\n", function (err) {
-         if (err) return console.log(err)
-         });
-      }
-  else {
-    if ((data - now) < 0) {console.log("Letzte 1xWW vor " + math.round((data-now)/3600) + " Stunden")}
-    else {console.log("Dauert noch: " + (data-now) + "sec");}
-      }
+         if (err) return console.log(err)<span style="font-family: arial,helvetica,sans-serif;"> });
+</span>     }
+     else { if ((data - now) < 0) {console.log("Letzte 1xWW vor " + math.round((data-now)/3600) + " Stunden")}
+     else {console.log("Dauert noch: " + (data-now) + "sec");
+     }
+ }
 });
 }
-
 waterheating();
-
 
 ```
 
