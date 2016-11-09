@@ -1,6 +1,6 @@
 ----
 ----
-**Aktuelle Version: <span style="color: #f6062b; font-size: 150%;">[Vies-sion V1.2.0.4](files/Viess-ion_1_2_0_4.zip) </span>**
+**Aktuelle Version: <span style="color: #f6062b; font-size: 150%;">[Vies-sion V1.2.0.4](files/Viess-ion_1204.zip)</span>**
 
 **Release Date:** **<span style="font-size: 120%;">1.November 2016</span>**
 
@@ -12,8 +12,8 @@
 **Windows Help (.chm) funktioniert wieder seit dem letzten Update von Windows 10 (1511). Der Aufruf des Help-files aus dem Programm ist wieder möglich.**
 
 **Verbesserungen**:
-* Nur mehr ein zip File - enthält Graph V1.0 
-* zusätzliche Haus Graphiken 
+* Nur mehr ein zip File - enthält Graph V1.0
+* zusätzliche Haus Graphiken
 
 **Neuheiten**:
 * Keine
