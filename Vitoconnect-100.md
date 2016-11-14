@@ -1,5 +1,5 @@
 "Das WLAN-Modul Vitoconnect 100 ist die Schnittstelle zwischen Heizkessel und App zum Bedienen der Heizungsanlage sowie zur Fernwartung über Vitoguide. Es wird direkt über ein Kabel an die Vitotronic Regelung angeschlossen."<ref>[Viessman Vitoconnect Webseite](http://www.viessmann.de/de/viessmann-apps/vicare-app/vitoconnect.html)</ref>
-![Vitoconnect 100 top layer (OPTO1 und OT1 Bestückungsvarianten übereinandergelegt). Info-Quelle: Bilder für FCC approval.](files/Viessmann_Vitoconnect_100_PCB_merged_annot.png)
+![Viessmann_Vitoconnect_100_PCB_merged_annot.png](files/Viessmann_Vitoconnect_100_PCB_merged_annot.png)
 * FCC ID: [2AIZ9-VC0616](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm)
 * Basiert auf dem [Q-Loud Gateway](https://q-loud.de/wp-content/uploads/2014/08/Hardwarekatalog08_16.pdf#page=3&zoom=auto)
 * FCC-Fotos zeigen [AR9311](http://web.archive.org/web/20161114104536/https://www.openhacks.com/uploadsproductos/ar9331_datasheet.pdf) MIPS SOC mit 400MHz CPU, 64MByte RAM [W9751G6KB](https://www.winbond.com/resource-files/da00-w9751g6kbg1.pdf), ?MByte SPI-FlashROM, ein USB 2.0 Port
