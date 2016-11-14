@@ -1,0 +1,12 @@
+"Das WLAN-Modul Vitoconnect 100 ist die Schnittstelle zwischen Heizkessel und App zum Bedienen der Heizungsanlage sowie zur Fernwartung über Vitoguide. Es wird direkt über ein Kabel an die Vitotronic Regelung angeschlossen."<ref>[Viessman Vitoconnect Webseite](http://www.viessmann.de/de/viessmann-apps/vicare-app/vitoconnect.html)</ref>
+
+* FCC ID: [2AIZ9-VC0616](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm)
+* Basiert auf dem [Q-Loud Gateway](https://q-loud.de/wp-content/uploads/2014/08/Hardwarekatalog08_16.pdf#page=3&zoom=auto)
+* FCC-Fotos zeigen [AR9311](http://web.archive.org/web/20161114104536/https://www.openhacks.com/uploadsproductos/ar9331_datasheet.pdf) MIPS SOC mit 400MHz CPU, 64MByte RAM [W9751G6KB](https://www.winbond.com/resource-files/da00-w9751g6kbg1.pdf), ?MByte ROM, ein (?) USB 2.0 Port (aber offenbar USB-Hub IC [FE1.1](http://web.archive.org/web/20161114104601/http://elinux.org/images/e/ee/FE11-datasheet.pdf) verbaut).
+* USB-Optolink Kabel beliegend (seriell-USB-Konverter ?) bei Typ OPTO1
+* OPTO1 (Anbindung per Optolink) und OT1 (Anbindung per ? Bus an dafür vorgesehene Steuerungen)  sind unterschiedliche Bestückungsvarianten der gleichen Platine
+* [teilw. Open Source](http://web.archive.org/web/20161114105854/http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vicare/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf) (z.B. Linux Kernel, U-Boot, busybox).
+
+Download zu den verwendeten Open Source Softwares in der Firmware:
+* Sourcen bisher nicht auffindbar (angefragt bei Viessmann 2016-11-14).
+
