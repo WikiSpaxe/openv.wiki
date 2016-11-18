@@ -29,6 +29,7 @@ vcontrold, RRDB, munin + PHP interface | RaspberryPI, Model B | [Link zum Blog](
 (2) Vitosolic 200 | (1) USB Optical Link Adapter from the forum
 (2) serially from Vitosolic | (1) planned VConnect
 (2) Ruby visualization on LibreOffice! (Ubuntu) | Dell Inspiron 9000 with Displayitis operation via ssh | [Visualization](http://ubuntuone.com/6YX1wXkAABFjRqt1fG5J9I) |   |
+| Sven_A | 71272 | Vitotronic 100 H01B (20CB) | Forum USB Optolink | Raspbian with croned perl-script uploading the data to my Homematic CCU2 | Raspberry Pi Model B | No Website |   |
 | mimax | 71364 | Vitocal 222-G | DIY USB Optolink | Self-made PHP application on a Win-based Apache with MySQL DB | Currently small mini-ITX Pentium Proc. with WinXPSP3 to the 35W | protected access only from outside, Trolley graphically, also PHP |   |
 | brain hunter | 73434 | Vitodens 200-W + Expansion Kit | DIY
 RS232 Interface Optolink | vcontrold + cacti
