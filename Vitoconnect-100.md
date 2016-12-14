@@ -7,7 +7,7 @@
 * FCC-Fotos zeigen [AR9311](http://web.archive.org/web/20161114104536/https://www.openhacks.com/uploadsproductos/ar9331_datasheet.pdf) MIPS SOC mit 400MHz CPU, 64MByte RAM [W9751G6KB](https://www.winbond.com/resource-files/da00-w9751g6kbg1.pdf), Winbond W25Q64FV (8 MB) SPI-FlashROM, ein USB 2.0 Port
 * USB-Hub IC [FE1.1](http://web.archive.org/web/20161114104601/http://elinux.org/images/e/ee/FE11-datasheet.pdf) verbaut, vermutlich als [Workaround](https://forum.openwrt.org/viewtopic.php)
 * Stromversorgung über Mini-USB Buchse (keine USB-Funktionalität)
-* USB-Optolink Kabel beliegend (seriell-USB-Konverter ?) bei Typ OPTO1
+* USB-Optolink Kabel beliegend (seriell-USB-Konverter *CP210x*) bei Typ OPTO1
 * OPTO1 (Anbindung per Optolink) und OT1 (Anbindung per ? Bus an dafür vorgesehene Steuerungen) sind unterschiedliche Bestückungsvarianten der gleichen Platine
 * [teilw. Open Source](http://web.archive.org/web/20161114105854/http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vicare/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf) (z.B. Linux Kernel, U-Boot, busybox)
 
@@ -22,7 +22,7 @@
   * out-of-the-box funktionierendes und für "normale" Endanwender einrichtbares und bedienbares System
   * nachvollziehbarer, wenn auch nicht günstiger Preis
   * anwendungsgerechte, geprüfte Hardware
-  * sauber erscheinende, ballastfreie Firmware
+  * sauber erscheinende, ballastarme Firmware
 - Funktion nur mit fremder Cloud-Anbindung gegeben
 - keine offenen, dokumentierten Schnittstellen
 - keine Integrationsmöglichkeit in bestehende Heimautomatisierung
