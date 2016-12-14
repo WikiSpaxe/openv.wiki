@@ -1,4 +1,6 @@
+# Vitoconnect 100 
 "Das WLAN-Modul Vitoconnect 100 ist die Schnittstelle zwischen Heizkessel und App zum Bedienen der Heizungsanlage sowie zur Fernwartung über Vitoguide. Es wird direkt über ein Kabel an die Vitotronic Regelung angeschlossen."<ref>[Viessman Vitoconnect Webseite](http://www.viessmann.de/de/viessmann-apps/vicare-app/vitoconnect.html)</ref>
+## Aufbau 
 ![Vitoconnect 100 top layer (OPTO1 und OT1 Bestückungsvarianten übereinandergelegt). Bildzitate aus den genannten FCC Dokumenten. Anmerkungen gemäß Bestückungsaufdruck (soweit erkennbar).](files/Viessmann_Vitoconnect_100_PCB_merged_annot.png)
 * FCC ID: [2AIZ9-VC0616](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm)
 * Basiert auf dem [Q-Loud Gateway](https://q-loud.de/wp-content/uploads/2014/08/Hardwarekatalog08_16.pdf#page=3&zoom=auto)
@@ -7,9 +9,24 @@
 * Stromversorgung über Mini-USB Buchse (keine USB-Funktionalität)
 * USB-Optolink Kabel beliegend (seriell-USB-Konverter ?) bei Typ OPTO1
 * OPTO1 (Anbindung per Optolink) und OT1 (Anbindung per ? Bus an dafür vorgesehene Steuerungen) sind unterschiedliche Bestückungsvarianten der gleichen Platine
-* [teilw. Open Source](http://web.archive.org/web/20161114105854/http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vicare/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf) (z.B. Linux Kernel, U-Boot, busybox).
+* [teilw. Open Source](http://web.archive.org/web/20161114105854/http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vicare/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf) (z.B. Linux Kernel, U-Boot, busybox)
 
-Download zu den verwendeten Open Source Softwares in der Firmware:
-* [oss_vc100_v1.2.2.zip](http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vitoconnect/oss_vc100_v1.2.2.zip/_jcr_content/renditions/original.media_file.download_attachment.file/oss_vc100_v1.2.2.zip) (sh. [Vitoconnect Produktwebseite Viessmann](http://www.viessmann.de/de/viessmann-apps/vicare-app/vitoconnect.html))
-> Die zur Verfügung gestellten Sourcen sind zum jetzigen Zeitpunkt (2016-12-14) leider nichtmal ansatzweise komplett.
-> Es fehlen ganze Softwares (z.B. *U-Boot*) und vor allem auch die Änderungen/Patches und ggf. Toolchains, um die mit dem Produkt verbreiteten Binaries nachvollziehen zu können. Hier muss Viessmann noch nachbessern (angefragt bei Viessmann per E-Mail 2016-12-14), um den Lizenzbestimmungen der eingesetzten Softwares zu entsprechen.
+## Downloads 
+(sh. [Vitoconnect Produktwebseite Viessmann](http://www.viessmann.de/de/viessmann-apps/vicare-app/vitoconnect.html))
+* [oss_vc100_v1.2.2.zip](http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vitoconnect/oss_vc100_v1.2.2.zip/_jcr_content/renditions/original.media_file.download_attachment.file/oss_vc100_v1.2.2.zip)
+> Die zur Verfügung gestellten Sourcen sind zum jetzigen Zeitpunkt (2016-12-14) leider nichtmal ansatzweise komplett und weisen Ungereimtheiten auf (z.B. Produkt mit Linux Kernel 3.18.29, aber Linux Kernel 3.14.49 (Vanilla) im ZIP-Archiv).
+> Es fehlen ganze Softwares (z.B. *U-Boot*) und vor allem auch die Änderungen/Patches und ggf. Toolchains, um die mit dem Produkt verbreiteten Binaries nachvollziehen zu können.Hier muss Viessmann noch nachbessern (angefragt bei Viessmann per E-Mail 2016-12-14), um den Lizenzbestimmungen der eingesetzten Softwares zu entsprechen!
+
+## Beurteilung 
+  * Bekenntnis zur Tauglichkeit der Optolink-Schnittstelle als Schnittstelle zu Endandwender-Geräten
+  * out-of-the-box funktionierendes und für "normale" Endanwender einrichtbares und bedienbares System
+  * nachvollziehbarer, wenn auch nicht günstiger Preis
+  * anwendungsgerechte, geprüfte Hardware
+  * sauber erscheinende, ballastfreie Firmware
+- Funktion nur mit fremder Cloud-Anbindung gegeben
+- keine offenen, dokumentierten Schnittstellen
+- keine Integrationsmöglichkeit in bestehende Heimautomatisierung
+- kaum Erweiterungsmöglichkeit aufgrund schwachbrüstiger Hardware
+
+Für Bastelwillige erscheint das System wenig attraktiv: die Cloud-Anbindung ist eine Blackbox, die Hardware zu beschränkt und neue Erkenntnisse z.B. hinsichtlich Protokollen oder Adressen können dem Produkt auch nicht entnommen werden.
+Die freien Lösungen à la *vcontrold* und Co. müssen also keine Konkurrenz fürchten.
