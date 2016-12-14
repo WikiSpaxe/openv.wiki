@@ -10,4 +10,6 @@
 * [teilw. Open Source](http://web.archive.org/web/20161114105854/http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vicare/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Open-Source-Lizenzen_Vitoconnect_100_OPTO1.pdf) (z.B. Linux Kernel, U-Boot, busybox).
 
 Download zu den verwendeten Open Source Softwares in der Firmware:
-* Sourcen bisher nicht auffindbar (angefragt bei Viessmann 2016-11-14).
+* [oss_vc100_v1.2.2.zip](http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vitoconnect/oss_vc100_v1.2.2.zip/_jcr_content/renditions/original.media_file.download_attachment.file/oss_vc100_v1.2.2.zip) (sh. [Vitoconnect Produktwebseite Viessmann](http://www.viessmann.de/de/viessmann-apps/vicare-app/vitoconnect.html))
+> Die zur Verfügung gestellten Sourcen sind zum jetzigen Zeitpunkt (2016-12-14) leider nichtmal ansatzweise komplett.
+> Es fehlen ganze Softwares (z.B. *U-Boot*) und vor allem auch die Änderungen/Patches und ggf. Toolchains, um die mit dem Produkt verbreiteten Binaries nachvollziehen zu können. Hier muss Viessmann noch nachbessern (angefragt bei Viessmann per E-Mail 2016-12-14), um den Lizenzbestimmungen der eingesetzten Softwares zu entsprechen.
