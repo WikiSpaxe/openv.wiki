@@ -71,4 +71,7 @@ Virtualhere | vcontrold/vclient transfer via Dropbox
 vclient logging into files
 selfmade vito.xml and vcontrol.xml | Raspberry Pi | only local |   |   |   |
 | solar_dens | 84036 | Vitodens 200, Vitocell 300, Solartrol, Bj. 2001 | Raspberry Optolink adapter mit dem V-Adapter von v200logger | vcontrold/vclient per Shell script logfile für FHEM. FHEM Vcontrol module unterstützt die alten GWG Steuerungen anscheinend noch nicht. | Raspberry Pi 3 | Werte werden über FHEM angezeigt. | [Solar_Dens Anlage](openv_Solar_Dens-Anlage) |   |   |
+| kunksmuhme | 21465 | Vitola 200,
+Vitocell 100H
+Vitotronic 200 (KO1B) | [Eigenbau Optolink-Adapter an GPIO-UART](Bauanleitung-RaspberryPi) | realvnc, vcontrold, vclient, rrdtool | Raspberry 3 über WLAN an Fritzbox | privat | - |   |   |
 
