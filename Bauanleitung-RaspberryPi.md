@@ -59,7 +59,7 @@ Mit dem Aufruf
 
 lrwxrwxrwx 1 root root 7 Jan 1 21:18 serial0 -> ttyAMA0
 
-Anschließend wie bei allen anderen allen Raspberries:
+Anschließend wie bei allen anderen Raspberries:
 * in der Datei "/boot/cmdline.xt" den Eintrag "console=ttyAMA0,115200" oder "console=serial0,115200" entfernen.
 * in der Datei "/etc/inittab" (sofern vorhanden) alle Zeilen, die "ttyAMA0" oder "serial0" enthalten, entfernen.
 
