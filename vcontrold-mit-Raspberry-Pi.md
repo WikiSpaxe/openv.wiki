@@ -6,9 +6,10 @@ Weil es die Synology USB Station 2 nicht bis in die Heizung geschafft hat und ic
 
 <span style="font-family: Arial,Helvetica,sans-serif; font-size: 16px; line-height: 1.5;">**Voraussetzungen**</span>
 Hardware:
-* <span style="line-height: 1.5;">Raspberry Pi Model A oder Model B (mit Tastatur, Bildschirm)</span>
+* <span style="line-height: 1.5;">Raspberry Pi (v1, v2 oder v3)</span>
+* <span style="line-height: 1.5;">ggf. Tastatur und Bildschirm</span>
 * <span style="line-height: 1.5;">Netzwerkverbindung oder WLAN Dongle</span>
-* <span style="line-height: 1.5;">Netzteil (Wichtig stabile Stromversorgung, min 1A)</span>
+* <span style="line-height: 1.5;">Netzteil (wichtig: stabile Stromversorgung, min 1A)</span>
 * <span style="line-height: 1.5;">4GB SD Karte (oder grösser)</span>
 * <span style="line-height: 1.5;">Optolink Adapter mit USB (Optolink über GPIO wäre auch möglich, wird hier aber nicht weiter verfolgt)</span>
 * <span style="line-height: 1.5;">Vitotronic-Steuerung, welche von vcontrold unterstützt wird (hier mit Vitotronic 200 KW2 verifiziert)</span>
