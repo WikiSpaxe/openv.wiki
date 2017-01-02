@@ -8,7 +8,6 @@ Um das dann alles auf eine Platine zu bringen und richtig anzuordnen, habe ich m
 
 <span style="line-height: 1.5;">An dieser Stelle eine kleine Ergänzung: Ein „normaler“ Schaltplan sieht so aus:</span>
 <span style="line-height: 0px; overflow: hidden;">![Raspberry_Pi_Streifenplatine.png](files/Raspberry_Pi_Streifenplatine.png)(@file:Raspberry_Pi_Streifenplatine.pdf)</span>
-
 Folgende Bauteile werden benötigt:
 
 * <span style="line-height: 1.5;">3 x Widerstand 10 kΩ</span>
@@ -28,7 +27,10 @@ Dazu eine Lochrasterplatine. Durchgezogene Streifen bieten sich an, der Schaltpl
 
 <span style="line-height: 1.5;">Auf dem Raspberry Pi (mit [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)) hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.</span>
 
-Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen. Die Schnittstelle ist immer: /dev/ttyAMA0
+Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen.
+
+**Raspberry 1 & 2:**
+Die serielle Schnittstelle ist immer: /dev/ttyAMA0
 
 Zusätzlich sollte man noch:
 * in der Datei "/boot/cmdline.txt" den Eintrag "console=ttyAMA0,115200" entfernen.
@@ -36,3 +38,30 @@ Zusätzlich sollte man noch:
 
 Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml :
 <span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?></span><span style="background-color: #d6d6d6; display: block;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span><span style="background-color: #d6d6d6; display: block;"><unix></span><span style="background-color: #d6d6d6; display: block;"><config></span><span style="background-color: #d6d6d6; display: block;"><serial><tty>/dev/ttyAMA0</tty></serial></span><span style="background-color: #d6d6d6; display: block;"><net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net></span><span style="background-color: #d6d6d6; display: block;"><logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging></span><span style="background-color: #d6d6d6; display: block;"><device ID="20CB"/></span><span style="background-color: #d6d6d6; display: block;"></config></span><span style="background-color: #d6d6d6; display: block;"></unix></span><span style="background-color: #d6d6d6; display: block;">[...]</span>
+**Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938):**
+Beim Raspberry 3 hat sich die serielle Schnittstelle geändert, da das Bluetoothmodul hinzukam:
+[http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)
+
+Zusammengefasst:
+* **/dev/ttyAMA0** verweist jetzt standardmäßig auf die integrierte Bluetooth-Schnittstelle.
+* Unter **/dev/ttyS0** steht dafür ein neuer, nicht vollwertiger “mini uart” zur Verfügung.
+* Um die plattformübergreifende Entwicklung zu ermöglichen wurden die Aliases **/dev/serial0** und **/dev/serial1** eingeführt.
+
+Mit dem neuen "mini uart" war es mir leider nicht möglich Befehle an eine Vitotronic zu senden, ich konnte lediglich die periodischen "0x05" der Vitotronic empfangen - heimtückischer Fehler! Die Lösung bestand darin Bluetooth zu deaktivieren und die alte, vollwertigen serielle Schnittstelle zu aktivieren. Hierfür muss folgende Zeile in /boot/config.txt eingefügt werden:
+
+dtoverlay=pi3-miniuart-bt
+
+Mit dem Aufruf
+
+<span class="crayon-v">ls </span><span class="crayon-o">-</span><span class="crayon-v">l </span><span class="crayon-o">/</span><span class="crayon-v">dev</span>
+
+<span class="crayon-v">kontrollieren, ob der neue Alias</span> **/dev/serial0** nun auf **/dev/ttyAMA0** verweist, wo nun die alte serielle Schnittstelle zur Verfügung steht. Folgende Zeile sollte aufgeführt werden:
+
+lrwxrwxrwx 1 root root 7 Jan 1 21:18 serial0 -> ttyAMA0
+
+Anschließend wie bei allen anderen allen Raspberries:
+* in der Datei "/boot/cmdline.xt" den Eintrag "console=ttyAMA0,115200" oder "console=serial0,115200" entfernen.
+* in der Datei "/etc/inittab" (sofern vorhanden) alle Zeilen, die "ttyAMA0" oder "serial0" enthalten, entfernen.
+
+Der neue Alias sollte fortan in /etc/vcontrold/vcontrold.xml genutzt werden:
+<span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?></span><span style="background-color: #d6d6d6; display: block;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span><span style="background-color: #d6d6d6; display: block;"><unix></span><span style="background-color: #d6d6d6; display: block;"><config></span><span style="background-color: #d6d6d6; display: block;"><serial><tty>**/dev/serial0**</tty></serial></span><span style="background-color: #d6d6d6; display: block;"><net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net></span><span style="background-color: #d6d6d6; display: block;"><logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging></span><span style="background-color: #d6d6d6; display: block;"><device ID="20CB"/></span><span style="background-color: #d6d6d6; display: block;"></config></span><span style="background-color: #d6d6d6; display: block;"></unix></span><span style="background-color: #d6d6d6; display: block;">[...]</span>
