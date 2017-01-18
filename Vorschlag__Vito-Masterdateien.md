@@ -1,50 +1,49 @@
-<span style="background-color: #ffffff;">Hello English speaking forum members</span>
+<span style="background-color: #ffffff;">Hello English speaking forum members </span>
 
-<span style="background-color: #ffffff;">I have saved a vito.xml and vcontrold.xml file in the files area which have English language names for the various tags in a Viessmann Vitola 200 (</span><span style="font-family: "Segoe UI",Helvetica,Arial,sans-serif; font-size: medium; line-height: 1.5;">V200KW2 ID=2098 Protokoll:KW).</span>
-<span style="background-color: #ffffff;">These are a little easier to use, and have names like getOutsideTemp and setCurrentMode. Use with vclient e.g:</span>
+<span style="background-color: #ffffff;">I have saved a vito.xml and vcontrold.xml file in the files areaswhich have English language names for the various tags in a Viessmann Vitola 200 ( </span>V200KW2 ID = 2098 protocol: KW).
+<span style="background-color: #ffffff;">These are a bit of a good idea, and they have names like getOutsideTemp and setRoomTempSP. Use with VCLIENT eg: </span>
 
-*<span style="background-color: #ffffff;">vclient -h localhost -p 3002 -c getOutsideTemp 'setCurrentMode 5'</span>*
+*<span style="background-color: #ffffff;">VCLIENT -h localhost -p 3002 -c getOutsideTemp 'setRoomTempSP 23'</span>*
 
-<span style="background-color: #ffffff;">will read the outdoor temperature and set the boiler into standby mode. Note that the single quotes seem to be necessary, otherwise the "5" is seen as another invalid command. maybe one of the moderators here can point out the correct format for writing a command with vclient?</span>
+<span style="background-color: #ffffff;"> will read the outdoor temperature and set the room temperature setpoint to 23 degrees C. Note that the single quotes are the same, otherwise the "23" is seen as another invalid command. Maybe one for the moderators? </span>
 
 Simon
 
 
 [vito.xml](files/vito.xml)[vcontrold.xml](files/vcontrold.xml)
 ----
-Hier die vcontrold-Masterdateien für eine VT200WO1C (ID: 204D):
+Here the vcontrold master files for a VT200WO1C (ID: 204D):
 [vito_204D.xml](files/vito_204D.xml)[vcontrold_204D.xml](files/vcontrold_204D.xml)
-(Nur Heizkreis 1 und kein Solar)
-Grüße
+(Only heating circuit 1 and no solar)
+Greetings
 [der_vitti](der_vitti)
 ----
-<span style="background-color: #ffffff;">Hallo liebe Forum-Mitlgieder, </span>
+<span style="background-color: #ffffff;">Hello dear forum Mitlgieder, </span>
 
-<span style="background-color: #ffffff;">zuerst einmal ein großes Dankeschön für die vielen nützlichen Beiträge hier im Forum, mit deren Hilfe ich nun auch schon meine ersten Erfolgserlebnisse erleben durfte. </span>
+<span style="background-color: #ffffff;">first of all a big thank you for the many useful contributions here in the forum by which I now already able to experience my first sense of achievement. </span>
 
-<span style="background-color: #ffffff;">Meine Vitoladens 300C wird über eine VITOTRONIC 200 KW6B (VPlusHO1 = 20C8) gesteuert. Über den Optolink-Baustein (DANKE DIRK!) gehe ich über eine "USB Active Extension" und 20m Netzwerkkabel auf meinen Raspberry Pi, der dann über ein Speedport W701V mit dem PC (Windows 7 und 8, Debian 6.07, Knoppix 7.1, Ubuntu) verbunden ist. </span>
+<span style="background-color: #ffffff;">My Vitoladens 300C is controlled by a VITOTRONIC 200 KW6B (VPlusHO1 = 20C8). I am going to the Raspberry Pi via a "USB Active Extension" and a 20m network cable over the Optolink-Module (THANK YOU DIRK!), Which then connects to the PC via a Speedport W701V (Windows 7 and 8, Debian 6.07, Knoppix 7.1, Ubuntu) connected is. </span>
 
-<span style="background-color: #ffffff;">Die Datenabfrage unter Windows (ohne den Raspberry) mit dem Programm v-control funktioniert, den häufigen Abstürzen wollte ich nicht näher nachgehen. </span>
+<span style="background-color: #ffffff;">The data query under Windows (without the Raspberry) with the program v-control works, the frequent crashes I did not go closer. </span>
 
-<span style="background-color: #ffffff;">Früher oder später soll der Raspberry auch in den Keller zur Heizung, zur Zeit probiere ich noch aus, wie die Ergebnisse der bis jetzt ermittelten 14 Abfrageadressen auf dem Raspi abgespeichert werden können. </span>
+<span style="background-color: #ffffff;">Sooner or later, the Raspberry is also to be in the basement for the heating, at present I still try out how the results of the 14 search addresses determined so far can be stored on the Raspi. </span>
 
-<span style="background-color: #ffffff;">Nun zum Kern meines Beitrages: </span>
+<span style="background-color: #ffffff;">Now to the core of my article: </span>
 
-<span style="background-color: #ffffff;">Könnte nicht jeder, der eine vito.xml für "seinen Anlagentyp" ermittelt hat, diese hier im Forum mit dem Dateinamen (hier meine Beispieldatei:) "vito_20c8.xml" zur Verfügung stellen? </span>
-<span style="background-color: #ffffff;">Für die vcontrold.xml wäre dann nur ganz unten einzutragen "include href="vito_20c8.xml" und schon sind die wichtigsten Daten für eine Abfrage vorhanden. </span>
+<span style="background-color: #ffffff;">Could not everyone who has a vito.xml for determined "its investment type", "vito_20c8.xml" ask here in the forum with the file name (here my example file :) available?
+For vcontrold.xml would then only at the bottom write "include href =" vito_20c8.xml "and already are the most important data for a query exists. </span>
 
-<span style="background-color: #ffffff;">Damit könnte jedem Interessierten problemlos eine seiner Anlage angepasste vito.xml zur Verfügung gestellt werden. </span>
-<span style="background-color: #ffffff;">Werden hier weitere Adressen "gefunden", wird die entsprechend ergänzte Datei wieder von anderen Nutzern zur Verfügung gestellt. </span>
+<span style="background-color: #ffffff;">Thus any interested person easily one of his conditioning adapted vito.xml could be made available.
+If further more addresses "found", the corresponding added file is sent back by other users. </span>
 
-<span style="background-color: #ffffff;">Als Anlage (hoffentlich funktioniert das) beigefügt "meine vito_20c8.xml". </span>
+<span style="background-color: #ffffff;">As an investment (hopefully it works) attached to "my vito_20c8.xml". </span>
 
-<span style="background-color: #ffffff;">Viele Grüße aus dem Frankenland </span>
+<span style="background-color: #ffffff;">Greetings from Franconia </span>
 
-<span style="background-color: #ffffff;">Franz </span>
+<span style="background-color: #ffffff;">Franz</span>
 <span style="background-color: #f3f3f3; display: block;">![vito_20c8.xml](http://c1.wikicdn.com/i/mime/32/text/xml.png)(file:openv/vito_20c8.xml)
- <span style="background-color: #aaffaa; color: #008800; text-decoration: inherit;">vito_20c8.xml </span>
+ <span style="background-color: #aaffaa; color: #008800; text-decoration: inherit;">Vito_20c8.xml </span></span>
 * <span style="background-color: #aaffaa; color: #008800; text-decoration: inherit;">Details </span>
 * <span style="background-color: #aaffaa; color: #008800; text-decoration: inherit;">Download </span>
 * <span style="color: #666666;"> <span style="background-color: #aaffaa; color: #008800; text-decoration: inherit;">3 KB</span></span>
 * 
-</span>
