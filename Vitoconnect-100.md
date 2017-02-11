@@ -23,10 +23,11 @@
   * nachvollziehbarer, wenn auch nicht günstiger Preis
   * anwendungsgerechte, geprüfte Hardware
   * sauber erscheinende, ballastarme Firmware
+  * Garantieverlängerung auf 5 Jahre bei dauerhafter Verwendung (siehe Viessmann: [5 Jahre Garantie bei Aufschaltung über ViCare App](http://www.viessmann.de/de/services/5-jahre-garantie-vicare-app.html))
 - Funktion nur mit fremder Cloud-Anbindung gegeben
 - keine offenen, dokumentierten Schnittstellen
 - keine Integrationsmöglichkeit in bestehende Heimautomatisierung
 - kaum Erweiterungsmöglichkeit aufgrund schwachbrüstiger Hardware
 
 Für Bastelwillige erscheint das System wenig attraktiv: die Cloud-Anbindung ist eine Blackbox, die Hardware zu beschränkt und neue Erkenntnisse z.B. hinsichtlich Protokollen oder Adressen können dem Produkt auch nicht entnommen werden.
-Die freien Lösungen à la *vcontrold* und Co. müssen also keine Konkurrenz fürchten.
+Die freien Lösungen à la *vcontrold* und Co. müssen also keine Konkurrenz fürchten; einziger Wehmutstropfen ist dann die Garantieverlängerung auf 5 Jahre, die nur durch eine dauerhaft angeschlossene und verbundene Vitoconnect in Anspruch genommen werden kann.
