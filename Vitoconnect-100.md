@@ -23,7 +23,7 @@
   * nachvollziehbarer, wenn auch nicht günstiger Preis
   * anwendungsgerechte, geprüfte Hardware
   * sauber erscheinende, ballastarme Firmware
-  * Garantieverlängerung auf 5 Jahre bei dauerhafter Verwendung (siehe Viessmann: [5 Jahre Garantie bei Aufschaltung über ViCare App](http://www.viessmann.de/de/services/5-jahre-garantie-vicare-app.html))
+  * Garantieverlängerung auf 5 Jahre bei dauerhafter Verwendung (siehe Viessmann Webseite: [5 Jahre Garantie bei Aufschaltung über ViCare App](http://www.viessmann.de/de/services/5-jahre-garantie-vicare-app.html))
 - Funktion nur mit fremder Cloud-Anbindung gegeben
 - keine offenen, dokumentierten Schnittstellen
 - keine Integrationsmöglichkeit in bestehende Heimautomatisierung
