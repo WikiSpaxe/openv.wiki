@@ -4,7 +4,7 @@
 ![Vitoconnect 100 top layer (OPTO1 und OT1 Bestückungsvarianten übereinandergelegt). Bildzitate aus den genannten FCC Dokumenten. Anmerkungen gemäß Bestückungsaufdruck (soweit erkennbar).](files/Viessmann_Vitoconnect_100_PCB_merged_annot.png)
 * FCC ID: [2AIZ9-VC0616](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm)
 * Basiert auf dem [Q-Loud Gateway](https://q-loud.de/wp-content/uploads/2014/08/Hardwarekatalog08_16.pdf#page=3&zoom=auto)
-* FCC-Fotos zeigen [AR9311](http://web.archive.org/web/20161114104536/https://www.openhacks.com/uploadsproductos/ar9331_datasheet.pdf) MIPS SOC mit 400MHz CPU, 64MByte RAM [W9751G6KB](https://www.winbond.com/resource-files/da00-w9751g6kbg1.pdf), Winbond W25Q64FV (8 MB) SPI-FlashROM, ein USB 2.0 Port
+* FCC-Fotos zeigen [AR9311](http://web.archive.org/web/20161114104536/https://www.openhacks.com/uploadsproductos/ar9331_datasheet.pdf) MIPS SOC mit 400MHz CPU, 64MByte RAM [W9751G6KB](https://www.winbond.com/resource-files/da00-w9751g6kbg1.pdf), Winbond W25Q64FV (8 MB) SPI-FlashROM, [TI CC110L](http://www.ti.com/product/CC110L) RF Transceiver (868MHz), ein USB 2.0 Port
 * USB-Hub IC [FE1.1](http://web.archive.org/web/20161114104601/http://elinux.org/images/e/ee/FE11-datasheet.pdf) verbaut, vermutlich als [Workaround](https://forum.openwrt.org/viewtopic.php)
 * Stromversorgung über Mini-USB Buchse (keine USB-Funktionalität)
 * USB-Optolink Kabel beliegend (seriell-USB-Konverter *CP210x*) bei Typ OPTO1
