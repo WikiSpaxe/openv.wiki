@@ -10,7 +10,7 @@ Die **Schaltung 3** wurde etwas modifiziert und mit ausführlicher Aufbauanleitu
 **Schaltung 5** funktioniert ähnlich, nutzt aber einen fertig (billig) erhältlichen USB-zu-3,3V-Seriell-Adapter und kommt komplett ohne Löten aus. Sie ist [hier](Bauanleitung-3.3V-TTL) beschrieben.
 **Schaltung 6** kombiniert Schaltung 4 (**USB**) mit einem **LAN Interface**. Beide Interfaces sind gleichzeitig nutzbar unter der Voraussetzung, daß wenn ein Interface sendet das andere Interface sich still verhalten muss.
 **[Schaltung 7](Bauanleitung-RaspberryPi)** ist eine modifizierte Variante des **LAN Interfaces**, welche direkt an den UART des Raspberry Pi angeschlossen wird.
-
+[Schaltung 8](Bauanleitung-CAN) ist ein Board mit CAN , TTL RS232, USB und WLAN über einen ESP8266-01. Die Schaltung ist noch in der Entwicklung.
 Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity (gerade Parität) und 2 Stopbits (4800,8,E,2) betrieben.
 
 Hardware-Handshake wird nicht unterstützt.
