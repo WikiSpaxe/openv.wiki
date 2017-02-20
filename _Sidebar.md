@@ -10,6 +10,7 @@
 * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
 * [Bauanleitung LEGO](Bauanleitung-LEGO)™
 * [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi)
+* [Bauanleitung CAN](Bauanleitung-CAN)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
