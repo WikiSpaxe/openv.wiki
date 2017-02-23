@@ -1,845 +1,680 @@
 <vito>
-        <devices>
-                <device ID="204D" name="V200-S" protocol="P300"/>
-        </devices>
-        <commands>
-	
-<command name="getDevType" protocmd="getaddr">
-         <addr>00F8</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Information - Allgemein: Anlagentyp (204D)</description>
-     </command>
-     <command name="getTempA" protocmd="getaddr">
-         <addr>0101</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Allgemein: Aussentemperatur (-40..70)</description>
-     </command>
-     <command name="getTempSekVL" protocmd="getaddr">
-         <addr>0105</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK1: Vorlauftemperatur Sekundaer 1 (0..95)</description>
-     </command>
-     <command name="getTempSekRL" protocmd="getaddr">
-         <addr>0106</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Anlagenuebersicht: Ruecklauftemperatur Sekundaer 1 (0..95)</description>
-     </command>
-     <command name="getTempWWIstOben" protocmd="getaddr">
-         <addr>010d</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Warmwasser: Warmwassertemperatur oben (0..95)</description>
-     </command>
-     <command name="getTempPriVL" protocmd="getaddr">
-         <addr>0103</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Anlagenuebersicht: Vorlauftemperatur Primaerquelle (-20..95)</description>
-     </command>
-     <command name="getTempPriRL" protocmd="getaddr">
-         <addr>0104</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Anlagenuebersicht: Ruecklauftemperatur Primaerquelle (-20..95)</description>
-     </command>
-     <command name="getTempSek2RL" protocmd="getaddr">
-         <addr>0107</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Anlagenuebersicht: Ruecklauftemperatur Sekundaer 2 (0..95)</description>
-     </command>
-     <command name="getTempAnlVL" protocmd="getaddr">
-         <addr>010A</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Allgemein: Anlagenvorlauftemperatur (0..95)</description>
-     </command>
-     <command name="getTempPufferIst" protocmd="getaddr">
-         <addr>010B</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Allgemein: Pufferspeichertemperatur (0..95)</description>
-     </command>
-     <command name="getTempWWIstUnten" protocmd="getaddr">
-         <addr>010f</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Warmwasser: Warmwassertemperatur unten (0..95)</description>
-     </command>
-     <command name="getTempSolKoll" protocmd="getaddr">
-         <addr>0111</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Solar: Solar Kollektortemperatur (-20..190)</description>
-     </command>
-     <command name="getTempSolRL" protocmd="getaddr">
-         <addr>0112</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Solar: Solar Ruecklauftemperatur (0..95)</description>
-     </command>
-     <command name="getTempSolSp" protocmd="getaddr">
-         <addr>0113</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Solar: Solar Speichertemperatur (0..95)</description>
-     </command>
-     <command name="getTempSek2VL" protocmd="getaddr">
-         <addr>0114</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK2: Vorlauftemperatur Sekundaer 2 (0..95)</description>
-     </command>
-     <command name="getTempSek3VL" protocmd="getaddr">
-         <addr>0115</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK3: Vorlauftemperatur Sekundaer 3 (0..95)</description>
-     </command>
-     <command name="getTempRaumIst" protocmd="getaddr">
-         <addr>0116</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK1: Raumtemperatur HK1 (0..40)</description>
-     </command>
-     <command name="getTempRaumIst2" protocmd="getaddr">
-         <addr>0117</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK2: Raumtemperatur HK2 (0..40)</description>
-     </command>
-     <command name="getTempRaumIst3" protocmd="getaddr">
-         <addr>0118</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK3: Raumtemperatur HK3 (0..40)</description>
-     </command>
-     <command name="getTempKuehlVL" protocmd="getaddr">
-         <addr>0119</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK1: Vorlauftemperatur Kuehlkreis 1 (0..95)</description>
-     </command>
-     <command name="getTempKuehlVL2" protocmd="getaddr">
-         <addr>0119</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK1: Vorlauftemperatur Kuehlkreis 1 (0..95)</description>
-     </command>
-     <command name="getTempKuehlVL3" protocmd="getaddr">
-         <addr>0119</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK1: Vorlauftemperatur Kuehlkreis 1 (0..95)</description>
-     </command>
-     <command name="getTempRaumSoll" protocmd="getaddr">
-         <addr>011B</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK1: Raumsolltemperatur HK1 von FB (10..30)</description>
-     </command>
-     <command name="getTempRaumSoll2" protocmd="getaddr">
-         <addr>011C</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK2: Raumsolltemperatur HK2 von FB (10..30)</description>
-     </command>
-     <command name="getTempRaumSoll3" protocmd="getaddr">
-         <addr>011D</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Information - Heizkreis HK3: Raumsolltemperatur HK3 von FB (10..30)</description>
-     </command>
-     <command name="getStatusV1" protocmd="getaddr">
-         <addr>0480</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Anlagenuebersicht: Verdichter 1 (Schuetz) (0..1)</description>
-     </command>
-     <command name="getStatusV2" protocmd="getaddr">
-         <addr>0481</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Anlagenuebersicht: Verdichter 2 (Schuetz) (0..1)</description>
-     </command>
-     <command name="getStatusQuellePri1" protocmd="getaddr">
-         <addr>0482</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Anlagenuebersicht: Primaerquelle 1 (Vent. oder Primaerpumpe (0..1)</description>
-     </command>
-     <command name="getStatusQuellePri2" protocmd="getaddr">
-         <addr>0483</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Anlagenuebersicht: Primaerquelle 2 (Primaerpumpe) (0..1)</description>
-     </command>
-     <command name="getStatusSekP" protocmd="getaddr">
-         <addr>0484</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Anlagenuebersicht: Sekundaerpumpe 1 (0..1)</description>
-     </command>
-     <command name="getStatusExtW" protocmd="getaddr">
-         <addr>048B</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Allgemein: Relais Ansteuerung ext. Waermeerzeuge (0..1)</description>
-     </command>
-     <command name="getStatusPumpe" protocmd="getaddr">
-         <addr>048D</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Information - Heizkreis HK1: Heizkreispumpe (0..1)</description>
-     </command>
-     <command name="getStatusPumpe2" protocmd="getaddr">
-         <addr>048E</addr>
-         <len>1-Bit</len>
-         <unit>RT</unit>
-         <description>Information - Heizkreis HK2: Heizkreispumpe (0..1)</description>
-     </command>
-     <command name="getStatusPumpeZirk" protocmd="getaddr">
-         <addr>0490</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Information - Warmwasser: Zirkulationspumpe (0..1)</description>
-     </command>
-     <command name="getStatusVentilWW" protocmd="getaddr">
-         <addr>0494</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Waermepumpe: 3-W-Ventil Heizen WW1 (0 (Heizen)..1 (WW))</description>
-     </command>
-     <command name="getStatusVentilWW2" protocmd="getaddr">
-         <addr>0495</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Diagnose - Waermepumpe: 3-W-Ventil Heizen WW2 (0 (Heizen)..1 (WW))</description>
-     </command>
-     <command name="getStatusSpeicherPumpe" protocmd="getaddr">
-         <addr>0496</addr>
-         <len>1-Bit</len>
-         <unit>RT</unit>
-         <description>Information - Warmwasser: Speicherladepumpe (0..1)</description>
-     </command>
-     <command name="getAnzQuelleSek" protocmd="getaddr">
-         <addr>0504</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Schaltzyklen Anlage: Einschaltungen Sekundaerquelle (?)</description>
-     </command>
-     <command name="getAnzHeizstabSt1" protocmd="getaddr">
-         <addr>0508</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Schaltzyklen Anlage: Einschaltungen Heizstab Stufe 1 (?)</description>
-     </command>
-     <command name="getAnzHeizstabSt2" protocmd="getaddr">
-         <addr>0509</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Schaltzyklen Anlage: Einschaltungen Heizstab Stufe 2 (?)</description>
-     </command>
-     <command name="getAnzHK" protocmd="getaddr">
-         <addr>050D</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Schaltzyklen Anlage: Einschaltungen Heizkreis (?)</description>
-     </command>
-     <command name="getLZPumpeSek" protocmd="getaddr">
-         <addr>0584</addr>
-         <len>4</len>
-         <unit>CS</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Sekundaerpumpe (?)</description>
-     </command>
-     <command name="getLZHeizstabSt1" protocmd="getaddr">
-         <addr>0588</addr>
-         <len>4</len>
-         <unit>CS</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Heizstab Stufe 1 (?)</description>
-     </command>
-     <command name="getLZHeizstabSt2" protocmd="getaddr">
-         <addr>0589</addr>
-         <len>4</len>
-         <unit>CS</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Heizstab Stufe 2 (?)</description>
-     </command>
-     <command name="getLZSNH" protocmd="getaddr">
-         <addr>058A</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Speichernachheizung (0..1150000)</description>
-     </command>
-     <command name="getLZAC" protocmd="getaddr">
-         <addr>058C</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Active Cooling (0..1150000)</description>
-     </command>
-     <command name="getLZPumpe" protocmd="getaddr">
-         <addr>058D</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Pumpe HK1 (0..1150000)</description>
-     </command>
-     <command name="getLZPumpe2" protocmd="getaddr">
-         <addr>058E</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Pumpe HK2 (0..1150000)</description>
-     </command>
-     <command name="getLZPumpe3" protocmd="getaddr">
-         <addr>058F</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Pumpe HK3 (0..1150000)</description>
-     </command>
-     <command name="getLZUPumpe" protocmd="getaddr">
-         <addr>0590</addr>
-         <len>4</len>
-         <unit>CS</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Umwaelzpumpe (?)</description>
-     </command>
-     <command name="getLZVentilWW" protocmd="getaddr">
-         <addr>0594</addr>
-         <len>4</len>
-         <unit>CS</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Warmwasserventil (?)</description>
-     </command>
-     <command name="getLZSpeicherPumpe" protocmd="getaddr">
-         <addr>0596</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Speicherladepumpe (0..1150000)</description>
-     </command>
-     <command name="getStatusAC" protocmd="getaddr">
-         <addr>096C</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Information - Heizkreis HK1: Kuehlung fuer HK1 (0..1)</description>
-     </command>
-     <command name="getStatusAC2" protocmd="getaddr">
-         <addr>096D</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Information - Heizkreis HK2: Kuehlung fuer HK2 (0..1)</description>
-     </command>
-     <command name="getStatusAC3" protocmd="getaddr">
-         <addr>096E</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Information - Heizkreis HK3: Kuehlung fuer HK3 (0..1)</description>
-     </command>
-     <command name="getLZVerdSt1" protocmd="getaddr">
-         <addr>1620</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Verdichter auf Stufe 1 (?)</description>
-     </command>
-     <command name="getLZVerdSt2" protocmd="getaddr">
-         <addr>1622</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Verdichter auf Stufe 2 (?)</description>
-     </command>
-     <command name="getLZVerdSt3" protocmd="getaddr">
-         <addr>1624</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Verdichter auf Stufe 3 (?)</description>
-     </command>
-     <command name="getLZVerdSt4" protocmd="getaddr">
-         <addr>1626</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Verdichter auf Stufe 4 (?)</description>
-     </command>
-     <command name="getLZVerdSt5" protocmd="getaddr">
-         <addr>1628</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Verdichter auf Stufe 5 (?)</description>
-     </command>
-     <command name="getEnergiePV" protocmd="getaddr">
-         <addr>1678</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Energiebilanz: ElektroenergiePV (0..1150000)</description>
-     </command>
-     <command name="getJAZ" protocmd="getaddr">
-         <addr>1680</addr>
-         <len>2</len>
-         <unit>CO</unit>
-         <description>Statistik - Energiebilanz: Jahresarbeitszahl (0..10)</description>
-     </command>
-     <command name="getJAZHeiz" protocmd="getaddr">
-         <addr>1681</addr>
-         <len>2</len>
-         <unit>CO</unit>
-         <description>Statistik - Energiebilanz: Jahresarbeitszahl Heizen (0..10)</description>
-     </command>
-     <command name="getJAZWW" protocmd="getaddr">
-         <addr>1682</addr>
-         <len>2</len>
-         <unit>CO</unit>
-         <description>Statistik - Energiebilanz: Jahresarbeitszahl WW (0..10)</description>
-     </command>
-     <command name="getCOPHeiz" protocmd="getaddr">
-         <addr>1690</addr>
-         <len>2</len>
-         <unit>CO</unit>
-         <description>Statistik - Energiebilanz: COP Heizbetrieb (0..10)</description>
-     </command>
-     <command name="getTempSekVLMittel" protocmd="getaddr">
-         <addr>16B2</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Statistik - Energiebilanz: mittlere sek. Vorlauftemperatur (0..95)</description>
-     </command>
-     <command name="getTempSekRLMittel" protocmd="getaddr">
-         <addr>16B3</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Statistik - Energiebilanz: mittlere sek.Temperatur RL1 (0..95)</description>
-     </command>
-     <command name="getTempSekRLMittel2" protocmd="getaddr">
-         <addr>16B4</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Statistik - Energiebilanz: mittlere sek.Temperatur RL2 (0..95)</description>
-     </command>
-     <command name="getTempVLSoll" protocmd="getaddr">
-         <addr>1800</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Heizkreis HK1: Vorlaufsolltemperatur HK1 (0..95)</description>
-     </command>
-     <command name="getTempVLSoll2" protocmd="getaddr">
-         <addr>1801</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Heizkreis HK2: Vorlaufsolltemperatur HK2 (0..95)</description>
-     </command>
-     <command name="getTempVLSoll3" protocmd="getaddr">
-         <addr>1802</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Diagnose - Heizkreis HK3: Vorlaufsolltemperatur HK3 (0..95)</description>
-     </command>
-     <command name="getSolarRegler" protocmd="getaddr">
-         <addr>190A</addr>
-         <len>4</len>
-         <unit>UT</unit>
-         <description>Diagnose - Solar: Solarertrag Reglermethoden (0..1150000)</description>
-     </command>
-     <command name="getSpdFanOut" protocmd="getaddr">
-         <addr>1A52</addr>
-         <len>1</len>
-         <unit>CO</unit>
-         <description>Outdoor Fanspeed</description>
-     </command>
-     <command name="getSpdFan" protocmd="getaddr">
-         <addr>1A53</addr>
-         <len>1</len>
-         <unit>CO</unit>
-         <description>Geschwindigkeit Luefter</description>
-     </command>
-     <command name="getSpdKomp" protocmd="getaddr">
-         <addr>1A54</addr>
-         <len>1</len>
-         <unit>CO</unit>
-         <description>Compressor Frequency</description>
-     </command>
-     <command name="getTempOAT" protocmd="getaddr">
-         <addr>1A5C</addr>
-         <len>1</len>
-         <unit>UTI</unit>
-         <description>OAT Temperature</description>
-     </command>
-     <command name="getTempICT" protocmd="getaddr">
-         <addr>1A5D</addr>
-         <len>1</len>
-         <unit>UTI</unit>
-         <description>OCT Temperature</description>
-     </command>
-     <command name="getTempCCT" protocmd="getaddr">
-         <addr>1A5E</addr>
-         <len>1</len>
-         <unit>UTI</unit>
-         <description>CCT Temperature</description>
-     </command>
-     <command name="getTempHST" protocmd="getaddr">
-         <addr>1A5F</addr>
-         <len>1</len>
-         <unit>UTI</unit>
-         <description>HST Temperature</description>
-     </command>
-     <command name="getTempOMT" protocmd="getaddr">
-         <addr>1A60</addr>
-         <len>1</len>
-         <unit>UTI</unit>
-         <description>OMT Temperature</description>
-     </command>
-     <command name="getLastVerdichter" protocmd="getaddr">
-         <addr>1AC3</addr>
-         <len>1</len>
-         <unit>CO</unit>
-         <description>Last am Verdichter</description>
-     </command>
-     <command name="getTempRaumSollNormal" protocmd="getaddr">
-         <addr>2000</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Raumsolltemperatur normal (10..30)</description>
-     </command>
-     <command name="getTempRaumSollRed" protocmd="getaddr">
-         <addr>2001</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Raumsolltemperatur reduzierter Betrieb (10..30)</description>
-     </command>
-     <command name="getHKLNiveau" protocmd="getaddr">
-         <addr>2006</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Niveau der Heizkennlinie (-15..40)</description>
-     </command>
-     <command name="getHKLNeigung" protocmd="getaddr">
-         <addr>2007</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Neigung der Heizkennlinie (0..35)</description>
-     </command>
-     <command name="getTempRaumSollParty" protocmd="getaddr">
-         <addr>2022</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Party Solltemperatur (10..30)</description>
-     </command>
-     <command name="getTempRaumSollNormal2" protocmd="getaddr">
-         <addr>3000</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK2 - Heizkreis 2: Raumsolltemperatur normal (10..30)</description>
-     </command>
-     <command name="getTempRaumSollRed2" protocmd="getaddr">
-         <addr>3001</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK2 - Heizkreis 2: Raumsolltemperatur reduzierter Betrieb (10..30)</description>
-     </command>
-     <command name="getHKLNiveau2" protocmd="getaddr">
-         <addr>3006</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK2 - Heizkreis 2: Niveau der Heizkennlinie (-15..40)</description>
-     </command>
-     <command name="getHKLNeigung2" protocmd="getaddr">
-         <addr>3007</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK2 - Heizkreis 2: Neigung der Heizkennlinie (0..35)</description>
-     </command>
-     <command name="getTempRaumSollParty2" protocmd="getaddr">
-         <addr>3022</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK2 - Heizkreis 2: Party Solltemperatur (10..30)</description>
-     </command>
-     <command name="getTempRaumSollNormal3" protocmd="getaddr">
-         <addr>4000</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK3 - Heizkreis 3: Raumsolltemperatur normal (10..30)</description>
-     </command>
-     <command name="getTempRaumSollRed3" protocmd="getaddr">
-         <addr>4001</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK3 - Heizkreis 3: Raumsolltemperatur reduzierter Betrieb (10..30)</description>
-     </command>
-     <command name="getHKLNiveau3" protocmd="getaddr">
-         <addr>4006</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK3 - Heizkreis 3: Niveau der Heizkennlinie (-15..40)</description>
-     </command>
-     <command name="getHKLNeigung3" protocmd="getaddr">
-         <addr>4007</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK3 - Heizkreis 3: Neigung der Heizkennlinie (0..35)</description>
-     </command>
-     <command name="getTempRaumSollParty3" protocmd="getaddr">
-         <addr>4022</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung HK3 - Heizkreis 3: Party Solltemperatur (10..30)</description>
-     </command>
-     <command name="getLZWP" protocmd="getaddr">
-         <addr>5005</addr>
-         <len>4</len>
-         <unit>CO</unit>
-         <description>Statistik - Betriebsstunden Anlage: Betriebsstunden Waermepumpe  (0..1150000)</description>
-     </command>
-     <command name="getPwrSollVerdichter" protocmd="getaddr">
-         <addr>5030</addr>
-         <len>1</len>
-         <unit>CO</unit>
-         <description>Diagnose - Anlagenuebersicht: Soll-Leistung Verdichter 1 (0..100)</description>
-     </command>
-     <command name="getPwrSollVerdichter2" protocmd="getaddr">
-         <addr>5130</addr>
-         <len>1</len>
-         <unit>CO</unit>
-         <description>Diagnose - Anlagenuebersicht: Soll-Leistung Verdichter 2 (0..100)</description>
-     </command>
-     <command name="getTempWWSoll" protocmd="getaddr">
-         <addr>6000</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung WW - Betriebsdaten WW: Warmwassersolltemperatur (10..60 (95))</description>
-     </command>
-     <command name="getTempWWSoll2" protocmd="getaddr">
-         <addr>600C</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung WW - Betriebsdaten WW: Zweiter Sollwert (10..60 (95))</description>
-     </command>
-     <command name="setTempWWSoll2_55" protocmd="setaddr55">
-         <addr>600C</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung WW - Betriebsdaten WW: Zweiter Sollwert (10..60 (95))</description>
-     </command>
-     <command name="setTempWWSoll2_45" protocmd="setaddr45">
-         <addr>600C</addr>
-         <len>2</len>
-         <unit>UT</unit>
-         <description>Bedienung WW - Betriebsdaten WW: Zweiter Sollwert (10..60 (95))</description>
-     </command>
-     <command name="getKKLNiveau" protocmd="getaddr">
-         <addr>7110</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Niveau Kuehlkennlinie (-15..40)</description>
-     </command>
-     <command name="getKKLNeigung" protocmd="getaddr">
-         <addr>7111</addr>
-         <len>2</len>
-         <unit>UN</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Neigung Kuehlkennlinie (0..35)</description>
-     </command>
-     <command name="getBetriebsart" protocmd="getaddr">
-         <addr>B000</addr>
-         <len>1</len>
-         <unit>BA</unit>
-         <description>Bedienung HK1 - Heizkreis 1: Betriebsart (0..4)</description>
-     </command>
-     <command name="getWWEinmal" protocmd="getaddr">
-         <addr>B020</addr>
-         <len>1</len>
-         <unit>RT</unit>
-         <description>Bedienung WW - Betriebsdaten WW: 1x WW-Bereitung (0..1)</description>
-     </command>
+	<devices>
+		<device ID="20CB" name="VitoO1" protocol="P300" />
+	</devices>
 
-                <command name="set1xWWein" protocmd="setaddr2">
-                        <addr>B020</addr>
-                        <len>1</len>
-                        <unit>RT</unit>
-                        <description>1 malige Warmwasserbereitung</description>
-                </command>
-                <command name="get1xWW" protocmd="getaddr">
-                        <addr>B020</addr>
-                        <len>1</len>
-                        <unit>RT</unit>
-                        <description>1 malige Warmwasserbereitung</description>
-                </command>
-		<command name="set1xWWaus" protocmd="setaddr0">
-                        <addr>B020</addr>
-                        <len>1</len>
-                        <unit>RT</unit>
-                        <description>1 malige Warmwasserbereitung</description>
-                </command>
+	<commands>
 
-                <command name="Betriebsart" protocmd="getaddr">
-                        <addr>B000</addr>
-                        <len>1</len>
-                        <unit>BA</unit>
-                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 0 - 4</description>
-                </command>
-                <command name="Betriebsart0" protocmd="setaddr0">
-                        <addr>B000</addr>
-                        <len>1</len>
-                        <unit>BA</unit>
-                        <description>Abschaltbetrieb</description>
-                </command>
-                <command name="Betriebsart1" protocmd="setaddr1">
-                        <addr>B000</addr>
-                        <len>1</len>
-                        <unit>BA</unit>
-                        <description>Warmwasser</description>
-                </command>
-                <command name="Betriebsart2" protocmd="setaddr2">
-                        <addr>B000</addr>
-                        <len>1</len>
-                        <unit>BA</unit>
-                        <description>Heizen und Warmwasser</description>
-                </command>
-                <command name="getRT" protocmd="getaddr">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 10 - 30</description>
-                </command>
-		<command name="setRT16" protocmd="setaddr16">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 18C</description>
-                </command>
-		<command name="setRT17" protocmd="setaddr17">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 18C</description>
-                </command>
-                <command name="setRT18" protocmd="setaddr18">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 18C</description>
-                </command>
-                <command name="setRT19" protocmd="setaddr19">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 18C</description>
-                </command>
-                <command name="setRT20" protocmd="setaddr20">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 18C</description>
-                </command>
-                <command name="setRT21" protocmd="setaddr21">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 18C</description>
-                </command>
-                <command name="setRT22" protocmd="setaddr22">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 22C</description>
-                </command>
-                <command name="setRT23" protocmd="setaddr23">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 23C</description>
-                </command>
-                <command name="setRT24" protocmd="setaddr24">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 24C</description>
-                </command>
-                <command name="setRT25" protocmd="setaddr25">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf 25C</description>
-                </command>
-                <command name="setRT" protocmd="setaddr">
-                        <addr>2000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>RT auf xxC</description>
-                </command>
-                <command name="RaumsolltemperaturreduzierterBetrieb" protocmd="getaddr">
-                        <addr>2001</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Bedienung HK1 Heizkreis 1 Wertebereich 10 - 30</description>
-                </command>
-                <command name="Warmwassersolltemperatur" protocmd="getaddr">
-                        <addr>6000</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Bedienung WW Betriebsdaten WW Wertebereich 10 - 60 (95)</description>
-                </command>
-                <command name="Aussentemperatur" protocmd="getaddr">
-                        <addr>0101</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Information Allgemein Wertebereich -40 - 70</description>
-                </command>
-                <command name="Heizkreispumpe" protocmd="getaddr">
-                        <addr>048D</addr>
-                        <len>1</len>
-                        <unit>RT</unit>
-                        <description>Information Heizkreis HK1 Wertebereich 0 - 1</description>
-                </command>
+		<!-- BETRIEBSARTEN -->
 
-                <command name="Warmwassertemperaturoben" protocmd="getaddr">
-                        <addr>010D</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Information Warmwasser Wertebereich 0 - 95</description>
-                </command>
-                <command name="VorlaufsolltemperaturHK1" protocmd="getaddr">
-                        <addr>1800</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Diagnose Heizkreis HK1 Wertebereich 0 - 95</description>
-                </command>
-                <command name="VorlauftemperaturSekundaer1" protocmd="getaddr">
-                        <addr>0105</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 95</description>
-                </command>
-                <command name="RuecklauftemperaturSekundaer1" protocmd="getaddr">
-                        <addr>0106</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 95</description>
-                </command>
-                <command name="Sekundaerpumpe1" protocmd="getaddr">
-                        <addr>0484</addr>
-                        <len>1</len>
-                        <unit>RT</unit>
-                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 1</description>
-                </command>
-                <command name="Soll-LeistungVerdichter1" protocmd="getaddr">
-                        <addr>5030</addr>
-                        <len>1</len>
-                        <unit>CO</unit>
-                        <description>Diagnose Anlagenuebersicht Wertebereich 0 - 100</description>
-                </command>
-                <command name="BetriebsstundenPumpeHK1" protocmd="getaddr">
-                        <addr>058D</addr>
-                        <len>4</len>
-                        <unit>CO</unit>
-                        <description>Statistik Betriebsstunden Anlage Wertebereich 0 - 1150000</description>
-                </command>
-                <command name="mittleresekVL" protocmd="getaddr">
-                        <addr>16B2</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Statistik Energiebilanz Wertebereich 0 - 95</description>
-                </command>
-                <command name="mittleresekRL" protocmd="getaddr">
-                        <addr>16B3</addr>
-                        <len>2</len>
-                        <unit>UT</unit>
-                        <description>Statistik Energiebilanz Wertebereich 0 - 95</description>
-                </command>
-        </commands>
+		<command name='getVitoBetriebsart' protocmd='getaddr'>
+			<addr>2323</addr>
+			<len>1</len>
+			<unit>BA</unit>
+			<description>Betriebsart</description>
+		</command>
+		<command name='setVitoBetriebsart' protocmd='setaddr'>
+			<addr>2323</addr>
+			<len>1</len>
+			<unit>BA</unit>
+			<description>Setze Betriebsart</description>
+		</command>
+
+		<!-- PARTYBETRIEB -->
+
+		<command name='getVitoBetriebParty' protocmd='getaddr'>
+			<addr>2303</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Partybetrieb</description>
+		</command>
+		<command name='setVitoBetriebParty' protocmd='setaddr'>
+			<addr>2303</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Setze Partybetrieb</description>
+		</command>
+		<command name='getVitoTempPartySoll' protocmd='getaddr'>
+			<addr>2308</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Solltemperatur Partybetrieb in °C</description>
+		</command>
+		<command name='setVitoTempPartySoll' protocmd='setaddr'>
+			<addr>2308</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Setze Warmwassersolltemperatur Partybetrieb in °C</description>
+		</command>
+
+		<!-- FERIENBETRIEB -->
+
+		<command name='getVitoBetriebFerien' protocmd='getaddr'>
+			<addr>2535</addr>
+			<len>1</len>
+			<unit>BFB</unit>
+			<description>Ferienbetrieb</description>
+		</command>
+		<command name='getVitoFerienBeginn' protocmd='getaddr'>
+			<addr>2309</addr>
+			<len>8</len>
+			<unit>TI</unit>
+			<description>Abreisetag</description>
+		</command>
+		<command name='setVitoFerienBeginn' protocmd='setaddr'>
+			<addr>2309</addr>
+			<len>8</len>
+			<unit>TI</unit>
+			<description>Setze Abreisetag</description>
+		</command>
+		<command name='getVitoFerienEnde' protocmd='getaddr'>
+			<addr>2311</addr>
+			<len>8</len>
+			<unit>TI</unit>
+			<description>Rückreisetag</description>
+		</command>
+		<command name='setVitoFerienEnde' protocmd='setaddr'>
+			<addr>2311</addr>
+			<len>8</len>
+			<unit>TI</unit>
+			<description>Setze Rückreisetag</description>
+		</command>
+		
+		<!-- SPARBETRIEB -->
+
+		<command name='getVitoBetriebSpar' protocmd='getaddr'>
+			<addr>2302</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Sparbetrieb</description>
+		</command>
+		<command name='setVitoBetriebSpar' protocmd='setaddr'>
+			<addr>2302</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Setze Sparbetrieb</description>
+		</command>
+
+		<!-- SOLLTEMPERATUREN -->
+
+		<command name='getVitoTempRaumNorSoll' protocmd='getaddr'>
+			<addr>2306</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Raumsolltemperatur Normal in °C</description>
+		</command>
+		<command name='setVitoTempRaumNorSoll' protocmd='setaddr'>
+			<addr>2306</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Setze Raumsolltemperatur Normal in °C</description>
+		</command>
+		<command name='getVitoTempRaumRedSoll' protocmd='getaddr'>
+			<addr>2307</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Raumsolltemperatur reduzierter Betrieb in °C</description>
+		</command>
+		<command name='setVitoTempRaumRedSoll' protocmd='setaddr'>
+			<addr>2307</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Setze Raumsolltemperatur reduzierter Betrieb in °C</description>
+		</command>
+		
+		<!-- AUSSENTEMPERATUR -->
+
+		<command name='getVitoTempAussen' protocmd='getaddr'>
+			<addr>0800</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Außentemperatur in °C</description>
+		</command>
+		
+		<!-- WARMWASSER -->
+
+		<command name='getVitoTempWWIst' protocmd='getaddr'>
+			<addr>0804</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Warmwassertemperatur in °C</description>
+		</command>
+		<command name='getVitoTempWWSoll' protocmd='getaddr'>
+			<addr>6300</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Warmwassersolltemperatur in °C</description>
+		</command>
+		<command name='setVitoTempWWSoll' protocmd='setaddr'>
+			<addr>6300</addr>
+			<len>1</len>
+			<unit>T1U</unit>
+			<description>Setze Warmwassersolltemperatur in °C</description>
+		</command>
+		<command name='getVitoTempSpeicher' protocmd='getaddr'>
+			<addr>0812</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Speichertemperatur in °C</description>
+		</command>
+		<command name='getVitoTempWWAuslauf' protocmd='getaddr'>
+			<addr>0814</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Auslauftemperatur Warmwasser in °C</description>
+		</command>
+		<command name='getVitoStatusPumpeSpeicher' protocmd='getaddr'>
+			<addr>6513</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Status Speicherladepumpe</description>
+		</command>
+
+		<!-- KESSEL / BRENNER -->
+
+		<command name='getVitoTempKesselIst' protocmd='getaddr'>
+			<addr>0810</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Vorlauf- bzw. Kesseltemperatur in °C</description>
+		</command>
+		<command name='getVitoTempKesselSoll' protocmd='getaddr'>
+			<addr>555A</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Kesselsolltemperatur in °C</description>
+		</command>
+		<command name='getVitoStatusFlamme' protocmd='getaddr'>
+			<addr>55DE</addr>
+			<len>1</len>
+			<unit>FLS</unit>
+			<description>Flammenstatus</description>
+		</command>
+		<command name='getVitoLaufzeitBrenner' protocmd='getaddr'>
+			<addr>08A7</addr>
+			<len>4</len>
+			<unit>HS</unit>
+			<description>Brenner Betriebsstunden</description>
+		</command>
+		<command name='getVitoStartsBrenner' protocmd='getaddr'>
+			<addr>088A</addr>
+			<len>4</len>
+			<unit>CO</unit>
+			<description>Brennerstarts</description>
+		</command>
+		<command name='getVitoStatusPumpeIntern' protocmd='getaddr'>
+			<addr>7660</addr>
+			<len>1</len>
+			<unit>IPS</unit>
+			<description>Status interne Pumpe</description>
+		</command>
+		<command name='getVitoDrehzahlPumpeIntern' protocmd='getaddr'>
+			<addr>7663</addr>
+			<len>1</len>
+			<unit>CO</unit>
+			<description>Drehzahl interne Pumpe</description>
+		</command>
+
+		<!-- HEIZKENNLINIE -->
+
+		<command name='getVitoKennlinieNeigung' protocmd='getaddr'>
+			<addr>27D3</addr>
+			<len>1</len>
+			<unit>UN</unit>
+			<description>Neigung Heizkennlinie</description>
+		</command>
+		<command name='setVitoKennlinieNeigung' protocmd='setaddr'>
+			<addr>27D3</addr>
+			<len>1</len>
+			<unit>UN</unit>
+			<description>Setze Neigung Heizkennlinie</description>
+		</command>
+		<command name='getVitoKennlinieNiveau' protocmd='getaddr'>
+			<addr>27D4</addr>
+			<len>1</len>
+			<unit>ST</unit>
+			<description>Niveau Heizkennlinie</description>
+		</command>
+		<command name='setVitoKennlinieNiveau' protocmd='setaddr'>
+			<addr>27D4</addr>
+			<len>1</len>
+			<unit>ST</unit>
+			<description>Setze Niveau Heizkennlinie</description>
+		</command>
+
+		<!-- HEIZKREIS -->
+
+		<command name='getVitoBetriebsartHK' protocmd='getaddr'>
+			<addr>2500</addr>
+			<len>1</len>
+			<unit>ABA</unit>
+			<description>Aktuelle Betriebsart des Heizkreises</description>
+		</command>
+		<command name='getVitoTempVLSoll' protocmd='getaddr'>
+			<addr>2544</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Vorlaufsolltemperatur in °C</description>
+		</command>
+		<command name='getVitoTempRLIst' protocmd='getaddr'>
+			<addr>0808</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Rücklauftemperatur in °C</description>
+		</command>
+		<command name='getVitoStatusPumpeHK' protocmd='getaddr'>
+			<addr>2906</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Status Heizkreispumpe</description>
+		</command>
+		<command name='getVitoTempRaumHK' protocmd='getaddr'>
+			<addr>0896</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Heizkreis Raumtemperatur in °C</description>
+		</command>
+		<command name='getVitoStatusPumpeZirku' protocmd='getaddr'>
+			<addr>6515</addr>
+			<len>1</len>
+			<unit>RT</unit>
+			<description>Status Zirkulationspumpe</description>
+		</command>
+
+		<!-- SOLAR -->
+
+		<command name='getVitoTempSolarkol' protocmd='getaddr'>
+			<addr>6564</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Solar-Kollektortemperatur in °C</description>
+		</command>
+		<command name='getVitoTempSolarspeicher' protocmd='getaddr'>
+			<addr>6566</addr>
+			<len>2</len>
+			<unit>TD</unit>
+			<description>Solar-Speichertemperatur in °C</description>
+		</command>
+		<command name='getVitoLaufzeitSolar' protocmd='getaddr'>
+			<addr>6568</addr>
+			<len>2</len>
+			<unit>CO</unit>
+			<description>Solar-Betriebsstunden</description>
+		</command>
+		<command name='getVitoLeistungSolar' protocmd='getaddr'>
+			<addr>6560</addr>
+			<len>4</len>
+			<unit>CO</unit>
+			<description>Solar-Wärmeenergie</description>
+		</command>
+		<command name='getVitoErtragTagSolar' protocmd='getaddr'>
+			<addr>CF30</addr>
+			<len>4</len>
+			<unit>CO</unit>
+			<description>Solarertrag aktueller Tag</description>
+		</command>
+
+		<!-- VENTILE -->
+		
+		<command name='getVitoStatusUmschaltventil' protocmd='getaddr'>
+			<addr>0A10</addr>
+			<len>1</len>
+			<unit>USV</unit>
+			<description>Status Umschaltventil Warmwasser/Heizen</description>
+		</command>
+
+		<!-- HEIZZEITEN -->
+
+		<command name='getVitoTimerMoHeizen' protocmd='getaddr'>
+			<addr>2000</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Montag</description>
+		</command>
+		<command name='setVitoTimerMoHeizen' protocmd='setaddr'>
+			<addr>2000</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Montag</description>
+		</command>
+		<command name='getVitoTimerDiHeizen' protocmd='getaddr'>
+			<addr>2008</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Dienstag</description>
+		</command>
+		<command name='setVitoTimerDiHeizen' protocmd='setaddr'>
+			<addr>2008</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Dienstag</description>
+		</command>
+		<command name='getVitoTimerMiHeizen' protocmd='getaddr'>
+			<addr>2010</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Mittwoch</description>
+		</command>
+		<command name='setVitoTimerMiHeizen' protocmd='setaddr'>
+			<addr>2010</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Mittwoch</description>
+		</command>
+		<command name='getVitoTimerDoHeizen' protocmd='getaddr'>
+			<addr>2018</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Donnerstag</description>
+		</command>
+		<command name='setVitoTimerDoHeizen' protocmd='setaddr'>
+			<addr>2018</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Donnerstag</description>
+		</command>
+		<command name='getVitoTimerFrHeizen' protocmd='getaddr'>
+			<addr>2020</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Freitag</description>
+		</command>
+		<command name='setVitoTimerFrHeizen' protocmd='setaddr'>
+			<addr>2020</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Freitag</description>
+		</command>
+		<command name='getVitoTimerSaHeizen' protocmd='getaddr'>
+			<addr>2028</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Samstag</description>
+		</command>
+		<command name='setVitoTimerSaHeizen' protocmd='setaddr'>
+			<addr>2028</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Samstag</description>
+		</command>
+		<command name='getVitoTimerSoHeizen' protocmd='getaddr'>
+			<addr>2030</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Sonntag</description>
+		</command>
+		<command name='setVitoTimerSoHeizen' protocmd='setaddr'>
+			<addr>2030</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Sonntag</description>
+		</command>
+
+		<!-- WARMWASSERZEITEN -->
+
+		<command name='getVitoTimerMoWW' protocmd='getaddr'>
+			<addr>2100</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Montag</description>
+		</command>
+		<command name='setVitoTimerMoWW' protocmd='setaddr'>
+			<addr>2100</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Montag</description>
+		</command>
+		<command name='getVitoTimerDiWW' protocmd='getaddr'>
+			<addr>2108</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Dienstag</description>
+		</command>
+		<command name='setVitoTimerDiWW' protocmd='setaddr'>
+			<addr>2108</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Dienstag</description>
+		</command>
+		<command name='getVitoTimerMiWW' protocmd='getaddr'>
+			<addr>2110</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Mittwoch</description>
+		</command>
+		<command name='setVitoTimerMiWW' protocmd='setaddr'>
+			<addr>2110</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Mittwoch</description>
+		</command>
+		<command name='getVitoTimerDoWW' protocmd='getaddr'>
+			<addr>2118</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Donnerstag</description>
+		</command>
+		<command name='setVitoTimerDoWW' protocmd='setaddr'>
+			<addr>2118</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Donnerstag</description>
+		</command>
+		<command name='getVitoTimerFrWW' protocmd='getaddr'>
+			<addr>2120</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Freitag</description>
+		</command>
+		<command name='setVitoTimerFrWW' protocmd='setaddr'>
+			<addr>2120</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Freitag</description>
+		</command>
+		<command name='getVitoTimerSaWW' protocmd='getaddr'>
+			<addr>2128</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Samstag</description>
+		</command>
+		<command name='setVitoTimerSaWW' protocmd='setaddr'>
+			<addr>2128</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Samstag</description>
+		</command>
+		<command name='getVitoTimerSoWW' protocmd='getaddr'>
+			<addr>2130</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Warmwasser Sonntag</description>
+		</command>
+		<command name='setVitoTimerSoWW' protocmd='setaddr'>
+			<addr>2130</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Warmwasser Sonntag</description>
+		</command>
+
+		<!-- ZIRKULATIONSZEITEN -->
+
+		<command name='getVitoTimerMoPumpeZirku' protocmd='getaddr'>
+			<addr>2200</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Montag</description>
+		</command>
+		<command name='setVitoTimerMoPumpeZirku' protocmd='setaddr'>
+			<addr>2200</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Montag</description>
+		</command>
+		<command name='getVitoTimerDiPumpeZirku' protocmd='getaddr'>
+			<addr>2208</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Dienstag</description>
+		</command>
+		<command name='setVitoTimerDiPumpeZirku' protocmd='setaddr'>
+			<addr>2208</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Dienstag</description>
+		</command>
+		<command name='getVitoTimerMiPumpeZirku' protocmd='getaddr'>
+			<addr>2210</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Mittwoch</description>
+		</command>
+		<command name='setVitoTimerMiPumpeZirku' protocmd='setaddr'>
+			<addr>2210</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Mittwoch</description>
+		</command>
+		<command name='getVitoTimerDoPumpeZirku' protocmd='getaddr'>
+			<addr>2218</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Donnerstag</description>
+		</command>
+		<command name='setVitoTimerDoPumpeZirku' protocmd='setaddr'>
+			<addr>2218</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Donnerstag</description>
+		</command>
+		<command name='getVitoTimerFrPumpeZirku' protocmd='getaddr'>
+			<addr>2220</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Freitag</description>
+		</command>
+		<command name='setVitoTimerFrPumpeZirku' protocmd='setaddr'>
+			<addr>2220</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Freitag</description>
+		</command>
+		<command name='getVitoTimerSaPumpeZirku' protocmd='getaddr'>
+			<addr>2228</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Samstag</description>
+		</command>
+		<command name='setVitoTimerSaPumpeZirku' protocmd='setaddr'>
+			<addr>2228</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Samstag</description>
+		</command>
+		<command name='getVitoTimerSoPumpeZirku' protocmd='getaddr'>
+			<addr>2230</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Schaltzeit Zirkulationspumpe Sonntag</description>
+		</command>
+		<command name='setVitoTimerSoPumpeZirku' protocmd='setaddr'>
+			<addr>2230</addr>
+			<len>8</len>
+			<unit>CT</unit>
+			<description>Setze Schaltzeit Zirkulationspumpe Sonntag</description>
+		</command>
+
+		<!-- STOERUNG -->
+		
+		<command name='getVitoStatusStoerung' protocmd='getaddr'>
+			<addr>0A82</addr>
+			<len>1</len>
+			<unit>ES</unit>
+			<description>Status Störung</description>
+		</command>
+		<command name='getVitoStoerung1' protocmd='getaddr'>
+			<addr>7507</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 1</description>
+		</command>
+		<command name='getVitoStoerung2' protocmd='getaddr'>
+			<addr>7510</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 2</description>
+		</command>
+		<command name='getVitoStoerung3' protocmd='getaddr'>
+			<addr>7519</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 3</description>
+		</command>
+		<command name='getVitoStoerung4' protocmd='getaddr'>
+			<addr>7522</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 4</description>
+		</command>
+		<command name='getVitoStoerung5' protocmd='getaddr'>
+			<addr>752B</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 5</description>
+		</command>
+		<command name='getVitoStoerung6' protocmd='getaddr'>
+			<addr>7534</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 6</description>
+		</command>
+		<command name='getVitoStoerung7' protocmd='getaddr'>
+			<addr>753D</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 7</description>
+		</command>
+		<command name='getVitoStoerung8' protocmd='getaddr'>
+			<addr>7546</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 8</description>
+		</command>
+		<command name='getVitoStoerung9' protocmd='getaddr'>
+			<addr>754F</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 9</description>
+		</command>
+		<command name='getVitoStoerung10' protocmd='getaddr'>
+			<addr>7558</addr>
+			<len>9</len>
+			<unit>EM</unit>
+			<description>Störung Meldung 10</description>
+		</command>
+
+		<!-- SYSTEMZEIT -->
+
+		<command name='getVitoSystemzeit' protocmd='getaddr'>
+			<addr>088E</addr>
+			<len>8</len>
+			<unit>TI</unit>
+			<description>Systemzeit</description>
+		</command>
+		<command name='setVitoSystemzeit' protocmd='setaddr'>
+			<addr>088E</addr>
+			<len>8</len>
+			<unit>TI</unit>
+			<description>Setze Systemzeit</description>
+		</command>
+
+		<!-- GERAETEDATEN -->
+
+		<command name='getVitoAnlagenschema' protocmd='getaddr'>
+			<addr>7700</addr>
+			<len>1</len>
+			<unit>ST</unit>
+			<description>Anlagenschema</description>
+		</command>
+	</commands>
 </vito>
