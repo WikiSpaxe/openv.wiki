@@ -1,4 +1,4 @@
-**<span style="font-size: 150%;">Bauanleitung Optolink and ESP8266 Wifi Modul</span>**
+**<span style="font-size: 150%;">Bauanleitung Optolink und ESP8266 Wifi Modul</span>**
 
 Ich habe nach einer einfachen Möglichkeit gesucht die Daten meiner Heizung aufzuzeichnen.
 Für einfache Aufgaben sind die ESP8266 Module bestens geeignet. Hier im Einsatz ist ein ESP-03 Modul.
@@ -27,4 +27,4 @@ Dieses Script speichert die Werte alle 5 Minuten in eine SQL Datenbank zur spät
 | 2017-02-24 17:45:12 | 3.9 | 67.5 | 48.0 | 20.0 | 55.0 | 66.9 | 48.0 | 151037 | 9785.93 | 0 | 0 | 0 |
 
 Ein zweites Modul habe ich an die Vitosol Steuerung angeschlossen um auch die Daten der Solaranlage zu erfassen.
-Der Ablauf ist im Prinzip der gleiche. 
+Der Ablauf ist im Prinzip der gleiche.
