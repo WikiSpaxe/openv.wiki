@@ -16,7 +16,7 @@ Die Schnittstelle wird immer mit 4800 bps, 8 Bits, Even Parity (gerade Parität)
 Hardware-Handshake wird nicht unterstützt.
 Software-Handshake (XON/XOFF) wird nicht unterstützt und muss abgeschaltet werden, da sonst eine Datenbyte, dass zufällig dem XOFF Zeichen entspricht, das Handshake stoppen könnte.
 
-[Schaltung 9](openv_Bauanleitung-ESP8266) ist die einfache Variante von Schaltung 8.
-Allerdings ist diese Schaltung nur zur Aufzeichnung der Daten gedacht.
+[Schaltung 9](openv_Bauanleitung-ESP8266) ist eine vereinfachte Variante der Schaltung 8. Es wird ein ESP8266-03 verwendet.
+Die Schaltung dient nur der Aufzeichnung der Daten auf einer SQL Datenbank auf einer Synology-NAS.
 
 Internet-Shops, die den originalen Optolink-Adapter anbieten, findet Ihr unter [Links](Links).
