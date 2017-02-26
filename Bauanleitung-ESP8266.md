@@ -5,6 +5,7 @@ Für einfache Aufgaben sind die ESP8266 Module bestens geeignet. Hier im Einsatz
 Ich habe die Pegel an dem Fototransistor einmal nachgemessen und diesen Schaltungsteil noch etwas vereinfacht.
 Die Ausgangstreiber des ESP-Moduls schaffen 10mA, damit also genug Strom für die LED.
 Die Gesamtkosten belaufen sich auf knapp 5 Euro.
+Für den normalen Betrieb wird nur ein Netzteil mit 3,3V benötigt.
 Die Schaltung sieht dann wie folgt aus:
 
 <span style="font-size: 150%; line-height: 0px; overflow: hidden;">![OptolinkESP8266.png](files/OptolinkESP8266.png)</span>
