@@ -1,7 +1,8 @@
 # Kurzbeschreibung 
 Ein Selbstbau-Adapter für die Viessmann OptoLink Schnittstelle. Läuft bei mir an einer Vitodens 200 (Baujahr 2016). Dieser Adapter zeichnet sich insbesondere durch folgende Merkmale aus:
 * Passt mechanisch vollständig in den an der Vitodens vorhandenen Schacht.
-* Keine störenden Kabel oder Aufbauten in Betrieb.
+* Kabel verschwindet in der dafür vorgesehenen Kabelführung.
+* Keine störenden Kabel oder herausstehende Baugruppen im Betrieb.
 * Einfach aufzubauen: Einseitige Platine für SMD Bestückung.
 * Keine separate Stromversorgung nötig: Direktanschluss an eine 3.3V-TTL serielle Schnittstelle (läuft bei mir an einem Raspberry Pi).
 * Kompatibel mit jeder hier vorgestellten Software. Persönlich getestet mit vcontrold.
