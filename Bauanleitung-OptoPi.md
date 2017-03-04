@@ -10,7 +10,16 @@ Ein Selbstbau-Adapter für die Viessmann OptoLink Schnittstelle. Läuft bei mir 
 # Stückliste 
 tbd
 # Schaltplan 
-Schaltplan Bitmap.
+![OptoPi Schaltplan.](files/optopi-schematic.png)
+# Pin-Belegung 
+| Pad |   | Pi-Pin |
+|----|----|----|
+| PAD1 (links) | +3.3V | 1 |
+| PAD2 | TXD | 8 |
+| PAD3 | RXD | 10 |
+| PAD4 | GND | 6 |
+
+
 # Platinendaten 
 Die Platine liegt als EAGLE Projekt vor. Bei entsprechendem Interesse könnte ich hier auch mal eine Sammelbestellung bei einem Platinenfertiger anstoßen. Dann wird der Einzelpreis aufgrund der kleinen Abmessungen sicher unter 20€ liegen. Bei Interesse bitte im Diskussionsforum melden!
-Screenshot EAGLE Projekt.
+![Eagle Board Layout.](files/optopi-layout.png)
