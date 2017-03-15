@@ -1,17 +1,17 @@
 ----
 ----
-### *********** Bei neuen Anfragen bitte IMMER 'Add Discussion' verwenden - sonst passiert es, dass ich Anfragen übersehe **************** 
+### *** Bei neuen Anfragen bitte IMMER 'Add Discussion' verwenden - sonst passiert es, dass ich Anfragen übersehe** 
 
-_Aufgrund der eingegangenen Fragen poste ich hier ein paar Allgemeine Punkte (im Manual gibt es mehr Details):_
+**_Aufgrund der eingegangenen Fragen poste ich hier ein paar Allgemeine Punkte (im Manual gibt es mehr Details):_**
 
-**Vies-sion V1.x gibt es nur fertig kompiliert!**
+Vies-sion V1.x gibt es nur fertig kompiliert!**
 
 _Voraussetzung für die Verwendung:_
 * Die Software kann mit **'jeder'** Heizung von Viessmann mit **KW300 Protokoll** verwendet werden (Liste der Geräte gibt es [hier)](openv_Geräte)
 * Windows PC ab Windows 7, **.Net 4.6.1**
 * USB Optolink Adapter
 
-_**Eigene Anpassungen beschränken sich auf die Adressen der Anlage Parameter! Das mit 2 Schritten erledigt**_
+_**Eigene Anpassungen beschränken sich auf die Adressen der Anlage Parameter! Das ist mit 2 Schritten erledigt**_
 * Datei Namen 'Viess-ion_**CB**.xml' mit eigener ID umbenennen (zB: **CB** durch **98** ersetzen)
 * Adressen der Anlage-Parameter anpassen! **ACHTUNG**! Anlagen haben auch innerhalb des gleichen ID (zB: CB) unterschiedliche Adressen. Die Ursachen sind:
 *** Version der Anlage (interne Steuerungs-Software)
@@ -19,17 +19,17 @@ _**Eigene Anpassungen beschränken sich auf die Adressen der Anlage Parameter! D
 Am Beginn kann meine Parameter Datei verwendet werden. Danach sollte man in den verschiedene Gruppen überprüfen ob im Werte Fenster ein Wert steht. Bei Sensoren muss der Wert auf Sinnhaftigkeit überprüft werden. Eine erweiterte Adresssammlung gibt es weiter unten unter Vitodens 300 und [hier ](openv_Weitere-Adressen)
 
 _Ausblick auf die nächste Version:_
-* Die Funktionen werden getrennt (Collector, Monitor, Chart, Controller). 
-** Collector und Controller müssen am Rechner mit dem Optolink laufen. Werden als Services 
-** Monitor kann 
-*** im lokalen Netzwerk oder im Internet laufen (Security bei Internet Zugriff beachten) 
+* Die Funktionen werden getrennt (Collector, Monitor, Chart, Controller).
+** Collector und Controller müssen am Rechner mit dem Optolink laufen. Werden als Services ausgeführt. Damit ist auch nach einem Reboot (nach einem Update) sichergestellt, dass wieder alles läuft
+** Monitor kann
+*** im lokalen Netzwerk oder im Internet laufen (Security bei Internet Zugriff beachten)
 *** für jedes beliebige Betriebssystem erstellt werden
 ** Chart (bisher Graph) sollte in der aktuellen Version, aus Performance- und Ressource-Gründen, dort laufen, wo die Daten gespeichert werden
 
 Für Alle, die gerne selber etwas basteln (anderes OS, anderes Protokoll oder überhaupt andere Geräte -KWL?), wird es diese Version auch mit Sourcen geben.
 
 Der Zeitplan ist, aufgrund meiner sonstigen Tätigkeiten, etwas länger - die erste public Release plane ich im August (2017 ;-))
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+----
 
 
 **Aktuelle Version: <span style="color: #f6062b; font-size: 150%;">[Vies-sion V1.2.0.4](files/Viess-ion_1204.zip)</span>**
