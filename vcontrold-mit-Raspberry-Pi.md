@@ -1068,6 +1068,17 @@ Wenn ihr Feedback oder eigene Verbesserungen/Erfahrungen habt, bitte melden. Wü
 Grüße
 [user:konni100000](user:konni100000)
 
+Update: Mittlerweile läuft meine Regelung seit einem Jahr ununterbrochen und ich habe noch ein paar Verbesserungen eingebracht:
+- Berücksichtigung der aktuellen Raumtemperatur über einen Funksensor
+- Fenstermodell fürs Haus zum berücksichtigen der Einstrahlintensität
+- Auslagerung der Parameter in eine Config-Datei, die dann über Dropbox /Exceldatei änderbar ist => volle Kontrolle auch unterwegs
+- Komforttemperaturen für definierte Zeitfenster
+
+Da Nebel nicht in der Vorhersage zuverlässig erkannt wird gab es ein paar kalte Tage :) Darum musste ich den Raumtemperatursensor miteinbinden, der dann die Heizung eingeschaltet lässt, wenns zu kühl wird. Mittlerweile bin ich begeistert => An Sonntagen schaltet die Heizung früh morgens aus und erst Nachts wieder an, wenn die Raumtemperatur abfällt. Dadurch wird unser Haus auch nicht mehr so stark bei Sonnenschein überhitzt. Die 4€/a Stromkosten des Raspberry hole ich sicherlich wieder rein :)
+Wenn ihr Interesse an einer Diskussion habt, meldet Euch einfach.
+
+Beste Grüsse,
+[user:konni100000](user:konni100000)
 ----
 TODO:
 
