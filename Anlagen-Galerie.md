@@ -60,7 +60,9 @@ Remote Desktop mit TightVNC | HP Netbook |   |   |   |
 | heat7 | 09224 | VScotHO1, ID=20CB; Protokoll 300 | Optolink | vcontrol, vclient, rrdtool, lighttpd, php, fusioncharts, freeboard,
 Angstrom Linux | beaglebone | privat web site |   |   |   |
 | mqu31 | FR-31270 | Vitodens 222-W, Vitotronic 200H01B,
-<span style="background-color: #ffffff;">VScotHO1, 20CB</span> | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) first snapshot ; work in progress. |   |   |
+<span style="background-color: #ffffff;">VScotHO1, 20CB</span> | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) (bug and 
+abandoned) ;
+[viessmann-MQTT](https://github.com/mqu/viessmann-mqtt) gateway with dashboards |   |   |
 | lanvezhon | FR-35830 | vitodens 300-w, vitronic 200-H01A id=20CB | Optolink +serial/usb | vcontrold, vclient, cron, sqlite | rasberry pi | graph private web |   |   |   |
 | whwh | A-2522 | Vitodens300 with Vitotronic 200 (HO1), ZE-ID: CB, Protokoll 300 | Forum USB Optolink | [Vies-sion ](Vies-sion)Eigenbau auf Windows 8.1 | Dell Venue 7 Tablet | local network |   |   |   |
 | Rainer_R | 91083 | Vitotronic 200KW2, Vitola 100 | Eigenbau TTL Optolink | VVT-Manager (HW-SW-Eigenbau) | Arduino Mega + Ethernet Shield | Alle Werte werden im Hausnetz z.V gestellt über Lan + Wlan | [VVT-Manager](http://www.rainer-rebhan.de/proj_vvt_manager.html) |   |   |
