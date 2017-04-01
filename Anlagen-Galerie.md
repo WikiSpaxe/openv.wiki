@@ -64,7 +64,9 @@ Angstrom Linux | beaglebone | privat web site |   |   |   |
 - an MQTT gateway with optolink, based on vitalk
 - dashboard frontends (Cayenne and Android). | - bananaPI
 - raspberry PI,
-- raspbian |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) (bug and
+- raspbian
+- android [MQTT Dashboard](https://play.google.com/store/apps/details)
+- [Cayenne](http://cayenne.mydevices.com) dashboard |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) (bug and
 abandoned) ;
 [viessmann-MQTT](https://github.com/mqu/viessmann-mqtt) gateway with dashboards |   |   |
 | lanvezhon | FR-35830 | vitodens 300-w, vitronic 200-H01A id=20CB | Optolink +serial/usb | vcontrold, vclient, cron, sqlite | rasberry pi | graph private web |   |   |   |
