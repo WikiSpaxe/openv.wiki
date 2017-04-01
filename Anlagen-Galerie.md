@@ -60,7 +60,9 @@ Remote Desktop mit TightVNC | HP Netbook |   |   |   |
 | heat7 | 09224 | VScotHO1, ID=20CB; Protokoll 300 | Optolink | vcontrol, vclient, rrdtool, lighttpd, php, fusioncharts, freeboard,
 Angstrom Linux | beaglebone | privat web site |   |   |   |
 | mqu31 | FR-31270 | Vitodens 222-W, Vitotronic 200H01B,
-<span style="background-color: #ffffff;">VScotHO1, 20CB</span> | self-made Optolink + TTL-USB stick | rvitalk, a ruby implementation for P300 protocol | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) (bug and 
+<span style="background-color: #ffffff;">VScotHO1, 20CB</span> | self-made Optolink + TTL-USB stick | - rvitalk, a ruby implementation for P300 protocol
+- an MQTT gateway with optolink, based on vitalk
+- dashboard frontends (Cayenne and Android). | bananaPI |   | [rvitalk](https://gist.github.com/mqu/9519e39ccc474f111ffb) (bug and
 abandoned) ;
 [viessmann-MQTT](https://github.com/mqu/viessmann-mqtt) gateway with dashboards |   |   |
 | lanvezhon | FR-35830 | vitodens 300-w, vitronic 200-H01A id=20CB | Optolink +serial/usb | vcontrold, vclient, cron, sqlite | rasberry pi | graph private web |   |   |   |
