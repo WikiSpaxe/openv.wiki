@@ -216,7 +216,7 @@ lrwxrwxrwx 1 root root 15 Jan  1  1970 /dev/vitoir0 -> ttyUSB0
 Nun kann der Adapter in der vcontrold.xml immer über /dev/vitoir0 angesprochen werden, und genau der Adapter mit der gefilterten Serien-Nummer wird in Zukunft immer als /dev/vitoir0 erreichbar sein, egal ob er initial als ttyUSB0 oder ttyUSB1 eingeordnet wurde.
 
 ### 5. vcontrold konfigurieren 
-Konfiguration der Schnittstelle in vcontrold.xml unter <unix> eintragen (hier für /dev/ttyUSB0 oder /dev/vitoir0, falls du Schritt 4 ausgeführt hast):
+Konfiguration der Schnittstelle in ~/openv/vcontrold-code/xml-32/xml/vcontrold.xml unter <unix> eintragen (hier für /dev/ttyUSB0 oder /dev/vitoir0, falls du Schritt 4.1 ausgeführt hast):
 ```html4strict
 
 <config>
