@@ -232,8 +232,8 @@ Die beiden XML-Konfigurationsdateien von <span style="line-height: 1.5;">~/openv
 ```
 
 sudo mkdir /etc/vcontrold
-sudo cp vito.xml /etc/vcontrold/
-sudo cp vcontrold.xml /etc/vcontrold/
+sudo cp ~/openv/vcontrold-code/xml-32/xml/vito.xml /etc/vcontrold/
+sudo cp ~/openv/vcontrold-code/xml-32/xml/vcontrold.xml /etc/vcontrold/
 
 ```
 
