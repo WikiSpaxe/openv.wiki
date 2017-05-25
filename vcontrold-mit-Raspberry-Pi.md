@@ -110,9 +110,14 @@ vcontrold und vclient sind in /usr/local/bin kopiert worden und deshalb von übe
 
 ### 4. Schnittstelle prüfen 
 Den Optolink Adapter anschließen und mit lsusb prüfen, ob er erkannt worden ist, z.B.:
+cd ~/openv/vcontrold-code/vcontrold
+
 ```
 
-pi@raspberrypi ~/openv/vcontrold-code/vcontrold $ lsusb
+cd ~/openv/vcontrold-code/vcontrold
+
+lsusb
+
 Bus 001 Device 002: ID 0424:9512 Standard Microsystems Corp.
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 001 Device 007: ID 046d:c31d Logitech, Inc.
