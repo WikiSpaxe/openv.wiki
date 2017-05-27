@@ -93,14 +93,10 @@ Ins Verzeichnis wechseln, build mit folgenden Commands durchführen:
 ```
 
 cd vcontrold-code/vcontrold
-
 chmod +x auto-build.sh
 ./auto-build.sh
-
 ./configure
-
 make
-
 sudo make install
 
 ```
@@ -110,8 +106,6 @@ vcontrold und vclient sind in /usr/local/bin kopiert worden und deshalb von übe
 
 ### 4. Schnittstelle prüfen 
 Den Optolink Adapter anschließen und mit lsusb prüfen, ob er erkannt worden ist, z.B.:
-cd ~/openv/vcontrold-code/vcontrold
-
 ```
 
 cd ~/openv/vcontrold-code/vcontrold
