@@ -12,6 +12,7 @@ Permant reading: Raspberry PI Rev. B | Page with evaluations and my experiences 
 Final Landing: [warmup.mypump.de](http://warmup.mypump.de/) |   |
 | M-S-R | 35683 | Vitodens 333-F (B3TA) / VScotHO1 | Forum USB Optolink | vcontrold + vclient, rrdtool, lighttpd webserver, php,
 Debian Linux | Raspberry Pi, Rev. B | Website only in home network with active, dayly, weekly and mothly charts and average values |   |
+| Klaus R. | 45966 | Vitodens 200 mit Vitotronic 200 (HO1) (devType 20C2) | Forum USB Optolink | vcontrold/vclient on Raspbian | Raspberry Pi 3 | work in progress |   |
 | lnx686 | 47800 | Vitogas 100 / Vitotronic 200KW1 | USB optical link adapter from the forum | vcontrold
 measurement values ​​are written to MySQL DB and output from rrdtool as a graphic | Linksys NSLU2 (for vcontrold / USB Optolink)
 Ubuntu PC for database / analysis | only in home network |   |
