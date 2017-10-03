@@ -18,6 +18,7 @@ Die **Schaltung 3** wurde etwas modifiziert und mit ausführlicher Aufbauanleitu
 **[Schaltung 7](Bauanleitung-RaspberryPi)** ist eine modifizierte Variante des **LAN Interfaces**, welche direkt an den UART des Raspberry Pi angeschlossen wird.
 [Schaltung 8](Bauanleitung-CAN) ist ein Board mit CAN , TTL RS232, USB und WLAN über einen ESP8266-01. Die Schaltung ist noch in der Entwicklung.
 [Schaltung 9](openv_Bauanleitung-ESP8266) ist eine vereinfachte Variante der Schaltung 8. Es wird ein ESP8266-03 verwendet. Die Schaltung dient nur der Aufzeichnung der Daten auf einer SQL Datenbank auf einer Synology-NAS.
+[Schaltung 10](Bauanleitung-ESP32---Adafruit-Feather-Huzzah32-&-Proto-Wing) basiert auf dem Adafruit ESP32 und lässt sich mittels [VitoWifi ](https://github.com/bertmelis/VitoWifi)in die Heimautomation integrieren.
 
 
 | ===Vitoconnect=== 
