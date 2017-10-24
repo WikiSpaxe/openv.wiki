@@ -76,3 +76,5 @@ Also ich bin mit diesem Beispiel nicht ganz einverstanden. Bei mir sieht es so a
 TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51
 RX: Data: 0x41 0x05 0x01 0x02 0x23 0x23 0x01 0x4f
 Auch bei allen anderen Schreiboperationen sieht es so aus, dass die in den Vitodens-Speicher zu schreibenden Daten NICHT wieder mit zurückgegeben werden.
+
+Dieser Text ist für jemanden, der nicht weiß wie das Protokoll tatsächlich aussieht, sehr verwirrend. Kann das mal jemand korrekt aufschreiben? Ich versuche die Rückmeldungen zu verstehen, komme aber aufgrund einer Fehlermeldung von vcontrold (die vermutlich aber falsch ist) nicht weiter. Mir ist auch nicht klar, wo man seine Fragen hier formulieren kann, weil das Wiki anscheinend seit einiger Zeit verwaist ist. Es wäre gut, wenn die ganze Seite an einen Ort umzieht, an dem man solche Fragen strukturiert diskutieren kann.
