@@ -1,2 +1,0 @@
-# openv
-Openv Wiki
