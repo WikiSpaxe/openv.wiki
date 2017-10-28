@@ -40,6 +40,7 @@
 * [vclient](vclient)
 * [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
 * [XML-Konfiguration](vito.xml)
+* [Hinweise XML Konfig](Voraussetzungen)
 * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 * [vconnect](vconnect)
 * [ViTalk](ViTalk)
