@@ -1,7 +1,7 @@
 # Datenauswertung mit der Round Robin Database 
 Mit Hilfe der Round Robin Database ([RRDB)](http://oss.oetiker.ch/rrdtool/index.en.html)ist eine einfache Erfassung und Visualisierung der Messdaten möglich.
 
-![vito.png](files/vito.png)
+![vito_rrdb.png](files/vito_rrdb.png)
 
 Ablauf:
   1. Abfrage der Messwerte mit [vclient](vclient)
