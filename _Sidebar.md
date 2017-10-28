@@ -36,10 +36,10 @@
 * [vcontrold & cygwin](vcontrold-&-cygwin)
 **[Linux Software](Linux-Software)**
 * [vcontrold](vcontrold)
-* [Konfig vcontrold](Konfig-vcontrold)
+* [Konfig vcontrold](vcontrold.xml)
 * [vclient](vclient)
-* [Auswertung mit RRDB](Auswertung-mit-RRDB)
-* [XML-Konfiguration](XML-Konfiguration)
+* [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
+* [XML-Konfiguration](vito.xml)
 * [Hinweise XML Konfig](Hinweise-XML-Konfig)
 * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 * [vconnect](vconnect)
@@ -56,3 +56,4 @@
 **[Anlagen Galerie](Anlagen-Galerie)**
 **[Motivation](Motivation)**
 **[Links](Links)**
+
