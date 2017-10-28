@@ -1,3 +1,5 @@
+[media type="custom" key="29402959"](media-type="custom"-key="29402959")
+
 **Einführung und Allgemeine Informationen**
 
 In diesem Wiki werden Informationen über die Vitotronic Heizungssteuerungen gesammelt.

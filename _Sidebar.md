@@ -1,8 +1,6 @@
-### [Einführung](home)
-
-### [Diskussions-Themen](https://github.com/openv/openv/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
-
-### [Optolink Schnittstelle](Die-Optolink-Schnittstelle)
+**<span style="background-color: #ff8080; font-size: 130%;">[Wie weiter?](Wie-weiter) </span>**
+**[Einführung](home)**
+**[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
 * [Adapter Eigenbau](Adapter-Eigenbau)
 * [Bauanleitung RS232](Bauanleitung)
 * [Bauanleitung USB](Bauanleitung-USB)
