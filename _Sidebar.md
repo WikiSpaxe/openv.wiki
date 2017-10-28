@@ -34,20 +34,12 @@
 **[Windows "Daemon"](Windows-Software)**
 * [vcontrold "lite"](openv_vcontrold-lite)
 * [vcontrold & cygwin](vcontrold-&-cygwin)
-**[Linux Software](Linux-Software)**
-* [vcontrold](vcontrold)
-* [Konfig vcontrold](vcontrold.xml)
-* [vclient](vclient)
-* [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
-* [XML-Konfiguration](vito.xml)
-* [Hinweise XML Konfig](Voraussetzungen)
-* [Vcontrold Kompilieren](Vcontrold-Kompilieren)
-* [vconnect](vconnect)
-* [ViTalk](ViTalk)
+**[Linux Software](Linux-Software)**1
 **[Embedded Linux Systeme](embedded-Linux-Systeme)**
 * [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
+* [vcontrold auf OpenWrt](vcontrold-auf-OpenWrt)
 **[KM-Bus](KM-Bus)**
 * [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
 * [KM-Bus Interface](KM-Bus-Interface)
