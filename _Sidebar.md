@@ -1,0 +1,56 @@
+**<span style="background-color: #ff8080; font-size: 130%;">[Wie weiter?](Wie-weiter) </span>**
+**[Einführung](home)**
+***[Diskussions-Themen]([Diskussionen)]***
+**[Optolink Schnittstelle](Die-Optolink-Schnittstelle)**
+* [Adapter Eigenbau](Adapter-Eigenbau)
+* [Bauanleitung RS232](Bauanleitung)
+* [Bauanleitung USB](Bauanleitung-USB)
+* [LAN/USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
+* [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
+* [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
+* [Bauanleitung LEGO](Bauanleitung-LEGO)™
+* [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi)
+* [Bauanleitung CAN](Bauanleitung-CAN)
+* [Bauanleitung ESP8266](Bauanleitung-ESP8266)
+* [Bauanleitung OptoPi](Bauanleitung-OptoPi)
+**[Protokolle](Protokolle)**
+* [GWG](Protokoll-GWG)
+* [KW](Protokoll-KW)
+* [300](Protokoll-300)
+**[Geräte](Geräte)**
+**[Adressen](Adressen)**
+* [Weitere Adressen](Weitere-Adressen)
+* [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
+**[Windows Software](Windows-Software)**
+* [v-control](v-control)
+* [v-commDLL](v-commDLL)
+* [IpSymcon Interface](IpSymcon-Interface)
+* [RS232 Test / VitoTest](RS232-Test)
+* [voIdent](voIdent)
+* [VitoGraph](VitoGraph)
+* [Viess-Data](Viess-Data), [Viess-Data 2.0](Viess-Data-2.0)
+* [Vies-sion](Vies-sion)
+**[Windows "Daemon"](Windows-Software)**
+* [vcontrold "lite"](openv_vcontrold-lite)
+* [vcontrold & cygwin](vcontrold-&-cygwin)
+**[Linux Software](Linux-Software)**
+* [vcontrold](vcontrold)
+* [Konfig vcontrold](vcontrold.xml)
+* [vclient](vclient)
+* [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
+* [XML-Konfiguration](vito.xml)
+* [Hinweise XML Konfig](Voraussetzungen)
+* [Vcontrold Kompilieren](Vcontrold-Kompilieren)
+* [vconnect](vconnect)
+* [ViTalk](ViTalk)
+**[Embedded Linux Systeme](embedded-Linux-Systeme)**
+* [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
+* [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
+* [FriendlyARM mini2440](FriendlyARM-mini2440)
+**[KM-Bus](KM-Bus)**
+* [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
+* [KM-Bus Interface](KM-Bus-Interface)
+**[AVR-LAN-Interface](AVR-LAN-Interface)**
+**[Anlagen Galerie](Anlagen-Galerie)**
+**[Motivation](Motivation)**
+**[Links](Links)**
