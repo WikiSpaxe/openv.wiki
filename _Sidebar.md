@@ -13,6 +13,7 @@
 * [Bauanleitung CAN](Bauanleitung-CAN)
 * [Bauanleitung ESP8266](Bauanleitung-ESP8266)
 * [Bauanleitung OptoPi](Bauanleitung-OptoPi)
+* [openHab Integration](openHab-Integration)
 **[Protokolle](Protokolle)**
 * [GWG](Protokoll-GWG)
 * [KW](Protokoll-KW)
