@@ -13,7 +13,7 @@ Je nach Anwendung, eröffnen sich weitreichende Möglichkeiten:
 
 Ihr findet hier Informationen über das [Interface](Die-Optolink-Schnittstelle), die [Protokolle](Protokolle) sowie Details über [Windows](Windows-Software) und [Linux Software](Linux-Software).
 
-Und hier gibt es eine Übersicht über die Seiten mit [Diskussions-Themen](Diskussionen)
+Und hier gibt es eine Übersicht über die Seiten mit [Diskussions-Themen](https://github.com/openv/openv/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 
 
 # <span style="color: #ed770b;">Jubiläum</span> 
