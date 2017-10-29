@@ -26,5 +26,5 @@ Am 07.02.2007 habe ich dann meine damalige Lösung zum ersten mal vorgestellt.
 Das hat dann das Ganze ins Rollen gebracht (maf-soft, hgy_ch, Comenius, infra64, rabenhorst, dann: solarix, tmyraptor und pshome, das sind die Tüftler der ersten Stunde).
 siehe [Vitotronic vom PC steuern/überwachen](http://www.haustechnikdialog.de/Forum/p/564878/)
 
-Also Happy Birthday - und vielleicht gibts auch bald ein neues Wiki (siehe Thread unter [Wie weiter?](Wie-weiter))
+Also Happy Birthday
 Hanspeter, v/o hgy_ch, v/o vitoopen
