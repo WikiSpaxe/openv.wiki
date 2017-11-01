@@ -16,6 +16,7 @@
 * [oss_vc100_v1.2.2.zip](http://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vitoconnect/oss_vc100_v1.2.2.zip/_jcr_content/renditions/original.media_file.download_attachment.file/oss_vc100_v1.2.2.zip)
 > Die zur Verfügung gestellten Sourcen sind zum jetzigen Zeitpunkt (2016-12-14) leider nichtmal ansatzweise komplett und weisen Ungereimtheiten auf (z.B. Produkt mit Linux Kernel 3.18.29, aber Linux Kernel 3.14.49 (Vanilla) im ZIP-Archiv).
 > Es fehlen ganze Softwares (z.B. *U-Boot*) und vor allem auch die Änderungen/Patches und ggf. Toolchains, um die mit dem Produkt verbreiteten Binaries nachvollziehen zu können.Hier muss Viessmann noch nachbessern (angefragt bei Viessmann per E-Mail 2016-12-14), um den Lizenzbestimmungen der eingesetzten Softwares zu entsprechen!
+* [Source Code der Open Source Lizenzen Vitoconnect Version 1.3.1 (ZIP, 202 MB)](https://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vitoconnect/opensource_vitoconnect_v1.3.1.tar/_jcr_content/renditions/original.media_file.download_attachment.file/opensource_vitoconnect_v1.3.1.tar)
 
 ## Beurteilung 
   * Bekenntnis zur Tauglichkeit der Optolink-Schnittstelle als Schnittstelle zu Endandwender-Geräten
