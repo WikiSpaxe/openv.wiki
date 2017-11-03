@@ -32,3 +32,5 @@
 
 Für Bastelwillige erscheint das System wenig attraktiv: die Cloud-Anbindung ist eine Blackbox, die Hardware zu beschränkt und neue Erkenntnisse z.B. hinsichtlich Protokollen oder Adressen können dem Produkt auch nicht entnommen werden.
 Die freien Lösungen à la *vcontrold* und Co. müssen also keine Konkurrenz fürchten; einziger Wehmutstropfen ist dann die Garantieverlängerung auf 5 Jahre, die nur durch eine dauerhaft angeschlossene und verbundene Vitoconnect in Anspruch genommen werden kann.
+
+Weitere Details zum Innenleben mit Fotos bei den FCC Unterlagen https://fccid.io/2AIZ9-VC0616
