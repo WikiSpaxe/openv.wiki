@@ -4,7 +4,7 @@ Um den Sourcecode aus dem SVN zu bekommen wird Subversion verwendet.
 
 
 ## Linux Debian/Ubuntu 
-===Benötigte Pakete installieren:=== 
+### Benötigte Pakete installieren:
 Die Pakete können einfach über den Paketmanager bezogen werden:
 ```bash
 
