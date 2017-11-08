@@ -13,7 +13,7 @@
 * <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">1x 170 tie-Punkt-Circuit-Test Steckbrett (eBay/China unter 2 EUR frei Haus)</span></span>
 * <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">1x PL2303HX USB-RS232-TTL-Umsetzer (die meisten arbeiten mit 5V, eBay/China unter 2 EUR frei Haus)</span></span>
 * <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Verbindungsdrähte</span></span>
-<span style="color: #4183c4; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px; text-decoration: none;">![opto_usb](https://cloud.githubusercontent.com/assets/2480569/5601516/441d5e36-9304-11e4-82c3-bec1304da5fc.png)(@https://cloud.githubusercontent.com/assets/2480569/5601516/441d5e36-9304-11e4-82c3-bec1304da5fc.png)</span>
+<span style="color: #4183c4; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px; text-decoration: none;">![opto_usb](files/attach/441d5e36-9304-11e4-82c3-bec1304da5fc.png)(@files/attach/441d5e36-9304-11e4-82c3-bec1304da5fc.png)</span>
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Ich habe einen 330 Ohm Widerstand statt des 100 Ohm Widerstands auf dem Bild verwendet. Falls mit 5 V statt 3,3 V gearbeitet wird (einige PL2303HX Adapter haben nur einen 5V-Pin), dann sollten drei 15k-Ohm Widerstände anstatt der drei 10k-Ohm-Widerstände auf dem Bild verwerndet werden (noch nicht verifiziert).</span></span>
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Als nächstes muss der USB-Seriell-Adapter-Treiber auf dem OpenWrt System installiert werden. Für Prolific-basierte Adapter wie dem PL2303HX geht dies mit</span></span>
@@ -59,7 +59,7 @@ getTempA:
 
 <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px;"><span class="notranslate">Eine graphische Benutzeroberfläche für OpenWrt ist in der Entwicklung. Sie befindet sich im OpenWrt Administrations-Bereich unter "Heizung". Aktuell ist sie auf die Vitotronic 200 KW 2 hartcodiert und kann lediglich Daten auslesen, nicht schreiben.</span></span>
 
-<span style="color: #4183c4; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px; text-decoration: none;">![luci gui](https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)(@https://cloud.githubusercontent.com/assets/2480569/5602366/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)</span>
+<span style="color: #4183c4; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 16px; text-decoration: none;">![luci gui](files/attach/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)(@files/attach/785d50ae-9348-11e4-90fd-51525a9a1ad1.png)</span>
 
 ## <span style="color: #333333; font-family: 'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif; font-size: 1.75em;"><span class="notranslate">Hilfe</span></span> 
 
