@@ -2,6 +2,7 @@ Es gibt eine Vielzahl verschiedener Vitotronic Steuerungen für diverse Geräte.
 Jede Steuerung hat eine eindeutige zwei Byte Lange ID. Die ID kann über die Adresse 0xF8 abgefragt werden.
 Einzelne Steuerungen werden erst durch die erweiterte Kennung (1 Byte, Adresse 0xFA) eindeutig identifiziert.
 Je nach Gerät unterscheiden sich die [Adressen](openv_Adressen) und das [Protokoll](openv_Protokolle).
+
 | **Gerät** | **ID** | **Protokoll** | **Produktname** | **Bemerkungen** |
 |----|----|----|----|----|
 | GWG_BT2 | 2054 | GWG |   | Gaswandgerät mit Bedienteil BT2 und Feuerungsautomat LGM29 |
