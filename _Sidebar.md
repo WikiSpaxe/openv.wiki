@@ -56,7 +56,7 @@
 * [vcontrold auf OpenWrt](vcontrold-auf-OpenWrt)
 
 ### Microcontroller
-* [VitoWifi for ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
+* [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
 * [esp-link](https://github.com/jeelabs/esp-link):link:
 
 ### [KM-Bus](KM-Bus)
