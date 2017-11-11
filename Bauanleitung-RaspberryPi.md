@@ -4,6 +4,8 @@ Ich hab die Stromversorgung (die kommt jetzt vom Pi) entfernt und dann alles mit
 
 Um das dann alles auf eine Platine zu bringen und richtig anzuordnen, habe ich mich dann weitestgehend wieder an die Bauanleitungen für den [LAN-Ethernet-Adapter](Bauanleitung-LAN-Ethernet) gehalten. Die hat gut funktioniert. Später hat mir dann ein Kumpel aus einem Plastikblock eine Front mit eine "V" und den passenden Löchern für die Sender und Empfänger gefräst. Das ist auch eine feine Sache.
 
+Ergänzung durch HaukeDE: Statt der SFH487-2, welche nicht mehr produziert wird, habe ich erfolgreich eine IRL81A mit 100&#8486; Vorwiderstand eingesetzt. Die IRL81A hat einen deutlich anderen Formfaktor (Flaches Gehäuse mit seitlicher Abstrahlung), der für schmale Gehäuse aber sehr nützlich ist. Meine Umsetzung, die sich im Wesentlichen an diese Anleitung hält, ist in meinem [Blog](http://projects.webvoss.de/2017/11/05/interfacing-vitovalor-300-p-with-a-raspberry-pi/) zu finden. Dort auch die Beschreibung, wie ich mit Heißkleber das "V" gebastelt habe.
+
 ----
 
 <span style="line-height: 1.5;">An dieser Stelle eine kleine Ergänzung: Ein „normaler“ Schaltplan sieht so aus:</span>
