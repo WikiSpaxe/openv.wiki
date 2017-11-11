@@ -85,4 +85,6 @@ selfmade vito.xml and vcontrol.xml | Raspberry Pi | only local |   |   |   |
 | kunksmuhme | 21465 | Vitola 200,
 Vitocell 100-H,
 Vitotronic 200 (KO1B) | [Eigenbau Optolink-Adapter an GPIO-UART](Bauanleitung-RaspberryPi) | realvnc, vcontrold, vclient, rrdtool | Raspberry Pi 3 über WLAN an Fritzbox | privat | - |   |   |
+| Hauke | Bonn (DE) | Vitovalor 300-P,
+Vitotronic 200 RF (HO1E), Vitocom 300 LAN | [Eigenbau Optolink-Adapter an GPIO-UART](Bauanleitung-RaspberryPi) | vcontrold | Raspberry Pi 1 im LAN | privat |  | [Blog post](http://projects.webvoss.de/2017/11/05/interfacing-vitovalor-300-p-with-a-raspberry-pi/) |
 
