@@ -47,6 +47,8 @@ Durch ein nachfolgendes
 
 können die Programme im System installiert werden.
 
+Das `build` Verzeichnis kann danach wieder gelöscht werden.
+
 ## Windows + Cygwin 
 Da Windows keine Posix kompatible Umgebung ist, muss diese mit Cygwin emuliert werden. Cygwin gibt es [HIER](http://cygwin.com/install.html).
 Nach dem Download wird die Setup.exe gestartet. Zum Kompilieren werden bei der Paketauswahl folgende Pakete **zusätzlich** benötigt:
