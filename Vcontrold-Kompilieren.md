@@ -9,7 +9,7 @@ Die Pakete können einfach über den Paketmanager bezogen werden:
 
 `$ sudo apt-get install git build-essential cmake libxml2-dev`
 
-Da sich diese Anleitung auf Debian und Ubuntu bezieht können die Pakete in anderen Distributionen andere Namen besitzen.
+Da sich diese Anleitung auf Debian und Ubuntu bezieht, können die Pakete in anderen Distributionen andere Namen besitzen.
 
 ### Quellcode aus dem git Repository laden 
 Zuerst suchen wir uns ein Verzeichnis in dem wir die Sourcefiles ablegen.
