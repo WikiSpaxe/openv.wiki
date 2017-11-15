@@ -1,46 +1,66 @@
-##  
-vcontrold - Linux Daemon für Vito Kommunikation
+##  vcontrold - Linux Daemon für Vito Kommunikation
 
 **vcontrold** ist ein in C geschriebener Daemon, der die Kommunikation mit der Vito-Steuerung übernimmt.
+
 Die Konfiguration erfolgt über XML-Dateien.
 Der Daemon bietet eine ASCII-Socketschnittstelle, die mit telnet oder dem [vclient](vclient) Programm angespochen werden kann.
 
-Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden. **[SVN](http://sourceforge.net/p/vcontrold/code/HEAD/tree/)**
-Eine Anleitung zum Kompilieren findet man [hier.](Vcontrold-Kompilieren)
-Auf [GitHub](https://github.com/probonopd/vcontrold-for-openwrt) gibt es einen Feed (Makefile) und Binaries für OpenWrt.
+Der Quelltext kann unter [openv/vcontrold @GitHub](https://github.com/openv/vcontrold) heruntergeladen werden.
+Im dortigen Repository findet man auch eine [Anleitung zum Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
 Gentoo-User können ein ebuild samt init-Script unter [Bug #574964](https://bugs.gentoo.org/show_bug.cgi) finden.
 
 Die Konfiguration des Programms wird in zwei XML-Dateien vorgenommen:
-[ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
-[ vito.xml](vito.xml): Definition der Kommandos und Devices.
+ * [ vcontrold.xml](vcontrold.xml) : Programmspezifische Definitionen
+ * [ vito.xml](vito.xml): Definition der Kommandos und Devices.
+
 Der Standardpfad für diese Dateien ist /etc/vcontrold.
 
 Ein **kill -1 <pid>** bewirkt ein Neuladen der XML Dateien. Dies dient zum Laden geänderter Befehle und Protokolle, jedoch wird der Abschnitt <unix> nicht neu eingelesen.
 
-Aufruf:
+### Aufruf:
+
 vcontrold [-x xml-file] [-d <device>] [-l <logfile>] [-p port] [-s] [-n] [-i] [-g]
+
 -x Pfad zur XML Konfigurationsdatei (default /etc/vcontrold)
+
 -d *Device*, entweder **serielles Device** oder **IP-Adresse:Port** bei Zugriff über [ser2net](http://sourceforge.net/projects/ser2net)
+
 -l Log-Datei
+
 -p TCP-Port, auf dem das CLI-Interface lauscht
+
 -s Logging in syslog
+
 -n kein fork, für Testzwecke
+
 -i legt eine Datei /tmp/sim-<DevID>.ini an, die als Konfiguration für den Simulator vsim dient. Jeder Befehl wird im Format
 ***gesendete Bytes = empfangene Bytes***
 protokolliert.
+
 -g Debug Modus
 
-**CLI-Kommandos:**
+### CLI-Kommandos
+
 ***device:*** Name und ID des konfigurierten Devices
+
 ***protocol*:** Name des Protokolls
+
 ***commands*:** Für das device in der XML-Datei definierte Kommandos
+
 ***detail <command>*:** Detailinformationen zum Kommando
+
 ***<command>*:** Führe Kommando aus
+
 ***close*:** schließe Kommunikationskanal zur Anlage (wird nach <command> offen gehalten)
+
 ***debug on|off*:**Zeigt Debug Meldungen (Kommunikation mit der Anlage) an und wieder ab.
+
 ***unit on|off*:** Schaltet implizite Umrechnung in die definierte Einheit aus und wieder an.
+
 ***reload:*** Neuladen der XML Konfig Dateien, dabei werden nicht die Werte unter <unix> neu ausgewertet
+
 Bei Kommandos, die setaddr verwenden, können so die Hex Werte beim Aufruf mit angegeben werden.
+
 ```
 
 vctrld>unit off
