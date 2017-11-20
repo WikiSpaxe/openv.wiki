@@ -1,4 +1,4 @@
-=
+#+BEGIN_QUOTE
 				
 				
 				
@@ -393,4 +393,5 @@ Kommunikation
 7829	Modbus-AdresseEnergiezähler	60		
 782A	Modbus-AdresseVitovent	70		
 	Folge-WP;	90		
-=
+
+#+END_QUOTE
