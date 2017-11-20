@@ -1,5 +1,5 @@
-
-`				
+=
+				
 				
 				
 Geräte VT 200 (WO1C)				
@@ -393,4 +393,4 @@ Kommunikation
 7829	Modbus-AdresseEnergiezähler	60		
 782A	Modbus-AdresseVitovent	70		
 	Folge-WP;	90		
-`
+=
