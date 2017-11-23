@@ -2,7 +2,7 @@ Dieses Protokoll wird von den Vitotronic Steuerungen der KW Serie unterstützt.
 
 Es ähnelt dem älteren [GWG](Protokoll-GWG) Protokoll, unterstützt jedoch auch Adressen mit 2 Bytes Länge.
 
-Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über dieses Protokoll angesprochen werden.
+Soweit bekannt, sind alle Steuerungen, die das [Protokoll 300](Protokoll-300) unterstützen, abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über letzteres Protokoll angesprochen werden.
 
 **Serielle Schnittstelle (Optolink):**
 * 4800 8 E 2, ohne Handshake Protokoll
@@ -24,15 +24,11 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 * TX: F7 55 25 02
 * RX: 5B 00 > Außentemperatur 9,1°C
 
-Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
-
 **Beispiel Geräte Kennung abfragen**
 * TX: 01
 * TX: F7 00 F8 02
 * RX: 20 98
 * 0x2098 = V200KW2
-
-Die Liste der [Steuerungen](Geräte) findet ihr hier.
 
 **Beispiel Heizkreis A1 auf Sparbetrieb setzen (V200KW2)**
 * TX: 01
