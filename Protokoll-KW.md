@@ -1,7 +1,7 @@
-Protokollbeschreibung KW
+Dieses Protokoll wird von den Vitotronic Steuerungen der KW Serie unterstützt.
 
-Diese Protokoll wird von den Vitotronic Steuerungen der KW Serie unterstützt.
 Es ähnelt dem älteren [GWG](Protokoll-GWG) Protokoll, unterstützt jedoch auch Adressen mit 2 Bytes Länge.
+
 Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über dieses Protokoll angesprochen werden.
 
 **Serielle Schnittstelle (Optolink):**
