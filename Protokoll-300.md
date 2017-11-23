@@ -70,7 +70,7 @@ Wenn Daten geschrieben werden sollen:
 
 ## Anmerkungen / TODO:
 
-Also ich (Anm. wer???) bin mit diesem Beispiel nicht ganz einverstanden. Bei mir sieht es so aus:
+Also ich (Anm. @vitoopen) bin mit diesem Beispiel nicht ganz einverstanden. Bei mir (@vitoopen) sieht es so aus:
 
 `TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51`
 
