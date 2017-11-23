@@ -1,11 +1,10 @@
-Protokollbeschreibung 300
+Dieses Protokoll wird von den neueren Vitotronic Steuerungen unterstützt.
 
-Diese Protokoll wird von den neueren Vitotronic Steuerungen unterstützt.
 Gegenüber dem KW Protokoll bietet es einige Vorteile:
 * Anfragen können zu jeder Zeit an die Anlage gesendet werden, keine Warten auf 0x05, damit können auch mehrere Abfragen in kurzer Zeit gesendet werden.
 * Weitgehend fehlerfreie Übetragung dank CRC checksum.
 
-Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über diese Protokoll angesprochen werden.
+Soweit bekannt, sind alle Steuerungen, die das Protokoll 300 unterstützen, abwärtskompatibel zum [KW Protokoll](Protokoll-KW) und können auch über dieses Protokoll angesprochen werden.
 
 **Serielle Schnittstelle (Optolink):**
 
@@ -29,6 +28,7 @@ Soweit bekannt, sind alle Steuerungen die das Protokoll 300 unterstützen abwär
 * 0x06 ok (Antwort auf 0x16 0x00 0x00 und auf korrekt empfangene Telegramme)
 
 **Telegrammdetails:**
+
 Wenn Daten gelesen werden:
 * 41 Telegramm-Start-Byte
 * 05 Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
@@ -53,14 +53,10 @@ Wenn Daten geschrieben werden sollen:
 * Empfangen 06 41 07 01 01 55 25 02 07 01 8D
 * Antwort: 0x0107 = 263 = 26.3°
 
-Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
-
 **Beispiel Geräte Kennung abfragen**
 * Senden 41 05 00 01 00 F8 02 00
 * Empfangen 06 41 07 01 01 00 F8 02 20 B8 DB
 * 0x20B8 = V333MW1
-
-Die Liste der [Steuerungen](Geräte) findet ihr hier.
 
 **Beispiel Vitodens 333 Betriebsart schreiben:**
 * Senden 41 06 00 02 23 23 01 XY xx
@@ -72,9 +68,12 @@ Die Liste der [Steuerungen](Geräte) findet ihr hier.
 ** 3 = immer Reduziert
 ** 4 = immer Normal
 
-Also ich bin mit diesem Beispiel nicht ganz einverstanden. Bei mir sieht es so aus:
-TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51
-RX: Data: 0x41 0x05 0x01 0x02 0x23 0x23 0x01 0x4f
-Auch bei allen anderen Schreiboperationen sieht es so aus, dass die in den Vitodens-Speicher zu schreibenden Daten NICHT wieder mit zurückgegeben werden.
+## Anmerkungen / TODO:
 
-Dieser Text ist für jemanden, der nicht weiß wie das Protokoll tatsächlich aussieht, sehr verwirrend. Kann das mal jemand korrekt aufschreiben? Ich versuche die Rückmeldungen zu verstehen, komme aber aufgrund einer Fehlermeldung von vcontrold (die vermutlich aber falsch ist) nicht weiter. Mir ist auch nicht klar, wo man seine Fragen hier formulieren kann, weil das Wiki anscheinend seit einiger Zeit verwaist ist. Es wäre gut, wenn die ganze Seite an einen Ort umzieht, an dem man solche Fragen strukturiert diskutieren kann.
+Also ich (Anm. wer???) bin mit diesem Beispiel nicht ganz einverstanden. Bei mir sieht es so aus:
+
+`TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51`
+
+`RX: Data: 0x41 0x05 0x01 0x02 0x23 0x23 0x01 0x4f`
+
+Auch bei allen anderen Schreiboperationen sieht es so aus, dass die in den Vitodens-Speicher zu schreibenden Daten NICHT wieder mit zurückgegeben werden.
