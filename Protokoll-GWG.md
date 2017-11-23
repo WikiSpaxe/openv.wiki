@@ -1,4 +1,4 @@
-Das älteste bekannte Protokoll ist für die Geräte vom Typ "GasWandGeräte" und wird z.B: von Steuerungen in älteren Vitodens Geräten der Serien 100 und 200 verwendet.
+Das älteste bekannte Protokoll ist für die Geräte vom Typ "GasWandGeräte" und wird z.B. von Steuerungen in älteren Vitodens Geräten der Serien 100 und 200 verwendet.
 
 **Serielle Schnittstelle (Optolink):**
 
@@ -20,7 +20,7 @@ Das älteste bekannte Protokoll ist für die Geräte vom Typ "GasWandGeräte" un
 
 **Telegramm Typen**
 
-Anfrage | Funktion | TelegrammByte
+Anfrage | Funktion | TelegrammByte (Typ)
 ----|----|----
 VIRTUAL READ | 01 | C7
 VIRTUAL WRITE | 02 | C4
