@@ -28,12 +28,12 @@
 ### [Linux Software](Linux-Software)
 * [vcontrold](https://github.com/openv/vcontrold)
   * [Konfig vcontrold](vcontrold.xml)
-  * [vclient](vclient)
+  * [vclient](https://github.com/openv/vcontrold/blob/master/doc/man/vclient.rst)
   * [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
   * [XML-Konfiguration](vito.xml)
   * [Hinweise XML Konfig](Voraussetzungen)
-  * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
-* [vconnect](vconnect) :no_entry_sign:
+  * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
+* [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 
 ### Microcontroller
