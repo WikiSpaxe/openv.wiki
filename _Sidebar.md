@@ -34,7 +34,7 @@
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
 * [vconnect](vconnect) :no_entry_sign:
-* [ViTalk](ViTalk) :no_entry_sign:
+* [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
