@@ -33,7 +33,7 @@
   * [XML-Konfiguration](vito.xml)
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](Vcontrold-Kompilieren)
-* [vconnect](vconnect) :no_entry_sign:
+* [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 
 ### Microcontroller
