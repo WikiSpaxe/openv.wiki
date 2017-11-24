@@ -1,6 +1,15 @@
 Es gibt eine Vielzahl verschiedener Vitotronic Steuerungen für diverse Geräte.
-Jede Steuerung hat eine eindeutige zwei Byte Lange ID. Die ID kann über die Adresse 0xF8 abgefragt werden.
-Einzelne Steuerungen werden erst durch die erweiterte Kennung (1 Byte, Adresse 0xFA) eindeutig identifiziert.
+
+Jede Steuerungsfamilie hat eine zwei Byte lange _Device-Id_. Diese Device-Id kann bei vielen Steuerungen über die Adresse ``0xf8`` abgefragt werden.
+
+Da sich die Geräte einer Familie hinsichtlich Hardwarekonfiguration und Softwarestand unterscheiden können, ist ggf. eine _erweiterte Device-Id_ zur genauen Identifizierung notwendig.
+
+Diese _erweiterte Device-Id_ umfasst i.d.R. 4 Bytes ab Adresse ``0xf8`` und setzt sich wie folgt zusammen:
+
+| | Geräte-Typ | Hardware-Revision |  Software-Index |
+|--|--|--|--|
+| **Adresse** | ``0xf8, 0xf9`` | ``0xfa`` | ``0xfb`` |
+
 Je nach Gerät unterscheiden sich die [Adressen](openv_Adressen) und das [Protokoll](openv_Protokolle).
 
 | **Gerät** | **ID** | **Protokoll** | **Produktname** | **Bemerkungen** |
