@@ -14,6 +14,7 @@
 * [Bauanleitung OptoPi](Bauanleitung-OptoPi)
 * [openHab Integration](openHab-Integration)
 * [Bauanleitung Hovilink](Hovilink)
+* [Bauanleitung ESP32 Adafruit Feather Huzzah32 & Proto Wing](Bauanleitung ESP32 Adafruit Feather Huzzah32 & Proto Wing)
 
 ### [Protokolle](Protokolle)
 * [GWG](Protokoll-GWG)
