@@ -20,6 +20,7 @@ Als Programmiersprache kommt dann "LUA" zum Einsatz. Ein kleines Script liest di
 Dieses Script speichert die Werte alle 5 Minuten in eine SQL Datenbank zur späteren Verwendung.
 
 545 Data found in heating database
+
 | Date/Time | Aussen1 | Kessel1 | Speicher1 | Rücklauf1 | Vorlauf1 | Kessel2 | Speicher2 | Starts | Stunden | Spar | Party | Brenner |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|
 | 2017-02-24 17:30:32 | 4.1 | 68.7 | 48.1 | 20.0 | 55.3 | 68.4 | 48.1 | 151036 | 9785.88 | 0 | 0 | 0 |
