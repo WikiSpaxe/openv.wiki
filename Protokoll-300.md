@@ -15,7 +15,7 @@ Soweit bekannt, sind alle Steuerungen, die das Protokoll 300 unterstützen, abw�
 * Vitotronic sendet periodisch (ca. 2s) `0x05`
 * Senden von `0x04` (EOT) um einen definierten Ausgangszustand zu erhalten.
 * Erneutes `0x05` der Vitotronic abwarten
-* Darauf sofort Antwort geben mit der Synchronisierungssequenz `0x16 0x00 0x00`
+* Darauf sofort Antwort geben mit der Synchronisierungssequenz `0x16 0x00 0x00` (diese Synchronisierungssequenz kann vom verbundenen Programm periodisch gesendet werden, um ein Timeout der Kommunikation zu verhindern).
 * Vitotronic antwortet mit `0x06`
 * Das periodische Senden von `0x05` hört damit auf
 
