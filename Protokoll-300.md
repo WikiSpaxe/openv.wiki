@@ -34,18 +34,18 @@ Die Kommunikation scheint sich hier an den [ASCII Steuerzeichen](https://de.wiki
 
 Wenn Daten gelesen werden:
 * `0x41` Telegramm-Start-Byte
-* `0x05` Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
-* `0x00` 0x00 = Anfrage, 0x01 = Antwort, 0x03 = Fehler
-* `0x01` 0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call
+* `0xXX` Länge der Nutzdaten als Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
+* `0x0X` 0x00 = Anfrage, 0x01 = Antwort, 0x03 = Fehler
+* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call
 * `0xXX 0xXX` 2 byte Adresse der Daten oder Prozedur
 * `0xXX` Anzahl der Bytes, die in der Antwort erwartet werden
 * `0xXX` Prüfsumme = Summe der Werte ab dem 2. Byte (ohne 0x41)
 
 Wenn Daten geschrieben werden sollen:
 * `0x41` Telegramm-Start-Byte
-* `0x06` Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
-* `0x00` 0x00 = Anfrage, 01 = Antwort, 03 = Fehler
-* `0x02` 0x01 = ReadData, 0x02 = WriteData, 07 = Function Call
+* `0xXX` Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
+* `0x0X` 0x00 = Anfrage, 01 = Antwort, 03 = Fehler
+* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 07 = Function Call
 * `0xXX 0xXX` 2 byte Adresse der Daten oder Prozedur
 * `0xXX` Anzahl der Bytes, die in der geschrieben werden sollen
 * `0xXX` ... Inhalt der geschrieben werden soll
