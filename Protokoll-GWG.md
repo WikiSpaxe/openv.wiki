@@ -39,8 +39,8 @@ PHYSICAL KMBUS EEPROM READ | 67 | 43
 
 
 Beispiel Abfrage Außentemperatur (**GWG_VBEM**)
-`* TX: 01 CB 6F 01 04`
-`* RX: 13` > Außentemperatur 9,5°C (0x13 = 19; 19/2 = 9,5)
+ * `TX: 01 CB 6F 01 04`
+ * `RX: 13` > Außentemperatur 9,5°C (0x13 = 19; 19/2 = 9,5)
 
 Die Liste der Adressen für die verschiedenen Steuerungen findet ihr [hier](Adressen).
 Die Liste der [Steuerungen](Geräte) findet ihr hier.
