@@ -10,7 +10,7 @@ Diese _erweiterte Device-Id_ umfasst i.d.R. 4 Bytes ab Adresse ``0xf8`` und setz
 |--|--|--|--|
 | **Adresse** | ``0xf8, 0xf9`` | ``0xfa`` | ``0xfb`` |
 
-Je nach Gerät unterscheiden sich die [Adressen](openv_Adressen) und das [Protokoll](openv_Protokolle).
+Je nach Gerät unterscheiden sich die [Adressen](Adressen) und das [Protokoll](Protokolle).
 
 | **Gerät** | **ID** | **Protokoll** | **Produktname** | **Bemerkungen** |
 |----|----|----|----|----|
