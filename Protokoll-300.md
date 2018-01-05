@@ -32,7 +32,7 @@ Die Kommunikation scheint sich hier an den [ASCII Steuerzeichen](https://de.wiki
 
 **Telegrammdetails:**
 
-Wenn Daten gelesen werden:
+Wenn **Daten gelesen** werden:
 * `0x41` Telegramm-Start-Byte
 * `0xXX` Länge der Nutzdaten als Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
 * `0x0X` 0x00 = Anfrage, 0x01 = Antwort, 0x03 = Fehler
@@ -41,15 +41,19 @@ Wenn Daten gelesen werden:
 * `0xXX` Anzahl der Bytes, die in der Antwort erwartet werden
 * `0xXX` Prüfsumme = Summe der Werte ab dem 2. Byte (ohne 0x41)
 
-Wenn Daten geschrieben werden sollen:
+Wenn **Daten geschrieben** werden sollen:
 * `0x41` Telegramm-Start-Byte
 * `0xXX` Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
 * `0x0X` 0x00 = Anfrage, 01 = Antwort, 03 = Fehler
 * `0x0X` 0x01 = ReadData, 0x02 = WriteData, 07 = Function Call
-* `0xXX 0xXX` 2 byte Adresse der Daten oder Prozedur
+* `0xXX 0xXX` 2 Byte Adresse der Daten oder Prozedur
 * `0xXX` Anzahl der Bytes, die in der geschrieben werden sollen
 * `0xXX` ... Inhalt der geschrieben werden soll
 * `0xXX` Prüfsumme = Summe der Werte ab dem 2. Byte (ohne 0x41)
+
+Die Heizungssteuerung **antwortet auf erfolgreiches Schreiben** mit 
+ `0x41 LE 0x01 0x02 @@ @@ NM XX` mit LE=Länge der Nutzdaten, @@ @@ = 2 Byte Adresse, NM = Anzahl geschriebener Bytes, XX = Prüfsumme
+ 
 
 **Beispiel Aussentemperatur abfragen (Vitotronic 333)**
 * Senden `0x41 05 00 01 55 25 02 82`
@@ -63,20 +67,12 @@ Wenn Daten geschrieben werden sollen:
 
 **Beispiel Vitodens 333 Betriebsart schreiben:**
 * Senden `0x41 06 00 02 23 23 01 XY xx`
-* Empfangen `0x06 41 06 01 02 23 23 01 XY xx`
-* XY:
-** 0 = Abschalten
-** 1 = nur WW
-** 2 = Heizen mit WW
-** 3 = immer Reduziert
-** 4 = immer Normal
+* Empfangen `0x06 41 06 01 02 23 23 01 01 xx`
+  * XY:
+    * 0 = Abschalten
+    * 1 = nur WW
+    * 2 = Heizen mit WW
+    * 3 = immer Reduziert
+    * 4 = immer Normal
 
-## Anmerkungen / TODO:
 
-Also ich (Anm. @vitoopen) bin mit diesem Beispiel nicht ganz einverstanden. Bei mir (@vitoopen) sieht es so aus:
-
-`TX: Data: 0x41 0x06 0x00 0x02 0x23 0x23 0x01 0x02 0x51`
-
-`RX: Data: 0x41 0x05 0x01 0x02 0x23 0x23 0x01 0x4f`
-
-Auch bei allen anderen Schreiboperationen sieht es so aus, dass die in den Vitodens-Speicher zu schreibenden Daten NICHT wieder mit zurückgegeben werden.
