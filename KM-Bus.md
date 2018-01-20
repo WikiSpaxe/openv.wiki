@@ -155,6 +155,7 @@ _**Mögliche Busteilnehmer**_
 
 
 Bei der Vitotronic 200KW2 sind folgende Befehle grundsätzlich möglich:
+
 | CMD | Bedeutung | Länge | Kommentar |
 |----|----|----|----|
 | 0x00 | PING | 8 |   |
@@ -181,8 +182,7 @@ Es bilden sich somit Befehls-Paare:
 | 0x31 | 0xB1 | Der Master fordert vom Slave ein Byte |
 | 0x33 | 0xB3 | Der Master fordert vom Slave N Bytes |
 | 0x3F | 0xBF oder nichts | Der Master fordert vom Slave Datensatz N |
-| 0x00 | 0x80 oder 0xBF | Der Master gibt dem Slave die Möglichkeit, Daten zu senden.
-Der Slave antwortet nur, wenn er Daten zu senden hat. |
+| 0x00 | 0x80 oder 0xBF | Der Master gibt dem Slave die Möglichkeit, Daten zu senden. Der Slave antwortet nur, wenn er Daten zu senden hat. |
 | 0xB1 | nichts | Der Master schickt dem Slave ein Byte |
 | 0xB3 | nichts | Der Master schickt dem Slave N Byte |
 | 0xBF | nichts | Der Master schickt dem Slave Datensatz N |
@@ -252,6 +252,7 @@ Dieses Kommando-Paar wird anscheinend weder von der Funktionserweiterung noch vo
 
 
 Die Vitotronic 200KW2 kennt folgende Klassen und Unterklassen:
+
 | Tabelle | Klasse | interner Slot | ID2 | Geräte | CMD1 | CMD2 | CMD3 | Kommentar |
 |----|----|----|----|----|----|----|----|----|
 | 1 | 0x11 | 0x01 | 0x34,0x38 | Vitotrol200A/300 | X | X | X |   |
@@ -269,6 +270,7 @@ Die Vitotronic 200KW2 kennt folgende Klassen und Unterklassen:
 
 In der SW der 200KW2 gibt es 11 Tabellen.
 In diesen Tabellen sind zu jeder Teilnehmerklasse Daten wie
+
 * Klasse
 * interne Slot Nr
 * mögliches ID2 byte
@@ -298,6 +300,7 @@ In Tabelle 10 ist das Kommando fast identisch, mit dem Unterschied, dass die ID 
 
 **CMD2:**
 Gleiche Kommandos für
+
 * Tabellen 1-3
 * Tabellen 5,6
 * Tabellen 7-9
@@ -326,6 +329,7 @@ _**Die ID**_
 Jedes Gerät hat eine 4 Byte ID.
 
 Aufbau der ID:
+
 | ID1 | ID2 | ID3 | ID4 |
 |----|----|----|----|
 | Klasse | interner Slot | SerienNummer 1 | SerienNummer 2 |
@@ -338,6 +342,7 @@ Vergleicht man die ID der Funktionserweiterung (F) mit der Tabelle der Vitotroni
 
 Die Vitotronic sendet ca. alle 5 Minuten Befehle aus, um die ID Bytes möglicher Busteilnehmer zu lesen:
 Ein Ausschnitt:
+
 | Telegram | Bedeutung |
 |----|----|
 | **11** 00 33 0A **03** 01-F8 04-3F D6 | read ID 4 bytes from device 110.3 |
