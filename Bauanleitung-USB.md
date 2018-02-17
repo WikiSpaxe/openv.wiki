@@ -36,5 +36,7 @@ Das fertig ausgedruckte Gehäuse für die normale Version sieht dann wie folgt a
 
 ### Schmale Version ###
 Aktuell gibt es für die schmale Version nur einen Halter mit "V". In Zukunft wird es auch ein komplettes Gehäuse geben.
+Die Leiterplatte wird einfach in den Halter gesteckt.
+
 ![Vitolink Halter schmale Version](http://www.rf-link.de/vitolink_schmal_halter.jpg)
 
