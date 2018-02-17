@@ -1,7 +1,12 @@
 **Bauanleitung für Schaltung Nr. 4**
 Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem PC. Da der USB Baustein nur im SMD Gehäuse erhältlich ist kann man auch gleich den gesamten Adapter in SMD Technik ausführen. Der Vorteil, man braucht kaum Bohrlöcher. Die IR-Sender bzw. Empfängerbauteile haben sog. reverse gull-wing Gehäuse, d.h. sie schauen durch eine Bohrung in der Platine durch diese hindurch. In den Pads dieser beiden Bauteile befinden sich Markierungen für Bohrlöcher, so daß sie bei Beschaffungsproblemen durch Durchsteckbauelemente (Bezeichnung s. z.B. Schaltung Nr. 3) ersetzt werden könnten. Das PDF-Dokument enthält alle nötigen Files zum Aufbau.
 
-Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein fertig aufgebauter Adapter kostet 36,-€ zzgl. Versandkosten und unbearbeitetem Gehäuse. Die mechanische Bearbeitung des Gehäuses muss jeder selbst machen. Näheres unter ![Optolink.png](files/Optolink.png) . Ein 3D gedrucktes Gehäuse müsst Ihr Euch selbst machen, ich habe keinen 3D Drucker.
+**Bauanleitung für Schaltung Nr. 4 schmale Variante**
+Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu breit so, daß es mit dem Stecker Probleme gibt. Es gibt eine neue Version, die außerdem statt des FT232RL den CH340G USB Controller verwendet. Der CH340G wird auf den meissten Arduino Clones verwendet. Treiber bringt Raspian für Raspberry PI und Windows 10 ab Werk mit. Es sind also keine Kompatibilitätsprobleme zu befürchten. Für Windows 7 gibt es auch Treiber am einfachten nach "CH340 Win7" suchen.
+Einen 3D druckbaren Halter dafür gibt es auch. 
+![Vitolink schmale Version](http://www.rf-link.de/vitolink_schmal.jpg)
+
+Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein fertig aufgebauter Adapter mit FT232RL kostet 29,80€, die schmale Variante 16,90€, beides jeweil zzgl. Versandkosten. Näheres unter ![Optolink.png](files/Optolink.png) . Ein 3D gedrucktes Gehäuse könnt Ihr ebenfalls erwerben oder selbst drucken.
 
 [USB_optolink_v2_All.pdf](files/USB_optolink_v2_All.pdf)
 
