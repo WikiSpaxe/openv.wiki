@@ -20,7 +20,7 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 ### Optolink mit CH340G "schmale Variante" ###
 [Schaltplan schmale Version](http://www.rf-link.de/vitotronic_link_v5.pdf)
 
-[Halter für schmale Version](http://www.rf-link.de/viessmann_Halter_V3.STL)
+[Halter für schmale Version](http://www.rf-link.de/Viessmann_Halter_V3.STL)
 
 ## Bilder ##
 
