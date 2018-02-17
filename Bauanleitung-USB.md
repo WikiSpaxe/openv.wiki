@@ -15,12 +15,12 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 ### Optolink mit FT232RL "normale Variante" ###
 [Schaltplan / Layout](files/USB_optolink_v2_All.pdf)
 
-[Viessmann_Gehaeuse](files/Viessmann_Gehaese.zip)
+[Gehaeuse normale Version](files/Viessmann_Gehaese.zip)
 
 ### Optolink mit CH340G "schmale Variante" ###
-[Halter für schmale Version](http://www.rf-link.de/viessmann_Halter_V3.STL)
-
 [Schaltplan schmale Version](http://www.rf-link.de/vitotronic_link_v5.pdf)
+
+[Halter für schmale Version](http://www.rf-link.de/viessmann_Halter_V3.STL)
 
 ## Bilder ##
 
