@@ -4,8 +4,8 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 ![Vitolink normale Version](http://www.rf-link.de/vitolink_breit_1.jpg)
 
 ## Bauanleitung für Schaltung Nr. 4 schmale (low cost) Variante ##
-Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu breit so, daß es mit dem Stecker Probleme gibt. Es gibt eine neue Version, die außerdem statt des FT232RL den CH340G USB Controller verwendet. Der CH340G wird auf den meissten Arduino Clones verwendet. Treiber bringt Raspian für Raspberry PI und Windows 10 ab Werk mit. Es sind also keine Kompatibilitätsprobleme zu befürchten. Für Windows 7 gibt es auch Treiber am einfachten nach "CH340 Win7" suchen.
-Einen 3D druckbaren Halter dafür gibt es auch. 
+Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu breit. Es gibt mit dem Stecker Probleme. Deshalb gibt es eine neue Version, die außerdem statt des FT232RL den CH340G USB Controller verwendet. Der CH340G wird auf den meissten Arduino Clones verwendet. Treiber bringt Raspian für Raspberry PI und Windows 10 ab Werk mit. Es sind also keine Kompatibilitätsprobleme zu befürchten. Für Windows 7 gibt es auch Treiber am einfachten nach "CH340 Win7" suchen.
+Einen 3D druckbaren Halter dafür gibt es auch. Schöner Nebeneffekt der CH340G ist erheblich billiger als der FT232RL.
 
 ![Vitolink schmale Version](http://www.rf-link.de/vitolink_schmal.jpg)
 
