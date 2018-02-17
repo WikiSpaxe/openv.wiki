@@ -23,7 +23,6 @@ Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL 
 [Viessmann_Gehaese.zip](files/Viessmann_Gehaese.zip)
 
 Das fertig ausgedruckte Gehäuse sieht dann wie folgt aus:
-![Ansicht_mit_Elektronik_01.png](files/Ansicht_mit_Elektronik_01.png)
-**Bild 4: Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker (Vorlage siehe Viessmann_Gehaeuse.zip)**
+Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker (Vorlage siehe Viessmann_Gehaeuse.zip)**
 ![Ansicht_ohne_Elektronik_01.png](files/Ansicht_ohne_Elektronik_01.png)
-**Bild 5: Mit 3D-Drucker erstelltes Gehäuse, Vorlage siehe Viessmann_Gehaeuse.zip**
+Mit 3D-Drucker erstelltes Gehäuse, Vorlage siehe Viessmann_Gehaeuse.zip**
