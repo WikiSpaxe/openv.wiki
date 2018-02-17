@@ -27,5 +27,7 @@ Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL 
 
 Das fertig ausgedruckte Gehäuse sieht dann wie folgt aus:
 Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker (Vorlage siehe Viessmann_Gehaeuse.zip)**
+
 ![Vitolink normale Version. Leiterplatte und Gehäuse](http://www.rf-link.de/vitolink_breit_2.jpg)
+
 Mit 3D-Drucker erstelltes Gehäuse, Vorlage siehe Viessmann_Gehaeuse.zip**
