@@ -31,8 +31,8 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL Model selbst gedruckt werden. Abhängig von der Toleranz des verwendeten Drucker müssen am "V" noch Nacharbeiten erfolgen.
 
 Das fertig ausgedruckte Gehäuse sieht dann wie folgt aus:
-Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker (Vorlage siehe Viessmann_Gehaeuse.zip)**
+Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker.
 
 ![Vitolink normale Version. Leiterplatte und Gehäuse](http://www.rf-link.de/vitolink_breit_2.jpg)
 
-Mit 3D-Drucker erstelltes Gehäuse, Vorlage siehe Viessmann_Gehaeuse.zip**
+
