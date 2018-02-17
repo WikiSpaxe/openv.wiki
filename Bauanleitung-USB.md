@@ -14,6 +14,8 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 ## Design Unterlagen ##
 ### Optolink mit FT232RL "normale Variante" ###
 [USB_optolink_v2_All.pdf](files/USB_optolink_v2_All.pdf)
+[Viessmann_Gehaese.zip](files/Viessmann_Gehaese.zip)
+
 ### Optolink mit CH340G "schmale Variante" ###
 [Halter für schmale Version](http://www.rf-link.de/viessmann_Halter_V3.STL)
 
@@ -22,8 +24,6 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 ## Bilder ##
 
 Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL Model selbst gedruckt werden. Abhängig von der Toleranz des verwendeten Drucker müssen am "V" noch Nacharbeiten erfolgen.
-
-[Viessmann_Gehaese.zip](files/Viessmann_Gehaese.zip)
 
 Das fertig ausgedruckte Gehäuse sieht dann wie folgt aus:
 Alternative Abdeckung aus Kunststoff, gedruckt mit einem 3D Drucker (Vorlage siehe Viessmann_Gehaeuse.zip)**
