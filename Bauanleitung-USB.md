@@ -27,11 +27,14 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein 
 [Halter für schmale Version](http://www.rf-link.de/Viessmann_Halter_V3.STL)
 
 ## Bilder ##
-
+### Normale Version ###
 Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL Model selbst gedruckt werden. Abhängig von der Toleranz des verwendeten Drucker müssen am "V" noch Nacharbeiten erfolgen.
 
 Das fertig ausgedruckte Gehäuse für die normale Version sieht dann wie folgt aus:
 
 ![Vitolink normale Version. Leiterplatte und Gehäuse](http://www.rf-link.de/vitolink_breit_2.jpg)
+
+### Schmale Version ###
+Aktuell gibt es für die schmale Version nur einen Halter mit "V". In Zukunft wird es auch ein komplettes Gehäuse geben.
 
 
