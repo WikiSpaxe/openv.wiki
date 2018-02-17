@@ -9,7 +9,7 @@ Einen 3D druckbaren Halter dafür gibt es auch. Schöner Nebeneffekt der CH340G 
 
 ![Vitolink schmale Version](http://www.rf-link.de/vitolink_schmal.jpg)
 
-Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein fertig aufgebauter Adapter mit FT232RL kostet 29,80€, die schmale Variante mit CH340G 16,90€, beides jeweil zzgl. Versandkosten. Näheres unter ![Optolink.png](files/Optolink.png) . Ein 3D gedrucktes Gehäuse könnt Ihr ebenfalls erwerben oder selbst drucken.
+Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Ein fertig aufgebauter Adapter mit FT232RL kostet 29,80€, die schmale Variante mit CH340G 19,80€, beides jeweil zzgl. Versandkosten. Näheres unter ![Optolink.png](files/Optolink.png) . Ein 3D gedrucktes Gehäuse könnt Ihr ebenfalls erwerben oder selbst drucken.
 
 ## Design Unterlagen ##
 ### Optolink mit FT232RL "normale Variante" ###
