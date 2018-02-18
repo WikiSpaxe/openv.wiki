@@ -1,4 +1,4 @@
-**Einführung und Allgemeine Informationen**
+## Einführung und Allgemeine Informationen
 
 In diesem Wiki werden Informationen über die Vitotronic Heizungssteuerungen gesammelt.
 Der Schwerpunkt liegt dabei auf der PC Anbindung über die [Optolink Schnittstelle](Die-Optolink-Schnittstelle).
@@ -15,8 +15,15 @@ Ihr findet hier Informationen über das [Interface](Die-Optolink-Schnittstelle),
 
 Und hier gibt es eine Übersicht über die Seiten mit [Diskussions-Themen](https://github.com/openv/openv/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 
+## bye bye wikispaces
+Ich möchte nochmals allen danken, die beim Umzug von Wikispaces nach github geholfen haben.
+Hatte das wikispaces Abo im November 2017 noch um ein Jahr verlängert, damit Betreiber anderer Seiten genügend Zeit haben, alte Links umzustellen.
+Mittlerweile wird wikispaces das Angebot ganz einstellen, wie im [blog.wikispaces](http://blog.wikispaces.com/) zu lesen ist.
 
-# <span style="color: #ed770b;">Jubiläum</span> 
+Für alle, welche noch irgendwo auf openv.wikispaces verlinken, gilt der Aufruf, die Links auf das wiki hier in github umzustellen. Nach dem 30.09.2018 wird das alte wiki nicht mehr erreichbar sein. Danke.
+
+
+## <span style="color: #ed770b;">Jubiläum</span> 
 Ich möchte an dieser Stelle auf das **10 Jahre Jubiläum** am 27.01.2017 hinweisen.
 Genau am 27.01.2007 begann alles mit dem auf der Seite [Motivation](Motivation) erwähnten Thread im haustechnikdialog.de Forum
 unter dem Titel
