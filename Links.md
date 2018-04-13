@@ -11,6 +11,4 @@
 * http://www.rainer-rebhan.de/proj_vvt_manager.html
 
 **Internet Shops die den original Optolink Adapter anbieten:**
-* [Löbbeshop](http://www.loebbeshop.de/viessmann/pd2014575903.htm)
-* [HKS Haustechnik](http://www.hkshaustechnik.de/shop/viessmann/viessmann-zubehoer/viessmann-fernbedienungen/viessmann-diagnose-adapter-optolink.html)
-* [www.heizung24-shop.de](https://www.heizung24-shop.de/product_info.php/products_id/1319078)
+* [www.heizung24-shop.de](https://www.heizung24shop.de/aid-999285-Viessmann-Anschlussleitung-USB-Optolink-7856059.html)
