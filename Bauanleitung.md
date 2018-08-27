@@ -31,6 +31,7 @@ Wird anstelle des hier angegebenen Fototransistors SFH309FA ein anderer Typ verw
 
 ## **Hinweise zum Aufbau** 
 Die Leiterplattenbilder einschl. Dokumentationen stehen hier zum Download bereit:
+
 0. Stromlaufplan [Optolink-RS232PC_Schema_CAM.pdf](files/Optolink-RS232PC_Schema_CAM.pdf)
 1. Leiterzugbild mit Platinenumriss [Brd-Plot.pdf](files/Brd-Plot.pdf)
 2. Dito, aber gespiegelt [Brd-Plot-Mirr.pdf](files/Brd-Plot-Mirr.pdf)
