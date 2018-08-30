@@ -8,7 +8,8 @@ Von den [vorgeschlagenen Schaltungen](Adapter-Eigenbau) wird hier Nr. 3 etwas mo
 Als Opto-Bauteile dienen Exemplare im 3mm-Allplast-Gehäuse - äußerlich aussehend wie entsprechende LED.
 Als Infrarotempfänger dient hier der Fototransistor T41 (SFH 309FA). Der spektrale Vergleich mit dem Infrarot-Sender der Vitotronic (SFH 7222) sieht folgendermaßen aus:
 
-![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Check mit [RS 232-Test](RS232-Test)).
+![Vergleich_SFH7222_SFH309FA.gif](files/Vergleich_SFH7222_SFH309FA.gif) 
+Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Zentimeter Abstand zwischen Vitotronic und Optolink-Adapter der Empfang noch funktioniert (Check mit [RS 232-Test](RS232-Test)).
 
 Als Infrarotsender (IRED, Infrarot emittierende Diode) wird der Typ SFH487 verwendet, er passt ebenfalls gut zur Empfindlichkeit des Empfängers der Vitotronic:
 ![Vergleich_SFH331_SFH487.gif](files/Vergleich_SFH331_SFH487.gif)
