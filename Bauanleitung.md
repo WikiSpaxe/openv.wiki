@@ -52,7 +52,7 @@ Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu kön
 
 ##  **Fotos des Adapters**
 
-| ![Platine, bestückt](files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
+| ![Platine, bestückt](https://raw.githubusercontent.com/wiki/openv/openv/files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
 |----|----|----|
 
 | ![Adapter, komplett](files/Adapter_kpl.jpg) | ![Adapter, in Betrieb](files/Adapter_inBetrieb.jpg) |
