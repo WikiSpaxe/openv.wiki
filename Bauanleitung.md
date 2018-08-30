@@ -61,13 +61,10 @@ Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu kön
 * Platine jetzt mit der Leiterzugseite nach unten in das oben **nicht** gebohrte Gehäuseteil einbauen. 
 * Das andere Gehäuseteil für das Anschlusskabel seitlich bohren, montieren.
 
-##  ==Fotos des Adapters==
+##  Fotos des Adapters
 
-![Platine, bestückt](files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
+| ![Platine, bestückt](files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
 |----|----|----|
 
-
-| ![Adapter, komplett](files/Adapter_kpl.jpg) |
-|----|
-| ![Adapter, in Betrieb](files/Adapter_inBetrieb.jpg) |
-
+| ![Adapter, komplett](files/Adapter_kpl.jpg) | ![Adapter, in Betrieb](files/Adapter_inBetrieb.jpg) |
+|----|----|
