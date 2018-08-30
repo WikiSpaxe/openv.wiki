@@ -3,7 +3,6 @@ Von den [vorgeschlagenen Schaltungen](Adapter-Eigenbau) wird hier Nr. 3 etwas mo
 
 ![Optolink-RS232PC_Schema.gif](files/Optolink-RS232PC_Schema.gif)
 
-
 ## **Hinweise zur Bauelementauswahl** 
 Als Opto-Bauteile dienen Exemplare im 3mm-Allplast-Gehäuse - äußerlich aussehend wie entsprechende LED.
 Als Infrarotempfänger dient hier der Fototransistor T41 (SFH 309FA). Der spektrale Vergleich mit dem Infrarot-Sender der Vitotronic (SFH 7222) sieht folgendermaßen aus:
@@ -14,16 +13,6 @@ Einen gut funktionierenden Empfänger erkennt man daran, dass auch bei einigen Z
 
 Als Infrarotsender (IRED, Infrarot emittierende Diode) wird der Typ SFH487 verwendet, er passt ebenfalls gut zur Empfindlichkeit des Empfängers der Vitotronic:
 ![Vergleich_SFH331_SFH487.gif](files/Vergleich_SFH331_SFH487.gif)
-
-
-
-
-
-
-
-
-
-
 
 Beachte, dass der angegebene SFH 48**5** in [Schaltung Nr. 3](Adapter-Eigenbau#Schaltung-Nr.-3) ein Typ mit 5mm Durchmesser ist.
 
@@ -61,7 +50,7 @@ Um die Platine mit dem Gehäuse mechanisch exakt der Vitotronic zuordnen zu kön
 * Platine jetzt mit der Leiterzugseite nach unten in das oben **nicht** gebohrte Gehäuseteil einbauen. 
 * Das andere Gehäuseteil für das Anschlusskabel seitlich bohren, montieren.
 
-##  Fotos des Adapters
+##  **Fotos des Adapters**
 
 | ![Platine, bestückt](files/Platine_bestückt.jpg) | ![Platine, eingebaut](files/Platine_eingebaut.jpg) | ![Adapter, Unterseite](files/Adapter_Unterseite.jpg) |
 |----|----|----|
