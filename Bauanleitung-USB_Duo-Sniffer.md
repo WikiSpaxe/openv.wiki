@@ -17,7 +17,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 
 ## Platinen
 
-
+[Stromlauf](https://godemann.de/test/git/OptolinkDuo_SCH.pdf)
 
 ## Hinweise zum Aufbau und Betrieb
 
