@@ -12,6 +12,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 
 |CJMCU-Modul|
 |--|
+|![Testtext2]("F:\BOARD_Win\Haus\Optolink\V_2.0\Output\Platine_bestückt.jpg")|
 |![CJMCU-Modul](https://godemann.de/Datasheets/CJMCU/Modul_V.JPG)|
 |Testtext|
 
