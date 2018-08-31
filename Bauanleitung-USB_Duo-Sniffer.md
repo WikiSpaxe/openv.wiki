@@ -10,6 +10,12 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 
 ## Schaltung
 
+![CJMCU-Modul](https://godemann.de/Datasheets/CJMCU/Modul_V.JPG)
+
 ## Platinen
 
+
+
 ## Hinweise zum Aufbau und Betrieb
+
+
