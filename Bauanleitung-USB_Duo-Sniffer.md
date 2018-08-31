@@ -11,9 +11,9 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 ## Schaltung
 
 |Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer"|
-|--|
+|:---:|
 |![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG)|
-|:[Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf):|
+|[Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf)|
 
 ## Platinen
 
