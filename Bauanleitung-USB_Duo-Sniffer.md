@@ -11,7 +11,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 ## Schaltung
 
 |CJMCU-Modul|
-|---|
+|--|
 |![CJMCU-Modul](https://godemann.de/Datasheets/CJMCU/Modul_V.JPG)|
 |Testtext|
 
