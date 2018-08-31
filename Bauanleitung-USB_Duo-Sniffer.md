@@ -12,7 +12,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 
 |CJMCU-Modul|
 |--|
-|![CJMCU-Modul](https://godemann.de/Datasheets/CJMCU/Modul_V.JPG)|
+|![CJMCU-Modul](https://camo.githubusercontent.com/4c30ee7730cef9f9eaa3482810a67b2b1849f8a7/68747470733a2f2f676f64656d616e6e2e64652f446174617368656574732f434a4d43552f4d6f64756c5f562e4a5047)|
 |Testtext|
 
 ## Platinen
