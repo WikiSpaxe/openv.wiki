@@ -14,6 +14,7 @@ Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell Module mit dem läng
 Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
 
 Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine, die über eine dreiadrige Flachbandleitung angeschlossen ist.
+
 |Optolink USB-Duo/Sniffer|
 |:---:|
 ||
