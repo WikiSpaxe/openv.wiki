@@ -13,7 +13,7 @@ Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module m
 
 Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
 
-Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht.
+Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. Die Optobauelemente sind Typen im Reverse-Gullwing-Gehäuse. 
 
 | [![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG) | [![ Viessmann Opto1](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)
 |:---:|:---:|:---:|
@@ -26,6 +26,11 @@ Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zu
 | ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf) |
 
 Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-Busspannung einer oder beider "CJMCU"-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports des unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Bei den Eingängen RXI geschieht das mit den Dioden D1 und D2.
+Die Jumper an XS1 und XS2 sind im Stromlaufplan so gezeichnet, dass sowohl Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 sendet in diesem Fall keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig.
+Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
+Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf XS1 auf die Pins 2 und 3. 
+
+
 
 
 
