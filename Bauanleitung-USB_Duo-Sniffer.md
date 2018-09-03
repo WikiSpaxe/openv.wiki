@@ -13,17 +13,17 @@ Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module m
 
 Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
 
-Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine, die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht.
+Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht.
 
-|Optolink USB-Duo/Sniffer|
+| ![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG) | ![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG) |
 |:---:|:---:|
-|![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)| ![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)|
+|Teilbestückte Platinen | Platinen, verbunden |
 
 ## Schaltung
 
-| Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" | x |
-| :---: | :---: |
-| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG) | [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf) |
+| Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
+| :---: |
+| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf) |
 
 ## Platinen
 
