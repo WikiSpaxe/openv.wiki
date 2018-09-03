@@ -19,13 +19,19 @@ Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zu
 |:---:|:---:|:---:|
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
 
-
-
 ## Schaltung
 
 | Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
 | ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf) |
+
+Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-Busspannung einer oder beider "CJMCU"-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports des unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Bei den Eingängen RXI geschieht das mit den Dioden D1 und D2.
+
+
+
+
+
+*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 3,45V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
 
 ## Platinen
 
