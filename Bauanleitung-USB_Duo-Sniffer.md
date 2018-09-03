@@ -15,9 +15,9 @@ Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://
 
 Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
 
-Infrarot-LED und Phototransistor sind Typen im quadratischen Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter noch erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
+Infrarot-LED <link zu den datenblättern> und Phototransistor sind Typen der Fa. Vishay mit passendem Emmissions- bzw. Empfangsverhalten (xxx nm bzw. yyy nm). Sie besitzen beide ein quadratisches Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
 
-Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen bewährte Kupferdrähte mit 1,4 mm Durchmesser (aus gewönhlicher 1,5mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite der Platine verlötet.
+Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter Weise Kupferdrähte mit 1,4 mm Durchmesser (aus gewöhnlicher 1,5mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite der Platine verlötet.
 
 | [![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG) | [![ Viessmann Opto1](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)
 |:---:|:---:|:---:|
@@ -29,7 +29,12 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen bewährte Kupfe
 | :---: |
 | ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf) |
 
-Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports des unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Bei den Eingängen RXI geschieht das mit den Dioden D1 und D2.
+Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. 
+
+Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung verwenden, entsprechen sie auch hier den originalen Optolink-Adaptern.
+
+Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports des unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Bei den Eingängen RXI geschieht das mit den Dioden D1 und D2.
+
 Die Jumper an XS1 und XS2 sind im Stromlaufplan so gezeichnet, dass sowohl Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 sendet in diesem Fall keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig.
 Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf XS1 auf die Pins 2 und 3. 
@@ -38,5 +43,9 @@ Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 ha
 
 
 ## Hinweise zum Aufbau und Betrieb
+Herstellungsunterlagen, Doku-dateien
+Foto Testbetrieb
+Erkenntnisse aus Analyse Datenverkehr vitoconnect
+Neuigkeiten im Protokoll
 
 
