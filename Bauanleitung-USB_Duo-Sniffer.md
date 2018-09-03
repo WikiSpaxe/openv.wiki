@@ -17,7 +17,7 @@ Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zu
 
 |Optolink USB-Duo/Sniffer|
 |:---:|:---:|
-|![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)| ![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)
+|![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)| ![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)|
 
 ## Schaltung
 
