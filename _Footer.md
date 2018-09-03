@@ -1,1 +1,1 @@
-For any questions please use [Issues here](https://github.com/openv/openv/issues)
+For any questions please use ["Issues" here](https://github.com/openv/openv/issues)
