@@ -6,7 +6,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 1. Verwendungsmöglichkeit des Adapters auch bei den neueren Heizungsgeräten mit Schiebeabdeckung.
 1. Mechanische und elektrische Kompatibilität mit den aktuellen Optolink-Adaptern des Herstellers Viessmann.
 1. Mitlesen des Datenverkehrs der Heizung/vitotronic durch möglichen Snifferbetrieb. Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
-1. Wechselseitige Schreib-/Lesetests originaler Viessmann-Hardware (z.B. [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) überwachen, um Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu ermitteln. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Aufbau und Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-aufbau-und-betrieb).
+1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) zu testen, um Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Aufbau und Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-aufbau-und-betrieb).
 
 ## Aufbau
 Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen "CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter". Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54 mm Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
@@ -15,7 +15,9 @@ Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://
 
 Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
 
-Infrarot-LED und Phototransistor sind Typen im quadratischen Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter noch erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Spalt zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
+Infrarot-LED und Phototransistor sind Typen im quadratischen Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter noch erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
+
+Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen bewährte Kupferdrähte mit 1,4 mm Durchmesser (aus gewönhlicher 1,5mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite der Platine verlötet.
 
 | [![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG) | [![ Viessmann Opto1](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)
 |:---:|:---:|:---:|
@@ -32,16 +34,7 @@ Die Jumper an XS1 und XS2 sind im Stromlaufplan so gezeichnet, dass sowohl Modul
 Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf XS1 auf die Pins 2 und 3. 
 
-
-
-
-
-
-
 *) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 3,45V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
-
-## Platinen
-
 
 
 ## Hinweise zum Aufbau und Betrieb
