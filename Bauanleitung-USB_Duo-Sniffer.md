@@ -9,11 +9,13 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) zu testen, um Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-betrieb).
 
 ## Aufbau
-Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen "CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter". Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54 mm Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
+Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen *"CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter"*. Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54 mm Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
 
 Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
 
-Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
+Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, hier noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
+
+Die Adern der Flachbandleitung sollten aus Litzen bestehen (keine Einzeldrähte). Manche Flachbandleitungen aus alten PC sind so aufgebaut und lassen sich leicht in drei Adern trennen. Die Leitung wird bei der Montage auf der Adapterplatine zur Zugentlastung durch das vorgesehene Langloch geführt. An der Seite der Optoplatine drückt man die Einzeladern in die Kammstruktur der Leiterplatte und fixiert das Ganze mit Heißkleber.
 
 [Infrarot-LED VSMY2850RG](http://www.vishay.com/docs/83398/vsmy2850.pdf) und [Phototransistor VEMT2000X01](http://www.vishay.com/docs/81595/vemt2000.pdf) (Links führen zu den Datenblättern) sind Typen der Fa. Vishay mit passendem Emmissions- bzw. Empfangsverhalten (Peak bei 850 nm bzw. 860 nm). Sie besitzen beide ein quadratisches Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
 
@@ -23,7 +25,7 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 |:---:|:---:|:---:|
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
 
-Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine hinter der Abdeckung. Die Adapter-Platine hängt einfach an der zugentlasteten Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Hezungsunterseite an den dort befindlichen Rippen befestigen. 
+Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Abdeckung. Die Adapter-Platine hängt einfach an der zugentlasteten Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Hezungsunterseite an den dort befindlichen Rippen befestigen. 
 
 ## Platinendokumentation, Herstellungsunterlagen
 
@@ -40,7 +42,7 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.brd)| Boards im Cadsoft-XML-Format |
 
-Zur Herstellung der Platinen im Fotolithografie-Verfahren drucke ich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) aus. Dann klebe ich die Folien mit der Tonerschichtseite zusammen. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
+Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) zu drucken. Anschließend werden die Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
 Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verwendet die ungespiegelten Belichtungsdateien. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
 
@@ -64,7 +66,7 @@ Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 ha
 
 
 ## Hinweise zum Betrieb
-
+Prinzig des Datensniffens darstellen, Blockschaltbild
 Foto Testbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
