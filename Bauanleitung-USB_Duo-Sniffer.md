@@ -6,7 +6,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 1. Verwendungsmöglichkeit des Adapters auch bei den neueren Heizungsgeräten mit Schiebeabdeckung.
 1. Mechanische und elektrische Kompatibilität mit den aktuellen Optolink-Adaptern des Herstellers Viessmann.
 1. Mitlesen des Datenverkehrs der Heizung/vitotronic durch möglichen Snifferbetrieb. Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
-1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) zu testen, um Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Aufbau und Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-aufbau-und-betrieb).
+1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) zu testen, um Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-betrieb).
 
 ## Aufbau
 Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen "CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter". Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54 mm Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
@@ -24,6 +24,16 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
 
 ## Platinendokumentation, Herstellungsunterlagen
+
+| Dateilink | Beschreibung |
+| :---: | --- |
+| **PDF-Dateien** | Zur Dokumentation |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/0_OptolinkDuo.pdf)| Darstellung der Adapterplatinen in verschiedenen Ansichten |
+| **PDF-Dateien** | Zur Platinenherstellung |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/Belichtungsfolie.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie |
+| **Cadsoft-Eagle-Dateien** |
+| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.sch)| Stromlaufplan |
+| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.brd)| Boards |
 
 
 
@@ -46,7 +56,7 @@ Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 ha
 *) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 3,45V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
 
 
-## Hinweise zum Aufbau und Betrieb
+## Hinweise zum Betrieb
 Herstellungsunterlagen, Doku-dateien
 Foto Testbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
