@@ -2,7 +2,7 @@
 
 Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert werden, die bisherige Veröffentlichungen in dieser Kombination nicht erfüllen:
 
-1. Die optische Schnittstelle soll mechanisch so aufgebaut sein, dass auch bei älteren Heizungsgeräten (~Baujahr 2008) die Abdeckung während des Betriebs bis auf einen kleinen Spalt geschlossen werden kann. Trotzdem müssen die Betriebs- und die Störungs-LED der Heizung (wenigstens eingeschränkt) sichtbar bleiben.
+1. Die optische Schnittstelle soll mechanisch so aufgebaut sein, dass auch bei älteren Heizungsgeräten (~Baujahr 2008) die Abdeckung während des Betriebs möglichst vollständig geschlossen werden kann. Trotzdem müssen die Betriebs- und die Störungs-LED der Heizung erkennbar bleiben.
 1. Verwendungsmöglichkeit des Adapters auch bei den neueren Heizungsgeräten mit Schiebeabdeckung.
 1. Mechanische und elektrische Kompatibilität mit den aktuellen Optolink-Adaptern des Herstellers Viessmann.
 1. Mitlesen des Datenverkehrs der Heizung/vitotronic durch möglichen Snifferbetrieb. Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
@@ -15,13 +15,17 @@ Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://
 
 Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
 
-Infrarot-LED <link zu den datenblättern> und Phototransistor sind Typen der Fa. Vishay mit passendem Emmissions- bzw. Empfangsverhalten (xxx nm bzw. yyy nm). Sie besitzen beide ein quadratisches Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
+[Infrarot-LED VSMY2850RG](http://www.vishay.com/docs/83398/vsmy2850.pdf) und [Phototransistor VEMT2000X01](http://www.vishay.com/docs/81595/vemt2000.pdf) (Links führen zu den Datenblättern) sind Typen der Fa. Vishay mit passendem Emmissions- bzw. Empfangsverhalten (Peak bei 850 nm bzw. 860 nm). Sie besitzen beide ein quadratisches Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
 
 Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter Weise Kupferdrähte mit 1,4 mm Durchmesser (aus gewöhnlicher 1,5mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite der Platine verlötet.
 
 | [![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG) | [![ Viessmann Opto1](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)
 |:---:|:---:|:---:|
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
+
+## Platinendokumentation, Herstellungsunterlagen
+
+
 
 ## Schaltung
 
@@ -31,9 +35,9 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 
 Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. 
 
-Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung verwenden, entsprechen sie auch hier den originalen Optolink-Adaptern.
+Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung verwenden, entsprechen sie auch elektrisch den originalen Optolink-Adaptern.
 
-Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports des unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Bei den Eingängen RXI geschieht das mit den Dioden D1 und D2.
+Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports eines eventuell unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Die Ausgänge TXO liefern genügend Strom, um die IRED ausreichend anzusteuern. Bei den Eingängen RXI geschieht die Entkopplung mit den Dioden D1 und D2.
 
 Die Jumper an XS1 und XS2 sind im Stromlaufplan so gezeichnet, dass sowohl Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 sendet in diesem Fall keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig.
 Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
