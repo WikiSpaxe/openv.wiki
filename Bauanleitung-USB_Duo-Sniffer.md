@@ -23,6 +23,8 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 |:---:|:---:|:---:|
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
 
+Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine hinter der Abdeckung. Die Adapter-Platine hängt einfach an der zugentlasteten Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Hezungsunterseite an den dort befindlichen Rippen befestigen. 
+
 ## Platinendokumentation, Herstellungsunterlagen
 
 | Dateilink | Beschreibung |
@@ -38,7 +40,9 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.brd)| Boards im Cadsoft-XML-Format |
 
+Zur Herstellung der Platinen im Fotolithografie-Verfahren drucke ich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) aus. Dann klebe ich die Folien mit der Tonerschichtseite zusammen. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
+Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verwendet die ungespiegelten Belichtungsdateien. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
 
 ## Schaltung
 
@@ -60,7 +64,7 @@ Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 ha
 
 
 ## Hinweise zum Betrieb
-Herstellungsunterlagen, Doku-dateien
+
 Foto Testbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
