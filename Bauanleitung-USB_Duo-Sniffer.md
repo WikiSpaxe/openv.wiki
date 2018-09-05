@@ -69,9 +69,10 @@ Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 ha
 
 
 ## Hinweise zum Betrieb
-Prinzig des Datensniffens darstellen, Blockschaltbild
+Prinzig des Datensniffens darstellen,
 Foto Testbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
+Vergleich vitoconnect-Sendedaten und vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
 
 
