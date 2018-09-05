@@ -39,7 +39,7 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie, gespiegelt |
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror(+Bohrhilfe).pdf)| Belichtungsfolie, gespiegelt, mit Bohrhilfe wie oben |
 | **Cadsoft-Eagle-Dateien** |
-| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo1.sch)| Stromlaufplan im Cadsoft-XML-Format |
+| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.brd)| Boards im Cadsoft-XML-Format |
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) zu drucken. Anschließend werden die Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
@@ -50,7 +50,7 @@ Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verw
 
 | Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
-| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH1.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH1.pdf) |
+| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH.pdf) |
 
 Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. 
 
