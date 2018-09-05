@@ -47,6 +47,9 @@ Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem
 Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verwendet die ungespiegelten Belichtungsdateien. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
 
 ## Schaltung
+| Blockschaltbild Optolink-Adapter "USB-Duo/Sniffer" |
+| :---: |
+| ![Blockschaltbild Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_BlockSCH.JPG)  [](https://godemann.de/test/git/OptolinkDuo_BlockSCH.pdf) |
 
 | Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
