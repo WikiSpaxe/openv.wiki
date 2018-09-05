@@ -49,7 +49,7 @@ Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verw
 ## Schaltung
 | Blockschaltbild Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
-| ![Blockschaltbild Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_BlockSCH.JPG)  [](https://godemann.de/test/git/OptolinkDuo_BlockSCH.pdf) |
+| [![Blockschaltbild Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_BlockSCH.JPG)](https://godemann.de/test/git/OptolinkDuo_BlockSCH.pdf) |
 
 | Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
