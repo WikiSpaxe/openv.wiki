@@ -72,18 +72,23 @@ Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 ha
 
 ## Hinweise zum Betrieb
 
-Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmusteraufbau dargestellt. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms (HTERM) den Datenstrom von der Heizung zum vitoconnect mitschneidet. Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
+Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmusteraufbau. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den Datenstrom von der Heizung zum vitoconnect mitschneidet. Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
 
 Beide Geräte sind in das häusliche WLAN eingebunden. Der vitoconnect wird über die vorgesehenen Apps **), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
+| Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" |
+| :---: |
+| [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) |
+
+### Datenverkehr des vitoconnect 100
 
 
 
 
 
 
-Prinzig des Datensniffens darstellen,
-Foto Testbetrieb, Fotos Echtbetrieb
+Prinzip des Datensniffens darstellen,
+Fotos Echtbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
 Vergleich vitoconnect-Sendedaten und vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
