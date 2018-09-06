@@ -57,7 +57,7 @@ Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verw
 | :---: |
 | ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH1.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH1.pdf) |
 
-Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V*) bereit, welche die Interface-Bauelemente versorgt. 
+Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V *) bereit, welche die Interface-Bauelemente versorgt. 
 
 Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung verwenden, entsprechen sie auch elektrisch den originalen Optolink-Adaptern.
 
@@ -67,14 +67,26 @@ Die Jumper an XS1 und XS2 sind im Stromlaufplan so gezeichnet, dass sowohl Modul
 Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf XS1 auf die Pins 2 und 3. 
 
-*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 3,45V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
+*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 4,35V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
 
 
 ## Hinweise zum Betrieb
+
+Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmusteraufbau dargestellt. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms (HTERM) den Datenstrom von der Heizung zum vitoconnect mitschneidet. Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
+
+Beide Geräte sind in das häusliche WLAN eingebunden. Der vitoconnect wird über die vorgesehenen Apps **), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
+
+
+
+
+
+
+
 Prinzig des Datensniffens darstellen,
-Foto Testbetrieb
+Foto Testbetrieb, Fotos Echtbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
 Vergleich vitoconnect-Sendedaten und vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
 
 
+**) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Durchschnittsanwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.2) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
