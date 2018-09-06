@@ -25,7 +25,7 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 |:---:|:---:|:---:|
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
 
-Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Abdeckung. Die Adapter-Platine hängt einfach an der zugentlasteten Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Hezungsunterseite an den dort befindlichen Rippen befestigen. 
+Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Abdeckung. Die Adapter-Platine hängt einfach an der zugentlasteten Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Heizungsunterseite an den dort befindlichen Rippen befestigen. 
 
 ## Platinendokumentation, Herstellungsunterlagen
 
@@ -35,12 +35,14 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/0_OptolinkDuo.pdf)| Darstellung der Adapterplatinen in verschiedenen Ansichten |
 | **PDF-Dateien** | **Zur Platinenherstellung** |
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/Belichtungsfolie.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie |
-| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/Belichtungsfolie(+Bohrhilfe).pdf)| Gleiche Belichtungsfolie mit Bohrhilfe (alle Löcher haben 0,3 mm Durchmesser) |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/Belichtungsfolie(+Bohrhilfe).pdf)| Gleiche Belichtungsfolie mit Bohrhilfe (alle Pad-Löcher haben 0,5 mm Durchmesser) |
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie, gespiegelt |
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror(+Bohrhilfe).pdf)| Belichtungsfolie, gespiegelt, mit Bohrhilfe wie oben |
 | **Cadsoft-Eagle-Dateien** |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo1.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo.brd)| Boards im Cadsoft-XML-Format |
+| **Stückliste** |
+| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM.csv)| Stückliste im CSV-Format (Text) |
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) zu drucken. Anschließend werden die Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
