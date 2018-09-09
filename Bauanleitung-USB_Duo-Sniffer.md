@@ -73,19 +73,18 @@ Prinzipiell kann Modul1 allein, Modul2 allein oder beide Module zugleich benutzt
 Modul1 oder Modul2 kann benutzt werden. Wie oben beschrieben, elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Ist Modul1 in Betrieb, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei), Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
 
 ### Beide Module in Betrieb - Snifferbetrieb
-Modul2 steuert in allen Fällen ungestört die Heizung. Mit dem 3-poligen Jumper auf XS1 sind drei verschiedene Varianten einstellbar. Diese unterscheiden sich nur darin, welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden.
+Modul2 steuert in allen Fällen ungestört die Heizung. Es sendet die vom Steuergerät an seinem USB-Anschluss übergebenen Daten an die Heizung und bekommt die Antwort der Heizung zurückgeliefert, die es wieder über USB dem Steuergerät zurückgibt. Welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden, wird mit der Position des 3-poligen Jumper auf XS1 bestimmt. Es sind drei verschiedene Varianten einstellbar. 
 
-#### XS1 Pin 1 und 2 verbunden, Pin 3 bleibt frei (Variante **a** im Stromlaufplan)
-Modul1 bekommt die von der Heizung
+#### XS1 Pin 1 und 2 verbunden, Pin 3 bleibt frei (Variante a im Stromlaufplan)
+Modul1 bekommt die von der Heizung zurückgelieferten Daten zur Analyse. 
 
-#### XS1 Pins 2 und 3 verbunden, Pin 1 bleibt frei (Variante **b** im Stromlaufplan)
+#### XS1 Pins 2 und 3 verbunden, Pin 1 bleibt frei (Variante b im Stromlaufplan)
+Modul1 bekommt die an die Heizung gesendeten Daten zur Analyse. 
 
+#### XS1 Pin 1, 2 und 3 verbunden  (Variante c im Stromlaufplan)
+Modul1 bekommt sowohl die an die Heizung gesendeten Daten, als auch die von der Heizung zurückgelieferten Daten zur Analyse. Das ist deswegen möglich, weil beide Datenströme nie zur gleichen Zeit auftreten.
 
-#### XS1 Pin 1, 2 und 3 verbunden  (Variante **c** im Stromlaufplan)
-
-Der Jumper an XS2 ist im Stromlaufplan so gezeichnet, dass sowohl
-Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig. Modul2 erwartet diese als Antwort auf die zuvor gesendeten Daten, Modul1 bekommt sie zur Analyse.
-Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf 
+## Datenauswertungsverfahren
 
 
 ## Hinweise zum Betrieb
