@@ -63,24 +63,29 @@ Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung v
 
 Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports eines eventuell unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Die Ausgänge TXO liefern genügend Strom, um die IRED ausreichend anzusteuern. Bei den Eingängen RXI geschieht die Entkopplung mit den Dioden D1 und D2.
 
-Prinzipiell kann Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann.  Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
-
-### Betriebsvarianten
-#### Ein Modul in Betrieb
-
-Modul1 oder Modul2 kann benutzt werden. Elektrische und wie oben beschrieben, mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Ist Modul1 in Betrieb, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei), Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
-#### Beide Module in Betrieb - Snifferbetrieb
+*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 4,35V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
 
 
-Einstellbar mit dem 3-poligen Jumper auf XS1. Modul2 steuert in allen Fällen ungestört die Heizung. Die Varianten unterscheiden sich nur darin, welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden.
+## Betriebsvarianten
+Prinzipiell kann Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 
-XS1 Pin 1 und 2 verbunden: Modul1 bekommt die von der Heizung
+### Ein Modul in Betrieb
+Modul1 oder Modul2 kann benutzt werden. Wie oben beschrieben, elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Ist Modul1 in Betrieb, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei), Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
+
+### Beide Module in Betrieb - Snifferbetrieb
+Modul2 steuert in allen Fällen ungestört die Heizung. Mit dem 3-poligen Jumper auf XS1 sind drei verschiedene Varianten einstellbar. Diese unterscheiden sich nur darin, welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden.
+
+#### XS1 Pin 1 und 2 verbunden, Pin 3 bleibt frei (Variante **a** im Stromlaufplan)
+Modul1 bekommt die von der Heizung
+
+#### XS1 Pins 2 und 3 verbunden, Pin 1 bleibt frei (Variante **b** im Stromlaufplan)
+
+
+#### XS1 Pin 1, 2 und 3 verbunden  (Variante **c** im Stromlaufplan)
 
 Der Jumper an XS2 ist im Stromlaufplan so gezeichnet, dass sowohl
 Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig. Modul2 erwartet diese als Antwort auf die zuvor gesendeten Daten, Modul1 bekommt sie zur Analyse.
-Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf XS1 auf die Pins 2 und 3. 
-
-*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 4,35V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
+Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf 
 
 
 ## Hinweise zum Betrieb
