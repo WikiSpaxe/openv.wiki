@@ -5,7 +5,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 1. Die optische Schnittstelle soll mechanisch so aufgebaut sein, dass auch bei älteren Heizungsgeräten (~Baujahr 2008) die Abdeckung während des Betriebs möglichst vollständig geschlossen werden kann. Trotzdem müssen die Betriebs- und die Störungs-LED der Heizung erkennbar bleiben.
 1. Verwendungsmöglichkeit des Adapters auch bei den neueren Heizungsgeräten mit Schiebeabdeckung.
 1. Mechanische und elektrische Kompatibilität mit den aktuellen Optolink-Adaptern des Herstellers Viessmann.
-1. Mitlesen des Datenverkehrs der Heizung/vitotronic durch möglichen Snifferbetrieb. Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
+1. Mitlesen des Datenverkehrs der Heizung/vitotronic durch möglichen [Snifferbetrieb](https://de.wikipedia.org/wiki/Sniffer). Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
 1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) zu testen, um Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-betrieb).
 
 ## Aufbau
@@ -13,9 +13,9 @@ Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module m
 
 Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
 
-Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos rechts, hier noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
+Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Platine (auf den Fotos unten rechts, hier noch ohne Optobauelemente), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
 
-Die Adern der Flachbandleitung sollten aus Litzen bestehen (keine Einzeldrähte). Manche Flachbandleitungen aus alten PC sind so aufgebaut und lassen sich leicht in drei Adern trennen. Die Leitung wird bei der Montage auf der Adapterplatine zur Zugentlastung durch das vorgesehene Langloch geführt. An der Seite der Optoplatine drückt man die Einzeladern in die Kammstruktur der Leiterplatte und fixiert das Ganze mit Heißkleber.
+Die Adern der Flachbandleitung sollten aus Litzen bestehen (keine Einzeldrähte). Manche Flachbandleitungen aus alten PC sind so aufgebaut und lassen sich leicht in drei Adern trennen. Die Leitung wird bei der Montage auf der Adapterplatine zur Zugentlastung durch das vorgesehene Langloch geführt. An der Seite der Optoplatine drückt man die Einzeladern in die Kammstruktur der Leiterplatte und fixiert das ganze mit Heißkleber.
 
 [Infrarot-LED VSMY2850RG](http://www.vishay.com/docs/83398/vsmy2850.pdf) und [Phototransistor VEMT2000X01](http://www.vishay.com/docs/81595/vemt2000.pdf) (Links führen zu den Datenblättern) sind Typen der Fa. Vishay mit passendem Emmissions- bzw. Empfangsverhalten (Peak bei 850 nm bzw. 860 nm). Sie besitzen beide ein quadratisches Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter erkennbar bleibt.  Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Allerdings ist die Gehäusehöhe insgesamt etwas mehr als der Abstand zwischen Heizung und Klappabdeckung hergibt. Daher entsteht doch ein kleiner Spalt. Bei den Heizungsgeräten mit Schiebeabdeckung ist das kein Problem. Dort verschwindet die Platine komplett dahinter.
 
@@ -42,7 +42,7 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo2.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo2.brd)| Boards im Cadsoft-XML-Format |
 | **Stückliste** |
-| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM2.csv)| Stückliste im CSV-Format (Text) |
+| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM3.csv)| Stückliste im CSV-Format (Text) |
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) zu drucken. Anschließend werden die Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
@@ -63,8 +63,21 @@ Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung v
 
 Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports eines eventuell unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Die Ausgänge TXO liefern genügend Strom, um die IRED ausreichend anzusteuern. Bei den Eingängen RXI geschieht die Entkopplung mit den Dioden D1 und D2.
 
-Die Jumper an XS1 und XS2 sind im Stromlaufplan so gezeichnet, dass sowohl Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 sendet in diesem Fall keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig.
-Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
+Prinzipiell kann Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann.  Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
+
+### Betriebsvarianten
+#### Ein Modul in Betrieb
+
+Modul1 oder Modul2 kann benutzt werden. Elektrische und wie oben beschrieben, mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Ist Modul1 in Betrieb, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei), Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
+#### Beide Module in Betrieb - Snifferbetrieb
+
+
+Einstellbar mit dem 3-poligen Jumper auf XS1. Modul2 steuert in allen Fällen ungestört die Heizung. Die Varianten unterscheiden sich nur darin, welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden.
+
+XS1 Pin 1 und 2 verbunden: Modul1 bekommt die von der Heizung
+
+Der Jumper an XS2 ist im Stromlaufplan so gezeichnet, dass sowohl
+Die von der Heizung zurückgelieferten Daten empfangen beide Module gleichzeitig. Modul2 erwartet diese als Antwort auf die zuvor gesendeten Daten, Modul1 bekommt sie zur Analyse.
 Will man die Sendedaten des Modul2 unmittelbar als Empfangsdaten über Modul1 haben, so steckt man den Jumper auf XS1 auf die Pins 2 und 3. 
 
 *) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 4,35V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
