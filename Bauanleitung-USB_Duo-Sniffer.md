@@ -97,7 +97,7 @@ Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der vitoconnect wir
 ## Datenauswertungsverfahren
 Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
 
-HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 150kByte Größe und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
+HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 15kByte Größe (150kByte, falls Timestamp aktiv) und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
 
 
 
