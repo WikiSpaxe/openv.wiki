@@ -99,6 +99,13 @@ Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Date
 
 HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 15kByte Größe (150kByte, falls Timestamp aktiv) und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
 
+Um die Logdatei in ein auswertbares Format zu bringen, kann man folgendes tun:
+1. Öffnen in Word, Entfernen aller Zeilenumbrüche (^p). Die automatische Silbentrennung sollte ausgeschaltet sein. 
+1. Im gesamten Text die Zeichenfolge „4105“ ersetzen durch „^pxx4105“. Damit separiert man die Sendedaten (zur Heizung) in Einzelzeilen. Die zusätzlichen zwei xx sorgen dafür, dass Daten gleicher Bedeutung (z.B. die Adressen) später spaltengenau untereinander stehen.
+1. Im gesamten Text die Zeichenfolge „0641“ ersetzen durch „^p0641“. Damit separiert man die Empfangsdaten (von der Heizung zurückgeliefert) in Einzelzeilen. 
+1. Jetzt müssen alternierend in der gesamten Datei Sende- und  Empfangsdatenzeilen stehen. Fehler in der Abfolge können passieren, wenn die oben genannten Zeichenfolgen innerhalb des Datenstroms auftreten, ohne wie eigentlich erwartet, den Beginn eines Datensatzes zu markieren. In den bisherigen Versuchen war das nie der Fall.
+Speichern als reinen Text, Word schließen.
+1. Import der bearbeiteten Logdatei in Excel. Dazu
 
 
 
