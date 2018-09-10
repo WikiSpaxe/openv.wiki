@@ -67,13 +67,13 @@ Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit be
 
 
 ## Betriebsvarianten
-Prinzipiell kann Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Im letzten Fall ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
+Prinzipiell kann im Adapter Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 
 ### Ein Modul in Betrieb
-Modul1 oder Modul2 kann benutzt werden. Wie oben beschrieben, elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Ist Modul1 in Betrieb, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei), Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
+Es ist sowohl Modul1, als auch Modul2 verwendbar. Wie oben beschrieben, besteht elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Verwendet man Modul1, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei) und der Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
 
 ### Beide Module in Betrieb - Snifferbetrieb
-Modul2 steuert in allen Fällen ungestört die Heizung. Es sendet die vom Steuergerät an seinem USB-Anschluss übergebenen Daten an die Heizung und bekommt die Antwort der Heizung zurückgeliefert, die es wieder über USB dem Steuergerät zurückgibt. Welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden, wird mit der Position des 3-poligen Jumper auf XS1 bestimmt. Es sind drei verschiedene Varianten einstellbar. 
+Modul2 steuert in allen Fällen ungestört vom Betrieb des anderen Modul die Heizung. Es sendet die vom Steuergerät an seinem USB-Anschluss übergebenen Daten an die Heizung und bekommt die Antwort der Heizung zurückgeliefert, die es wieder über USB dem Steuergerät zurückgibt. Welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden, wird mit der Position des 3-poligen Jumper auf XS1 bestimmt. Dabei sind drei verschiedene Varianten einstellbar. 
 
 #### XS1 Pin 1 und 2 verbunden, Pin 3 bleibt frei (Variante a im Stromlaufplan)
 Modul1 bekommt die von der Heizung zurückgelieferten Daten zur Analyse. 
