@@ -84,18 +84,24 @@ Modul1 bekommt die an die Heizung gesendeten Daten zur Analyse.
 #### XS1 Pin 1, 2 und 3 verbunden  (Variante c im Stromlaufplan)
 Modul1 bekommt sowohl die an die Heizung gesendeten Daten, als auch die von der Heizung zurückgelieferten Daten zur Analyse. Das ist deswegen möglich, weil beide Datenströme nie zur gleichen Zeit auftreten.
 
-## Datenauswertungsverfahren
-
-
 ## Hinweise zum Betrieb
 
-Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmusteraufbau. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den Datenstrom von der Heizung zum vitoconnect mitschneidet. Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
+Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmuster des Adapters. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den bidirektionalen Datenstrom zwischen vitoconnect und Heizung mitschneidet (Betriebsvariante c). Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
 
-Beide Geräte sind in das häusliche WLAN eingebunden. Der vitoconnect wird über die vorgesehenen Apps **), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
+Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der vitoconnect wird über die vorgesehenen Apps **), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
 | Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
 | [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) |
+
+## Datenauswertungsverfahren
+Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme von sinnvollerweise in Form von Hexadezimalzahlen . Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Protokolldatei einfügen. 
+
+HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Sende- und Empfangsdaten mit, die das Modul2 mit Heizung austauscht. Läuft dieser Vorgang beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 150kByte Größe und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
+
+
+
+
 
 ### Datenverkehr des vitoconnect 100
 
@@ -104,7 +110,6 @@ Beide Geräte sind in das häusliche WLAN eingebunden. Der vitoconnect wird übe
 
 
 
-Prinzip des Datensniffens darstellen,
 Fotos Echtbetrieb
 Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
