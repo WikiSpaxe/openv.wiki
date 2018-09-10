@@ -67,10 +67,10 @@ Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit be
 
 
 ## Betriebsvarianten
-Prinzipiell kann im Adapter Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
+Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 
 ### Ein Modul in Betrieb
-Es ist sowohl Modul1, als auch Modul2 verwendbar. Wie oben beschrieben, besteht elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Verwendet man Modul1, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei) und der Jumper auf XS2 gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
+Es ist sowohl Modul1, als auch Modul2 verwendbar. Wie oben beschrieben, besteht elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Verwendet man Modul1, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei) und der Jumper auf XS2 ist gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
 
 ### Beide Module in Betrieb - Snifferbetrieb
 Modul2 steuert in allen Fällen ungestört vom Betrieb des anderen Modul die Heizung. Es sendet die vom Steuergerät an seinem USB-Anschluss übergebenen Daten an die Heizung und bekommt die Antwort der Heizung zurückgeliefert, die es wieder über USB dem Steuergerät zurückgibt. Welche Daten dem "Sniffer"-Modul1 zur Auswertung übergeben werden, wird mit der Position des 3-poligen Jumper auf XS1 bestimmt. Dabei sind drei verschiedene Varianten einstellbar. 
@@ -86,7 +86,7 @@ Modul1 bekommt sowohl die an die Heizung gesendeten Daten, als auch die von der 
 
 ## Hinweise zum Betrieb
 
-Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmuster des Adapters. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den bidirektionalen Datenstrom zwischen vitoconnect und Heizung mitschneidet (Betriebsvariante c). Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
+Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmuster des Adapters. Zu sehen ist rechts der Viessmann [vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-(Mini-)PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den bidirektionalen Datenstrom zwischen vitoconnect und Heizung mitschneidet (Betriebsvariante c). Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
 
 Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der vitoconnect wird über die vorgesehenen Apps **), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
@@ -95,9 +95,9 @@ Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der vitoconnect wir
 | [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) |
 
 ## Datenauswertungsverfahren
-Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme von sinnvollerweise in Form von Hexadezimalzahlen . Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Protokolldatei einfügen. 
+Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
 
-HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Sende- und Empfangsdaten mit, die das Modul2 mit Heizung austauscht. Läuft dieser Vorgang beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 150kByte Größe und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
+HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 150kByte Größe und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
 
 
 
