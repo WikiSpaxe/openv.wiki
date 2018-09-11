@@ -110,7 +110,7 @@ Speichern als reinen Text, Word schließen.
 1. Import der bearbeiteten Logdatei in Excel. Dazu den Text-Import-Assistenten verwenden. Dort "feste Breite" wählen. In der Ansicht "Datenvorschau" jeweils zwei Zeichen (= ein Byte) mit Trennmarkierung versehen. Das erfordert bei den maximal langen Empfangsdaten (zumindest hier im Test) 63 Klicks. Im nächsten Assistentenfenster jedes Byte mit dem Format "Text" versehen - wieder 63 Klicks. Nervt, stellt aber sicher, dass den Bytewerten <0x10 ihre vorlaufenden Nullen erhalten bleiben. Speichern im Excel-Format.
 
 ### Datenverkehr des vitoconnect 100
-Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) zeigt die Grundzüge des Informationsaustausches mit den Viessmann-Heizungsgeräten über die Optolink-Schnittstelle. Verglichen mit den hier gewonnenen Daten, die mit Original-Hersteller-Hard- und Software gewonnen wurden, ergeben sich einige neue Erkenntnisse. Als Beispiel soll folgende Logdatei dienen, die auf den oben beschriebenen Weg gewonnen wurde.
+Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) zeigt die Grundzüge des Informationsaustausches mit den Viessmann-Heizungsgeräten über die Optolink-Schnittstelle. Verglichen mit den Daten hier, die mit Original-Hersteller-Hard- und Software gewonnen wurden, ergeben sich einige neue Erkenntnisse. Als Beispiel soll folgende Logdatei dienen, die auf dem oben beschriebenen Weg gewonnen wurde.
 
 | Dateilink | Beschreibung |
 | :---: | --- |
