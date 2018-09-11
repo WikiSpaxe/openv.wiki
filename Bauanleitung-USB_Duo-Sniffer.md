@@ -97,18 +97,15 @@ Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der vitoconnect wir
 ## Datenauswertungsverfahren
 Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
 
-HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 15kByte Größe (150kByte, falls Timestamp aktiv) und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
+HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 15kByte Größe (etwa 10 mal mehr, falls Timestamp aktiv) und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
 
-Um die Logdatei in ein auswertbares Format zu bringen, kann man folgendes tun:
-1. Öffnen in Word, Entfernen aller Zeilenumbrüche (^p). Die automatische Silbentrennung sollte ausgeschaltet sein. 
-1. Im gesamten Text die Zeichenfolge „4105“ ersetzen durch „^pxx4105“. Damit separiert man die Sendedaten (zur Heizung) in Einzelzeilen. Die zusätzlichen zwei xx sorgen dafür, dass Daten gleicher Bedeutung (z.B. die Adressen) später spaltengenau untereinander stehen.
-1. Im gesamten Text die Zeichenfolge „0641“ ersetzen durch „^p0641“. Damit separiert man die Empfangsdaten (von der Heizung zurückgeliefert) in Einzelzeilen. 
-1. Jetzt müssen alternierend in der gesamten Datei Sende- und  Empfangsdatenzeilen stehen. Fehler in der Abfolge können passieren, wenn die oben genannten Zeichenfolgen innerhalb des Datenstroms auftreten, ohne wie eigentlich erwartet, den Beginn eines Datensatzes zu markieren. In den bisherigen Versuchen war das nie der Fall.
+Um die Logdatei in ein auswertbares Format zu bringen, kann man folgendes tun (Beschreibung für Logdatei ohne Zeitmarken):
+1. Öffnen in Word. Die automatische Silbentrennung sollte ausgeschaltet sein. 
+1. Im gesamten Text die Zeichenfolge „4105“ ersetzen durch „^pxx4105“. Damit separiert man die Sendedaten (zur Heizung) in Einzelzeilen. Die zusätzlichen zwei xx sorgen dafür, dass Daten gleicher Bedeutung (z.B. die Adressen) später spaltengenau untereinander stehen. Die Sendedatensätze sind ausnahmslos acht Byte lang. Durch die zusätzlichen Zeichen "xx" sind das also 18 Zeichen pro Zeile.
+1. Im gesamten Text die Zeichenfolge „0641“ ersetzen durch „^p0641“. Damit separiert man die Empfangsdaten (von der Heizung zurückgeliefert) in Einzelzeilen. Die Empfangsdatensätze sind unterschiedlich lang, hier im Test zwischen zehn und 63 Bytes. Das entspricht 20 bis 126 Zeichen pro Zeile.
+1. Jetzt müssen in der gesamten Datei Sende- und  Empfangsdatenzeilen einander abwechselnd stehen. Fehler in der Abfolge können passieren, wenn die oben genannten Zeichenfolgen innerhalb des Datenstroms auftreten, ohne wie eigentlich erwartet, den Beginn eines Datensatzes zu markieren. In den bisherigen Versuchen war das nie der Fall.
 Speichern als reinen Text, Word schließen.
-1. Import der bearbeiteten Logdatei in Excel. Dazu
-
-
-
+1. Import der bearbeiteten Logdatei in Excel. Dazu den Text-Import-Assistenten verwenden. Dort "feste Breite" wählen. In der Ansicht "Datenvorschau" jeweils zwei Zeichen (= ein Byte) mit Trennmarkierung versehen. Das erfordert bei den maximal langen Empfangsdaten (zumindest hier im Test) 63 Klicks. Im nächsten Assistentenfenster jedes Byte mit dem Format "Text" versehen - wieder 63 Klicks. Nervt, stellt aber sicher, dass den Bytewerten <0x10 ihre vorlaufenden Nullen erhalten bleiben. Speichern im Excel-Format.
 
 ### Datenverkehr des vitoconnect 100
 
