@@ -94,6 +94,8 @@ Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der vitoconnect wir
 | :---: |
 | [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) |
 
+**) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Durchschnittsanwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.2) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
+
 ## Datenauswertungsverfahren
 Bei oben beschriebener Betriebsweise erfolgt die Auswertung der vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
 
@@ -108,6 +110,16 @@ Speichern als reinen Text, Word schließen.
 1. Import der bearbeiteten Logdatei in Excel. Dazu den Text-Import-Assistenten verwenden. Dort "feste Breite" wählen. In der Ansicht "Datenvorschau" jeweils zwei Zeichen (= ein Byte) mit Trennmarkierung versehen. Das erfordert bei den maximal langen Empfangsdaten (zumindest hier im Test) 63 Klicks. Im nächsten Assistentenfenster jedes Byte mit dem Format "Text" versehen - wieder 63 Klicks. Nervt, stellt aber sicher, dass den Bytewerten <0x10 ihre vorlaufenden Nullen erhalten bleiben. Speichern im Excel-Format.
 
 ### Datenverkehr des vitoconnect 100
+Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) zeigt die Grundzüge des Informationsaustausches mit den Viessmann-Heizungsgeräten über die Optolink-Schnittstelle. Verglichen mit den hier gewonnenen Daten, die mit Original-Hersteller-Hard- und Software gewonnen wurden, ergeben sich einige neue Erkenntnisse. Als Beispiel soll folgende Logdatei dienen, die auf den oben beschriebenen Weg gewonnen wurde.
+
+| Dateilink | Beschreibung |
+| :---: | --- |
+| [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsx)| Vitoconnect-Logdatei im Excel-Format |
+
+Auffällig ist:
+1. Das Byte mit der Nutzdatenlänge gibt die Anzahl der Bytes **danach** bis vor Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
+1. Das Byte vor den Adressen hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x=0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von den Bitwerten immer die gleiche.
+1. 
 
 
 
@@ -119,5 +131,3 @@ Erkenntnisse aus Analyse Datenverkehr vitoconnect
 Neuigkeiten im Protokoll
 Vergleich vitoconnect-Sendedaten und vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
 
-
-**) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Durchschnittsanwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.2) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
