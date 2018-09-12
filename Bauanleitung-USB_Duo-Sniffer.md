@@ -5,7 +5,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 1. Die optische Schnittstelle soll mechanisch so aufgebaut sein, dass auch bei älteren Heizungsgeräten (~Baujahr 2008) die Abdeckung während des Betriebs möglichst vollständig geschlossen werden kann. Trotzdem müssen die Betriebs- und die Störungs-LED der Heizung erkennbar bleiben.
 1. Verwendungsmöglichkeit des Adapters auch bei den neueren Heizungsgeräten mit Schiebeabdeckung.
 1. Mechanische und elektrische Kompatibilität mit den aktuellen Optolink-Adaptern des Herstellers Viessmann.
-1. Mitlesen des Datenverkehrs der Heizung bzw. deren Steuerung (vitotronic) durch möglichen [Snifferbetrieb](https://de.wikipedia.org/wiki/Sniffer). Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
+1. Mitlesen des Datenverkehrs der Heizung bzw. deren Steuerung (Vitotronic) durch möglichen [Snifferbetrieb](https://de.wikipedia.org/wiki/Sniffer). Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden kann - ohne den Datenverkehr zu beeinflussen.
 1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [Vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) zu testen, um Existenz/Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) so nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-betrieb).
 
 ## Aufbau
@@ -117,10 +117,10 @@ Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) z
 | :---: | --- |
 | [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsx)| Vitoconnect-Logdatei im Excel-Format |
 
-Auffällig ist:
+Auffällig sind folgende Umstände:
 1. Das Byte mit der Nutzdatenlänge gibt die Anzahl der Bytes **danach** bis vor Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
-1. Das Byte vor den Adressen hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x=0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von den Bitwerten immer die gleiche.
-1. 
+1. Das Byte vor der Adressangabe hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x = 0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von den Bitwerten immer die gleiche.
+1. Bislang wurden die Datenpunkte/Adressen so dokumentiert, dass eine Datenabfrage an die Heizung **einen** Wert (z.B. eine Temperatur, ein Status) zurückliefert, der allerdings auch mehrere Byte umfassen konnte. Jetzt zeigen die Mitschnitte, dass bei vielen Adressen Datensätze zurückgegeben werden, die eine ganze Reihe von Werten beinhalten können. Letzteres eröffnet den Datenpunkt-Forschern ein ganz neues Betätigungsfeld. Selbst die in der offiziellen Bediensoftware der Fa. Viessmann, ["Vitosoft 300"](https://connectivity.viessmann.com/de/mp_rt/vitosoft.html), enthaltenen XML-Dateien geben keinen vollständigen Aufschluss über unterstützte Heizungsgeräte, Adressen/Datenpunkte und deren Bedeutung. 
 
 
 
