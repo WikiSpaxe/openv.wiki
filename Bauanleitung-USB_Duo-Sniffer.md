@@ -126,9 +126,8 @@ Auffällig sind folgende Umstände:
 
 
 
-
+ToDo:
 Fotos Echtbetrieb
-Erkenntnisse aus Analyse Datenverkehr vitoconnect
-Neuigkeiten im Protokoll
-Vergleich vitoconnect-Sendedaten und vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
+Weitere Erkenntnisse aus Analyse Datenverkehr vitoconnect
+Vergleich Vitoconnect-Sendedaten und Vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
 
