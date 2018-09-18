@@ -21,7 +21,7 @@ Die **Schaltung 3** wurde etwas modifiziert und mit ausführlicher Aufbauanleitu
 [Schaltung 10](Bauanleitung-ESP32---Adafruit-Feather-Huzzah32-&-Proto-Wing) basiert auf dem Adafruit ESP32 und lässt sich mittels [VitoWifi ](https://github.com/bertmelis/VitoWifi)in die Heimautomation integrieren.
 
 
-| ===Vitoconnect=== 
-Mit [Vitoconnect 100](Vitoconnect-100) brachte Viessmann 2016 ein neues Modul auf den Markt, das Daten über die Optolink Schnittstelle ausliesst und via WLAN ins Internet (auf Server von Viessmann) überträgt. Damit wird zusätzlich die Garantie für die Anlage auf 5 Jahre erweitert. Viessmann stellt Apps für die Fernüberwachung und Fernbedienung zur Verfügung. Auch wenn Vitoconnect nicht mit allen (älteren) Steuerungen funktioniert, ist das immerhin ein Bekenntnis des Herstellers, dass die Optolink Schnittstelle nicht nur für Inbetriebnahme und Service taugt. |
+===Vitoconnect=== 
+Mit [Vitoconnect 100](Vitoconnect-100) brachte Viessmann 2016 ein neues Modul auf den Markt, das Daten über die Optolink Schnittstelle ausliesst und via WLAN ins Internet (auf Server von Viessmann) überträgt. Damit wird zusätzlich die Garantie für die Anlage auf 5 Jahre erweitert. Viessmann stellt Apps für die Fernüberwachung und Fernbedienung zur Verfügung. Auch wenn Vitoconnect nicht mit allen (älteren) Steuerungen funktioniert, ist das immerhin ein Bekenntnis des Herstellers, dass die Optolink Schnittstelle nicht nur für Inbetriebnahme und Service taugt.
 |----|
 
