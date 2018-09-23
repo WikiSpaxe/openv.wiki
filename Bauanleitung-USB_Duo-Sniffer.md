@@ -112,7 +112,7 @@ Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) z
 
 | Dateilink | Beschreibung |
 | :---: | --- |
-| [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsx)| Excel-Datei mit VBA-Importprogramm incl. importierter Vitoconnect-Logdateien |
+| [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsm)| Excel-Datei mit VBA-Importprogramm incl. importierter Vitoconnect-Logdateien |
 
 Auffällig sind in Bezug auf die oben genannte Protokollbeschreibung folgende Umstände:
 1. Das Byte mit der Nutzdatenlänge (Excel-Spalte C im Blatt 'Ruhe') gibt die Anzahl der Bytes **danach** bis vor Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
