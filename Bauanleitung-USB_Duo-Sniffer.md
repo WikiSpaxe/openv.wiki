@@ -103,27 +103,24 @@ HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen
 
 Um die Logdatei in ein auswertbares Format zu bringen, verwendet man die unten zum Download bereitstehende Exceldatei. Sie enthält ein kleines VBA-Programm, das die unstrukturierten Daten in der HTerm-Logdatei in einzelne Datensätze separiert. Dabei schreibt es das Ergebnis sowohl in ein Excel-Tabellenblatt, als auch in eine Textdatei. Die Filter-, Sortier- und anderen Auswertungsmöglichkeiten von Excel sollen dazu dienen, den Datenverkehr mit der Heizung genauer zu analysieren. 
 
-Wer (verständlicherweise) eine aus dem Web stammende Exceldatei mit ausführbaren Code nicht unmittelbar starten will, sollte sie zuerst in ein Excel geladen werden, dem die Ausführen von Makros untersagt wurde. Danach kann man sich per `Alt + F11` davon überzeugen, dass der Code nichts anderes macht, als hier beschrieben.
+Wer (verständlicherweise) eine aus dem Web stammende Exceldatei mit ausführbaren Code nicht unmittelbar starten will, sollte sie zuerst in ein Excel laden, dem die Ausführen von Makros untersagt wurde. Danach kann man sich per `Alt + F11` davon überzeugen, dass der Code nichts anderes macht, als hier beschrieben.
 
 ### Datenverkehr der Vitoconnect 100
-Ursprünglich wurde davon ausgegangen, dass der Vitoconnect 100 nur dann Daten mit der Heizung austauscht, wenn es die Bedien-App veranlasst. Dann könnte man parallel zur Vitoconnect über das zweite Modul auf dem Adapter auf die Heizung zugreifen. Die Praxis zeigt aber ständigen Datenverkehr der Vtoconnect mit etwa 2,5 kByte/Minute in Senderichtung zur Heizung und etwa 8 kByte/Minute in Gegenrichtung.
+Ursprünglich wurde davon ausgegangen, dass der Vitoconnect 100 nur dann Daten mit der Heizung austauscht, wenn es die Bedien-App veranlasst. Dann könnte man parallel zur Vitoconnect in deren Pausen über das zweite Modul auf dem Adapter auf die Heizung zugreifen. Die Praxis zeigt aber ständigen Datenverkehr der Vtoconnect mit etwa 2,5 kByte/Minute in Senderichtung zur Heizung und etwa 8 kByte/Minute in Gegenrichtung.
+
 Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) zeigt die Grundzüge des Informationsaustausches mit den Viessmann-Heizungsgeräten über die Optolink-Schnittstelle. Verglichen mit den Daten hier (die mit der Original-Hersteller-Hard- und Software gewonnen wurden), ergeben sich einige neue Erkenntnisse. Als Beispiel soll folgende Logdatei dienen, die im Tabellenblatt 'Ruhe' der Exceldatei enthalten ist.
 
 | Dateilink | Beschreibung |
 | :---: | --- |
-| [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsx)| Vitoconnect-Logdatei im Excel-Format mit VBA-Importprogramm |
+| [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsx)| Excel-Datei mit VBA-Importprogramm incl. importierter Vitoconnect-Logdateien |
 
-Auffällig sind folgende Umstände:
-1. Das Byte mit der Nutzdatenlänge (Excel-Spalte C) gibt die Anzahl der Bytes **danach** bis vor Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
-1. Das Byte vor der Adressangabe (Spalte E) hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x = 0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von den Bitwerten immer die gleiche. Vielleicht haben die Bits gar keine Bedeutung, weil sie ohne Auswirkung sind und einfach im Vitoconnect-Programm nicht sauber auf Null gesetzt werden müssen (z.B. mit Pseudocode: `Byte := Byte AND 0b00011111`).
-1. Bislang wurden die Datenpunkte/Adressen so dokumentiert, dass eine Datenabfrage an die Heizung **einen** Wert (z.B. eine Temperatur, ein Status) zurückliefert, der allerdings auch mehrere Byte umfassen konnte. Jetzt zeigen die Mitschnitte, dass bei vielen Adressen ganze Datensätze zurückgegeben werden, die eine Reihe von Werten beinhalten können. Letzteres eröffnet den Datenpunkt-Forschern ein ganz neues Betätigungsfeld. Selbst die in der offiziellen Bediensoftware der Fa. Viessmann, ["Vitosoft 300"](https://connectivity.viessmann.com/de/mp_rt/vitosoft.html), enthaltenen XML-Dateien geben keinen vollständigen Aufschluss über unterstützte Heizungsgeräte, Adressen/Datenpunkte und deren Bedeutung. Beispielsweise soll laut Vitosoft die Adresse 0x2500 einen Datensatz mit 22 Byte Länge zurückgeben, an dessen Byteposition 1 die aktuelle Betriebsart mit dem Wertevorrat `0=Abschaltbetrieb;1=Reduzierter Betrieb;2=Normalbetrieb;3=Normalbetrieb` des Heizkreises A1M1 stehen soll. In der Loggingsdatei hier steht dieser Wert auf "2" (z. B. Excel-Zeile 196). Die Heizung befindet sich aber im Abschaltbetrieb. Dennoch gibt die App ViCare den korrekten Status der Heizung zurück, also muss es noch einen Datenpunkt für die Betriebsart geben...
+Auffällig sind in Bezug auf die oben genannte Protokollbeschreibung folgende Umstände:
+1. Das Byte mit der Nutzdatenlänge (Excel-Spalte C im Blatt 'Ruhe') gibt die Anzahl der Bytes **danach** bis vor Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
+1. Das Byte vor der Adressangabe (Spalte E ebenfalls Blatt 'Ruhe') hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x = 0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von diesen Bitwerten immer die gleiche. Vielleicht haben die Bits gar keine Bedeutung, weil sie ohne Auswirkung sind und einfach im Vitoconnect-Programm nicht sauber auf Null gesetzt wurden (z.B. mit Pseudocode: `Byte := Byte AND 0b00011111`).
+1. Bislang wurden die Datenpunkte/Adressen so dokumentiert, dass eine Datenabfrage an die Heizung **einen** Wert (z.B. eine Temperatur, ein Status) zurückliefert, der allerdings auch mehrere Byte umfassen konnte. Jetzt zeigen die Mitschnitte, dass bei vielen Adressen ganze Datensätze zurückgegeben werden, die eine Reihe von Werten beinhalten können. Letzteres eröffnet den Datenpunkt-Forschern ein ganz neues Betätigungsfeld. Selbst die in der offiziellen Bediensoftware der Fa. Viessmann, ["Vitosoft 300"](https://connectivity.viessmann.com/de/mp_rt/vitosoft.html), enthaltenen XML-Dateien geben keinen vollständigen Aufschluss über unterstützte Heizungsgeräte, Adressen/Datenpunkte und deren Bedeutung. 
 
-
-
+Rückfragen zum Optolink-Duo-Adapter bitte über [Forum/Issues](https://github.com/openv/openv/issues).
 
 
 ToDo:
 Fotos Echtbetrieb
-Weitere Erkenntnisse aus Analyse Datenverkehr vitoconnect
-Vergleich Vitoconnect-Sendedaten und Vitotrol-Antwortdaten am Beispiel des Umschaltens von Nur-Warmwasserbereitung auf Normalbetrieb.
-
