@@ -21,7 +21,7 @@ Die Adern der Flachbandleitung sollten aus Litzen bestehen (keine Einzeldrähte)
 
 Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter Weise Kupferdrähte mit 1,4 mm Durchmesser (aus gewöhnlicher 1,5mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite der Platine verlötet.
 
-| [![Optolink USB-Duo, teilbestückte Platinen](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://www.godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://www.Godemann.de/test/git/OptolinkDuo_teilbestückt.JPG) | [![ Viessmann Opto1](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://www.Godemann.de/test/git/OptolinkOrigViessmann.JPG)
+| [![Optolink USB-Duo, teilbestückte Platinen](https://github.com/GolterU/openv/blob/master/Optolink_Duo_Platinen.JPG)](https://github.com/GolterU/openv/blob/master/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://github.com/GolterU/openv/blob/master/OptolinkDuo_teilbestückt.JPG)](https://github.com/GolterU/openv/blob/master/OptolinkDuo_teilbestückt.JPG) | [![ Viessmann Opto1](https://github.com/GolterU/openv/blob/master/OptolinkOrigViessmann.JPG)](https://github.com/GolterU/openv/blob/master/OptolinkOrigViessmann.JPG)
 |:---:|:---:|:---:|
 |Teilbestückte Platinen | Platinen, verbunden | Original-Adapter z. Vergleich |
 
