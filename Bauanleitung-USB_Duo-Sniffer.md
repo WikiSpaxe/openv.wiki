@@ -67,7 +67,7 @@ Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit be
 
 
 ## Betriebsvarianten
-Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 entstehen kann. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
+Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden können. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 zu erwarten ist. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
 
 ### Ein Modul in Betrieb
 Es ist sowohl Modul1, als auch Modul2 verwendbar. Wie oben beschrieben, besteht elektrische und mechanische Kompatibilität zu den Viessmann-Original-Adaptern. Verwendet man Modul1, muss Pin 1 und 2 von XS1 verbunden sein (Pin 3 bleibt frei) und der Jumper auf XS2 ist gesteckt. Ist Modul2 das benutzte, spielt die Belegung von XS1 und XS2 keine Rolle.
@@ -75,37 +75,40 @@ Es ist sowohl Modul1, als auch Modul2 verwendbar. Wie oben beschrieben, besteht 
 ### Beide Module in Betrieb - Snifferbetrieb
 Modul2 steuert in allen Fällen ungestört vom Betrieb des anderen Modul die Heizung. Es sendet die vom Steuergerät an seinem USB-Anschluss übergebenen Daten an die Heizung und bekommt die Antwort der Heizung zurückgeliefert, die es wieder über USB dem Steuergerät zurückgibt. Welche Daten dem "Sniffer"-Modul1 an seiner seriellen Seite zur Auswertung übergeben werden, wird mit der Position des 3-poligen Jumper auf XS1 bestimmt. Dabei sind drei verschiedene Varianten einstellbar. 
 
-#### XS1 Pin 1 und 2 verbunden, Pin 3 bleibt frei (Variante a im Stromlaufplan)
+#### XS1 Pin 1 und 2 verbunden, Pin 3 bleibt frei (Variante a im Stromlaufplan/Blockschaltbild)
 Modul1 bekommt die von der Heizung zurückgelieferten Daten zur Analyse. 
 
-#### XS1 Pins 2 und 3 verbunden, Pin 1 bleibt frei (Variante b im Stromlaufplan)
+#### XS1 Pins 2 und 3 verbunden, Pin 1 bleibt frei (Variante b im Stromlaufplan/Blockschaltbild)
 Modul1 bekommt die von Modul2 an die Heizung gesendeten Daten zur Analyse. 
 
-#### XS1 Pin 1, 2 und 3 verbunden  (Variante c im Stromlaufplan)
+#### XS1 Pin 1, 2 und 3 verbunden  (Variante c im Stromlaufplan/Blockschaltbild)
 Modul1 bekommt sowohl die an die Heizung gesendeten Daten, als auch die von der Heizung zurückgelieferten Daten zur Analyse. Das ist deswegen möglich, weil beide Datenströme nie zur gleichen Zeit auftreten.
 
 ## Hinweise zum Betrieb
 
 Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funktionsmuster des Adapters. Zu sehen ist rechts der Viessmann [Vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-(Mini-)PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den bidirektionalen Datenstrom zwischen Vitoconnect und Heizung mitschneidet (Betriebsvariante c). Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.
 
-Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wird über die vorgesehenen Apps **), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
+Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wird über die vorgesehenen Apps *), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
 | Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
 | [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) |
 
-**) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Durchschnittsanwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.3) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
+*) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Durchschnittsanwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.3) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
 
-## Datenauswertungsverfahren
+## Datengewinnung
 Bei oben beschriebener Betriebsweise erfolgt die Auswertung der Vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
 
 HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 15kByte Größe (etwa 10 mal mehr, falls Timestamp aktiv) und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
 
+## Datenauswertung
 Um die Logdatei in ein auswertbares Format zu bringen, verwendet man die unten zum Download bereitstehende Exceldatei. Sie enthält ein kleines VBA-Programm, das die unstrukturierten Daten in der HTerm-Logdatei in einzelne Datensätze separiert. Dabei schreibt es das Ergebnis sowohl in ein Excel-Tabellenblatt, als auch in eine Textdatei. Die Filter-, Sortier- und anderen Auswertungsmöglichkeiten von Excel sollen dazu dienen, den Datenverkehr mit der Heizung genauer zu analysieren. 
 
-Wer (verständlicherweise) eine aus dem Web stammende Exceldatei mit ausführbaren Code nicht unmittelbar starten will, sollte sie zuerst in ein Excel laden, dem die Ausführen von Makros untersagt wurde. Danach kann man per `Alt + F11` den Quelltext ansehen und sich davon überzeugen, dass der Code nichts anderes macht, als hier beschrieben.<br/>
+Wer (verständlicherweise) eine aus dem Web stammende Exceldatei mit ausführbaren Code nicht unmittelbar starten will, sollte sie zuerst in ein Excel laden, dem die Ausführen von Makros untersagt wurde *). Danach kann man per `Alt + F11` den Quelltext ansehen und sich davon überzeugen, dass der Code nichts anderes macht, als hier beschrieben.<br/>
 Das Import-Programm wird als Makro mit der Tastenkombination `Strg + i` aufgerufen. Per üblicher Dateidialoge wählt man zuerst die zu importierende Logdatei aus und bestimmt den Namen der Zieldatei (standardmäßig wird einfach der Text  "_separiert" an den Quelldateinamen angehängt). Gleichzeitig wird ein neues Excel-Tabellenblatt erzeugt und formatiert. Während des Importvorgangs befüllt das Programm die Zieldatei und das neue Tabellenblatt mit den separierten Datensätzen.<br/>
 Die automatisch eingefügten Überschriften bzw. Kommentare im Tabellenblatt sollen bei der Datenanalyse helfen. Hier ist zu beachten, dass es nur bis zur Spalte "n Bytes" eine feste Zuordnung der Überschrift mit den darunter stehenden Daten gibt. Da in einzelnen Datensätzen 0 bis (theoretisch) 255 Datenbytes vorkommen können, gilt die Spaltenüberschrift "ggf. Datenbytes" für keine bis 255 Spalten! Ähnlich bei der Überschrift "Prüfsumme". Diese gilt zwar immer für eine Spalte, aber immer für die letzte mit Daten befüllte!
+
+*) *Alternativ kann die Excel-Datei in Open-Office geöffnet werden. Bekanntlich sind dort Makros im Quelltext sichtbar. Ausführen kann Open-Office VBA-Code aber nicht.*
 
 ### Datenverkehr der Vitoconnect 100
 Ursprünglich wurde davon ausgegangen, dass der Vitoconnect 100 nur dann Daten mit der Heizung austauscht, wenn es die Bedien-App veranlasst. Dann könnte man parallel zur Vitoconnect in deren Pausen über das zweite Modul auf dem Adapter auf die Heizung zugreifen. Die Praxis zeigt aber ständigen Datenverkehr der Vtoconnect mit etwa 2,5 kByte/Minute in Senderichtung zur Heizung und etwa 8 kByte/Minute in Gegenrichtung.
@@ -117,13 +120,14 @@ Die [Protokollbeschreibung](https://github.com/openv/openv/wiki/Protokoll-300) z
 | [![Excel-Datei](https://www.godemann.de/test/git/Excel-Icon_48x48.png)](https://www.godemann.de/test/git/Vitoconnect-Output-public.xlsm)| Excel-Datei mit VBA-Importprogramm incl. importierter Vitoconnect-Logdateien |
 
 Auffällig sind in Bezug auf die oben genannte Protokollbeschreibung folgende Umstände:
-1. Das Byte mit der Nutzdatenlänge (Excel-Spalte B im Blatt 'Ruhe') gibt die Anzahl der Bytes **danach** bis vor Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
-1. Das Byte vor der Adressangabe (Spalte D ebenfalls Blatt 'Ruhe') hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x = 0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von diesen Bitwerten immer die gleiche. Vielleicht haben die Bits gar keine Bedeutung, weil sie ohne Auswirkung sind und einfach im Vitoconnect-Programm nicht sauber auf Null gesetzt wurden (z.B. mit Pseudocode: `Byte := Byte AND 0b00011111`).
+1. Das Byte mit der Nutzdatenlänge (Excel-Spalte B im Blatt 'Ruhe') gibt die Anzahl der Bytes **danach** bis **vor** Prüfbyte an (nicht zwischen Startbyte 0x41 und dem Prüfbyte).
+1. Das Byte vor der Adressangabe (Spalte D, ebenfalls im Blatt 'Ruhe') hat nicht nur den Wertevorrat `0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call`. Es kommen allein bei Lesevorgängen alle Werte `0bxxx00001` mit x = 0 oder 1 vor. Welche Bedeutung die Bits D5 bis D7 haben, bleibt unklar. Wenn sich die Anfrage auf die gleiche Adresse bezieht, ist auch die Antwort der Heizung auf jeden Fall unabhängig von diesen Bitwerten immer die gleiche. Vielleicht haben die Bits gar keine Bedeutung, weil sie ohne Auswirkung sind und einfach im Vitoconnect-Programm nicht sauber auf Null gesetzt wurden (z.B. mit Pseudocode: `Byte := Byte AND 0b00011111`).
 1. Schreibvorgänge werden auf andere Adressen durchgeführt, als die zugehörigen Leseaktionen. <br/>
 Beispiel (siehe Tabellenblatt 'Import2' in obiger Excel-Datei): <br/>
-Die Statusänderung des Heizkreises 1 (A1/M1) von "Nur-Warmwasserbereitung" auf "Heizbetrieb + WW-Bereitung" geschieht durch Senden des Datenbytes `0x02` an die Adresse `0x2323` (Sendevorgang Schreiben s. Zeile 94: `410600422323010291`). Das Lesen des Status erfolgt über die Adresse `0x2500` (Sendevorgang Lesen s. Zeile 174: `4105004125001681`). Einen Lesevorgang auf die Adresse `0x2323` gibt es nicht.
+Die Statusänderung des Heizkreises 1 (A1/M1) von "Nur-Warmwasserbereitung" auf "Heizbetrieb + WW-Bereitung" geschieht durch Senden des Datenbytes `0x02` an die Adresse `0x2323` (Sendevorgang Schreiben s. Zeile 94: `410600422323010291`). Das Lesen des Status erfolgt aber über die Adresse `0x2500` (Sendevorgang Lesen s. Zeile 174: `4105004125001681`). Einen Lesevorgang auf die Adresse `0x2323` gibt es nicht.
 
-1. Bislang wurden die Datenpunkte/Adressen so dokumentiert, dass eine Datenabfrage an die Heizung **einen** Wert (z.B. eine Temperatur, ein Status) zurückliefert, der allerdings auch mehrere Byte umfassen konnte. Jetzt zeigen die Mitschnitte, dass bei vielen Adressen ganze Datensätze zurückgegeben werden, die eine Reihe von Werten beinhalten können. Letzteres eröffnet den Datenpunkt-Forschern ein ganz neues Betätigungsfeld. Selbst die in der offiziellen Bediensoftware der Fa. Viessmann, ["Vitosoft 300"](https://connectivity.viessmann.com/de/mp_rt/vitosoft.html), enthaltenen XML-Dateien geben keinen vollständigen Aufschluss über unterstützte Heizungsgeräte, Adressen/Datenpunkte und deren Bedeutung. 
+1. Bislang wurden die Datenpunkte/Adressen so dokumentiert, dass eine Datenabfrage an die Heizung **einen** Wert (z.B. eine Temperatur, ein Status) zurückliefert, der allerdings auch mehrere Byte umfassen konnte.<br/>
+Jetzt zeigen die Mitschnitte, dass bei vielen Adressen ganze Datensätze zurückgegeben werden, die eine Reihe von Werten beinhalten können. Letzteres eröffnet den Datenpunkt-Forschern ein umfangreiches neues Betätigungsfeld. Selbst die in der offiziellen Bediensoftware der Fa. Viessmann, ["Vitosoft 300"](https://connectivity.viessmann.com/de/mp_rt/vitosoft.html), enthaltenen XML-Dateien geben keinen vollständigen Aufschluss über unterstützte Heizungsgeräte, Adressen/Datenpunkte und deren Bedeutung. 
 
 Rückfragen zum Optolink-Duo-Adapter bitte über [Forum/Issues](https://github.com/openv/openv/issues).
 
