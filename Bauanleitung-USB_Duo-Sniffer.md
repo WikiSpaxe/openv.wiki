@@ -90,7 +90,7 @@ Den Einsatz des Optolink USB-Duo zeigt folgendes Bild, hier noch mit einem Funkt
 
 Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wird über die vorgesehenen Apps *), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
-| Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" | Beispielansicht Heizung mit Schiebeabdeckung und Original Optolink-Adapter |
+| Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" | Beispielansicht Heizung mit Schiebeabdeckung <br/>und Original Optolink-Adapter |
 | :---: | :---: |
 | [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) | [![Beispielfoto Heizung mit Schiebeabdeckung](https://godemann.de/test/git/Optolink_orig_Vitodens200.jpg)](https://godemann.de/test/git/Optolink_orig_Vitodens200.jpg)
 
