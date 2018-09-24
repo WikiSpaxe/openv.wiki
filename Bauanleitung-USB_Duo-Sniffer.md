@@ -92,7 +92,7 @@ Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wir
 
 | Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" | Beispielansicht Heizung mit Schiebeabdeckung <br/>und Original Optolink-Adapter |
 | :---: | :---: |
-| [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) | [![Beispielfoto Heizung mit Schiebeabdeckung](https://godemann.de/test/git/Optolink_orig_Vitodens200a.jpg)](https://godemann.de/test/git/Optolink_orig_Vitodens200a.JPG)
+| [![Testaufbau Adapter USB-Duo/Sniffer](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG)](https://godemann.de/test/git/Optolink_Duo_Mustereinsatz.JPG) | [![Beispielfoto Heizung mit Schiebeabdeckung](https://godemann.de/test/git/Optolink_orig_Vitodens200.JPG)](https://godemann.de/test/git/Optolink_orig_Vitodens200.JPG)
 
 *) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Durchschnittsanwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.3) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
 
