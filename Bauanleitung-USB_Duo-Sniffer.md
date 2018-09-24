@@ -88,7 +88,7 @@ Modul1 bekommt sowohl die an die Heizung gesendeten Daten, als auch die von der 
 
 Den Einsatz des Optolink USB-Duo zeigt das Bild "Testaufbau des Optolink-Adapter" (unten links), hier noch mit einem Funktionsmuster des Adapters. Zu sehen ist darin rechts der Viessmann [Vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (Vitodens 300-W WB3C, Code: CB). Links der Überwachungs-(Mini-)PC, der unter Windows 10 laufend mit Hilfe eines Terminalprogramms ([HTerm](http://www.der-hammer.info/terminal/index.htm)) den bidirektionalen Datenstrom zwischen Vitoconnect und Heizung mitschneidet (Betriebsvariante c). Der Aufbau entspricht dem im Blockschaltbild oben dargestellten Verhältnissen.<br/> Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wird über die vorgesehenen Apps *), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
-Das rechte Foto "Heizung mit Schiebeabdeckung" illustriert die Einsatzmöglichkeit des Optolink-Duo bei Heizungen mit Schiebeabdeckung - hier allerdings ein originaler Viessmann-Optolink-Adapter eingebaut.
+Das rechte Foto "Heizung mit Schiebeabdeckung" illustriert die Einsatzmöglichkeit des Optolink-Duo bei Heizungen mit Schiebeabdeckung - hier ist allerdings ein originaler Viessmann-Optolink-Adapter eingebaut.
 
 | Testaufbau des Optolink-Adapter "USB-Duo/Sniffer" | Beispielansicht Heizung mit Schiebeabdeckung <br/>und Original Optolink-Adapter |
 | :---: | :---: |
