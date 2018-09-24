@@ -15,6 +15,7 @@
 * [openHab Integration](openHab-Integration)
 * [Bauanleitung Hovilink](Hovilink)
 * [Bauanleitung ESP32](Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing)
+* [Bauanleitung USB-Duo/Sniffer](Bauanleitung-USB_Duo-Sniffer) :new:
 
 ### [Protokolle](Protokolle)
 * [GWG](Protokoll-GWG)
