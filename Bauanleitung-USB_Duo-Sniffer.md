@@ -39,7 +39,7 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror2.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie, gespiegelt |
 | [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror(+Bohrhilfe)2.pdf)| Belichtungsfolie, gespiegelt, mit Bohrhilfe wie oben |
 | **Cadsoft-Eagle-Dateien** |
-| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo3.sch)| Stromlaufplan im Cadsoft-XML-Format |
+| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo4.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo2.brd)| Boards im Cadsoft-XML-Format |
 | **Stückliste** |
 | [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM3.csv)| Stückliste im CSV-Format (Text) |
@@ -55,7 +55,7 @@ Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verw
 
 | Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
-| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH3.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH3.pdf) |
+| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH4.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH4.pdf) |
 
 Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V *) bereit, welche die Interface-Bauelemente versorgt. 
 
