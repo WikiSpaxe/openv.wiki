@@ -42,7 +42,7 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo4.sch)| Stromlaufplan im Cadsoft-XML-Format |
 | [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo2.brd)| Boards im Cadsoft-XML-Format |
 | **Stückliste** |
-| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM3.csv)| Stückliste im CSV-Format (Text) |
+| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM4.csv)| Stückliste im CSV-Format (Text) |
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt (bei mit Bohrhilfe zum manuellen Bohren) zu drucken. Anschließend werden die Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
