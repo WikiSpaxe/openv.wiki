@@ -26,15 +26,15 @@ Der Ablauf kann also so aussehen:
 * https://localhost:4430/openhab/rest/items/getTempA HTTP-POST 33.542
 
 ## OpenHAB Integration 
-===Items=== 
+### Items
 In Openhab werden für die einzelnen Temperatur-Werte sog. Items angelegt. Dafür gibt es eine eigene config Datei, in diesem Fall vMon.items:
 
 ```
 
 Number getTempKist "Kessel ist [%.1f °C]" <temperature>
 Number getTempA "Aussen [%.1f °C]" <temperature>
-<span style="line-height: 1.5;">Number getTempWWist "Warmwasser [%.1f °C]" <temperature></span>
-<span style="line-height: 1.5;">Number getBrennerH "Brennertunden [%f] h"</span>
+Number getTempWWist "Warmwasser [%.1f °C]" <temperature>
+Number getBrennerH "Brennertunden [%f] h"
 
 ```
 
