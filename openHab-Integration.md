@@ -1,4 +1,4 @@
-## =Einleitung 
+## Einleitung 
 
 Mit einer Bridge, die regelmäßig Werte beim [vControld](vcontrold) abfragt und dann via [REST](https://de.wikipedia.org/wiki/Representational_State_Transfer) publiziert, lässt sich relativ leicht eine Anbindung der Viesmann Heizung an [openHAB](http://www.openhab.org/) realisieren. OpenHAB ist eine open source Heimautomatisierungs-Software, die eine Vielzahl von Protokollen für verschiedene Hersteller von Schaltern, Smart-TVs, Thermostaten etc. mitbringt. Dabei lassen sich sehr einfach Daten visualisieren und Web-Frontends zum setzen von Parametern generieren. Eine Datenbank Anbindung ermöglicht späteres Auswerten der Daten. OpenHAB bietet ein REST-Interface an, über welches in diesem Fall Daten von vControld über die Bridge gesendet werden. Ein setzen von Parametern ist auch möglich, bisher aber in der Bridge noch nicht implementiert.
 
