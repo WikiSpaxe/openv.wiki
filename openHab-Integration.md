@@ -34,19 +34,19 @@ In Openhab werden für die einzelnen Temperatur-Werte sog. Items angelegt. Dafü
 Number getTempKist "Kessel ist [%.1f °C]" <temperature>
 Number getTempA "Aussen [%.1f °C]" <temperature>
 Number getTempWWist "Warmwasser [%.1f °C]" <temperature>
-Number getBrennerH "Brennertunden [%f] h"
+Number getBrennerH "Brennerstunden [%f] h"
 
 ```
 
-===Sitemap=== 
+### Sitemap
 Mit Hilfe einer Sitemap lässt sich dann die Darstellung definieren. In diesem Fall heizung.sitemap:
 ```
 
 sitemap heizung label="Heizung"
 {
-<span style="line-height: 1.5;"> Frame label="Heizung" </span>
-<span style="line-height: 1.5;"> {</span>
-<span style="line-height: 1.5;"> Text item=getTempKist</span>
+Frame label="Heizung"
+{
+ Text item=getTempKist
  Text item=getTempA
  Text item=getTempWWist
  Text item=getBrennerH
