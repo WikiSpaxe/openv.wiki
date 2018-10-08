@@ -11,6 +11,7 @@ Ablauf:
 ## Abfrage der Messwerte 
 Zuerst muss festgelegt werden, welche Messwerte abgefragt und in der Datenbank gespeichert werden sollen.
 
+```
 ./vclient -h 192.168.1.4:3002 -c commands
 commands:
 getTempA: Ermittle die Aussentemeratur in Grad C
@@ -50,7 +51,7 @@ getHKPTyp: Ermittle Typ der Heizkreispumpe
 getTempRueck: Ermittle die Rueckauftemepratur
 getX4Func: Ermittle Funktion des Eingang X4.1 X4.2
 setX4Func: Setze Funktion des Eingang X4.1 X4.2
-
+```
 <span style="color: #800000;">Anmerkung: get: Testabfrage usw. sind im v-controld.xml nur für GWG Protokoll hinterlegt. Für KW# nicht!</span>
 
 
@@ -144,11 +145,11 @@ RRA:AVERAGE:0.5:12:2400
 
 ```
 
-== == 
 ## Schreiben der Messwerte in die RRDB 
 
 Um die Messwerte in die RRDB zu schreiben, wird die Template Fähigkeit von vclient genutzt.
 Um das Template entsprechend zu definieren, müssen die Variablen richtig gewählt werden
+
 | **Befehl** | **Variable** | **Bemerkung** |
 |----|----|----|
 | getTempA | $1 | Float Wert der Rückgabe |
@@ -208,25 +209,12 @@ Es ist außerdem möglich, bestimmte Werte (hier MIn. und Max.) mit in dem Graph
 Für die Farbauswahl bietet sich das Programm **xcolorsel** an, das im 'Display Format' *8bit truncated rgb*, die Werte im passenden Format anzeigt.
 
 Hier eine Zusammenfassung der Definitionen für einen Graphen:
+
 | **Befehl** | **DS Name (aus rrdtool create)** | **Graph-Befehle** | **Bemerkungen** |
 |----|----|----|----|
-| getTempA | tempA | DEF:tempA=/home/marcus/rrdb/vito.rrd:tempA:AVERAGE
-LINE1:tempA#0000FF:tempA
-VDEF:tempAmax=tempA,MAXIMUM
-VDEF:tempAmin=tempA,MINIMUM
-GPRINT:tempAmin:" Min. %02.1lf Grad C"
-GPRINT:tempAmax:"Max. %02.1lf Grad C" | Es wird eine Definition **tempA** festgelegt, die die Duschschnittswerte des DS-Feldes tempA der DB enthält.
-Diese Werte werden als Linie dargestellt.
-Es wird eine **VDEF** Definition für den min. und max. Wert definiert. Die dort ermittelten Werte werden in der Legende ausgegeben. |
-| gettempWWist | tempWWist | DEF:tempWWist=/home/marcus/rrdb/vito.rrd:tempWWist:AVERAGE
-LINE1:tempWWist#FF00FF:tempWWist
-VDEF:tempWWmax=tempWWist,MAXIMUM
-VDEF:tempWWmin=tempWWist,MINIMUM
-GPRINT:tempWWmin:"Min. %02.1lf Grad C"
-GPRINT:tempWWmax:"Max. %02.1lf Grad C" |   |
-| getBetriebArtM1 | BetriebsArt | DEF:BetriebsArt=/home/marcus/rrdb/vito.rrd:BetriebsArt:AVERAGE
-CDEF:BA=BetriebsArt,10,*
-LINE1:BA#555555:Betriebsart | Die Werte der Betriebsart werden mit dem Faktor 10 multipliziert (**CDEF**). Diese neuen Werte stehen als **BA** zur Verfügung. Die BA Werte werden dann als Linie ausgegeben, in der Legende wird '**Betriebsart**' ausgegeben. |
+| getTempA | tempA | DEF:tempA=/home/marcus/rrdb/vito.rrd:tempA:AVERAGE<br />LINE1:tempA#0000FF:tempA<br />VDEF:tempAmax=tempA,MAXIMUM<br />VDEF:tempAmin=tempA,MINIMUM<br />GPRINT:tempAmin:" Min. %02.1lf Grad C"<br />GPRINT:tempAmax:"Max. %02.1lf Grad C" | Es wird eine Definition **tempA** festgelegt, die die Duschschnittswerte des DS-Feldes tempA der DB enthält.<br />Diese Werte werden als Linie dargestellt.<br />Es wird eine **VDEF** Definition <br />für den min. und max. Wert definiert. Die dort ermittelten Werte werden in der Legende ausgegeben. |
+| gettempWWist | tempWWist | DEF:tempWWist=/home/marcus/rrdb/vito.rrd:tempWWist:AVERAGE<br />LINE1:tempWWist#FF00FF:tempWWist<br />VDEF:tempWWmax=tempWWist,MAXIMUM<br />VDEF:tempWWmin=tempWWist,MINIMUM<br />GPRINT:tempWWmin:"Min. %02.1lf Grad C"<br />GPRINT:tempWWmax:"Max. %02.1lf Grad C" |   |
+| getBetriebArtM1 | BetriebsArt | DEF:BetriebsArt=/home/marcus/rrdb/vito.rrd:BetriebsArt:AVERAGE<br />CDEF:BA=BetriebsArt,10,*<br />LINE1:BA#555555:Betriebsart | Die Werte der Betriebsart werden mit dem Faktor 10 multipliziert (**CDEF**). Diese neuen Werte stehen als **BA** zur Verfügung. Die BA Werte werden dann als Linie ausgegeben, in der Legende wird '**Betriebsart**' ausgegeben. |
 
 
 Mit diesen Informationen kann nun der Graph definiert werden:
