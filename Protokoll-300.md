@@ -36,7 +36,8 @@ Wenn **Daten gelesen** werden:
 * `0x41` Telegramm-Start-Byte
 * `0xXX` Länge der Nutzdaten als Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
 * `0x0X` 0x00 = Anfrage, 0x01 = Antwort, 0x03 = Fehler
-* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call
+* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call<br />
+Bits 7,6,5 können wahlfrei gesetzt werden, sie werden in der Antwort dann ebenfalls gesetzt
 * `0xXX 0xXX` 2 byte Adresse der Daten oder Prozedur
 * `0xXX` Anzahl der Bytes, die in der Antwort erwartet werden
 * `0xXX` Prüfsumme = Summe der Werte ab dem 2. Byte (ohne 0x41)
@@ -45,14 +46,17 @@ Wenn **Daten geschrieben** werden sollen:
 * `0x41` Telegramm-Start-Byte
 * `0xXX` Länge der Nutzdaten (Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
 * `0x0X` 0x00 = Anfrage, 01 = Antwort, 03 = Fehler
-* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 07 = Function Call
+* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 07 = Function Call<br />
+Bits 7,6,5 können wahlfrei gesetzt werden, sie werden in der Antwort dann ebenfalls gesetzt
 * `0xXX 0xXX` 2 Byte Adresse der Daten oder Prozedur
 * `0xXX` Anzahl der Bytes, die in der geschrieben werden sollen
 * `0xXX` ... Inhalt der geschrieben werden soll
 * `0xXX` Prüfsumme = Summe der Werte ab dem 2. Byte (ohne 0x41)
 
 Die Heizungssteuerung **antwortet auf erfolgreiches Schreiben** mit 
- `0x41 LE 0x01 0x02 @@ @@ NM XX` mit LE=Länge der Nutzdaten, @@ @@ = 2 Byte Adresse, NM = Anzahl geschriebener Bytes, XX = Prüfsumme
+ `0x41 LE 0x01 0x02 @@ @@ NM XX` mit LE=Länge der Nutzdaten, @@ @@ = 2 Byte Adresse, NM = Anzahl geschriebener Bytes, XX = Prüfsumme<br />
+Die im Funktionstyp-Byte der Anfrage / 4. Byte gesendeten Bits 7,6,5 sind dann in der Antwort ebenso enthalten.
+Wurde z.B. als Funktionstype WriteData `0x02` gesendet, kommt `0x02` in der Antwort; wurde `0xA2`gesendet, kommt `0xA2` zurück.<sup><a name="fn1text"></a>[1](#fn1)</sup>
  
 
 **Beispiel Aussentemperatur abfragen (Vitotronic 333)**
@@ -75,4 +79,5 @@ Die Heizungssteuerung **antwortet auf erfolgreiches Schreiben** mit
     * 3 = immer Reduziert
     * 4 = immer Normal
 
-
+---- 
+<sup><a name="fn1"></a>[1](#fn1text)</sup> Mutmaßungen über das Verhalten sind in der [Bauanleitung zum USB_Duo-Sniffer](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#datenverkehr-der-vitoconnect-100) und in [VitoConnect 100 mit Raspberry PI als Proxy #425](https://github.com/openv/openv/issues/425#issuecomment-427967186) beschrieben.
