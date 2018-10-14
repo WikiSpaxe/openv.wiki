@@ -18,6 +18,14 @@
 > Es fehlen ganze Softwares (z.B. *U-Boot*) und vor allem auch die Änderungen/Patches und ggf. Toolchains, um die mit dem Produkt verbreiteten Binaries nachvollziehen zu können.Hier muss Viessmann noch nachbessern (angefragt bei Viessmann per E-Mail 2016-12-14), um den Lizenzbestimmungen der eingesetzten Softwares zu entsprechen!
 * [Source Code der Open Source Lizenzen Vitoconnect Version 1.3.1 (ZIP, 202 MB)](https://www.viessmann.de/content/dam/vi-brands/DE/Apps/Vitoconnect/opensource_vitoconnect_v1.3.1.tar/_jcr_content/renditions/original.media_file.download_attachment.file/opensource_vitoconnect_v1.3.1.tar)
 
+## API
+
+Die Kommunikation zwischen VitoConnect und dem Viessmann-Server ist noch nicht bekannt.
+
+Über die Schnittstelle zwischen Apps (Vicare und Vitotrol) und Viessmann-Server gibt es ein paar Erkenntnisse.<br />
+Es handelt sich hierbei um eine SOAP bzw. REST Schnittstelle, für die es in https://github.com/thetrueavatar/Viessmann-Api/ eine PHP-Implementierung zur Abfrage von Werten gibt.<br />
+Details sind in einem Forumbeitrag [Script pour Gestion Chaudière Viessmann connecté](https://www.jeedom.com/forum/viewtopic.php?f=31&t=31567) zu finden.
+
 ## Beurteilung 
   * Bekenntnis zur Tauglichkeit der Optolink-Schnittstelle als Schnittstelle zu Endandwender-Geräten
   * out-of-the-box funktionierendes und für "normale" Endanwender einrichtbares und bedienbares System
