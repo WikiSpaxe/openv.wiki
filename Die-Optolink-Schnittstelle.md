@@ -1,6 +1,6 @@
 Die Kommunikation zwischen der Vitotronic und einem PC oder anderem Gerät findet über die Optolink-Schnittstelle statt.
 
-![Optolink Adapter an einer Heizung](files/optolink_hzg.jpg)
+![Optolink Adapter an einer Heizung](files/optolink_hzg.jpg?320)
 
 Die Vitotronic benutzt dazu ihre Status-LEDs zwischen Manometer und Reset-Knopf.<br />
 Dabei fungiert die linke LED (rot) zusätzlich zur Störungsanzeige als Infrarot-Empfänger, die rechte LED (grün) als Betriebsanzeige und Infrarotsender. Die Vitotronic sendet im Infrarotbereich mit einer Wellenlänge von 880nm, der Empfänger hat sein Empfindlichkeitsmaximum bei 860nm. Letzterer besitzt aber kein Infrarotfilter, weshalb der Empfänger auch auf Umgebungslicht (störend) reagiert.
