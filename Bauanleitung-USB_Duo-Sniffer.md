@@ -8,6 +8,23 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 1. Mitlesen des Datenverkehrs der Heizung bzw. deren Steuerung (Vitotronic) durch möglichen [Snifferbetrieb](https://de.wikipedia.org/wiki/Sniffer). Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden können - ohne den Datenverkehr zu beeinflussen.
 1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [Vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) testen, um Existenz/Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) so nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-betrieb).
 
+## Schaltung
+| Blockschaltbild Optolink-Adapter "USB-Duo/Sniffer" |
+| :---: |
+| [![Blockschaltbild Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_BlockSCH2.JPG)](https://godemann.de/test/git/OptolinkDuo_BlockSCH2.pdf) |
+
+| Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
+| :---: |
+| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH4.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH4.pdf) |
+
+Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V *) bereit, welche die Interface-Bauelemente versorgt. 
+
+Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung verwenden, entsprechen sie auch elektrisch den originalen Optolink-Adaptern.
+
+Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports eines eventuell unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Die Ausgänge TXO liefern genügend Strom, um die IRED ausreichend anzusteuern. Bei den Eingängen RXI geschieht die Entkopplung mit den Dioden D1 und D2.
+
+*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 4,35V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
+
 ## Aufbau
 Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen *"CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter"*. Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54-mm-Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
 
@@ -49,24 +66,6 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zusammen zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Padlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
 Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verwendet die ungespiegelten Belichtungsdateien. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
-
-## Schaltung
-| Blockschaltbild Optolink-Adapter "USB-Duo/Sniffer" |
-| :---: |
-| [![Blockschaltbild Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_BlockSCH2.JPG)](https://godemann.de/test/git/OptolinkDuo_BlockSCH2.pdf) |
-
-| Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
-| :---: |
-| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH4.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH4.pdf) |
-
-Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V *) bereit, welche die Interface-Bauelemente versorgt. 
-
-Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung verwenden, entsprechen sie auch elektrisch den originalen Optolink-Adaptern.
-
-Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports eines eventuell unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Die Ausgänge TXO liefern genügend Strom, um die IRED ausreichend anzusteuern. Bei den Eingängen RXI geschieht die Entkopplung mit den Dioden D1 und D2.
-
-*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung anstelle der 3,3V etwa 4,35V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
-
 
 ## Betriebsvarianten
 Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 zu erwarten ist. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
