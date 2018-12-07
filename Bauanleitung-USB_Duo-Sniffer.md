@@ -97,16 +97,16 @@ Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wir
 *) *Viessmann stellte bis Juni 2018 zwei Apps jeweils für Android und iOS zur Heizungsbedienung bereit. Für den Normal-Anwender "[ViCare](https://www.viessmann.de/de/viessmann-apps/vicare-app.html)" und für den mehr technisch interessierten Kunden die "Vitotrol Plus". Letztere wurde zum großen Bedauern der [Usergemeinde](https://www.viessmann-community.com/) eingestellt und aus den Stores entfernt. Der Hersteller hat versprochen, den zzt. (Version 2.0.3) dürftigen Funktionsumfang der "ViCare" erheblich zu erweitern.*
 
 ### Datengewinnung
-Bei oben beschriebener Betriebsweise erfolgt die Auswertung der Vitoconnect-Daten wie folgt: Ein aktives [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
+Bei oben beschriebener Betriebsweise erfolgt die Auswertung der Vitoconnect-Daten wie folgt: <br>Ein aktives Terminalprogramm [HTerm](http://www.der-hammer.info/terminal/index.htm), das auf dem Windows-PC läuft, loggt die Datenströme - sinnvollerweise in Form von Hexadezimalzahlen. Dabei kann HTerm wahlweise zusätzlich bei jedem empfangenen Byte (sofern sie nicht zu schnell aufeinanderfolgen) eine Zeitmarke in die Logdatei einfügen. 
 
 HTerm ist auf die Übertragungsparameter der Optolink-Schnittstelle einzustellen (Auswahl der seriellen Schnittstelle COMx, Datenrate 4800 bit/s, 8 Datenbit, 2 Stoppbits, Parität gerade) und die Connection zu aktivieren. HTerm schreibt daraufhin alle Daten so mit, wie sie dem Modul1 mit der oben beschriebenen Jumperauswahl zugeführt werden. Hier also die Sende- und Empfangsdaten, die das Modul2 mit der Heizung austauscht. Läuft diese Verbindung  beispielsweise etwa eine Minute, so entsteht eine Logdatei im Textformat von ca. 15kByte Größe (etwa 10 mal mehr, falls Timestamp aktiv) und dem Namen "output_yyyy-MM-dd_hh-mm-ss.log". 
 
 ### Datenauswertung
 Um die Logdatei in ein auswertbares Format zu bringen, verwendet man die unten zum Download bereitstehende Exceldatei. Sie enthält ein kleines VBA-Programm, das die unstrukturierten Daten in der HTerm-Logdatei in einzelne Datensätze separiert. Dabei schreibt es das Ergebnis sowohl in ein Excel-Tabellenblatt, als auch in eine Textdatei. Die Filter-, Sortier- und anderen Auswertungsmöglichkeiten von Excel sollen dazu dienen, den Datenverkehr mit der Heizung genauer zu analysieren. 
 
-Wer (verständlicherweise) eine aus dem Web stammende Exceldatei mit ausführbarem Code nicht unmittelbar starten will, sollte sie zuerst in Excel laden, dem das Ausführen von Makros untersagt wurde *). Danach kann man per `Alt + F11` den Quelltext ansehen und sich davon überzeugen, dass der Code nichts anderes macht, als hier beschrieben.<br/>
+Wer (verständlicherweise) eine aus dem Web stammende Exceldatei mit ausführbarem Code nicht unmittelbar starten will, sollte sie zuerst in ein Excel laden, dem das Ausführen von Makros untersagt wurde *). Danach kann man per `Alt + F11` den Quelltext ansehen und sich davon überzeugen, dass der Code nichts anderes macht, als hier beschrieben.<br/>
 Das Import-Programm wird als Makro mit der Tastenkombination `Strg + i` aufgerufen. Per üblicher Dateidialoge wählt man zuerst die zu importierende Logdatei aus und bestimmt den Namen der Zieldatei (standardmäßig wird einfach der Text  "_separiert" an den Quelldateinamen angehängt). Gleichzeitig wird ein neues Excel-Tabellenblatt erzeugt und formatiert. Während des Importvorgangs befüllt das Programm die Zieldatei und das neue Tabellenblatt mit den separierten Datensätzen.<br/>
-Die automatisch eingefügten Überschriften bzw. Kommentare im Tabellenblatt sollen bei der Datenanalyse helfen. Hier ist zu beachten, dass es nur bis zur Spalte "n Bytes" eine feste Zuordnung der Überschrift mit den darunter stehenden Daten gibt. Da in einzelnen Datensätzen **0** bis (theoretisch) **255** Datenbytes vorkommen können, gilt die Spaltenüberschrift "ggf. Datenbytes" für **keine** bzw. bis zu **255** Spalten! Ähnlich bei der Überschrift "Prüfsumme". Diese gilt zwar immer für eine Spalte, aber immer für die letzte mit Daten befüllte!
+Die automatisch eingefügten Überschriften bzw. Kommentare im Tabellenblatt sollen bei der Datenanalyse helfen. Hier ist zu beachten, dass es nur bis zur Spalte "n Bytes" eine feste Zuordnung der Überschrift mit den darunter stehenden Daten gibt. Da in einzelnen Datensätzen **0** bis zu (theoretisch) **255** Datenbytes vorkommen können, gilt die Spaltenüberschrift "ggf. Datenbytes" für **keine** bzw. bis zu **255** Spalten! Ähnlich bei der Überschrift "Prüfsumme". Diese gilt zwar stets für eine Spalte, aber immer für die letzte mit Daten befüllte!
 
 *) *Alternativ kann die Excel-Datei in [Open-Office](https://www.openoffice.org/de/) geöffnet werden. Bekanntlich sind dort Makros im Quelltext sichtbar. Ausführen kann Open-Office VBA-Code aber nicht.*
 
@@ -131,6 +131,3 @@ Jetzt zeigen die Mitschnitte, dass bei vielen Adressen ganze Datensätze zurück
 
 Rückfragen zum Optolink-Duo-Adapter bitte über [Forum/Issues](https://github.com/openv/openv/issues).
 
-
-ToDo:<br/>
-* Fotos Echtbetrieb
