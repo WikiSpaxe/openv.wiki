@@ -38,10 +38,10 @@ Die Adern der Flachbandleitung sollten aus Litzen bestehen (keine Einzeldrähte)
 
 Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter Weise Kupferdrähte mit 1,4 mm Durchmesser (aus gewöhnlicher 1,5mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite (im Einbauzustand der Heizung abgewandten Seite) der Opto-Platine verlötet.
 
-| [![Optolink USB-Duo, teilbestückte Platinen](https://github.com/GolterU/openv/blob/master/Optolink_Duo_Platinen.JPG)](https://github.com/GolterU/openv/blob/master/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://github.com/GolterU/openv/blob/master/OptolinkDuo_teilbestückt.JPG)](https://github.com/GolterU/openv/blob/master/OptolinkDuo_teilbestückt.JPG)
+| [![Optolink USB-Duo, teilbestückte Platinen](https://godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)
 |:---:|:---:|
 | Teilbestückte Platinen | Platinen, verbunden |
-| [![Optolink USB-Duo, Opto-Teil](https://github.com/GolterU/openv/blob/master/OptolinkDuo_Optoteil.jpg)](https://github.com/GolterU/openv/blob/master/OptolinkDuo_Optoteil.jpg) | [![Viessmann Opto1](https://github.com/GolterU/openv/blob/master/OptolinkOrigViessmann.JPG)](https://github.com/GolterU/openv/blob/master/OptolinkOrigViessmann.JPG)
+| [![Optolink USB-Duo, Opto-Teil](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg)](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg) | [![Viessmann Opto1](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)
 | Opto-Platine, bestückt | Original-Viessmann-Adapter, geöffnet, z. Vergleich |
 
 Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Abdeckung. Die Adapter-Platine hängt einfach an der zugentlasteten Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Heizungsunterseite an den dort befindlichen Rippen befestigen. 
