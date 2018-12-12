@@ -30,7 +30,7 @@ Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module m
 
 Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
 
-Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Leiterplatte (der "Opto-Platine", siehe Fotos unten), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. 
+Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Leiterplatte (der "Opto-Platine", siehe Fotos unten), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. Die Länge des Kabels ist nicht kritisch. Sie kann je nach konkreter Heizungsanlage zwischen 10 cm und 30 cm gewählt werden.
 
 Die Adern der Flachbandleitung sollten aus Litzen bestehen (keine Einzeldrähte). Manche Flachbandleitungen aus alten PCs sind so aufgebaut und lassen sich leicht in drei Adern trennen. Die Leitung wird bei der Montage auf der Adapterplatine zur Zugentlastung durch das vorgesehene Langloch geführt. An der Seite der Opto-Platine drückt man die Einzeladern in die Kammstruktur der Leiterplatte und fixiert das ganze mit Heißkleber.
 
