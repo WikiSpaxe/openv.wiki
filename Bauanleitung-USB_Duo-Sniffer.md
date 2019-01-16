@@ -65,10 +65,6 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | **Stückliste** |
 | [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/V3/OptolinkDuo_BOM.csv)| Stückliste im CSV-Format (Text) |
 
-Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit einem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
-
-Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, muss darauf achten, die jeweils passenden Belichtungsdateien zu verwenden. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
-
 ### Archiv
 
 | Dateilink | Beschreibung |
@@ -76,6 +72,10 @@ Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, muss
 | **ZIP-Datei** | **Zur Dokumentation und Herstellung** |
 | [![Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen des Adapters ohne Steckverbinder |
 
+
+Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit einem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
+
+Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, muss darauf achten, die jeweils passenden Belichtungsdateien zu verwenden. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
 
 ## Betriebsvarianten
 Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 zu erwarten ist. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
