@@ -40,9 +40,9 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 
 | [![Optolink USB-Duo, teilbestückte Platinen](https://godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)
 |:---:|:---:|
-| Teilbestückte Platinen (Version ohne Steckverbinder) | Platinen, verbunden |
+| Teilbestückte Platinen <br>(Version ohne Steckverbinder) | Platinen, verbunden |
 | [![Optolink USB-Duo, Opto-Teil](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg)](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg) | [![Viessmann Opto1](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)
-| Opto-Platine, bestückt | Original-Viessmann-Adapter, geöffnet, z. Vergleich |
+| Opto-Platine, bestückt | Original-Viessmann-Adapter, geöffnet, <br>z. Vergleich |
 
 Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Heizungs-Abdeckung. Die Adapter-Platine hängt einfach an der Flachbandleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Heizungsunterseite an den dort befindlichen Rippen befestigen. 
 
@@ -51,21 +51,21 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | Dateilink | Beschreibung |
 | :---: | --- |
 | **PDF-Dateien** | **Zur Dokumentation** |
-| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/0_OptolinkDuo2.pdf)| Darstellung der Adapterplatinen in verschiedenen Ansichten |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/0_OptolinkDuo_Doc.pdf)| Darstellung der Platinen in verschiedenen Ansichten |
 | **PDF-Dateien** | **Zur Platinenherstellung** |
-| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/Belichtungsfolie2.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie |
-| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/Belichtungsfolie(+Bohrhilfe)2.pdf)| Gleiche Belichtungsfolie mit Bohrhilfe (alle Pad-Löcher haben 0,5 mm Durchmesser) |
-| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror2.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie, gespiegelt |
-| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/BelichtungsfolieMirror(+Bohrhilfe)2.pdf)| Belichtungsfolie, gespiegelt, mit Bohrhilfe wie oben |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/Belichtungsfolie.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/Belichtungsfolie(+Bohrhilfe).pdf)| Gleiche Belichtungsfolie mit Bohrhilfe (alle Pad-Löcher haben 0,5 mm Durchmesser) |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/BelichtungsfolieMirror.pdf)| 1:1-PDF-Ausdruck der Belichtungsfolie, gespiegelt |
+| [![PDF-Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/BelichtungsfolieMirror(+Bohrhilfe).pdf)| Belichtungsfolie, gespiegelt, mit Bohrhilfe wie oben |
 | **Cadsoft-Eagle-Dateien** |
-| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo4.sch)| Stromlaufplan im Cadsoft-XML-Format |
-| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/OptolinkDuo2.brd)| Boards im Cadsoft-XML-Format |
+| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/V3/OptolinkDuo.sch)| Stromlaufplan im Cadsoft-XML-Format |
+| [![Eagle-File-Link](https://www.godemann.de/test/git/eagle-logo_48x38px.png)](https://www.godemann.de/test/git/V3/OptolinkDuo.brd)| Boards im Cadsoft-XML-Format |
 | **Stückliste** |
-| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/OptolinkDuo_BOM5.csv)| Stückliste im CSV-Format (Text) |
+| [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/V3/OptolinkDuo_BOM.csv)| Stückliste im CSV-Format (Text) |
 
-Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zusammen zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Padlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
+Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
-Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, verwendet die ungespiegelten Belichtungsdateien. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
+Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, muss darauf achten, die jeweils passenden Belichtungsdateien zu verwenden. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
 
 ## Betriebsvarianten
 Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 zu erwarten ist. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
@@ -88,6 +88,7 @@ Modul1 bekommt sowohl die an die Heizung gesendeten Daten, als auch die von der 
 ## Hinweise zum Betrieb
 
 Den Einsatz des Optolink-Adapters USB-Duo/Sniffer im Betrieb zeigen die Bilder unten. Darin zu sehen ist jeweils links der Viessmann [Vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100) als Datensender und -empfänger zur Heizung (hier "Vitodens 300-W" WB3C, Code: CB). Der Vitoconnect ist dabei an das Modul2 des Adapters angeschlossen (auf dem Adapter von hier aus gesehen das rechte Modul). Rechts im Bild der Überwachungs-(Mini-)PC, der unter Windows 10 läuft und den bidirektionalen Datenstrom zwischen Vitoconnect und Heizung mitschneidet. Der PC ist an das Modul1 des Adapters angeschlossen und wird in Variante c betrieben.<br/> 
+
 Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wird über die vorgesehenen Apps *), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
 | [![Betrieb des Adapters USB-Duo/Sniffer, Abdeckung offen](https://godemann.de/test/git/OptolinkDuo_EinsatzOffen.JPG)](https://godemann.de/test/git/OptolinkDuo_EinsatzOffen.JPG) | [![Betrieb des Adapters USB-Duo/Sniffer, Abdeckung geschlossen](https://godemann.de/test/git/OptolinkDuo_Einsatz.JPG)](https://godemann.de/test/git/OptolinkDuo_Einsatz.JPG)
