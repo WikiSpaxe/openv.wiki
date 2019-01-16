@@ -34,6 +34,8 @@ Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zu
 
 Die Länge des Kabels ist nicht kritisch. Es kann je nach konkreter Heizungsanlage zwischen 10 cm und 30 cm gewählt werden. Um bei Heizungsgeräten mit Schiebeabdeckung eine einfache Montage des Optolink-Duo/Sniffer zu ermöglichen, ist in der aktuell beschriebenen Version ein Steckverbinder zwischen Adapter- und Opto-Platine vorgesehen. Verwendet man dabei den vorgeschlagenen Typ, ist das 25 cm lange Kabel an der Buchse bereits angecrimpt. Ansonsten empfiehlt sich, Flachbandleitung zu verwenden, die aus Litzen (keine Einzeldrähte) bestehen. Manche Flachbandleitungen aus alten PCs sind so aufgebaut und lassen sich leicht in drei Adern trennen. An der Seite der Opto-Platine drückt man die Einzeladern nach dem Verlöten in die Kammstruktur der Leiterplatte und fixiert das ganze mit etwas Heißkleber.
 
+Im [Archiv](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#archiv) ist eine Variante des Optolink-Duo/Sniffers abrufbar, die zwischen Adapter- und Optolink-Platine ein fest verbundenes Kabel benutzt und damit ohne Steckverbinder auskommt.
+
 [Infrarot-LED VSMY2850RG](http://www.vishay.com/docs/83398/vsmy2850.pdf) und [Phototransistor VEMT2000X01](http://www.vishay.com/docs/81595/vemt2000.pdf) (Links führen zu den Datenblättern, Alternativen siehe [Stromlaufplan](https://godemann.de/test/git/V3/OptolinkDuo_SCH.pdf)) sind Typen der Fa. Vishay mit passendem Emissions- bzw. Empfangsverhalten (Peak bei 850 nm bzw. 860 nm). Sie besitzen beide ein quadratisches Reverse-Gullwing-Gehäuse mit 2,2 mm Kantenlänge. Sie bedecken damit nur etwa ein Drittel der runden Optolink-Öffnungen an der Heizung, weswegen der Zustand von Betriebs- und Störungs-LED dahinter auch bei montierter Opto-Platine erkennbar bleibt. Die kugelförmigen Oberseiten der Bauelemente ragen nicht ganz durch die Leiterplatte hindurch, so dass die Platine glatt an der Heizung anliegen kann. Dazu sind die Gullwing-Anschlüsse passend zu formen. Allerdings beträgt die Gehäusehöhe der Bauelemente insgesamt etwas mehr als der lichte Abstand zwischen Heizung und Klappabdeckung. Trotzdem lässt sich die Abdeckung unter Ausnutzung deren beweglicher Befestigung vollständig schließen. Bei den Heizungsgeräten mit Schiebeabdeckung ist das ohnehin kein Problem. Dort verschwindet die Platine komplett dahinter.
 
 Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter Weise Kupferdrähte mit 1,4 mm Durchmesser (aus gewöhnlicher 1,5 mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite (der Heizung abgewandten Seite im Einbauzustand) der Opto-Platine verlötet.
@@ -42,7 +44,7 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 |:---:|:---:|
 | Teilbestückte Platinen <br>(Version ohne Steckverbinder) | Platinen, verbunden |
 | [![Optolink USB-Duo, Opto-Teil](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg)](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg) | [![Viessmann Opto1](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)
-| Opto-Platine, bestückt | Original-Viessmann-Adapter, geöffnet, <br>z. Vergleich |
+| Opto-Platine, bestückt | Original-Viessmann-Adapter, <br>geöffnet, z. Vergleich |
 
 Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Heizungs-Abdeckung. Die Adapter-Platine hängt einfach an der Verbindungsleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Heizungsunterseite an den dort befindlichen Rippen befestigen. 
 
@@ -63,9 +65,17 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | **Stückliste** |
 | [![CSV-File-Link](https://www.godemann.de/test/git/excel-icon-csv.jpg)](https://www.godemann.de/test/git/V3/OptolinkDuo_BOM.csv)| Stückliste im CSV-Format (Text) |
 
-Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit dem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
+Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit einem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
 Wer Leiterplatten lieber mit dem Toner-Direkt-Transfer-Verfahren herstellt, muss darauf achten, die jeweils passenden Belichtungsdateien zu verwenden. Diese Technik ist ebenfalls in der Elektronik-FAQ beschrieben. Zusätzlich gibt es eine Reihe weiterführende Verweise.
+
+### Archiv
+
+| Dateilink | Beschreibung |
+| :---: | --- |
+| **ZIP-Datei** | **Zur Dokumentation und Herstellung** |
+| [![Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen des Adapters ohne Steckverbinder |
+
 
 ## Betriebsvarianten
 Prinzipiell kann im Adapter „USB-Duo“ das Modul1 allein, Modul2 allein oder beide Module zugleich benutzt werden. Benutzen heißt Anschluss der USB-Seite an ein Steuergerät. Sind beide Module in Betrieb, ist die Steuerung der Heizung durch Modul2 vorgesehen. Modul1 ist in diesem Fall das "Sniffer"-Modul und sendet selbst keine Daten an die Heizung bzw. nur dann, wenn kein Konflikt mit den Sendedaten des Modul2 zu erwarten ist. Kann nicht ausgeschlossen werden, dass Modul1 den Datenverkehr durch unerwünschte Sendungen stört, so entfernt man einfach den Jumper auf XS2.
