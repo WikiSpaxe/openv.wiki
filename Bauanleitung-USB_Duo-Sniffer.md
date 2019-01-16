@@ -2,10 +2,10 @@
 
 Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert werden, die bisherige Veröffentlichungen in dieser Kombination nicht erfüllen:
 
-1. Die optische Schnittstelle soll mechanisch so aufgebaut sein, dass auch bei älteren Heizungsgeräten (~Baujahr 2008) die Abdeckung während des Betriebs möglichst vollständig geschlossen werden kann. Trotzdem müssen die Betriebs- und die Störungs-LED der Heizung erkennbar bleiben.
+1. Die optische Schnittstelle soll mechanisch so aufgebaut sein, dass auch bei älteren Heizungsgeräten (~Baujahr 2008) die Abdeckung während des Betriebs geschlossen werden kann. Trotzdem müssen die Betriebs- und die Störungs-LED der Heizung erkennbar bleiben.
 1. Verwendungsmöglichkeit des Adapters auch bei den neueren Heizungsgeräten mit Schiebeabdeckung.
 1. Mechanische und elektrische Kompatibilität mit den aktuellen Optolink-Adaptern des Herstellers Viessmann.
-1. Mitlesen des Datenverkehrs der Heizung bzw. deren Steuerung (Vitotronic) durch möglichen [Snifferbetrieb](https://de.wikipedia.org/wiki/Sniffer). Das heißt z.B., dass Sende- und Empfangs-Datenströme zwischen mehreren Steuergeräten (hier zwei) und der Heizung auf der seriellen Ebene in Echtzeit mitgelesen werden können - ohne den Datenverkehr zu beeinflussen.
+1. Mitlesen des Datenverkehrs der Heizung bzw. deren Steuerung (Vitotronic) durch möglichen [Snifferbetrieb](https://de.wikipedia.org/wiki/Sniffer). Das heißt, Sende- und/oder Empfangs-Datenströme zwischen Steuergerät und der Heizung können auf der seriellen Ebene in Echtzeit mitgelesen werden - ohne den Datenverkehr zu beeinflussen.
 1. Mit wechselseitigen Schreib-/Lesetests originale Viessmann-Hardware (z.B. [Vitoconnect 100](https://github.com/openv/openv/wiki/Vitoconnect-100)) testen, um Existenz/Korrektheit von Adressen oder Neuerungen im Datenaustausch-Protokoll zu erkennen. Tatsächlich verwendet Viessmann jetzt Telegramm-Bytes, die in der [Protokollbeschreibung 300](https://github.com/openv/openv/wiki/Protokoll-300) so nicht erwähnt werden. Einzelheiten siehe hier unter ["Hinweise zum Betrieb"](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniffer#hinweise-zum-betrieb).
 
 ## Schaltung
@@ -15,7 +15,7 @@ Mit dieser Bauanleitung sollen folgende Eigenschaften eines Adapters realisiert 
 
 | Stromlaufplan Optolink-Adapter "USB-Duo/Sniffer" |
 | :---: |
-| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/OptolinkDuo_SCH5.JPG)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/OptolinkDuo_SCH5.pdf) |
+| ![Stromlaufplan Adapter USB-Duo/Sniffer](https://godemann.de/test/git/V3/OptolinkDuo_SCH.GIF)  [Stromlaufplan als PDF-Datei](https://godemann.de/test/git/V3/OptolinkDuo_SCH.pdf) |
 
 Die Stromversorgung der Gesamtschaltung erfolgt über die 5V-USB-Busspannung einer oder beider CJMCU-Module. Durch deren internen Spannungsregler erzeugt, stehen am Ausgang 3,3V *) bereit, welche die Interface-Bauelemente versorgt. 
 
@@ -28,7 +28,7 @@ Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit be
 ## Aufbau
 Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen *"CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter"*. Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54-mm-Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
 
-Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Mai 2018). 
+Erhältlich sind diese Module auf diversen Handelsplattformen [(Suche)](https://duckduckgo.com/?q=CJMCU+CP2102&ia=web). Es empfiehlt sich der Kauf eines Satzes Module, z.B. fünf Stück für 13€ incl. Versand aus innerhalb der EU (Januar 2019). 
 
 Auf der Adapter-Platine sind zwei solcher Module und die Interface-Elektronik zur Steuerung von Opto-Sender und -Empfänger angeordnet. Fototransistor und IR-Sendediode befinden sich auf einer Extra-Leiterplatte (der "Opto-Platine", siehe Fotos unten), die über eine dreiadrige Flachbandleitung angeschlossen ist und in Form bzw. Abmessungen dem Original-Adapter der Fa. Viessmann entspricht. Die Länge des Kabels ist nicht kritisch. Sie kann je nach konkreter Heizungsanlage zwischen 10 cm und 30 cm gewählt werden.
 
