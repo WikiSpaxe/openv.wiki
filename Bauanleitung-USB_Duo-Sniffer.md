@@ -67,10 +67,9 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 
 ### Archiv
 
-| Dateilink | Beschreibung |
+| Datei-Link | Beschreibung |
 | :---: | --- |
-| **ZIP-Datei** | **Zur Dokumentation und Herstellung** |
-| [![Link](https://www.godemann.de/test/git/Adobe_Document_Cloud_logo_SCREEN_RGB_48px.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen des Adapters ohne Steckverbinder |
+| [![Link](https://www.godemann.de/test/git/Zip-Symbol.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen einer Version des Adapters mit fester Leitung zwischen den Platinen |
 
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit einem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
