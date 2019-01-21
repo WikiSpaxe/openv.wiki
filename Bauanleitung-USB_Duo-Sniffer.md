@@ -40,11 +40,11 @@ Im [Archiv unten](https://github.com/openv/openv/wiki/Bauanleitung-USB_Duo-Sniff
 
 Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter Weise Kupferdrähte mit 1,4 mm Durchmesser (aus gewöhnlicher 1,5 mm² Installationsleitung), die zu einem rechteckigen "U" gebogen wurden. Sie dürfen nicht mehr als 8 mm Eintauchtiefe in das "Viessmann-V" haben und werden schließlich auf der Leiterzugseite (der Heizung abgewandten Seite im Einbauzustand) der Opto-Platine verlötet.
 
-| [![Optolink USB-Duo, teilbestückte Platinen](https://godemann.de/test/git/Optolink_Duo_Platinen.JPG)](https://godemann.de/test/git/Optolink_Duo_Platinen.JPG) | [![Optolink USB-Duo, teilbestückt](https://godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)](https://godemann.de/test/git/OptolinkDuo_teilbestückt.JPG)
+| [![Optolink USB-Duo, bestückte Platinen](https://godemann.de/test/git/V3/Optolink_Duo_Platinen_kpl.JPG)](https://godemann.de/test/git/V3/Optolink_Duo_Platinen_kpl.JPG) | [![Optolink USB-Duo, Optoplatine mit Kabel](https://godemann.de/test/git/V3/Optolink_Duo_Optoplatine.JPG)](https://godemann.de/test/git/V3/Optolink_Duo_Optoplatine.JPG)
 |:---:|:---:|
-| Teilbestückte Platinen <br>(Version ohne Steckverbinder) | Platinen, verbunden |
+| Bestückte Platinen <br>(Version mit Steckverbinder) | Optoplatine mit Kabel |
 | [![Optolink USB-Duo, Opto-Teil](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg)](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg) | [![Viessmann Opto1](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)
-| Opto-Platine, bestückt | Original-Viessmann-Adapter, <br>geöffnet, z. Vergleich |
+| Opto-Platine, bestückt <br>Version ohne Steckverbinder | Original-Viessmann-Adapter, <br>geöffnet, z. Vergleich |
 
 Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Heizungs-Abdeckung. Die Adapter-Platine hängt einfach an der Verbindungsleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Heizungsunterseite an den dort befindlichen Rippen befestigen. 
 
@@ -70,7 +70,6 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 | Datei-Link | Beschreibung |
 | :---: | --- |
 | [![Link](https://www.godemann.de/test/git/Zip-Symbol.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen einer Version des Adapters mit fester Leitung zwischen den Platinen |
-
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit einem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
