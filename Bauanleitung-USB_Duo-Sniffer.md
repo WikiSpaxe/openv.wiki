@@ -44,7 +44,7 @@ Zur Positionierung der Opto-Platine vor dem "Viessmann-V" dienen in bewährter W
 |:---:|:---:|
 | Bestückte Platinen <br>(Version mit Steckverbinder) | Optoplatine mit Kabel |
 | [![Optolink USB-Duo, Opto-Teil](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg)](https://godemann.de/test/git/OptolinkDuo_Optoteil.jpg) | [![Viessmann Opto1](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)](https://godemann.de/test/git/OptolinkOrigViessmann.JPG)
-| Opto-Platine, bestückt <br>Version ohne Steckverbinder | Original-Viessmann-Adapter, <br>geöffnet, z. Vergleich |
+| Opto-Platine, bestückt <br>(Version ohne Steckverbinder) | Original-Viessmann-Adapter, <br>geöffnet, z. Vergleich |
 
 Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet sich die Opto-Platine ohnehin hinter der Heizungs-Abdeckung. Die Adapter-Platine hängt einfach an der Verbindungsleitung. Wer keinen Wert auf Sichtbarkeit der Sende-/Empfangs- und Betriebs-LEDs der CJMCU-Module legt, kann den Adapter an der Heizungsunterseite an den dort befindlichen Rippen befestigen. 
 
@@ -69,7 +69,7 @@ Ein Gehäuse für die Baugruppen ist nicht vorgesehen. Im Dauerbetrieb befindet 
 
 | Datei-Link | Beschreibung |
 | :---: | --- |
-| [![Link](https://www.godemann.de/test/git/Zip-Symbol.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen einer Version des Adapters mit fester Leitung zwischen den Platinen |
+| [![Link](https://www.godemann.de/test/git/Zip-Symbol.png)](https://www.godemann.de/test/git/V3/OptolinkDuoSnifferV2.zip)| Unterlagen einer Version des Adapters mit fester Leitung zwischen den Platinen (ohne Steckverbinder) |
 
 Zur Herstellung der Platinen im Fotolithografie-Verfahren empfiehlt sich mit einem Laserdrucker jeweils eine Belichtungsfolie gespiegelt und ungespiegelt zu drucken. Die Dateien "..mit Bohrhilfe.." stellen die Bohrlöcher nicht in Originalgröße, sondern einheitlich mit 0,5 mm Durchmesser dar. Sie sind zur besseren Bohrerführung beim manuellen Bohren gedacht - wahlweise diese verwenden. Anschließend werden die beide Folien mit der Tonerschichtseite exakt zusammengeklebt. Dadurch erhöht sich die UV-Lichtdichtheit der Leiterzüge und man sieht gleichzeitig, wie genau der Laserdrucker arbeitet. Belichtung von fotolackbeschichtetem Basismaterial, Entwicklung mit 1%-iger Natriumhydroxid-Lösung und Ätzen mit Eisen(III)-chlorid-Lösung wie üblich. Die Hinweise zur Platinenherstellung in der [Elektronik-FAQ](http://dse-faq.elektronik-kompendium.de/dse-faq.htm#F.6) sind zwar alt, aber immer noch hilfreich.
 
@@ -99,7 +99,7 @@ Den Einsatz des Optolink-Adapters USB-Duo/Sniffer im Betrieb zeigen die Bilder u
 
 Beide Steuergeräte sind in das häusliche WLAN eingebunden. Der Vitoconnect wird über die vorgesehenen Apps *), der Mini-PC über eine Remote-Desktopverbindung vom Arbeitszimmer aus bedient.
 
-| [![Betrieb des Adapters USB-Duo/Sniffer, Abdeckung offen](https://godemann.de/test/git/OptolinkDuo_EinsatzOffen.JPG)](https://godemann.de/test/git/OptolinkDuo_EinsatzOffen.JPG) | [![Betrieb des Adapters USB-Duo/Sniffer, Abdeckung geschlossen](https://godemann.de/test/git/OptolinkDuo_Einsatz.JPG)](https://godemann.de/test/git/OptolinkDuo_Einsatz.JPG)
+| [![Betrieb des Adapters USB-Duo/Sniffer, Abdeckung offen](https://godemann.de/test/git/V3/Optolink_Duo_Einsatz1.JPG)](https://godemann.de/test/git/V3/Optolink_Duo_Einsatz1.JPG) | [![Betrieb des Adapters USB-Duo/Sniffer, Abdeckung geschlossen](https://godemann.de/test/git/V3/Optolink_Duo_Einsatz2.JPG)](https://godemann.de/test/git/V3/Optolink_Duo_Einsatz2.JPG)
 | :---: | :---: |
 | Betrieb des Adapters, Abdeckung geöffnet | Betrieb des Adapters, Abdeckung geschlossen<br>Betriebs-LED der Heizung bleibt sichtbar |
 
