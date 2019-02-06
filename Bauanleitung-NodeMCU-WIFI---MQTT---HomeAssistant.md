@@ -6,23 +6,6 @@ Im Nachfolgenden zeige ich euch meinen Aufbau und die Implementierung der Viessm
 
 Um meine Heizung jederzeit überwachen und steuern zu können, suchte ich eine kompakte WLAN-Lösung um dies mit größtenteils vorhandenen Geräten/Komponenten umzusetzen. Die Homeautomatisierungssoftware "HomeAssistant" ein MQTT-Broker (Mosquitto) und der Volkszähler zum Auswerten verschiedener Daten wurden schon im Vorfeld für die Steuerung und Visualisierung diverser Steckdosen / Temperatursensoren auf einer QNAP TS-212(Debian) aufgesetzt und eingerichtet.
 
-# Das Endresultat
- 
-Viessmann-Anlage mit Optolink-Adapter und Steuerung (in der schwarzen Box rechts oben)
- 
-Optolink-Adapter
-
- 
-NodeMCU und Lötplatine versteckt in der „Viessmann-Box“
-
-
- 
-Auswertung Volkszähler
-
-
- 
-HomeAssistant Dashboard „Heizung“
-
 
 # Die Realisierung
 
@@ -200,3 +183,22 @@ Danach werden in derselben Datei die Elemente erzeugt, und dort die MQTT-Topics 
 
 
 ...to be continued...
+
+
+# Das Endresultat
+
+![](https://github.com/Schnup89/OpenV_NodeMCU/blob/master/uebersicht_small.jpg?raw=true)
+Viessmann-Anlage mit Optolink-Adapter und Steuerung (in der schwarzen Box rechts oben)
+***
+![](https://github.com/Schnup89/OpenV_NodeMCU/blob/master/OptoLink-Adapter_small.jpg?raw=true)
+Optolink-Adapter
+***
+![](https://github.com/Schnup89/OpenV_NodeMCU/blob/master/Viessman-Box_small.jpg?raw=true)
+NodeMCU und Lötplatine versteckt in der „Viessmann-Box“
+***
+![](https://github.com/Schnup89/OpenV_NodeMCU/blob/master/volkszaehler.jpg?raw=true)
+Auswertung Volkszähler
+***
+![](https://github.com/Schnup89/OpenV_NodeMCU/blob/master/homeassistant.jpg?raw=true)
+HomeAssistant Dashboard „Heizung“
+***
