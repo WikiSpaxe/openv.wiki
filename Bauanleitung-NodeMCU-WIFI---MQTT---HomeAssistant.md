@@ -4,8 +4,8 @@ Im Nachfolgenden zeige ich euch meinen Aufbau und die Implementierung der Viessm
 
 # Meine Ausgangslage und Zielsetzung
 
-Um meine Heizung jederzeit überwachen und steuern zu können, suchte ich eine kompakte WLAN-Lösung um dies mit größtenteils vorhandenen Geräten/Komponenten umzusetzen. Die Homeautomatisierungssoftware "HomeAssistant" ein MQTT-Broker (Mosquitto) und der Volkszähler zum Auswerten verschiedener Daten wurden schon im Vorfeld für die Steuerung und Visualisierung diverser Steckdosen / Temperatursensoren auf einer QNAP TS-212(Debian) aufgesetzt und eingerichtet.
-
+Um meine Heizung jederzeit überwachen und steuern zu können, suchte ich eine kompakte WLAN-Lösung um dies mit größtenteils vorhandenen Geräten/Komponenten umzusetzen. Die [Homeautomatisierungssoftware "HomeAssistant"](https://www.home-assistant.io/getting-started/) ein [MQTT-Broker (Mosquitto)](https://mosquitto.org/) und der [Volkszähler](https://www.volkszaehler.org/) zum Auswerten verschiedener Daten wurden schon im Vorfeld für die Steuerung und Visualisierung diverser Steckdosen / Temperatursensoren auf einer QNAP TS-212(Debian) aufgesetzt und eingerichtet.
+Ich werde auf die Installation dieser Tools nicht näher eingehen, da dies einfach zu viel für die Anleitung ist.
 
 # Die Realisierung
 
