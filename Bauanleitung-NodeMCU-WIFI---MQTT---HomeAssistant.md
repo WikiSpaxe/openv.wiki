@@ -24,6 +24,7 @@ Als V-Adapter für die LED und den Fototransistor wurde folgende STL aus dem 3D 
 V-Adapter Optolink STL (Downloadlink folgt)
 
 Falls kein 3D-Drucker vorhanden ist gibt es hier im OpenV-Wiki einige Alternativen.
+
 Um den NodeMCU und den Schaltkreis zu schützen habe ich eine entsprechende „Viessmann-Box“ mit dem 3D-Drucker gedruckt.
 
 Viessmann-Box - [TinkerCad-Vorlage](https://www.tinkercad.com/things/fqd3d5Wiqsd)
