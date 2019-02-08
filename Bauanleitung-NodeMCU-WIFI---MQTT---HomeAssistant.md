@@ -181,6 +181,111 @@ Danach werden in derselben Datei die Elemente erzeugt, und dort die MQTT-Topics 
     state_topic: "getbetriebpartym2"
 ```
 
+Wer noch die Temperaturen aus HomeAssistant regeln möchte benötigt noch folgende Anpassungen:
+configuration.yaml:
+```
+input_number:
+  input_wasserspeicher_soll:
+    name: Wasserspeicher Soll
+    min: 45
+    max: 60
+    step: 1
+  input_hk1_soll:
+    name: HK1 Solltemperatur
+    min: 3
+    max: 37
+    step: 1
+  input_hk2_soll:
+    name: HK2 Solltemperatur
+    min: 3
+    max: 37
+    step: 1
+```
+
+automations.yaml
+```
+##### Heizung: Setze Wasser Solltemp
+###
+##
+- alias: setze wassertemp soll input
+  trigger:
+    platform: mqtt
+    topic: 'gettempwwsoll'
+  action:
+    service: input_number.set_value
+    data_template:
+      entity_id: input_number.input_wasserspeicher_soll
+      value: "{{ trigger.payload }}"
+- alias: setze wassertemp soll mqtt
+  trigger:
+    platform: state
+    entity_id: input_number.input_wasserspeicher_soll
+  action:
+    service: mqtt.publish
+    data_template:
+      topic: 'VITOWIFI/setTempWWsoll'
+      retain: true
+      payload: "{{ states('input_number.input_wasserspeicher_soll') | int }}"
+##
+###
+#####
+
+##### Heizung: Setze HK1 Solltemp
+###
+##
+- alias: setze HK1 Temp Soll input
+  trigger:
+    platform: mqtt
+    topic: 'gettempraumnorsollm1'
+  action:
+    service: input_number.set_value
+    data_template:
+      entity_id: input_number.input_hk1_soll
+      #value: "3"
+      value: "{{ trigger.payload }}"
+- alias: setze HK1 Temp Soll mqtt
+  trigger:
+    platform: state
+    entity_id: input_number.input_hk1_soll
+  action:
+    service: mqtt.publish
+    data_template:
+      topic: 'VITOWIFI/setTempRaumNorSollM1'
+      retain: true
+      payload: "{{ states('input_number.input_hk1_soll') | int }}"
+##
+###
+#####
+
+##### Heizung: Setze HK2 Solltemp
+###
+##
+- alias: setze HK2 Temp Soll input
+  trigger:
+    platform: mqtt
+    topic: 'gettempraumnorsollm2'
+  action:
+    service: input_number.set_value
+    data_template:
+      entity_id: input_number.input_hk2_soll
+      value: "{{ trigger.payload }}"
+- alias: setze HK2 Temp Soll mqtt
+  trigger:
+    platform: state
+    entity_id: input_number.input_hk2_soll
+  action:
+    service: mqtt.publish
+    data_template:
+      topic: 'VITOWIFI/setTempRaumNorSollM2'
+      retain: true
+      payload: "{{ states('input_number.input_hk2_soll') | int }}"
+##
+###
+#####
+```
+
+
+
 
 ...to be continued...
 
