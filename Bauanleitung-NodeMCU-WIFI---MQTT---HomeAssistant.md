@@ -27,6 +27,7 @@ Falls kein 3D-Drucker vorhanden ist gibt es hier im OpenV-Wiki einige Alternativ
 Um den NodeMCU und den Schaltkreis zu schützen habe ich eine entsprechende „Viessmann-Box“ mit dem 3D-Drucker gedruckt.
 
 Viessmann-Box - [TinkerCad-Vorlage](https://www.tinkercad.com/things/fqd3d5Wiqsd)
+
 (Meine erstes eigenen 3D-Design, die Wände könnten z.B. etwas schmaler sein :) )
 
 Sieht gut aus, tut seinen Zweck, aber hier könnt ihr natürlich auch eine andere passende Box nutzen, oder gar keine Box verwenden.
