@@ -182,6 +182,7 @@ Danach werden in derselben Datei die Elemente erzeugt, und dort die MQTT-Topics 
 ```
 
 Wer noch die Temperaturen aus HomeAssistant regeln möchte benötigt noch folgende Anpassungen:
+
 configuration.yaml:
 ```
 input_number:
