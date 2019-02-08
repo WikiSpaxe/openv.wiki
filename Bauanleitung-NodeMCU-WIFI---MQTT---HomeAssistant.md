@@ -285,10 +285,57 @@ automations.yaml
 #####
 ```
 
+Ob die Werte korrekt von HomeAssistant ausgelesen werden, könnt ihr im Menü unter dem <> -Symbol überprüfen.
+Dort sollten eure oben definierten Objekte die entsprechenden Werte von der Heizung liefern.
+
+Die Visualisierung habe ich folgendermaßen realisiert:
+
+ui-lovelace.yaml
+```
+- title: Heizung
+    cards:
+      - type: markdown
+        content: HK1 = 1.+2. OG <br> HK2 = EG Fussbodenheizung
+      - type: entities
+        entities:
+          - entity: counter.zaehlergas
+            icon: mdi:gas-station
+          - entity: sensor.erreichbar
+            icon: mdi:access-point-network
+          - entity: sensor.sammelstoerung
+            icon: mdi:alert
+          - entity: light.hk1_partymodus
+            icon: mdi:glass-wine
+          - entity: light.hk2_partymodus
+            icon: mdi:glass-wine
+          - entity: sensor.aussentemperatur
+            icon: mdi:thermometer
+          - entity: sensor.wasserspeicher
+            icon: mdi:water-pump
+          - entity: input_number.input_wasserspeicher_soll
+            icon: mdi:water-pump
+          - entity: input_number.input_hk1_soll
+            icon: mdi:water-pump
+          - entity: input_number.input_hk2_soll
+            icon: mdi:water-pump            
+          - entity: sensor.kesseltemperatur
+            icon: mdi:cup-water
+          - entity: sensor.brennerstatus
+            icon: mdi:fire
+          - entity: sensor.brenner_betriebsstunden 
+            icon: mdi:fire
+          - entity: sensor.hk1_vorlauf
+            icon: mdi:pipe-leak
+          - entity: sensor.hk1_modus
+            icon: mdi:theme-light-dark
+          - entity: sensor.hk2_vorlauf
+            icon: mdi:pipe-leak
+          - entity: sensor.hk2_modus
+            icon: mdi:theme-light-dark
+```
 
 
-
-...to be continued...
+Somit sollten die Daten in HomeAssistant und dem Volkszähler angezeigt werden.
 
 
 # Das Endresultat
