@@ -19,7 +19,7 @@ Nach einem Feinschliff passte der Adapter dann auch - auf Onshape habe ich die D
 
 Als Beispiel habe ich meine Installationshistorie und Konfigurationsdateien gezippt und den Inhalt kurz in der **README.txt** beschrieben.
 
-[Vitodens200-vcontrold-shared rev03.zip](files/Vitodens200-vcontrold-shared-rev03.zip)
+[Vitodens200-vcontrold-shared rev03.zip](https://github.com/openv/openv/files/3084419/Vitodens200-vcontrold-shared.rev03.zip)
 Ab Rev03 funktioniert jetzt auch das Setzen einiger Werte (setTempSollWW, setTempRaumSollTag, ....). Zum Testen kann man diese beiden Befehle in der SSH-Konsole nutzen (ganz wichtig sind die einfachen Anführungszeichen!):
 
 vclient -h localhost -p 3002 -c getTempRaumSollTag
