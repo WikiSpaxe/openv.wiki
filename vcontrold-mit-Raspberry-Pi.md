@@ -24,7 +24,7 @@ Solange es kein fertiges vcontrold image zur Installation gibt, ist es am einfac
 ----
 # Schritt für Schritt Anleitung 
 
-===1. Inbetriebnahme Raspberry Pi=== 
+### 1. Inbetriebnahme Raspberry Pi
 Ich verwende hier Raspbian (De**bian** Wheezy for **Rasp**berry) und zwar direkt das Raspbian Image. Bei Installation von Raspbian via NOOBS reicht eine 4GB Speicherkarte nicht mehr (Dez. 2013).
 <span style="line-height: 1.5;">Aktuelles Raspbian Image herunterladen und mit Win32DiskImager (Windows) oder dd (Linux) auf die SD Karte übertragen</span>
 Vor dem Entfernen der Speicherkarte evtl. /boot/config.txt anpassen <span style="line-height: 1.5;">z.B.</span>
@@ -131,7 +131,7 @@ usb 1-1.3.1: FTDI USB Serial Device converter now attached to ttyUSB0
 
 ```
 
-===4.1 Schnittellenbenennung (optional)=== 
+### 4.1 Schnittellenbenennung (optional)
 Sollten mehrere Adapter am PI hängen (also beispielsweise auch eine oder zwei zum Auslesen des Stromzählers), werden diese beim Reboot nicht zwangsläufig in der gleichen Reihenfolge durchnummeriert. Hierfür ist es wichtig dem Adapter einen eindeutigen Namen zuzuweisen:
 
 Ausfindig machen der ID_SERIAL_SHORT
