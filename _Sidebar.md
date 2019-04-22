@@ -57,7 +57,7 @@
 
 ### [Embedded Linux Systeme](embedded-Linux-Systeme)
 * [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
-  * [Auswertung mittels RRDB](vcontrold-mit-Raspberry-Pi-und-RRDB)
+  * [Auswertung mittels RRDB](vcontrold-mit-Raspberry-Pi-und-RRDB-mit-Steuerung-über-Wettervorhersage)
   * [Auswertung mittels InfluxDB](vcontrold-mit-Raspberry-Pi-und-InfluxDB)
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
