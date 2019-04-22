@@ -473,5 +473,5 @@ Gratulation, du hast es geschafft!
 
 [user:vitoopen](user:vitoopen)
 
-Weiter zur [Auswertung mittels RRDB](vcontrold-mit-Raspberry-Pi-und-RRDB)
+Weiter zur [Auswertung mittels RRDB](vcontrold-mit-Raspberry-Pi-und-RRDB-mit-Steuerung-über-Wettervorhersage)
 Weiter zur [Auswertung mittels InfluxDB](vcontrold-mit-Raspberry-Pi-und-InfluxDB)
