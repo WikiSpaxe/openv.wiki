@@ -1,0 +1,1347 @@
+Adressen aus einem Protokoll eines Viessmann Technikers. Ab Zeilenanfang der Wert V:XXXX oder 0xXXXX ist als adresse zu interpretieren und kann über das KM oder 300 Protokoll ausgelesen werden.
+
+----
+;
+;Schaltzeiten
+;============
+;HK1
+;Mo: 05:00-08:10(Normal)
+;Di: 05:00-08:10(Reduziert)
+;Mi: 05:00-08:10(Reduziert)
+;Do: 05:00-08:10(Reduziert)
+;Fr: 05:00-08:10(Reduziert) 17:00-22:00(Normal)
+;Sa: 05:00-08:10(Normal) 14:00-22:00(Normal)
+;So: 05:00-08:10(Normal) 14:00-22:00(Normal)
+;------------------------------------------------------
+;HK2
+;Mo: 16:00-22:00(Normal)
+;Di: 16:00-22:00(Normal)
+;Mi: 16:00-22:00(Normal)
+;Do: 16:00-22:00(Normal)
+;Fr: 16:00-22:00(Normal)
+;Sa: 06:00-13:50(Normal) 14:00-22:00(Normal)
+;So: 06:00-13:50(Normal) 14:00-22:00(Normal)
+;------------------------------------------------------
+;HK3
+;Mo: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;Di: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;Mi: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;Do: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;Fr: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;Sa: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;So: 06:00-13:00(Normal) 13:00-21:30(Normal)
+;------------------------------------------------------
+;PSP
+;Mo: 06:00-21:00(Normal)
+;Di: 06:00-21:00(Normal)
+;Mi: 06:00-21:00(Normal)
+;Do: 06:00-21:00(Normal)
+;Fr: 06:00-21:00(Normal)
+;Sa: 06:00-21:00(Normal)
+;So: 06:00-21:00(Normal)
+;------------------------------------------------------
+;WW
+;Mo: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;Di: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;Mi: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;Do: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;Fr: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;Sa: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;So: 08:00-12:00(Normal) 18:00-23:00(2. Temperatur)
+;------------------------------------------------------
+;ZP
+;------------------------------------------------------
+;EHeizung
+;Mo: 00:00-24:00(Stufe 3)
+;Di: 00:00-24:00(Stufe 3)
+;Mi: 00:00-24:00(Stufe 3)
+;Do: 00:00-24:00(Stufe 3)
+;Fr: 00:00-24:00(Stufe 3)
+;Sa: 00:00-24:00(Stufe 3)
+;So: 00:00-24:00(Stufe 3)
+;------------------------------------------------------
+;Geräuschreduzierter Betrieb
+;------------------------------------------------------
+;Lüftung
+;Mo: 00:00-24:00(Normal)
+;Di: 00:00-24:00(Normal)
+;Mi: 00:00-24:00(Normal)
+;Do: 00:00-24:00(Normal)
+;Fr: 00:00-24:00(Normal)
+;Sa: 00:00-24:00(Normal)
+;So: 00:00-24:00(Normal)
+;------------------------------------------------------
+;Kühlpuffer
+;Mo: 00:00-24:00(Normal)
+;Di: 00:00-24:00(Normal)
+;Mi: 00:00-24:00(Normal)
+;Do: 00:00-24:00(Normal)
+;Fr: 00:00-24:00(Normal)
+;Sa: 00:00-24:00(Normal)
+;So: 00:00-24:00(Normal)
+;======================================================
+V:9200:03: 28 41 02: Schaltzeiten HK1 - Mo 1
+V:9201:03: 00 00 00: Schaltzeiten HK1 - Mo 2
+V:9202:03: 00 00 00: Schaltzeiten HK1 - Mo 3
+V:9203:03: 00 00 00: Schaltzeiten HK1 - Mo 4
+V:9204:03: 00 00 00: Schaltzeiten HK1 - Mo 5
+V:9205:03: 00 00 00: Schaltzeiten HK1 - Mo 6
+V:9206:03: 00 00 00: Schaltzeiten HK1 - Mo 7
+V:9207:03: 00 00 00: Schaltzeiten HK1 - Mo 8
+V:9208:03: 28 41 01: Schaltzeiten HK1 - Di 1
+V:9209:03: 00 00 00: Schaltzeiten HK1 - Di 2
+V:920A:03: 00 00 00: Schaltzeiten HK1 - Di 3
+V:920B:03: 00 00 00: Schaltzeiten HK1 - Di 4
+V:920C:03: 00 00 00: Schaltzeiten HK1 - Di 5
+V:920D:03: 00 00 00: Schaltzeiten HK1 - Di 6
+V:920E:03: 00 00 00: Schaltzeiten HK1 - Di 7
+V:920F:03: 00 00 00: Schaltzeiten HK1 - Di 8
+V:9210:03: 28 41 01: Schaltzeiten HK1 - Mi 1
+V:9211:03: 00 00 00: Schaltzeiten HK1 - Mi 2
+V:9212:03: 00 00 00: Schaltzeiten HK1 - Mi 3
+V:9213:03: 00 00 00: Schaltzeiten HK1 - Mi 4
+V:9214:03: 00 00 00: Schaltzeiten HK1 - Mi 5
+V:9215:03: 00 00 00: Schaltzeiten HK1 - Mi 6
+V:9216:03: 00 00 00: Schaltzeiten HK1 - Mi 7
+V:9217:03: 00 00 00: Schaltzeiten HK1 - Mi 8
+V:9218:03: 28 41 01: Schaltzeiten HK1 - Do 1
+V:9219:03: 00 00 00: Schaltzeiten HK1 - Do 2
+V:921A:03: 00 00 00: Schaltzeiten HK1 - Do 3
+V:921B:03: 00 00 00: Schaltzeiten HK1 - Do 4
+V:921C:03: 00 00 00: Schaltzeiten HK1 - Do 5
+V:921D:03: 00 00 00: Schaltzeiten HK1 - Do 6
+V:921E:03: 00 00 00: Schaltzeiten HK1 - Do 7
+V:921F:03: 00 00 00: Schaltzeiten HK1 - Do 8
+V:9220:03: 28 41 01: Schaltzeiten HK1 - Fr 1
+V:9221:03: 88 B0 02: Schaltzeiten HK1 - Fr 2
+V:9222:03: 00 00 00: Schaltzeiten HK1 - Fr 3
+V:9223:03: 00 00 00: Schaltzeiten HK1 - Fr 4
+V:9224:03: 00 00 00: Schaltzeiten HK1 - Fr 5
+V:9225:03: 00 00 00: Schaltzeiten HK1 - Fr 6
+V:9226:03: 00 00 00: Schaltzeiten HK1 - Fr 7
+V:9227:03: 00 00 00: Schaltzeiten HK1 - Fr 8
+V:9228:03: 28 41 02: Schaltzeiten HK1 - Sa 1
+V:9229:03: 70 B0 02: Schaltzeiten HK1 - Sa 2
+V:922A:03: 00 00 00: Schaltzeiten HK1 - Sa 3
+V:922B:03: 00 00 00: Schaltzeiten HK1 - Sa 4
+V:922C:03: 00 00 00: Schaltzeiten HK1 - Sa 5
+V:922D:03: 00 00 00: Schaltzeiten HK1 - Sa 6
+V:922E:03: 00 00 00: Schaltzeiten HK1 - Sa 7
+V:922F:03: 00 00 00: Schaltzeiten HK1 - Sa 8
+V:9230:03: 28 41 02: Schaltzeiten HK1 - So 1
+V:9231:03: 70 B0 02: Schaltzeiten HK1 - So 2
+V:9232:03: 00 00 00: Schaltzeiten HK1 - So 3
+V:9233:03: 00 00 00: Schaltzeiten HK1 - So 4
+V:9234:03: 00 00 00: Schaltzeiten HK1 - So 5
+V:9235:03: 00 00 00: Schaltzeiten HK1 - So 6
+V:9236:03: 00 00 00: Schaltzeiten HK1 - So 7
+V:9237:03: 00 00 00: Schaltzeiten HK1 - So 8
+;------------------------------------------------------
+V:9238:03: 00 00 02: Schaltzeiten HK2 - Mo 1
+V:9239:03: 80 B0 02: Schaltzeiten HK2 - Mo 2
+V:923A:03: 00 00 00: Schaltzeiten HK2 - Mo 3
+V:923B:03: 00 00 00: Schaltzeiten HK2 - Mo 4
+V:923C:03: 00 00 00: Schaltzeiten HK2 - Mo 5
+V:923D:03: 00 00 00: Schaltzeiten HK2 - Mo 6
+V:923E:03: 00 00 00: Schaltzeiten HK2 - Mo 7
+V:923F:03: 00 00 00: Schaltzeiten HK2 - Mo 8
+V:9240:03: 00 00 02: Schaltzeiten HK2 - Di 1
+V:9241:03: 80 B0 02: Schaltzeiten HK2 - Di 2
+V:9242:03: 00 00 00: Schaltzeiten HK2 - Di 3
+V:9243:03: 00 00 00: Schaltzeiten HK2 - Di 4
+V:9244:03: 00 00 00: Schaltzeiten HK2 - Di 5
+V:9245:03: 00 00 00: Schaltzeiten HK2 - Di 6
+V:9246:03: 00 00 00: Schaltzeiten HK2 - Di 7
+V:9247:03: 00 00 00: Schaltzeiten HK2 - Di 8
+V:9248:03: 00 00 02: Schaltzeiten HK2 - Mi 1
+V:9249:03: 80 B0 02: Schaltzeiten HK2 - Mi 2
+V:924A:03: 00 00 00: Schaltzeiten HK2 - Mi 3
+V:924B:03: 00 00 00: Schaltzeiten HK2 - Mi 4
+V:924C:03: 00 00 00: Schaltzeiten HK2 - Mi 5
+V:924D:03: 00 00 00: Schaltzeiten HK2 - Mi 6
+V:924E:03: 00 00 00: Schaltzeiten HK2 - Mi 7
+V:924F:03: 00 00 00: Schaltzeiten HK2 - Mi 8
+V:9250:03: 00 00 02: Schaltzeiten HK2 - Do 1
+V:9251:03: 80 B0 02: Schaltzeiten HK2 - Do 2
+V:9252:03: 00 00 00: Schaltzeiten HK2 - Do 3
+V:9253:03: 00 00 00: Schaltzeiten HK2 - Do 4
+V:9254:03: 00 00 00: Schaltzeiten HK2 - Do 5
+V:9255:03: 00 00 00: Schaltzeiten HK2 - Do 6
+V:9256:03: 00 00 00: Schaltzeiten HK2 - Do 7
+V:9257:03: 00 00 00: Schaltzeiten HK2 - Do 8
+V:9258:03: 00 00 02: Schaltzeiten HK2 - Fr 1
+V:9259:03: 80 B0 02: Schaltzeiten HK2 - Fr 2
+V:925A:03: 00 00 00: Schaltzeiten HK2 - Fr 3
+V:925B:03: 00 00 00: Schaltzeiten HK2 - Fr 4
+V:925C:03: 00 00 00: Schaltzeiten HK2 - Fr 5
+V:925D:03: 00 00 00: Schaltzeiten HK2 - Fr 6
+V:925E:03: 00 00 00: Schaltzeiten HK2 - Fr 7
+V:925F:03: 00 00 00: Schaltzeiten HK2 - Fr 8
+V:9260:03: 30 6D 02: Schaltzeiten HK2 - Sa 1
+V:9261:03: 70 B0 02: Schaltzeiten HK2 - Sa 2
+V:9262:03: 00 00 00: Schaltzeiten HK2 - Sa 3
+V:9263:03: 00 00 00: Schaltzeiten HK2 - Sa 4
+V:9264:03: 00 00 00: Schaltzeiten HK2 - Sa 5
+V:9265:03: 00 00 00: Schaltzeiten HK2 - Sa 6
+V:9266:03: 00 00 00: Schaltzeiten HK2 - Sa 7
+V:9267:03: 00 00 00: Schaltzeiten HK2 - Sa 8
+V:9268:03: 30 6D 02: Schaltzeiten HK2 - So 1
+V:9269:03: 70 B0 02: Schaltzeiten HK2 - So 2
+V:926A:03: 00 00 00: Schaltzeiten HK2 - So 3
+V:926B:03: 00 00 00: Schaltzeiten HK2 - So 4
+V:926C:03: 00 00 00: Schaltzeiten HK2 - So 5
+V:926D:03: 00 00 00: Schaltzeiten HK2 - So 6
+V:926E:03: 00 00 00: Schaltzeiten HK2 - So 7
+V:926F:03: 00 00 00: Schaltzeiten HK2 - So 8
+;------------------------------------------------------
+V:9270:03: 30 68 02: Schaltzeiten HK3 - Mo 1
+V:9271:03: 68 AB 02: Schaltzeiten HK3 - Mo 2
+V:9272:03: 00 00 00: Schaltzeiten HK3 - Mo 3
+V:9273:03: 00 00 00: Schaltzeiten HK3 - Mo 4
+V:9274:03: 00 00 00: Schaltzeiten HK3 - Mo 5
+V:9275:03: 00 00 00: Schaltzeiten HK3 - Mo 6
+V:9276:03: 00 00 00: Schaltzeiten HK3 - Mo 7
+V:9277:03: 00 00 00: Schaltzeiten HK3 - Mo 8
+V:9278:03: 30 68 02: Schaltzeiten HK3 - Di 1
+V:9279:03: 68 AB 02: Schaltzeiten HK3 - Di 2
+V:927A:03: 00 00 00: Schaltzeiten HK3 - Di 3
+V:927B:03: 00 00 00: Schaltzeiten HK3 - Di 4
+V:927C:03: 00 00 00: Schaltzeiten HK3 - Di 5
+V:927D:03: 00 00 00: Schaltzeiten HK3 - Di 6
+V:927E:03: 00 00 00: Schaltzeiten HK3 - Di 7
+V:927F:03: 00 00 00: Schaltzeiten HK3 - Di 8
+V:9280:03: 30 68 02: Schaltzeiten HK3 - Mi 1
+V:9281:03: 68 AB 02: Schaltzeiten HK3 - Mi 2
+V:9282:03: 00 00 00: Schaltzeiten HK3 - Mi 3
+V:9283:03: 00 00 00: Schaltzeiten HK3 - Mi 4
+V:9284:03: 00 00 00: Schaltzeiten HK3 - Mi 5
+V:9285:03: 00 00 00: Schaltzeiten HK3 - Mi 6
+V:9286:03: 00 00 00: Schaltzeiten HK3 - Mi 7
+V:9287:03: 00 00 00: Schaltzeiten HK3 - Mi 8
+V:9288:03: 30 68 02: Schaltzeiten HK3 - Do 1
+V:9289:03: 68 AB 02: Schaltzeiten HK3 - Do 2
+V:928A:03: 00 00 00: Schaltzeiten HK3 - Do 3
+V:928B:03: 00 00 00: Schaltzeiten HK3 - Do 4
+V:928C:03: 00 00 00: Schaltzeiten HK3 - Do 5
+V:928D:03: 00 00 00: Schaltzeiten HK3 - Do 6
+V:928E:03: 00 00 00: Schaltzeiten HK3 - Do 7
+V:928F:03: 00 00 00: Schaltzeiten HK3 - Do 8
+V:9290:03: 30 68 02: Schaltzeiten HK3 - Fr 1
+V:9291:03: 68 AB 02: Schaltzeiten HK3 - Fr 2
+V:9292:03: 00 00 00: Schaltzeiten HK3 - Fr 3
+V:9293:03: 00 00 00: Schaltzeiten HK3 - Fr 4
+V:9294:03: 00 00 00: Schaltzeiten HK3 - Fr 5
+V:9295:03: 00 00 00: Schaltzeiten HK3 - Fr 6
+V:9296:03: 00 00 00: Schaltzeiten HK3 - Fr 7
+V:9297:03: 00 00 00: Schaltzeiten HK3 - Fr 8
+V:9298:03: 30 68 02: Schaltzeiten HK3 - Sa 1
+V:9299:03: 68 AB 02: Schaltzeiten HK3 - Sa 2
+V:929A:03: 00 00 00: Schaltzeiten HK3 - Sa 3
+V:929B:03: 00 00 00: Schaltzeiten HK3 - Sa 4
+V:929C:03: 00 00 00: Schaltzeiten HK3 - Sa 5
+V:929D:03: 00 00 00: Schaltzeiten HK3 - Sa 6
+V:929E:03: 00 00 00: Schaltzeiten HK3 - Sa 7
+V:929F:03: 00 00 00: Schaltzeiten HK3 - Sa 8
+V:92A0:03: 30 68 02: Schaltzeiten HK3 - So 1
+V:92A1:03: 68 AB 02: Schaltzeiten HK3 - So 2
+V:92A2:03: 00 00 00: Schaltzeiten HK3 - So 3
+V:92A3:03: 00 00 00: Schaltzeiten HK3 - So 4
+V:92A4:03: 00 00 00: Schaltzeiten HK3 - So 5
+V:92A5:03: 00 00 00: Schaltzeiten HK3 - So 6
+V:92A6:03: 00 00 00: Schaltzeiten HK3 - So 7
+V:92A7:03: 00 00 00: Schaltzeiten HK3 - So 8
+;------------------------------------------------------
+V:92A8:03: 30 A8 02: Schaltzeiten PSP - Mo 1
+V:92A9:03: 00 00 00: Schaltzeiten PSP - Mo 2
+V:92AA:03: 00 00 00: Schaltzeiten PSP - Mo 3
+V:92AB:03: 00 00 00: Schaltzeiten PSP - Mo 4
+V:92AC:03: 00 00 00: Schaltzeiten PSP - Mo 5
+V:92AD:03: 00 00 00: Schaltzeiten PSP - Mo 6
+V:92AE:03: 00 00 00: Schaltzeiten PSP - Mo 7
+V:92AF:03: 00 00 00: Schaltzeiten PSP - Mo 8
+V:92B0:03: 30 A8 02: Schaltzeiten PSP - Di 1
+V:92B1:03: 00 00 00: Schaltzeiten PSP - Di 2
+V:92B2:03: 00 00 00: Schaltzeiten PSP - Di 3
+V:92B3:03: 00 00 00: Schaltzeiten PSP - Di 4
+V:92B4:03: 00 00 00: Schaltzeiten PSP - Di 5
+V:92B5:03: 00 00 00: Schaltzeiten PSP - Di 6
+V:92B6:03: 00 00 00: Schaltzeiten PSP - Di 7
+V:92B7:03: 00 00 00: Schaltzeiten PSP - Di 8
+V:92B8:03: 30 A8 02: Schaltzeiten PSP - Mi 1
+V:92B9:03: 00 00 00: Schaltzeiten PSP - Mi 2
+V:92BA:03: 00 00 00: Schaltzeiten PSP - Mi 3
+V:92BB:03: 00 00 00: Schaltzeiten PSP - Mi 4
+V:92BC:03: 00 00 00: Schaltzeiten PSP - Mi 5
+V:92BD:03: 00 00 00: Schaltzeiten PSP - Mi 6
+V:92BE:03: 00 00 00: Schaltzeiten PSP - Mi 7
+V:92BF:03: 00 00 00: Schaltzeiten PSP - Mi 8
+V:92C0:03: 30 A8 02: Schaltzeiten PSP - Do 1
+V:92C1:03: 00 00 00: Schaltzeiten PSP - Do 2
+V:92C2:03: 00 00 00: Schaltzeiten PSP - Do 3
+V:92C3:03: 00 00 00: Schaltzeiten PSP - Do 4
+V:92C4:03: 00 00 00: Schaltzeiten PSP - Do 5
+V:92C5:03: 00 00 00: Schaltzeiten PSP - Do 6
+V:92C6:03: 00 00 00: Schaltzeiten PSP - Do 7
+V:92C7:03: 00 00 00: Schaltzeiten PSP - Do 8
+V:92C8:03: 30 A8 02: Schaltzeiten PSP - Fr 1
+V:92C9:03: 00 00 00: Schaltzeiten PSP - Fr 2
+V:92CA:03: 00 00 00: Schaltzeiten PSP - Fr 3
+V:92CB:03: 00 00 00: Schaltzeiten PSP - Fr 4
+V:92CC:03: 00 00 00: Schaltzeiten PSP - Fr 5
+V:92CD:03: 00 00 00: Schaltzeiten PSP - Fr 6
+V:92CE:03: 00 00 00: Schaltzeiten PSP - Fr 7
+V:92CF:03: 00 00 00: Schaltzeiten PSP - Fr 8
+V:92D0:03: 30 A8 02: Schaltzeiten PSP - Sa 1
+V:92D1:03: 00 00 00: Schaltzeiten PSP - Sa 2
+V:92D2:03: 00 00 00: Schaltzeiten PSP - Sa 3
+V:92D3:03: 00 00 00: Schaltzeiten PSP - Sa 4
+V:92D4:03: 00 00 00: Schaltzeiten PSP - Sa 5
+V:92D5:03: 00 00 00: Schaltzeiten PSP - Sa 6
+V:92D6:03: 00 00 00: Schaltzeiten PSP - Sa 7
+V:92D7:03: 00 00 00: Schaltzeiten PSP - Sa 8
+V:92D8:03: 30 A8 02: Schaltzeiten PSP - So 1
+V:92D9:03: 00 00 00: Schaltzeiten PSP - So 2
+V:92DA:03: 00 00 00: Schaltzeiten PSP - So 3
+V:92DB:03: 00 00 00: Schaltzeiten PSP - So 4
+V:92DC:03: 00 00 00: Schaltzeiten PSP - So 5
+V:92DD:03: 00 00 00: Schaltzeiten PSP - So 6
+V:92DE:03: 00 00 00: Schaltzeiten PSP - So 7
+V:92DF:03: 00 00 00: Schaltzeiten PSP - So 8
+;------------------------------------------------------
+V:92E0:03: 40 60 02: Schaltzeiten WW - Mo 1
+V:92E1:03: 90 B8 03: Schaltzeiten WW - Mo 2
+V:92E2:03: 00 00 00: Schaltzeiten WW - Mo 3
+V:92E3:03: 00 00 00: Schaltzeiten WW - Mo 4
+V:92E4:03: 00 00 00: Schaltzeiten WW - Mo 5
+V:92E5:03: 00 00 00: Schaltzeiten WW - Mo 6
+V:92E6:03: 00 00 00: Schaltzeiten WW - Mo 7
+V:92E7:03: 00 00 00: Schaltzeiten WW - Mo 8
+V:92E8:03: 40 60 02: Schaltzeiten WW - Di 1
+V:92E9:03: 90 B8 03: Schaltzeiten WW - Di 2
+V:92EA:03: 00 00 00: Schaltzeiten WW - Di 3
+V:92EB:03: 00 00 00: Schaltzeiten WW - Di 4
+V:92EC:03: 00 00 00: Schaltzeiten WW - Di 5
+V:92ED:03: 00 00 00: Schaltzeiten WW - Di 6
+V:92EE:03: 00 00 00: Schaltzeiten WW - Di 7
+V:92EF:03: 00 00 00: Schaltzeiten WW - Di 8
+V:92F0:03: 40 60 02: Schaltzeiten WW - Mi 1
+V:92F1:03: 90 B8 03: Schaltzeiten WW - Mi 2
+V:92F2:03: 00 00 00: Schaltzeiten WW - Mi 3
+V:92F3:03: 00 00 00: Schaltzeiten WW - Mi 4
+V:92F4:03: 00 00 00: Schaltzeiten WW - Mi 5
+V:92F5:03: 00 00 00: Schaltzeiten WW - Mi 6
+V:92F6:03: 00 00 00: Schaltzeiten WW - Mi 7
+V:92F7:03: 00 00 00: Schaltzeiten WW - Mi 8
+V:92F8:03: 40 60 02: Schaltzeiten WW - Do 1
+V:92F9:03: 90 B8 03: Schaltzeiten WW - Do 2
+V:92FA:03: 00 00 00: Schaltzeiten WW - Do 3
+V:92FB:03: 00 00 00: Schaltzeiten WW - Do 4
+V:92FC:03: 00 00 00: Schaltzeiten WW - Do 5
+V:92FD:03: 00 00 00: Schaltzeiten WW - Do 6
+V:92FE:03: 00 00 00: Schaltzeiten WW - Do 7
+V:92FF:03: 00 00 00: Schaltzeiten WW - Do 8
+V:9300:03: 40 60 02: Schaltzeiten WW - Fr 1
+V:9301:03: 90 B8 03: Schaltzeiten WW - Fr 2
+V:9302:03: 00 00 00: Schaltzeiten WW - Fr 3
+V:9303:03: 00 00 00: Schaltzeiten WW - Fr 4
+V:9304:03: 00 00 00: Schaltzeiten WW - Fr 5
+V:9305:03: 00 00 00: Schaltzeiten WW - Fr 6
+V:9306:03: 00 00 00: Schaltzeiten WW - Fr 7
+V:9307:03: 00 00 00: Schaltzeiten WW - Fr 8
+V:9308:03: 40 60 02: Schaltzeiten WW - Sa 1
+V:9309:03: 90 B8 03: Schaltzeiten WW - Sa 2
+V:930A:03: 00 00 00: Schaltzeiten WW - Sa 3
+V:930B:03: 00 00 00: Schaltzeiten WW - Sa 4
+V:930C:03: 00 00 00: Schaltzeiten WW - Sa 5
+V:930D:03: 00 00 00: Schaltzeiten WW - Sa 6
+V:930E:03: 00 00 00: Schaltzeiten WW - Sa 7
+V:930F:03: 00 00 00: Schaltzeiten WW - Sa 8
+V:9310:03: 40 60 02: Schaltzeiten WW - So 1
+V:9311:03: 90 B8 03: Schaltzeiten WW - So 2
+V:9312:03: 00 00 00: Schaltzeiten WW - So 3
+V:9313:03: 00 00 00: Schaltzeiten WW - So 4
+V:9314:03: 00 00 00: Schaltzeiten WW - So 5
+V:9315:03: 00 00 00: Schaltzeiten WW - So 6
+V:9316:03: 00 00 00: Schaltzeiten WW - So 7
+V:9317:03: 00 00 00: Schaltzeiten WW - So 8
+;------------------------------------------------------
+V:9318:03: 00 00 02: Schaltzeiten ZP - Mo 1
+V:9319:03: 00 00 00: Schaltzeiten ZP - Mo 2
+V:931A:03: 00 00 00: Schaltzeiten ZP - Mo 3
+V:931B:03: 00 00 00: Schaltzeiten ZP - Mo 4
+V:931C:03: 00 00 00: Schaltzeiten ZP - Mo 5
+V:931D:03: 00 00 00: Schaltzeiten ZP - Mo 6
+V:931E:03: 00 00 00: Schaltzeiten ZP - Mo 7
+V:931F:03: 00 00 00: Schaltzeiten ZP - Mo 8
+V:9320:03: 00 00 02: Schaltzeiten ZP - Di 1
+V:9321:03: 00 00 00: Schaltzeiten ZP - Di 2
+V:9322:03: 00 00 00: Schaltzeiten ZP - Di 3
+V:9323:03: 00 00 00: Schaltzeiten ZP - Di 4
+V:9324:03: 00 00 00: Schaltzeiten ZP - Di 5
+V:9325:03: 00 00 00: Schaltzeiten ZP - Di 6
+V:9326:03: 00 00 00: Schaltzeiten ZP - Di 7
+V:9327:03: 00 00 00: Schaltzeiten ZP - Di 8
+V:9328:03: 00 00 02: Schaltzeiten ZP - Mi 1
+V:9329:03: 00 00 00: Schaltzeiten ZP - Mi 2
+V:932A:03: 00 00 00: Schaltzeiten ZP - Mi 3
+V:932B:03: 00 00 00: Schaltzeiten ZP - Mi 4
+V:932C:03: 00 00 00: Schaltzeiten ZP - Mi 5
+V:932D:03: 00 00 00: Schaltzeiten ZP - Mi 6
+V:932E:03: 00 00 00: Schaltzeiten ZP - Mi 7
+V:932F:03: 00 00 00: Schaltzeiten ZP - Mi 8
+V:9330:03: 00 00 02: Schaltzeiten ZP - Do 1
+V:9331:03: 00 00 00: Schaltzeiten ZP - Do 2
+V:9332:03: 00 00 00: Schaltzeiten ZP - Do 3
+V:9333:03: 00 00 00: Schaltzeiten ZP - Do 4
+V:9334:03: 00 00 00: Schaltzeiten ZP - Do 5
+V:9335:03: 00 00 00: Schaltzeiten ZP - Do 6
+V:9336:03: 00 00 00: Schaltzeiten ZP - Do 7
+V:9337:03: 00 00 00: Schaltzeiten ZP - Do 8
+V:9338:03: 00 00 02: Schaltzeiten ZP - Fr 1
+V:9339:03: 00 00 00: Schaltzeiten ZP - Fr 2
+V:933A:03: 00 00 00: Schaltzeiten ZP - Fr 3
+V:933B:03: 00 00 00: Schaltzeiten ZP - Fr 4
+V:933C:03: 00 00 00: Schaltzeiten ZP - Fr 5
+V:933D:03: 00 00 00: Schaltzeiten ZP - Fr 6
+V:933E:03: 00 00 00: Schaltzeiten ZP - Fr 7
+V:933F:03: 00 00 00: Schaltzeiten ZP - Fr 8
+V:9340:03: 00 00 02: Schaltzeiten ZP - Sa 1
+V:9341:03: 00 00 00: Schaltzeiten ZP - Sa 2
+V:9342:03: 00 00 00: Schaltzeiten ZP - Sa 3
+V:9343:03: 00 00 00: Schaltzeiten ZP - Sa 4
+V:9344:03: 00 00 00: Schaltzeiten ZP - Sa 5
+V:9345:03: 00 00 00: Schaltzeiten ZP - Sa 6
+V:9346:03: 00 00 00: Schaltzeiten ZP - Sa 7
+V:9347:03: 00 00 00: Schaltzeiten ZP - Sa 8
+V:9348:03: 00 00 02: Schaltzeiten ZP - So 1
+V:9349:03: 00 00 00: Schaltzeiten ZP - So 2
+V:934A:03: 00 00 00: Schaltzeiten ZP - So 3
+V:934B:03: 00 00 00: Schaltzeiten ZP - So 4
+V:934C:03: 00 00 00: Schaltzeiten ZP - So 5
+V:934D:03: 00 00 00: Schaltzeiten ZP - So 6
+V:934E:03: 00 00 00: Schaltzeiten ZP - So 7
+V:934F:03: 00 00 00: Schaltzeiten ZP - So 8
+;------------------------------------------------------
+V:9350:03: 00 C0 03: Schaltzeiten EHeizung - Mo 1
+V:9351:03: 00 00 00: Schaltzeiten EHeizung - Mo 2
+V:9352:03: 00 00 00: Schaltzeiten EHeizung - Mo 3
+V:9353:03: 00 00 00: Schaltzeiten EHeizung - Mo 4
+V:9354:03: 00 00 00: Schaltzeiten EHeizung - Mo 5
+V:9355:03: 00 00 00: Schaltzeiten EHeizung - Mo 6
+V:9356:03: 00 00 00: Schaltzeiten EHeizung - Mo 7
+V:9357:03: 00 00 00: Schaltzeiten EHeizung - Mo 8
+V:9358:03: 00 C0 03: Schaltzeiten EHeizung - Di 1
+V:9359:03: 00 00 00: Schaltzeiten EHeizung - Di 2
+V:935A:03: 00 00 00: Schaltzeiten EHeizung - Di 3
+V:935B:03: 00 00 00: Schaltzeiten EHeizung - Di 4
+V:935C:03: 00 00 00: Schaltzeiten EHeizung - Di 5
+V:935D:03: 00 00 00: Schaltzeiten EHeizung - Di 6
+V:935E:03: 00 00 00: Schaltzeiten EHeizung - Di 7
+V:935F:03: 00 00 00: Schaltzeiten EHeizung - Di 8
+V:9360:03: 00 C0 03: Schaltzeiten EHeizung - Mi 1
+V:9361:03: 00 00 00: Schaltzeiten EHeizung - Mi 2
+V:9362:03: 00 00 00: Schaltzeiten EHeizung - Mi 3
+V:9363:03: 00 00 00: Schaltzeiten EHeizung - Mi 4
+V:9364:03: 00 00 00: Schaltzeiten EHeizung - Mi 5
+V:9365:03: 00 00 00: Schaltzeiten EHeizung - Mi 6
+V:9366:03: 00 00 00: Schaltzeiten EHeizung - Mi 7
+V:9367:03: 00 00 00: Schaltzeiten EHeizung - Mi 8
+V:9368:03: 00 C0 03: Schaltzeiten EHeizung - Do 1
+V:9369:03: 00 00 00: Schaltzeiten EHeizung - Do 2
+V:936A:03: 00 00 00: Schaltzeiten EHeizung - Do 3
+V:936B:03: 00 00 00: Schaltzeiten EHeizung - Do 4
+V:936C:03: 00 00 00: Schaltzeiten EHeizung - Do 5
+V:936D:03: 00 00 00: Schaltzeiten EHeizung - Do 6
+V:936E:03: 00 00 00: Schaltzeiten EHeizung - Do 7
+V:936F:03: 00 00 00: Schaltzeiten EHeizung - Do 8
+V:9370:03: 00 C0 03: Schaltzeiten EHeizung - Fr 1
+V:9371:03: 00 00 00: Schaltzeiten EHeizung - Fr 2
+V:9372:03: 00 00 00: Schaltzeiten EHeizung - Fr 3
+V:9373:03: 00 00 00: Schaltzeiten EHeizung - Fr 4
+V:9374:03: 00 00 00: Schaltzeiten EHeizung - Fr 5
+V:9375:03: 00 00 00: Schaltzeiten EHeizung - Fr 6
+V:9376:03: 00 00 00: Schaltzeiten EHeizung - Fr 7
+V:9377:03: 00 00 00: Schaltzeiten EHeizung - Fr 8
+V:9378:03: 00 C0 03: Schaltzeiten EHeizung - Sa 1
+V:9379:03: 00 00 00: Schaltzeiten EHeizung - Sa 2
+V:937A:03: 00 00 00: Schaltzeiten EHeizung - Sa 3
+V:937B:03: 00 00 00: Schaltzeiten EHeizung - Sa 4
+V:937C:03: 00 00 00: Schaltzeiten EHeizung - Sa 5
+V:937D:03: 00 00 00: Schaltzeiten EHeizung - Sa 6
+V:937E:03: 00 00 00: Schaltzeiten EHeizung - Sa 7
+V:937F:03: 00 00 00: Schaltzeiten EHeizung - Sa 8
+V:9380:03: 00 C0 03: Schaltzeiten EHeizung - So 1
+V:9381:03: 00 00 00: Schaltzeiten EHeizung - So 2
+V:9382:03: 00 00 00: Schaltzeiten EHeizung - So 3
+V:9383:03: 00 00 00: Schaltzeiten EHeizung - So 4
+V:9384:03: 00 00 00: Schaltzeiten EHeizung - So 5
+V:9385:03: 00 00 00: Schaltzeiten EHeizung - So 6
+V:9386:03: 00 00 00: Schaltzeiten EHeizung - So 7
+V:9387:03: 00 00 00: Schaltzeiten EHeizung - So 8
+;------------------------------------------------------
+V:9388:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 1
+V:9389:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 2
+V:938A:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 3
+V:938B:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 4
+V:938C:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 5
+V:938D:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 6
+V:938E:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 7
+V:938F:03: 00 00 00: Schaltzeiten Ger.Red. - Mo 8
+V:9390:03: 00 00 00: Schaltzeiten Ger.Red. - Di 1
+V:9391:03: 00 00 00: Schaltzeiten Ger.Red. - Di 2
+V:9392:03: 00 00 00: Schaltzeiten Ger.Red. - Di 3
+V:9393:03: 00 00 00: Schaltzeiten Ger.Red. - Di 4
+V:9394:03: 00 00 00: Schaltzeiten Ger.Red. - Di 5
+V:9395:03: 00 00 00: Schaltzeiten Ger.Red. - Di 6
+V:9396:03: 00 00 00: Schaltzeiten Ger.Red. - Di 7
+V:9397:03: 00 00 00: Schaltzeiten Ger.Red. - Di 8
+V:9398:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 1
+V:9399:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 2
+V:939A:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 3
+V:939B:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 4
+V:939C:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 5
+V:939D:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 6
+V:939E:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 7
+V:939F:03: 00 00 00: Schaltzeiten Ger.Red. - Mi 8
+V:93A0:03: 00 00 00: Schaltzeiten Ger.Red. - Do 1
+V:93A1:03: 00 00 00: Schaltzeiten Ger.Red. - Do 2
+V:93A2:03: 00 00 00: Schaltzeiten Ger.Red. - Do 3
+V:93A3:03: 00 00 00: Schaltzeiten Ger.Red. - Do 4
+V:93A4:03: 00 00 00: Schaltzeiten Ger.Red. - Do 5
+V:93A5:03: 00 00 00: Schaltzeiten Ger.Red. - Do 6
+V:93A6:03: 00 00 00: Schaltzeiten Ger.Red. - Do 7
+V:93A7:03: 00 00 00: Schaltzeiten Ger.Red. - Do 8
+V:93A8:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 1
+V:93A9:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 2
+V:93AA:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 3
+V:93AB:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 4
+V:93AC:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 5
+V:93AD:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 6
+V:93AE:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 7
+V:93AF:03: 00 00 00: Schaltzeiten Ger.Red. - Fr 8
+V:93B0:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 1
+V:93B1:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 2
+V:93B2:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 3
+V:93B3:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 4
+V:93B4:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 5
+V:93B5:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 6
+V:93B6:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 7
+V:93B7:03: 00 00 00: Schaltzeiten Ger.Red. - Sa 8
+V:93B8:03: 00 00 00: Schaltzeiten Ger.Red. - So 1
+V:93B9:03: 00 00 00: Schaltzeiten Ger.Red. - So 2
+V:93BA:03: 00 00 00: Schaltzeiten Ger.Red. - So 3
+V:93BB:03: 00 00 00: Schaltzeiten Ger.Red. - So 4
+V:93BC:03: 00 00 00: Schaltzeiten Ger.Red. - So 5
+V:93BD:03: 00 00 00: Schaltzeiten Ger.Red. - So 6
+V:93BE:03: 00 00 00: Schaltzeiten Ger.Red. - So 7
+V:93BF:03: 00 00 00: Schaltzeiten Ger.Red. - So 8
+;------------------------------------------------------
+V:93C0:03: 00 C0 02: Schaltzeiten Lueftung - Mo 1
+V:93C1:03: 00 00 00: Schaltzeiten Lueftung - Mo 2
+V:93C2:03: 00 00 00: Schaltzeiten Lueftung - Mo 3
+V:93C3:03: 00 00 00: Schaltzeiten Lueftung - Mo 4
+V:93C4:03: 00 00 00: Schaltzeiten Lueftung - Mo 5
+V:93C5:03: 00 00 00: Schaltzeiten Lueftung - Mo 6
+V:93C6:03: 00 00 00: Schaltzeiten Lueftung - Mo 7
+V:93C7:03: 00 00 00: Schaltzeiten Lueftung - Mo 8
+V:93C8:03: 00 C0 02: Schaltzeiten Lueftung - Di 1
+V:93C9:03: 00 00 00: Schaltzeiten Lueftung - Di 2
+V:93CA:03: 00 00 00: Schaltzeiten Lueftung - Di 3
+V:93CB:03: 00 00 00: Schaltzeiten Lueftung - Di 4
+V:93CC:03: 00 00 00: Schaltzeiten Lueftung - Di 5
+V:93CD:03: 00 00 00: Schaltzeiten Lueftung - Di 6
+V:93CE:03: 00 00 00: Schaltzeiten Lueftung - Di 7
+V:93CF:03: 00 00 00: Schaltzeiten Lueftung - Di 8
+V:93D0:03: 00 C0 02: Schaltzeiten Lueftung - Mi 1
+V:93D1:03: 00 00 00: Schaltzeiten Lueftung - Mi 2
+V:93D2:03: 00 00 00: Schaltzeiten Lueftung - Mi 3
+V:93D3:03: 00 00 00: Schaltzeiten Lueftung - Mi 4
+V:93D4:03: 00 00 00: Schaltzeiten Lueftung - Mi 5
+V:93D5:03: 00 00 00: Schaltzeiten Lueftung - Mi 6
+V:93D6:03: 00 00 00: Schaltzeiten Lueftung - Mi 7
+V:93D7:03: 00 00 00: Schaltzeiten Lueftung - Mi 8
+V:93D8:03: 00 C0 02: Schaltzeiten Lueftung - Do 1
+V:93D9:03: 00 00 00: Schaltzeiten Lueftung - Do 2
+V:93DA:03: 00 00 00: Schaltzeiten Lueftung - Do 3
+V:93DB:03: 00 00 00: Schaltzeiten Lueftung - Do 4
+V:93DC:03: 00 00 00: Schaltzeiten Lueftung - Do 5
+V:93DD:03: 00 00 00: Schaltzeiten Lueftung - Do 6
+V:93DE:03: 00 00 00: Schaltzeiten Lueftung - Do 7
+V:93DF:03: 00 00 00: Schaltzeiten Lueftung - Do 8
+V:93E0:03: 00 C0 02: Schaltzeiten Lueftung - Fr 1
+V:93E1:03: 00 00 00: Schaltzeiten Lueftung - Fr 2
+V:93E2:03: 00 00 00: Schaltzeiten Lueftung - Fr 3
+V:93E3:03: 00 00 00: Schaltzeiten Lueftung - Fr 4
+V:93E4:03: 00 00 00: Schaltzeiten Lueftung - Fr 5
+V:93E5:03: 00 00 00: Schaltzeiten Lueftung - Fr 6
+V:93E6:03: 00 00 00: Schaltzeiten Lueftung - Fr 7
+V:93E7:03: 00 00 00: Schaltzeiten Lueftung - Fr 8
+V:93E8:03: 00 C0 02: Schaltzeiten Lueftung - Sa 1
+V:93E9:03: 00 00 00: Schaltzeiten Lueftung - Sa 2
+V:93EA:03: 00 00 00: Schaltzeiten Lueftung - Sa 3
+V:93EB:03: 00 00 00: Schaltzeiten Lueftung - Sa 4
+V:93EC:03: 00 00 00: Schaltzeiten Lueftung - Sa 5
+V:93ED:03: 00 00 00: Schaltzeiten Lueftung - Sa 6
+V:93EE:03: 00 00 00: Schaltzeiten Lueftung - Sa 7
+V:93EF:03: 00 00 00: Schaltzeiten Lueftung - Sa 8
+V:93F0:03: 00 C0 02: Schaltzeiten Lueftung - So 1
+V:93F1:03: 00 00 00: Schaltzeiten Lueftung - So 2
+V:93F2:03: 00 00 00: Schaltzeiten Lueftung - So 3
+V:93F3:03: 00 00 00: Schaltzeiten Lueftung - So 4
+V:93F4:03: 00 00 00: Schaltzeiten Lueftung - So 5
+V:93F5:03: 00 00 00: Schaltzeiten Lueftung - So 6
+V:93F6:03: 00 00 00: Schaltzeiten Lueftung - So 7
+V:93F7:03: 00 00 00: Schaltzeiten Lueftung - So 8
+;------------------------------------------------------
+V:93F8:03: 00 C0 02: Schaltzeiten KP - Mo 1
+V:93F9:03: 00 00 00: Schaltzeiten KP - Mo 2
+V:93FA:03: 00 00 00: Schaltzeiten KP - Mo 3
+V:93FB:03: 00 00 00: Schaltzeiten KP - Mo 4
+V:93FC:03: 00 00 00: Schaltzeiten KP - Mo 5
+V:93FD:03: 00 00 00: Schaltzeiten KP - Mo 6
+V:93FE:03: 00 00 00: Schaltzeiten KP - Mo 7
+V:93FF:03: 00 00 00: Schaltzeiten KP - Mo 8
+V:9400:03: 00 C0 02: Schaltzeiten KP - Di 1
+V:9401:03: 00 00 00: Schaltzeiten KP - Di 2
+V:9402:03: 00 00 00: Schaltzeiten KP - Di 3
+V:9403:03: 00 00 00: Schaltzeiten KP - Di 4
+V:9404:03: 00 00 00: Schaltzeiten KP - Di 5
+V:9405:03: 00 00 00: Schaltzeiten KP - Di 6
+V:9406:03: 00 00 00: Schaltzeiten KP - Di 7
+V:9407:03: 00 00 00: Schaltzeiten KP - Di 8
+V:9408:03: 00 C0 02: Schaltzeiten KP - Mi 1
+V:9409:03: 00 00 00: Schaltzeiten KP - Mi 2
+V:940A:03: 00 00 00: Schaltzeiten KP - Mi 3
+V:940B:03: 00 00 00: Schaltzeiten KP - Mi 4
+V:940C:03: 00 00 00: Schaltzeiten KP - Mi 5
+V:940D:03: 00 00 00: Schaltzeiten KP - Mi 6
+V:940E:03: 00 00 00: Schaltzeiten KP - Mi 7
+V:940F:03: 00 00 00: Schaltzeiten KP - Mi 8
+V:9410:03: 00 C0 02: Schaltzeiten KP - Do 1
+V:9411:03: 00 00 00: Schaltzeiten KP - Do 2
+V:9412:03: 00 00 00: Schaltzeiten KP - Do 3
+V:9413:03: 00 00 00: Schaltzeiten KP - Do 4
+V:9414:03: 00 00 00: Schaltzeiten KP - Do 5
+V:9415:03: 00 00 00: Schaltzeiten KP - Do 6
+V:9416:03: 00 00 00: Schaltzeiten KP - Do 7
+V:9417:03: 00 00 00: Schaltzeiten KP - Do 8
+V:9418:03: 00 C0 02: Schaltzeiten KP - Fr 1
+V:9419:03: 00 00 00: Schaltzeiten KP - Fr 2
+V:941A:03: 00 00 00: Schaltzeiten KP - Fr 3
+V:941B:03: 00 00 00: Schaltzeiten KP - Fr 4
+V:941C:03: 00 00 00: Schaltzeiten KP - Fr 5
+V:941D:03: 00 00 00: Schaltzeiten KP - Fr 6
+V:941E:03: 00 00 00: Schaltzeiten KP - Fr 7
+V:941F:03: 00 00 00: Schaltzeiten KP - Fr 8
+V:9420:03: 00 C0 02: Schaltzeiten KP - Sa 1
+V:9421:03: 00 00 00: Schaltzeiten KP - Sa 2
+V:9422:03: 00 00 00: Schaltzeiten KP - Sa 3
+V:9423:03: 00 00 00: Schaltzeiten KP - Sa 4
+V:9424:03: 00 00 00: Schaltzeiten KP - Sa 5
+V:9425:03: 00 00 00: Schaltzeiten KP - Sa 6
+V:9426:03: 00 00 00: Schaltzeiten KP - Sa 7
+V:9427:03: 00 00 00: Schaltzeiten KP - Sa 8
+V:9428:03: 00 C0 02: Schaltzeiten KP - So 1
+V:9429:03: 00 00 00: Schaltzeiten KP - So 2
+V:942A:03: 00 00 00: Schaltzeiten KP - So 3
+V:942B:03: 00 00 00: Schaltzeiten KP - So 4
+V:942C:03: 00 00 00: Schaltzeiten KP - So 5
+V:942D:03: 00 00 00: Schaltzeiten KP - So 6
+V:942E:03: 00 00 00: Schaltzeiten KP - So 7
+V:942F:03: 00 00 00: Schaltzeiten KP - So 8
+;------------------------------------------------------
+;
+;Ferien
+;======
+;============================================================
+V:B100:04:         0: Ferienprogramm HK 1
+V:B101:04:         0: Ferienprogramm HK 2
+V:B102:04:         0: Ferienprogramm HK 3
+V:B104:04:         0: Ferienprogramm WW
+V:B105:04:         0: Ferienprogramm Lüftung
+;
+;------------------------------------------------------------------------------------------------------------------
+;------------------------------------------------------------------------------------------------------------------------------
+;
+;Parameter_BV25|parameter_wpr3, Zugriff Fachmann 01, 3731
+;Parametergruppen: 0173fff5
+;------------------------------------------------------------------------------------------------------------------------------
+%VS2
+%command=:,%[F:B001:04>#3:x:2,#75:d:2,07:1]
+;Warmwasser                                                                  Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x6000:  Speicher-T. WW [0,1 °C]                                             600 * |     500      100     700  | Kunde     | 0
+:0x6003:  ???                                                                   0   |       0        0       1  | Experte   | 0
+:0x6005:  min. Temperatur [0,1 °C]                                            100   |     100       50     600  | Fachmann  | 0
+:0x6006:  max. Temperatur [0,1 °C]                                            600   |     600      200     800  | Fachmann  | 0
+:0x6007:  Hysterese [0,1 K]                                                    50   |      50       10     100  | Fachmann  | 0
+:0x6008:  Hyst. Zusatzheizung [0,1 K]                                         100   |     100       20     700  | Fachmann  | 0
+:0x6009:  Einschaltoptimierung                                                  0   |       0        0       1  | Kunde     | 0
+:0x600A:  Abschaltoptimierung                                                   0   |       0        0       1  | Kunde     | 0
+:0x600C:  2. Solltemperatur [0,1 °C]                                          550 * |     600      100     700  | Kunde     | 0
+:0x600D:  T.-Anstieg/h                                                         30   |      30        1    1000  | Fachmann  | 0
+:0x600E:  2. Temperatursensor                                                   0   |       0        0       1  | Fachmann  | 0
+:0x600F:  Reaktion Überschuss                                                   2   |       2        0       2  | Experte   | 0
+:0x6010:  WW Vorrang                                                            1   |       1        0       1  | Experte   | 0
+:0x6011:  max. Laufzeit  [min]                                                240   |     240       10    1000  | Fachmann  | 0
+:0x6012:  max. Unterbrechung [min]                                             90   |      90       10    1000  | Fachmann  | 0
+:0x6014:  Zusatzheizung                                                         0   |       0        0       1  | Fachmann  | 0
+:0x6015:  WW mit Elektro                                                        0   |       0        0       1  | Kunde     | 0
+:0x6016:  Kombispeicher                                                         0   |       0        0       2  | Fachmann  | 0
+:0x6017:  Anzahl Versuche Warmwasser                                            1   |       1        0      10  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Anlagenkonfiguration                                                        Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7000:  Anlagenschema                                                        10 * |       2        0      11  | Fachmann  | 0
+:0x7002:  Mittelzeit Aussen-T. [min]                                          180   |     180       10    6000  | Fachmann  | 0
+:0x7003:  T.-Differenz Heizen [0,1 K]                                          40   |      40        0     200  | Fachmann  | 0
+:0x7004:  T.-Differenz Kühlen [0,1 K]                                          40   |      40       10     200  | Fachmann  | 0
+:0x7005:  T.-Grenze red. BA [0,1 °C]                                         -400   |    -400     -400     600  | Experte   | 0
+:0x7006:  Frostschutz-T. [0,1 °C]                                              10   |      10     -400     150  | Experte   | 0
+:0x7007:  Primärpumpe bei NC                                                    1   |       1        0       1  | Fachmann  | 0
+:0x7008:  Schwimmbad                                                            0   |       0        0       1  | Fachmann  | 0
+:0x7009:  ???                                                                   0   |       0        0       1  | Fachmann  | 0
+:0x700A:  Kaskadenansteuerung                                                   0   |       0        0       3  | Fachmann  | 0
+:0x700B:  Leistung Folge-WP                                                     0   |       0        0       1  | Fachmann  | 0
+:0x700C:  Wirkung (ext.) WP (SCs)                                               2   |       2        0      15  | Fachmann  | 0
+:0x700D:  Laufzeitausgleich ext. WP                                             0   |       0        0       1  | Fachmann  | 0
+:0x700E:  Zuschaltung Folge-WP                                                500   |     500        0     500  | Fachmann  | 0
+:0x700F:  Leistungsvariable Kaskade                                             0   |       0        0       2  | Fachmann  | 0
+:0x7010:  Externe Erweiterung                                                   1 * |       0        0       7  | Fachmann  | 0
+:0x7011:  BA-Umsch. HK                                                          0   |       0        0     127  | Fachmann  | 0
+:0x7012:  BA-Umsch. Wirkung                                                     2   |       2        0       3  | Fachmann  | 0
+:0x7013:  BA-Umsch. Dauer [h]                                                   8   |       8        0      12  | Fachmann  | 0
+:0x7014:  Externe Anf./MiAuf                                                    4   |       4        0       7  | Fachmann  | 0
+:0x7015:  Extern Sperren/MiZu                                                   4   |       4        0       8  | Fachmann  | 0
+:0x7016:  Sollwertbegrenzung Vorlaufsolltemp.                                   0   |       0        0       1  | Experte   | 0
+:0x7017:  Vitocom 100                                                           0   |       0        0       1  | Fachmann  | 0
+:0x7018:  Wertebereich 0..10V [0,1 °C]                                       1000   |    1000        0    1000  | Fachmann  | 0
+:0x7019:  Priorität ext. Anf.                                                   0   |       0        0       3  | Fachmann  | 0
+:0x701A:  Ext. Sperren Wirkung                                                  0   |       0        0      31  | Fachmann  | 0
+:0x701B:  Gemeinsamer Anlagenfühler vorhanden                                   1 * |       0        0       1  | Fachmann  | 0
+:0x701C:  Verhalten nach Fehler                                                 0   |       0        0       1  | Fachmann  | 0
+:0x701E:  Schrittweite des Zeitschreibers [s]                                  10   |      10        1     120  | Experte   | 0
+:0x701F:  Wirkung der BA-Umschaltung auf die Lüftung                            3   |       3        0       4  | Fachmann  | 0
+:0x7029:  Anzahl externe WP                                                     0   |       0        0       4  | Fachmann  | 0
+:0x7030:  Primärquelle ist Eisspeicher                                          0   |       0        0       2  | Fachmann  | 0
+:0x7031:  Einschalthysterese Alternative Quelle [0,1 K]                        20   |      20        0     500  | Fachmann  | 0
+:0x7032:  Temperaturband Absorber als Alternative Quelle [0,1 K]               20   |      20        0     500  | Fachmann  | 0
+:0x7033:  Mindesttemperatur Absorber als Alternative Quelle [0,1 °C]         -500   |    -500     -500     500  | Fachmann  | 0
+:0x7034:  Mittlere Bodentemperatur für den Sommerbetrieb [0,1 °C]              40   |      40     -500     500  | Fachmann  | 0
+:0x7035:  Mindestlaufzeit um nicht in den Sommerbetrieb zu wechseln [min]      60   |      60        0    1440  | Fachmann  | 0
+:0x7036:  Letzte Kalenderwoche für den Sommerbetrieb                           35   |      35        1      53  | Fachmann  | 0
+:0x7037:  Defekt Absorberpumpe                                                  0   |       0        0       1  | Fachmann  | 0
+:0x7038:  Bivalenztemperatur ExtWE reagiert auf Eisspeicherfühler stat          0   |       0        0       1  | Fachmann  | 0
+:0x7039:  ???                                                                  35   |      35        1      53  | Fachmann  | 0
+:0x703A:  ???                                                                  35   |      35        1      53  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Elektroheizung                                                              Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7900:  Heizw-Durchlauferh.                                                   0   |       0        0       1  | Fachmann  | 0
+:0x7901:  WW mit Elektro                                                        0   |       0        0       1  | Fachmann  | 0
+:0x7902:  Heizen mit Elektro                                                    1   |       1        0       1  | Kunde     | 0
+:0x7904:  max. Vorlauf-T. [0,1 °C]                                            650   |     650       50     750  | Experte   | 0
+:0x7905:  Wartezeit Heizstab [min]                                             30   |      30        0     300  | Fachmann  | 0
+:0x7907:  max. Stufe E-Heiz                                                     3   |       3        1       3  | Fachmann  | 0
+:0x7908:  Sperrzeit Stromausf. [min]                                            0   |       0        0    1080  | Experte   | 0
+:0x7909:  Stufe Stromausfall                                                    0   |       0        0       3  | Experte   | 0
+:0x790A:  Stufe bei EVU-Sperre                                                  0   |       0        0       3  | Fachmann  | 0
+:0x790B:  Bivalenztemperatur Elektro-Heizung [0,1 °C]                         500   |     500     -500     500  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Hydraulik                                                                   Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7300:  WP für Bautrocknung                                                   0   |       0        0       1  | Fachmann  | 0
+:0x7303:  Estrichprogramm                                                       0   |       0        0      12  | Fachmann  | 0
+:0x730A:  ???                                                                 200   |     200        0     700  | Fachmann  | 0
+:0x730C:  Vorl.-Soll ext. Anf. [0,1 °C]                                       500   |     500        0     700  | Fachmann  | 0
+:0x730E:  Schwelle E-Heizung                                                  300   |     300       10   30000  | Fachmann  | 0
+:0x730F:  opt. Leistung min. AT [%]                                            50   |      50        0     100  | Fachmann  | 0
+:0x7310:  opt. Leistung max. AT [%]                                            20   |      20        0     100  | Fachmann  | 0
+:0x7319:  Taktrate Heizkreispumpen                                              0   |       0        0      80  | Fachmann  | 0
+:0x731C:  Außentemp.grenze Dauerlauf HKP [0,1 °C]                            -100   |    -100     -500     500  | Experte   | 0
+:0x731D:  Außentemp.grenze Taktung HKP [0,1 °C]                               100   |     100     -500     500  | Experte   | 0
+:0x7341:  Min. Leistung Sekundärpumpe [%]                                     100   |     100*       0     100  | Experte   | 1
+:0x7342:  Max. Leistung Sekundärpumpe [%]                                     100   |     100*       0     100  | Experte   | 1
+:0x7343:  Nennleistung Sekundärpumpe [%]                                      100   |     100*       0     100  | Experte   | 1
+:0x734A:  ???                                                                  60   |      60        0     100  | Fachmann  | 0
+:0x7365:  Verzögerung Pumpen [s]                                                5   |       5        0    3600  | Fachmann  | 0
+:0x7378:  Starttag Estrichprogramm [t]                                          1   |       1        1      31  | Fachmann  | 0
+:0x7379:  Endtag Estrichprogramm [t]                                           31   |      31        1      31  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Kühlung                                                                     Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7100:  Kühlung                                                               0   |       0        0       3  | Fachmann  | 0
+:0x7101:  Kühlkreis                                                             1   |       1        1       4  | Fachmann  | 0
+:0x7102:  Raumtemperatur [0,1 °C]                                             200   |     200      100     300  | Kunde     | 0
+:0x7103:  min. Vorlauf-T. [0,1 °C]                                            200   |     200       10     300  | Fachmann  | 0
+:0x7104:  Neig. Raumaufsch.                                                     0   |       0        0      50  | Fachmann  | 0
+:0x7105:  Raumregelung                                                          1   |       1        0       1  | Fachmann  | 0
+:0x7106:  Rangierung RTS                                                        0   |       0        0       4  | Fachmann  | 0
+:0x7107:  Hyst. Raum-T. Kühlen [0,1 K]                                         10   |      10        5     100  | Fachmann  | 0
+:0x7108:  Integral Raumregler                                                 100   |     100        5    1000  | Experte   | 0
+:0x7109:  Vorlaufsensor Kühlen vorhanden                                        1   |       1        0       1  | Fachmann  | 0
+:0x7110:  Niveau Kühlkennlinie                                                  0   |       0     -150     400  | Kunde     | 0
+:0x7111:  Neig. Kühlkennlinie                                                  12   |      12        0      35  | Kunde     | 0
+:0x7116:  Fernbedienung                                                         0   |       0        0       1  | Fachmann  | 0
+:0x71FE:  Active Cooling                                                        0   |       0        0       1  | Kunde     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Heizspeicher                                                                Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7200:  Pufferspeicher                                                        1 * |       0        0       5  | Fachmann  | 0
+:0x7202:  Fest-Temperatur [0,1 °C]                                            450 * |     500       10     700  | Fachmann  | 0
+:0x7203:  Hysterese [0,1 K]                                                    50   |      50       20     200  | Fachmann  | 0
+:0x7204:  max. Temperatur [0,1 °C]                                            600   |     600       10     700  | Fachmann  | 0
+:0x7205:  Abschaltoptimierung                                                   0   |       0        0       1  | Fachmann  | 0
+:0x7206:  Reaktion Überschuss                                                   2   |       2        0       2  | Experte   | 0
+:0x7208:  Temp.sperre Festwertbetr. Puffersp. [0,1 °C]                        500   |     500     -500     500  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Solaranlage                                                                 Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7A00:  Typ Solarregelung                                                     2 * |       0        0       3  | Fachmann  | 0
+:0x7A01:  max. Temperatur [0,1 °C]                                           1300   |    1300     1000    3000  | Fachmann  | 0
+:0x7A02:  Hyst. Solarp. Ein [0,1 K]                                            70   |      70       20     200  | Fachmann  | 0
+:0x7A03:  Hyst. Solarp. Aus [0,1 K]                                            30   |      30       10     150  | Fachmann  | 0
+:0x7A07:  Volumenstrom [cbm/h]                                                100   |     100       10     500  | Fachmann  | 0
+:0x7A08:  Solarertrag anzeigen                                                  1   |       1        0       1  | Experte   | 0
+:0x7A09:  Detekt. Fehlzirk.                                                     1   |       1        0       1  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Ext. Wärmeerzeuger                                                          Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7B00:  Ext. Wärmeerzeuger                                                    0   |       0        0       1  | Fachmann  | 0
+:0x7B01:  Vorrang                                                               1   |       1        0       1  | Fachmann  | 0
+:0x7B02:  Bivalenztemperatur [0,1 °C]                                         100   |     100     -500     500  | Fachmann  | 0
+:0x7B03:  Schwelle                                                            300   |     300       10   30000  | Fachmann  | 0
+:0x7B04:  Wartezeit [min]                                                      30   |      30        0     300  | Fachmann  | 0
+:0x7B05:  T.-Grenze Mischer [0,1 °C]                                            0   |       0        0     800  | Fachmann  | 0
+:0x7B06:  min. Laufzeit [min]                                                  20   |      20        0    1440  | Fachmann  | 0
+:0x7B07:  Laufzeit ohne Anf. [min]                                             10   |      10        1    1440  | Fachmann  | 0
+:0x7B0B:  Überhöhung Vorl.-T. [0,1 K]                                           0   |       0     -200     200  | Fachmann  | 0
+:0x7B0C:  ???                                                                   1   |       1        0       1  | Fachmann  | 0
+:0x7B0D:  Ext. WE für WW                                                        0   |       0        0       1  | Fachmann  | 0
+:0x7B0E:  Bivalenzbetrieb                                                       1   |       1        0       2  | Fachmann  | 0
+:0x7B0F:  Alternativtemperatur [0,1 °C]                                      -500   |    -500     -500     500  | Fachmann  | 0
+:0x7B10:  Mindesttemperaturhaltung aktiv                                        0   |       0        0       1  | Fachmann  | 0
+:0x7B11:  Kesseltemperatursensor vorhanden                                      1   |       1        0       1  | Fachmann  | 0
+:0x7B12:  Ansteuerung externer Wärmeerzeuger                                    0   |       0        0       2  | Experte   | 0
+:0x7B81:  Brenner Maximal-Leistung                                             19   |      19        0     199  | Fachmann  | 0
+:0x7B82:  Resetfunktion Zusatzwärmeerzeuger                                     0   |       0        0      99  | Fachmann  | 0
+:0x7B84:  Passwort GFA                                                          0   |       0        0     100  | Fachmann  | 0
+:0x7B85:  Gasart                                                                0   |       0        0       1  | Fachmann  | 0
+:0x7B86:  Intervallzündung Brenner                                              0   |       0        0       1  | Experte   | 0
+:0x7B87:  Freigabe Prüfung Platzierung AGTS                                     0   |       0        0       1  | Experte   | 0
+:0x7B88:  Abgaslänge Zusatzwärmeerzeuger                                        0   |       0        0     255  | Fachmann  | 0
+:0x7BE0:  Komfortbetrieb                                                        0   |       0        0       1  | Kunde     | 0
+:0x7BE1:  Regelstrategie Wärmeerzeuger                                          2   |       2        0       2  | Kunde     | 0
+:0x7BE4:  Primärenergiefaktor Strom                                             0   |       0        1   32767  | Kunde     | 0
+:0x7BE5:  Primärenergiefaktor Fossil                                            0   |       0        1   32767  | Kunde     | 0
+:0x7BE8:  Strompreis Normaltarif                                                0   |       0        1   32767  | Kunde     | 0
+:0x7BE9:  Strompreis Hochtarif                                                  0   |       0        1   32767  | Kunde     | 0
+:0x7BEA:  Strompreis Niedertarif                                                0   |       0        1   32767  | Kunde     | 0
+:0x7BEB:  Preis Fossil-Brennstoff Normaltarif                                   0   |       0        1   32767  | Kunde     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Kommunikation                                                               Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7707:  Nummer der WP                                                         1   |       1        1       4  | Fachmann  | 0
+:0x7710:  LON Modul vorhanden                                                   1 * |       0        0       1  | Fachmann  | 0
+:0x7750:  Timeout ext. BA-Vorgabe                                              10   |      10        0     255  | Experte   | 0
+:0x7777:  Teilnehmernummer                                                      1   |       1        1      99  | Fachmann  | 0
+:0x7779:  Fehlermanager                                                         1 * |       0        0       1  | Fachmann  | 0
+:0x7798:  Anlagennummer                                                         1   |       1        1       5  | Fachmann  | 0
+:0x779C:  Receive Heartbeat                                                    20   |      20        0      60  | Fachmann  | 0
+:0x77FC:  Aussentemperatur                                                      0   |       0        0       3  | Fachmann  | 0
+:0x77FD:  Aussentemperatur                                                      0   |       0        0       1  | Fachmann  | 0
+:0x77FE:  Uhrzeit                                                               0   |       0        0       3  | Fachmann  | 0
+:0x77FF:  Uhrzeit                                                               0   |       0        0       1  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Uhrzeit                                                                     Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7C00:  Autom. So./Wi.-Zeit                                                   1   |       1        0       1  | Fachmann  | 0
+:0x7C01:  Sommerzeit - Monat                                                    3   |       3        1      12  | Fachmann  | 0
+:0x7C02:  Sommerzeit - Woche                                                    5   |       5        1      14  | Fachmann  | 0
+:0x7C03:  Sommerzeit - Tag                                                      7   |       7        1       7  | Fachmann  | 0
+:0x7C04:  Winterzeit - Monat                                                   10   |      10        1      12  | Fachmann  | 0
+:0x7C05:  Winterzeit - Woche                                                    5   |       5        1      14  | Fachmann  | 0
+:0x7C06:  Winterzeit - Tag                                                      7   |       7        1       7  | Fachmann  | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Bedienung                                                                   Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x8800:  Bedienung sperren                                                     0   |       0        0       2  | Fachmann  | 0
+:0x8801:  ???                                                                   0   |       0        0       3  | Fachmann  | 0
+:0x8810:  Ferienprogramm auf FB ausblenden                                      0   |       0   -32768   32767  | Experte   | 0
+:0x8811:  ???                                                                   1   |       1        0       2  | Fachmann  | 0
+:0x8812:  ???                                                                 128   |     128   -32768   32767  | Experte   | 0
+:0x8813:  ???                                                                   0   |       0   -32768   32767  | Experte   | 0
+:0x8814:  ???                                                                1023   |    1023   -32768   32767  | Experte   | 0
+:0x8815:  ???                                                                 768   |     768   -32768   32767  | Experte   | 0
+:0x8816:  ???                                                                1023   |    1023   -32768   32767  | Experte   | 0
+:0x8817:  ???                                                                1023   |    1023   -32768   32767  | Experte   | 0
+:0x8818:  ???                                                                  31   |      31   -32768   32767  | Experte   | 0
+:0x8819:  ???                                                                  31   |      31   -32768   32767  | Experte   | 0
+:0x881A:  ???                                                                  31   |      31   -32768   32767  | Experte   | 0
+:0x881B:  ???                                                                  31   |      31   -32768   32767  | Experte   | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Heizkreis 1                                                                 Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x2000:  Raum-T. Normal [0,1 °C]                                             160 * |     200      100     300  | Kunde     | 0
+:0x2001:  Raum-T. Reduziert [0,1 °C]                                          100 * |     160      100     300  | Kunde     | 0
+:0x2003:  Fernbedienung                                                         0   |       0        0       2  | Fachmann  | 0
+:0x2005:  Raumregelung                                                          0   |       0        0       3  | Fachmann  | 0
+:0x2006:  Niveau Heizkennlinie                                                100 * |       0     -150     400  | Kunde     | 0
+:0x2007:  Neig. Heizkennlinie                                                   9 * |       6        0      35  | Kunde     | 0
+:0x2009:  Integral Raumregler                                                 100   |     100        5    1000  | Experte   | 0
+:0x200A:  Neig. Raumaufsch.                                                    10   |      10        0      50  | Fachmann  | 0
+:0x200B:  Raum-T. Aufschalt.                                                    0   |       0        0       3  | Fachmann  | 0
+:0x200D:  max. Korr. Vorlauf [0,1 K]                                          100   |     100        1     100  | Experte   | 0
+:0x200E:  max. Vorlauf-T. [0,1 °C]                                            560 * |     400      100     700  | Fachmann  | 0
+:0x200F:  min. Vorlauf-T. [0,1 °C]                                            100   |     100        0     400  | Experte   | 0
+:0x2010:  Warmwasser bei Party                                                  1   |       1        0       1  | Experte   | 0
+:0x2011:  Reaktion Überschuss                                                   2   |       2        0       2  | Experte   | 0
+:0x2012:  Überhöhung Raum-T. [0,1 K]                                           50   |      50        5     200  | Experte   | 0
+:0x2014:  Überhöhung Vorl.-T. [0,1 K]                                           0   |       0     -100     400  | Experte   | 0
+:0x2015:  Laufzeit Mischer [s]                                                125   |     125        5     255  | Fachmann  | 0
+:0x2018:  Tastband Mischer [0,1 K]                                             40   |      40       20     400  | Experte   | 0
+:0x2019:  Totband Mischer [0,1 K]                                              10   |      10        5      30  | Experte   | 0
+:0x2022:  Partytemperatur [0,1 °C]                                            200   |     200      100     300  | Kunde     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Heizkreis 2                                                                 Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x3000:  Raum-T. Normal (HK2) [0,1 °C]                                       170 * |     200      100     300  | Kunde     | 0
+:0x3001:  Raum-T. Reduziert (HK2) [0,1 °C]                                    100 * |     160      100     300  | Kunde     | 0
+:0x3003:  Fernbedienung (HK2)                                                   0   |       0        0       2  | Fachmann  | 0
+:0x3005:  Raumregelung (HK2)                                                    0   |       0        0       3  | Fachmann  | 0
+:0x3006:  Niveau Heizkennlinie (HK2)                                           50 * |       0     -150     400  | Kunde     | 0
+:0x3007:  Neig. Heizkennlinie (HK2)                                             7 * |       6        0      35  | Kunde     | 0
+:0x3009:  Integral Raumregler (HK2)                                           100   |     100        5    1000  | Experte   | 0
+:0x300A:  Neig. Raumaufsch. (HK2)                                              10   |      10        0      50  | Fachmann  | 0
+:0x300B:  Raum-T. Aufschalt. (HK2)                                              0   |       0        0       3  | Fachmann  | 0
+:0x300D:  max. Korr. Vorlauf (HK2) [0,1 K]                                    100   |     100        1     100  | Experte   | 0
+:0x300E:  max. Vorlauf-T. (HK2) [0,1 °C]                                      400   |     400      100     700  | Fachmann  | 0
+:0x300F:  min. Vorlauf-T. (HK2) [0,1 °C]                                      100   |     100        0     400  | Experte   | 0
+:0x3010:  Warmwasser bei Party (HK2)                                            1   |       1        0       1  | Experte   | 0
+:0x3011:  Reaktion Überschuss (HK2)                                             2   |       2        0       2  | Experte   | 0
+:0x3012:  Überhöhung Raum-T. (HK2) [0,1 K]                                     50   |      50        5     200  | Experte   | 0
+:0x3014:  Überhöhung Vorl.-T. (HK2) [0,1 K]                                     0   |       0     -100     400  | Experte   | 0
+:0x3015:  Laufzeit Mischer (HK2) [s]                                          125   |     125        5     255  | Fachmann  | 0
+:0x3018:  Tastband Mischer (HK2) [0,1 K]                                       40   |      40       20     400  | Experte   | 0
+:0x3019:  Totband Mischer (HK2) [0,1 K]                                        10   |      10        5      30  | Experte   | 0
+:0x3022:  Partytemperatur (HK2) [0,1 °C]                                      200   |     200      100     300  | Kunde     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Heizkreis 3                                                                 Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x4000:  Raum-T. Normal (HK3) [0,1 °C]                                       180 * |     200      100     300  | Kunde     | 0
+:0x4001:  Raum-T. Reduziert (HK3) [0,1 °C]                                    140 * |     160      100     300  | Kunde     | 0
+:0x4003:  Fernbedienung (HK3)                                                   1 * |       0        0       2  | Fachmann  | 0
+:0x4005:  Raumregelung (HK3)                                                    0   |       0        0       3  | Fachmann  | 0
+:0x4006:  Niveau Heizkennlinie (HK3)                                           50 * |       0     -150     400  | Kunde     | 0
+:0x4007:  Neig. Heizkennlinie (HK3)                                             6   |       6        0      35  | Kunde     | 0
+:0x4009:  Integral Raumregler (HK3)                                           100   |     100        5    1000  | Experte   | 0
+:0x400A:  Neig. Raumaufsch. (HK3)                                              10   |      10        0      50  | Fachmann  | 0
+:0x400B:  Raum-T. Aufschalt. (HK3)                                              0   |       0        0       3  | Fachmann  | 0
+:0x400D:  max. Korr. Vorlauf (HK3) [0,1 K]                                    100   |     100        1     100  | Experte   | 0
+:0x400E:  max. Vorlauf-T. (HK3) [0,1 °C]                                      400   |     400      100     700  | Fachmann  | 0
+:0x400F:  min. Vorlauf-T. (HK3) [0,1 °C]                                      100   |     100        0     400  | Experte   | 0
+:0x4010:  Warmwasser bei Party (HK3)                                            1   |       1        0       1  | Experte   | 0
+:0x4011:  Reaktion Überschuss (HK3)                                             2   |       2        0       2  | Experte   | 0
+:0x4012:  Überhöhung Raum-T. (HK3) [0,1 K]                                     50   |      50        5     200  | Experte   | 0
+:0x4014:  Überhöhung Vorl.-T. (HK3) [0,1 K]                                     0   |       0     -100     400  | Experte   | 0
+:0x4015:  Laufzeit Mischer (HK3) [s]                                          125   |     125        5     255  | Fachmann  | 0
+:0x4018:  Tastband Mischer (HK3) [0,1 K]                                       40   |      40       20     400  | Experte   | 0
+:0x4019:  Totband Mischer (HK3) [0,1 K]                                        10   |      10        5      30  | Experte   | 0
+:0x4022:  Partytemperatur (HK3) [0,1 °C]                                      200   |     200      100     300  | Kunde     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Verdichter 1                                                                Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x5000:  Freigabe Verdichterstufe                                              1   |       1        0       1  | Fachmann  | 0
+:0x5001:  max. Vorlauf-T. [0,1 °C]                                            650   |     650*     250     650  | Experte   | 1
+:0x5002:  min. Rücklauftemp. [0,1 °C]                                          50   |      50*      10     400  | Experte   | 1
+:0x5003:  min. Rücklauftemp. [0,1 °C]                                         400   |     400       10     700  | Experte   | 0
+:0x5004:  Hyst. Primär [0,1 K]                                                 50   |      50       10     200  | Experte   | 0
+:0x5005:  min. Laufzeit [s]                                                   120   |     120*     120    1800  | Experte   | 1
+:0x5006:  min. Pausenzeit [s]                                                 600   |     600       20    1800  | Experte   | 0
+:0x5007:  Ausschalthysterese Maxvorlauftemperatur [0,1 K]                       0   |       0        0     200  | Experte   | 0
+:0x5008:  Anlaufverzögerung [s]                                               120   |     120       10    1000  | Experte   | 0
+:0x5009:  Minimale Verdichtersollleistung für Abschaltung [%]                 105   |     105        0     200  | Experte   | 0
+:0x500A:  optimale Laufzeit [min]                                              10   |      10*       0*   1080  | Experte   | 3
+:0x500B:  Abtauzeit [s]                                                      1800   |    1800       10    3590  | Experte   | 0
+:0x500C:  Max. Zeit Abtaustart [s]                                              0   |       0        0     600  | Experte   | 0
+:0x500D:  Sperrzeit Abtauung [min]                                             90   |      90        0     240  | Experte   | 0
+:0x500E:  T.-Differenz Abtauen [0,1 K]                                         30   |      30        5     300  | Experte   | 0
+:0x500F:  T. für Abtaubeginn [0,1 °C]                                           0   |       0     -200     200  | Experte   | 0
+:0x5010:  T. für  Abtauende [0,1 °C]                                          150   |     150        0     700  | Fachmann  | 0
+:0x5011:  Temperaturdifferenzberechnung                                         0   |       0        0       1  | Experte   | 0
+:0x5012:  Freigabe für Hydraulikkreis                                          15   |      15        0      15  | Fachmann  | 0
+:0x5013:  Mittlere Stillstandszeit für Silent Deicing [min]                    30   |      30        0     720  | Experte   | 0
+:0x5014:  max. Abtau-Aussentemp. [0,1 °C]                                     400   |     400     -200     400  | Experte   | 0
+:0x5015:  max. T. Primär Ein [0,1 °C]                                         200   |     200        0     500  | Experte   | 0
+:0x5016:  min. T. Primär Ein [0,1 °C]                                         -30   |     -30     -200     200  | Experte   | 0
+:0x5017:  Max T.Primär Ein Kühlen [0,1 °C]                                    200   |     200        0     500  | Experte   | 0
+:0x502C:  Aussentemp.Grenze Abtauung [0,1 °C]                                 -25   |     -25     -200     200  | Experte   | 0
+:0x502D:  Zeit bis LufteinTemp gültig [s]                                     300   |     300        0    3600  | Experte   | 0
+:0x5030:  Leistung                                                             13 * |       0        1     255  | Fachmann  | 0
+:0x5033:  Abtauheizzeit [s]                                                   180   |     180        0    3600  | Experte   | 0
+:0x5036:  Relativer Leistungsabfall (Luftwärmepumpen) bei Vereisung [%]         5   |       5        0     100  | Experte   | 0
+:0x5037:  Zeitverzögerung bei der Scheitelpunktberechnung (Vereisung) [s]      60   |      60        0    3600  | Experte   | 0
+:0x5038:  Einleitung der Abtauung                                               0   |       0       -1       4  | Experte   | 0
+:0x5043:  Leistung Primärquelle                                                 0   |       0*       0   30000  | Fachmann  | 1
+;------------------------------------------------------------------------------------------------------------------------------
+;Lüftung                                                                     Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7D00:  Lüftung                                                               0   |       0        0       3  | Fachmann  | 0
+:0x7D01:  elektrisches Vorheizregister vorhanden                                0   |       0        0       2  | Fachmann  | 0
+:0x7D02:  hydr. Heizregister vorhanden                                          0   |       0        0       1  | Fachmann  | 0
+:0x7D04:  Temperaturzielregelung                                                0   |       0        0       1  | Fachmann  | 0
+:0x7D05:  Feuchtefuehler vorhanden                                              0   |       0        0       1  | Fachmann  | 0
+:0x7D06:  CO2 Fühler vorhanden                                                  0   |       0        0       1  | Fachmann  | 0
+:0x7D08:  Abluft-Solltemperatur der Lüftung (Raumtemperatur Soll) [0,1 °C]    200   |     200      100     300  | Kunde     | 0
+:0x7D09:  min. Volumenstrom Lüfter                                             85   |      85       70     500  | Experte   | 0
+:0x7D0A:  Volumenstrom ""Reduzierte Lüftung                                   120   |     120       85     500  | Fachmann  | 0
+:0x7D0B:  Volumenstrom ""Nennlüftung                                          170   |     170       85     500  | Fachmann  | 0
+:0x7D0C:  Volumenstrom ""Intensivlüftung                                      215   |     215       85     500  | Fachmann  | 0
+:0x7D0E:  max. Volumenstrom Lüfter                                            280   |     280       85     500  | Experte   | 0
+:0x7D0F:  Mindest Zuluft-Temperatur für Bypass  [0,1 °C]                      160   |     160       50     400  | Kunde     | 0
+:0x7D11:  Lüftervorlaufzeit für el. Heizregister [s]                           60   |      60        0     600  | Experte   | 0
+:0x7D12:  Lüfternachlaufzeit für el. Heizregister [s]                          60   |      60        0     600  | Experte   | 0
+:0x7D13:  Min.temp. Lufteintritt WT für el. Heizregister [0,1 °C]              20   |      20     -100     200  | Experte   | 0
+:0x7D14:  Min.temp. Fortluft [0,1 °C]                                          35   |      35        0     200  | Experte   | 0
+:0x7D15:  Hysterese Außenlufttemp. für Bypass [0,1 K]                          40   |      40       40     200  | Experte   | 0
+:0x7D16:  Hysterese Abluft-Temperatur für Bypass [0,1 K]                       10   |      10       10      40  | Experte   | 0
+:0x7D17:  Grenzwert Fortlufttemp. für Lüfterabschaltung [0,1 °C]               20   |      20        0     200  | Experte   | 0
+:0x7D18:  Startwert für CO2-Lüfterbetrieb [ppm]                               800   |     800        0   32767  | Fachmann  | 0
+:0x7D19:  Startwert für Feuchte-Lüfterbetrieb [%]                              65   |      65       10      90  | Fachmann  | 0
+:0x7D1A:  Zeit bis Lüfter-Neustart nach Notabschaltung [min]                   15   |      15        1      60  | Fachmann  | 0
+:0x7D1B:  Dauer Lüftung auf max. Stufe [min]                                  120   |     120        0    1440  | Fachmann  | 0
+:0x7D1C:  Auswahl der Lüfterkennlinie                                           0   |       0        0       7  | Experte   | 0
+:0x7D1D:  Rangierung Raumsensor                                                 1   |       1        0       1  | Fachmann  | 0
+:0x7D21:  Priorität Heizkreise                                                  7   |       7        0       7  | Fachmann  | 0
+:0x7D27:  Offset Lüfter-Steuerspannung                                          0   |       0        0     100  | Fachmann  | 0
+:0x7D28:  Offset Steuerspannung wirkt auf 0=ZUL 1=FOL                           0   |       0        0       1  | Fachmann  | 0
+:0x7D29:  Grenze zur BS-Erhöhung nach Frostschutz [%]                          85   |      85        0     100  | Experte   | 0
+:0x7D2A:  Zeit bis BS-Anpassung bei VHZ=100 und Frost [s]                     600   |     600        0     900  | Experte   | 0
+:0x7D2B:  Passivhaus                                                            0   |       0        0       1  | Debug     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;PV                                                                          Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7E00:  PV Eigenverbrauchsoptimierung                                         0   |       0        0       3  | Fachmann  | 0
+:0x7E02:  PV: Fremdstromanteil [%]                                             10   |      10        0     100  | Fachmann  | 0
+:0x7E03:  WW-Ladestatistik als Bedingung für PV-Ladung                          0   |       0        0       1  | Experte   | 0
+:0x7E04:  Schwelle elektrische Leistung [0,1 kW]                                0   |       0        0     300  | Fachmann  | 0
+:0x7E05:  Vorschauzeit Heizpuffersollwert [min]                               300   |     300        0    1440  | Experte   | 0
+:0x7E06:  Polarität der Einspeiseleistung                                       0   |       0        0       1  | Experte   | 0
+:0x7E10:  PV: Legionellenautomat                                                0   |       0        0       1  | Kunde     | 0
+:0x7E11:  PV: Warmwasser                                                        0   |       0        0       1  | Kunde     | 0
+:0x7E12:  PV: Pufferspeicher                                                    0   |       0        0       1  | Kunde     | 0
+:0x7E13:  PV: Heizen                                                            0   |       0        0       1  | Kunde     | 0
+:0x7E14:  PV: Schwimmbad                                                        0   |       0        0       1  | Debug     | 0
+:0x7E15:  PV: Kühlen                                                            0   |       0        0       1  | Kunde     | 0
+:0x7E16:  PV: Kühlpuffer                                                        0   |       0        0       1  | Debug     | 0
+:0x7E17:  PV: Wetterdaten                                                       0   |       0        0       1  | Debug     | 0
+:0x7E21:  PV: Warmwasser [0,1 K]                                                0   |       0        0     500  | Kunde     | 0
+:0x7E22:  PV: Pufferspeicher [0,1 K]                                            0   |       0        0     400  | Kunde     | 0
+:0x7E23:  PV: Heizen [0,1 K]                                                    0   |       0        0     100  | Kunde     | 0
+:0x7E24:  PV: Schwimmbad [0,1 K]                                                0   |       0        0     200  | Debug     | 0
+:0x7E25:  PV: Kühlen [0,1 K]                                                    0   |       0        0     100  | Kunde     | 0
+:0x7E26:  PV: Kühlpuffer [0,1 K]                                                0   |       0        0     100  | Debug     | 0
+;------------------------------------------------------------------------------------------------------------------------------
+;Primärquelle 1                                                              Wert   |     ALZ      Min     Max  | Zugriff   | *
+;------------------------------------------------------------------------------------------------------------------------------
+:0x7401:  Primärquellenantriebssteuerung                                        3   |       3*       0       3  | Fachmann  | 1
+:0x7423:  Max. Lüfterdrehzahl Nacht gering reduziert [%]                       79   |      79        0     100  | Experte   | 0
+:0x7424:  Max. Lüfterdrehzahl Nacht stark reduziert [%]                        49   |      49        0     100  | Experte   | 0
+;==============================================================================================================================
+%command=no
+;
+;
+;Energiebilanz (Jahreswerte)
+;---------------------------
+V:163F:01:         1: Faktor Energiebilanz (1 = 0.1 kWh, 10 = 1 kWh, 100 = 10 kWh)
+V:1640:04:    175702: Heizwärme "Heizbetrieb", Verdichter 1
+V:1641:04:         0: Heizwärme "Heizbetrieb", Verdichter 2
+V:1650:04:     25829: Heizwärme "WW-Betrieb", Verdichter 1
+V:1651:04:         0: Heizwärme "WW-Betrieb", Verdichter 2
+V:1660:04:     43690: Elektroenergie "Heizbetrieb", Verdichter 1
+V:1661:04:         0: Elektroenergie "Heizbetrieb", Verdichter 2
+V:1670:04:      8335: Elektroenergie "WW-Betrieb", Verdichter 1
+V:1671:04:         0: Elektroenergie "WW-Betrieb", Verdichter 2
+V:1680:01:       3.8: JAZ "Gesamt"
+V:1681:01:       4.0: JAZ "Heizbetrieb"
+V:1682:01:       3.0: JAZ "WW-Betrieb"
+;
+;------------------------------------------------------------------------------------------------------------------
+;
+;Solarertrag
+;-----------
+V:190A:04:         0: Solarertrag in kWh (gesamt)
+V:1940:04:         0: Solarertrag in Wh (Histogramm) 1
+V:1941:04:         0: Solarertrag in Wh (Histogramm) 2
+V:1942:04:         0: Solarertrag in Wh (Histogramm) 3
+V:1943:04:         0: Solarertrag in Wh (Histogramm) 4
+V:1944:04:         0: Solarertrag in Wh (Histogramm) 5
+V:1945:04:         0: Solarertrag in Wh (Histogramm) 6
+V:1946:04:         0: Solarertrag in Wh (Histogramm) 7
+V:1947:04:         0: Solarertrag in Wh (Histogramm) 8
+;
+;==================================================================================================================
+;%command=:,%[V:#3:x:03>#69:d:2,#74:d:1]
+;==================================================================================================================
+:0x01C0: SensorTempMitStatus GERAETE_VAR                                             =   ---°C [nv]  -> Sim:   0, 6
+:0x01C1: SensorTempMitStatus AUSSEN                                                  =   3.6°C [ok]  -> Sim:  36, 64
+:0x01C2: SensorTempMitStatus VERDAMPFER                                              =   ---°C [nv]  -> Sim:   0, 6
+:0x01C3: SensorTempMitStatus PRIMAER_VL                                              =   7.1°C [ok]  -> Sim:  71, 0
+:0x01C4: SensorTempMitStatus PRIMAER_RL                                              =   7.8°C [ok]  -> Sim:  78, 0
+:0x01C5: SensorTempMitStatus SEK_VL                                                  =  32.7°C [ok]  -> Sim: 327, 0
+:0x01C6: SensorTempMitStatus SEK_RL1                                                 =  31.8°C [ok]  -> Sim: 318, 0
+:0x01C7: SensorTempMitStatus SEK_RL2                                                 =   ---°C [nv]  -> Sim:   0, 6
+:0x01C8: SensorTempMitStatus HEISSGAS1                                               =  35.1°C [ok]  -> Sim: 351, 0
+:0x01C9: SensorTempMitStatus HEISSGAS2                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01CA: SensorTempMitStatus ANLAGE_VL                                               =  36.6°C [ok]  -> Sim: 366, 64
+:0x01CB: SensorTempMitStatus HEIZWASSER                                              =  38.1°C [ok]  -> Sim: 381, 64
+:0x01CC: SensorTempMitStatus EXT_WE                                                  =   ---°C [nv]  -> Sim:   0, 70
+:0x01CD: SensorTempMitStatus WW_OBEN                                                 =  56.4°C [ok]  -> Sim: 564, 64
+:0x01CE: SensorTempMitStatus WW_UNTEN                                                =   ---°C [nv]  -> Sim:   0, 70
+:0x01CF: SensorTempMitStatus WW_MITTE                                                =   ---°C [nv]  -> Sim:   0, 6
+:0x01D0: SensorTempMitStatus WW_AUSGANG                                              =   ---°C [nv]  -> Sim:   0, 70
+:0x01D1: SensorTempMitStatus KOLLEKTOR                                               =   4.5°C [ok]  -> Sim:  45, 0
+:0x01D2: SensorTempMitStatus SOLAR_RL                                                =   ---°C [nv]  -> Sim:   0, 70
+:0x01D3: SensorTempMitStatus WW_SOLAR                                                =  54.7°C [ok]  -> Sim: 547, 0
+:0x01D4: SensorTempMitStatus M2_VL                                                   =  21.3°C [ok]  -> Sim: 213, 64
+:0x01D5: SensorTempMitStatus M3_VL                                                   =  29.5°C [ok]  -> Sim: 295, 0
+:0x01D6: SensorTempMitStatus RAUM_A1                                                 =   ---°C [nv]  -> Sim:   0, -122
+:0x01D7: SensorTempMitStatus RAUM_M2                                                 =   ---°C [nv]  -> Sim:   0, -122
+:0x01D8: SensorTempMitStatus RAUM_M3                                                 =  22.7°C [ok]  -> Sim: 227, -128
+:0x01D9: SensorTempMitStatus KUEHL_VL                                                =   ---°C [nv]  -> Sim:   0, 70
+:0x01DA: SensorTempMitStatus RAUM_KUEHLUNG                                           =   ---°C [nv]  -> Sim:   0, 70
+:0x01DB: SensorTempMitStatus SOLL_RAUM_A1                                            =   ---°C [nv]  -> Sim:   0, 6
+:0x01DC: SensorTempMitStatus SOLL_RAUM_M2                                            =   ---°C [nv]  -> Sim:   0, 6
+:0x01DD: SensorTempMitStatus SOLL_RAUM_M3                                            =  18.0°C [ok]  -> Sim: 180, 0
+:0x01DE: SensorTempMitStatus SAUGGAS1                                                =  28.4°C [ok]  -> Sim: 284, 0
+:0x01DF: SensorTempMitStatus SAUGGAS2                                                =   ---°C [nv]  -> Sim:   0, 6
+:0x01E0: SensorTempMitStatus EEV_HEISSGAS1                                           =   ---°C [nv]  -> Sim:   0, 6
+:0x01E1: SensorTempMitStatus EEV_HEISSGAS2                                           =   ---°C [nv]  -> Sim:   0, 6
+:0x01E2: SensorTempMitStatus FLUESSIGGAS1                                            =  27.0°C [ok]  -> Sim: 270, 0
+:0x01E3: SensorTempMitStatus FLUESSIGGAS2                                            =   ---°C [nv]  -> Sim:   0, 6
+:0x01E4: SensorTempMitStatus EVISAUGGAS1                                             =   ---°C [nv]  -> Sim:   0, 6
+:0x01E5: SensorTempMitStatus EVISAUGGAS2                                             =   ---°C [nv]  -> Sim:   0, 6
+:0x01E6: SensorTempMitStatus SPLIT_OAT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01E7: SensorTempMitStatus SPLIT_OMT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01E8: SensorTempMitStatus SPLIT_OCT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01E9: SensorTempMitStatus SPLIT_CTT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01EA: SensorTempMitStatus SPLIT_ICT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01EB: SensorTempMitStatus SPLIT_IRT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01EC: SensorTempMitStatus SPLIT_HST                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01ED: SensorTempMitStatus SPLIT_LWT                                               =   ---°C [nv]  -> Sim:   0, 6
+:0x01EE: SensorTempMitStatus SOLAR_3                                                 =   ---°C [nv]  -> Sim:   0, 6
+:0x01EF: SensorTempMitStatus SOLAR_4                                                 =   ---°C [nv]  -> Sim:   0, 6
+:0x01F0: SensorTempMitStatus SEK_VL2                                                 =   ---°C [nv]  -> Sim:   0, 70
+:0x01F1: SensorTempMitStatus KUEHLPUFFER                                             =   ---°C [nv]  -> Sim:   0, 70
+:0x01F2: SensorTempMitStatus VERDAMPFER2                                             =   ---°C [nv]  -> Sim:   0, 6
+:0x01F3: SensorTempMitStatus KUEHLPUFFER_VL                                          =   ---°C [nv]  -> Sim:   0, 6
+:0x01F4: SensorTempMitStatus FLUESSIGGAS2_1                                          =   ---°C [nv]  -> Sim:   0, 6
+:0x01F5: SensorTempMitStatus FLUESSIGGAS2_2                                          =   ---°C [nv]  -> Sim:   0, 6
+:0x01F6: SensorTempMitStatus A1_VL                                                   =  36.7°C [ok]  -> Sim: 367, 64
+:0x01F7: SensorTempMitStatus GEM_VL                                                  =   ---°C [nv]  -> Sim:   0, 70
+:0x01F8: SensorTempMitStatus PUFFER_AUSLAUF                                          =   ---°C [nv]  -> Sim:   0, 70
+:0x01F9: SensorTempMitStatus POOL_VORLAUF                                            =   ---°C [nv]  -> Sim:   0, 70
+;==================================================================================================================
+;
+;%command=:,%[V:#3:x:01>#76:x:1]
+;==================================================================================================================
+:0x03C0: SensorSchalterMitStatus EXT_ANFORDERUNG                                     = AUS [ok]  -> Sim: 00
+:0x03C1: SensorSchalterMitStatus STROEMUNG                                           = AUS [ok]  -> Sim: 00
+:0x03C2: SensorSchalterMitStatus PHASENWAECHTER                                      = AUS [ok]  -> Sim: 00
+:0x03C3: SensorSchalterMitStatus EVU_SPERRE                                          = AUS [ok]  -> Sim: 00
+:0x03C4: SensorSchalterMitStatus EVU_SPERRE_EHEIZ                                    = AUS [nv]  -> Sim: 02
+:0x03C5: SensorSchalterMitStatus PRIM_QUELLE1                                        = AUS [ok]  -> Sim: 00
+:0x03C6: SensorSchalterMitStatus PRIM_QUELLE2                                        = AUS [nv]  -> Sim: 02
+:0x03C7: SensorSchalterMitStatus SHD_VERD1                                           = AUS [ok]  -> Sim: 00
+:0x03C8: SensorSchalterMitStatus SHD_VERD2                                           = AUS [nv]  -> Sim: 02
+:0x03C9: SensorSchalterMitStatus RHD_VERD1                                           = AUS [ok]  -> Sim: 00
+:0x03CA: SensorSchalterMitStatus RHD_VERD2                                           = AUS [nv]  -> Sim: 02
+:0x03CB: SensorSchalterMitStatus ND_VERD1                                            = AUS [ok]  -> Sim: 00
+:0x03CC: SensorSchalterMitStatus ND_VERD2                                            = AUS [nv]  -> Sim: 02
+:0x03CD: SensorSchalterMitStatus MOTOR1                                              = AUS [ok]  -> Sim: 00
+:0x03CE: SensorSchalterMitStatus MOTOR2                                              = AUS [nv]  -> Sim: 02
+:0x03CF: SensorSchalterMitStatus EHEIZ_STB1                                          = AUS [nv]  -> Sim: 02
+:0x03D0: SensorSchalterMitStatus EHEIZ_STB2                                          = AUS [nv]  -> Sim: 02
+:0x03D1: SensorSchalterMitStatus EHEIZ_STB3                                          = AUS [nv]  -> Sim: 02
+:0x03D2: SensorSchalterMitStatus ANODE                                               = AUS [nv]  -> Sim: 02
+:0x03D3: SensorSchalterMitStatus KAELTEKREIS                                         = AUS [ok]  -> Sim: 00
+:0x03D4: SensorSchalterMitStatus E_NETZ_VERD                                         = AUS [nv]  -> Sim: 02
+:0x03D5: SensorSchalterMitStatus SICHERHEITS_KETTE                                   = AUS [nv]  -> Sim: 02
+:0x03D6: SensorSchalterMitStatus VERDICHTER                                          = AUS [nv]  -> Sim: 02
+:0x03D7: SensorSchalterMitStatus EXTERN_SPERREN                                      = AUS [ok]  -> Sim: 00
+:0x03D8: SensorSchalterMitStatus STOERMELD_FOLGEWP                                   = AUS [nv]  -> Sim: 02
+:0x03D9: SensorSchalterMitStatus EEV_DI_FREIGABE1                                    = AUS [ok]  -> Sim: 00
+:0x03DA: SensorSchalterMitStatus EEV_DI_FREIGABE2                                    = AUS [nv]  -> Sim: 02
+:0x03DB: SensorSchalterMitStatus EEV_DI_HEIZENKUEHLEN1                               = AUS [nv]  -> Sim: 02
+:0x03DC: SensorSchalterMitStatus EEV_DI_HEIZENKUEHLEN2                               = AUS [nv]  -> Sim: 02
+:0x03DD: SensorSchalterMitStatus WW_SOL_NLU                                          = AUS [ok]  -> Sim: 00
+:0x03DE: SensorSchalterMitStatus EEV_VERDABSCHALTUNG1                                = AUS [ok]  -> Sim: 00
+:0x03DF: SensorSchalterMitStatus EEV_VERDABSCHALTUNG2                                = AUS [nv]  -> Sim: 02
+;==================================================================================================================
+%command=no
+;==================================================================================================================
+;0x0480: RelaisStatus VERDICHTER1                                                    = AUS [ok]
+;0x0481: RelaisStatus VERDICHTER2                                                    = AUS [nv]
+;0x0482: RelaisStatus PRIMAERQUELLE1                                                 = AUS [ok]
+;0x0483: RelaisStatus PRIMAERQUELLE2                                                 = AUS [nv]
+;0x0484: RelaisStatus SEK_PUMPE1                                                     = AUS [ok]
+;0x0485: RelaisStatus SEK_PUMPE2                                                     = AUS [nv]
+;0x0486: RelaisStatus FL_GAS_MV1                                                     = AUS [nv]
+;0x0487: RelaisStatus FL_GAS_MV2                                                     = AUS [nv]
+;0x0488: RelaisStatus E_HEIZ_ST1                                                     = AUS [nv]
+;0x0489: RelaisStatus E_HEIZ_ST2                                                     = AUS [nv]
+;0x048A: RelaisStatus WW_NACHHEIZ                                                    = AUS [nv]
+;0x048B: RelaisStatus EXT_WE                                                         = AUS [nv]
+;0x048C: RelaisStatus ACT_COOLING                                                    = AUS [nv]
+;0x048D: RelaisStatus A1_HKP                                                         = AUS [ok]
+;0x048E: RelaisStatus M2_HKP                                                         = AUS [ok]
+;0x048F: RelaisStatus M3_HKP                                                         = EIN [ok]
+;0x0490: RelaisStatus WTIMER_ZKP                                                     = AUS [ok]
+;0x0491: RelaisStatus STOERUNG                                                       = AUS [ok]
+;0x0492: RelaisStatus NC_ANSTEUERNG                                                  = AUS [nv]
+;0x0493: RelaisStatus SOLARPUMPE                                                     = AUS [nv]
+;0x0494: RelaisStatus VENTIL_HEIZ_WW1                                                = AUS [ok]
+;0x0495: RelaisStatus VENTIL_HEIZ_WW2                                                = AUS [nv]
+;0x0496: RelaisStatus SLP                                                            = AUS [ok]
+;0x0497: RelaisStatus SCHWIMMBAD                                                     = AUS [nv]
+;0x0498: RelaisStatus FOLGE_WP1                                                      = AUS [nv]
+;0x0499: RelaisStatus FOLGE_WP2                                                      = AUS [nv]
+;0x049A: RelaisStatus FOLGE_WP3                                                      = AUS [nv]
+;0x049B: RelaisStatus FOLGE_WP4                                                      = AUS [nv]
+;0x049C: RelaisStatus KAELTEKR_UMKEHR                                                = AUS [nv]
+;0x049D: RelaisStatus STOER_LED_FB1                                                  = AUS [nv]
+;0x049E: RelaisStatus STOER_LED_FB2                                                  = AUS [nv]
+;0x049F: RelaisStatus STOER_LED_FB3                                                  = AUS [ok]
+;0x04A0: RelaisStatus SOLARPUMPE_SOLIC                                               = AUS [ok]
+;0x04A1: RelaisStatus WW_LAD_2SOLLWERT                                               = AUS [ok]
+;0x04A2: RelaisStatus EEV1_FREIGABE                                                  = AUS [ok]
+;0x04A3: RelaisStatus EEV2_FREIGABE                                                  = AUS [nv]
+;0x04A4: RelaisStatus EEV1_FREIGABE_EVI                                              = AUS [nv]
+;0x04A5: RelaisStatus EEV2_FREIGABE_EVI                                              = AUS [nv]
+;0x04A6: RelaisStatus EEV1_HEIZENKUEHLEN                                             = AUS [nv]
+;0x04A7: RelaisStatus EEV2_HEIZENKUEHLEN                                             = AUS [nv]
+;0x04A8: RelaisStatus EEV1_VERDICHTER                                                = AUS [ok]
+;0x04A9: RelaisStatus EEV2_VERDICHTER                                                = AUS [nv]
+;0x04AA: RelaisStatus EEV1_DIGSCROLL                                                 = AUS [nv]
+;0x04AB: RelaisStatus EEV2_DIGSCROLL                                                 = AUS [nv]
+;0x04AC: RelaisStatus EEV1_EVIVENTIL                                                 = AUS [ok]
+;0x04AD: RelaisStatus EEV2_EVIVENTIL                                                 = AUS [nv]
+;0x04AE: RelaisStatus EEV1_ECVPOS                                                    = AUS [ok]
+;0x04AF: RelaisStatus EEV2_ECVPOS                                                    = AUS [nv]
+;0x04B0: RelaisStatus EEV1_EVIPOS                                                    = AUS [ok]
+;0x04B1: RelaisStatus EEV2_EVIPOS                                                    = AUS [nv]
+;0x04B2: RelaisStatus PRIMAERQUELLE1_STUFE2                                          = AUS [nv]
+;0x04B3: RelaisStatus PUFF_BRUECKE                                                   = AUS [nv]
+;0x04B4: RelaisStatus KKP                                                            = AUS [nv]
+;0x04B5: RelaisStatus SOLAR_2                                                        = AUS [nv]
+;0x04B6: RelaisStatus STOER_LED_FB4                                                  = AUS [nv]
+;0x04B7: RelaisStatus KUEHLEN_MIT_KUEHLPUFFER                                        = AUS [nv]
+;0x04B8: RelaisStatus KUEHLPUFFER_ENTLADUNG                                          = AUS [nv]
+;0x04B9: RelaisStatus KUEHLPUFFER_PUMPE                                              = AUS [nv]
+;0x04BA: RelaisStatus ALTERNATIVE_QUELLE                                             = AUS [nv]
+;0x04BB: RelaisStatus ALT_BETR_EXTWE                                                 = AUS [nv]
+;0x04BC: RelaisStatus FREIGABE_ABSORBERPUMPE                                         = AUS [nv]
+;0x04BD: RelaisStatus UV_WP                                                          = AUS [nv]
+;0x04BE: RelaisStatus UV_EXT_WE                                                      = AUS [nv]
+;0x04BF: RelaisStatus INVERTER1_RESET                                                = AUS [nv]
+;0x04C0: RelaisStatus INVERTER2_RESET                                                = AUS [nv]
+;0x04C1:                                                                             = AUS [nv]
+;0x04C2:                                                                             = AUS [nv]
+;0x04C3:                                                                             = AUS [nv]
+;
+;0x0630: AktorGeregelt PRIMAERPUMPE                                                  = AUS [ok],   0% [ok]
+;0x0631: AktorGeregelt SEKUNDAERPUMPE                                                = AUS [ok],   0% [ok]
+;0x0632: AktorGeregelt SPEICHERLADEPUMPE                                             = AUS [ok],   0% [ok]
+;0x0633: AktorGeregelt PRIMAERPUMPE2                                                 = AUS [nv],   0% [nv]
+;0x0634: AktorGeregelt SEKUNDAERPUMPE2                                               = AUS [nv],   0% [nv]
+;0x0635: AktorGeregelt KKP                                                           = AUS [nv],   0% [nv]
+;==================================================================================================================
+;
+;Diagnose Kältekreis 1, Kältemittel: R410A
+;0xB400: DkkTempMitStatus: DkkTempMitStatus PRIMAER_VL                               =   7.2°C [ok]
+;0xB401: DkkTempMitStatus: DkkTempMitStatus PRIMAER_RL                               =   7.9°C [ok]
+;0xB402: DkkTempMitStatus: DkkTempMitStatus SEK_VL                                   =  32.7°C [ok]
+;0xB403: DkkTempMitStatus: DkkTempMitStatus SEK_RL                                   =  31.7°C [ok]
+;0xB404: DkkTempMitStatus: DkkTempMitStatus FLUESSIGGAS                              =  27.0°C [ok]
+;0xB405: DkkTempMitStatus: DkkTempMitStatus FLUESSIGGAS_REV                          =   ---°C [nv]
+;0xB406: DkkTempMitStatus: DkkTempMitStatus VERDAMPFUNG_SOLL                         =  18.2°C [ok]
+;0xB407: DkkTempMitStatus: DkkTempMitStatus VERDAMPFUNG                              =   7.7°C [ok]
+;0xB408: DkkTempMitStatus: DkkTempMitStatus KONDENSATION                             =  26.7°C [ok]
+;0xB409: DkkTempMitStatus: DkkTempMitStatus SAUGGAS                                  =  28.6°C [ok]
+;0xB40A: DkkTempMitStatus: DkkTempMitStatus HEISSGAS                                 =  34.8°C [ok]
+;0xB40B: DkkTempMitStatus: DkkTempMitStatus UEBERHITZUNG_SOLL                        =   3.0°C [ok]
+;0xB40C: DkkTempMitStatus: DkkTempMitStatus UEBERHITZUNG                             =   0.0°C [ok]
+;0xB430:                                                                             =   ---°C [nv]
+;0xB431:                                                                             =   ---°C [nv]
+;0xB432:                                                                             =   ---°C [nv]
+;0xB433:                                                                             =   ---°C [nv]
+;0xB434:                                                                             =   ---°C [nv]
+;0xB435:                                                                             =   ---°C [nv]
+;0xB410: DkkDrueckeMitStatus: DkkDrueckeMitStatus SAUGGAS                            =  10.2 bara [ok]
+;0xB411: DkkDrueckeMitStatus: DkkDrueckeMitStatus HEISSGAS                           =  17.3 bara [ok]
+;0xB420: DkkProzMitStatus: DkkProzMitStatus PRIMAERQUELLE                            =   0% [ok]
+;0xB421: DkkProzMitStatus: DkkProzMitStatus SEKUNDAERPUMPE                           =   0% [ok]
+;0xB422: DkkProzMitStatus: DkkProzMitStatus WW_PUMPE                                 =   0% [ok]
+;0xB423: DkkProzMitStatus: DkkProzMitStatus VERDICHTER                               =   0% [nv]
+;0xB424: DkkProzMitStatus: DkkProzMitStatus ECV                                      =   0% [ok]
+;0xB425:                                                                             =   0% [nv]
+;0xB426:                                                                             =   0% [nv]
+;0xB427:                                                                             =   0% [nv]
+;0xB428:                                                                             =   0% [nv]
+;0xB429:                                                                             =   0% [ok]
+;0xB440: DkkAusgMitStatus: DkkAusgMitStatus PRIMAERQUELLE                            = AUS [ok]
+;0xB441: DkkAusgMitStatus: DkkAusgMitStatus SEKUNDAERPUMPE                           = AUS [ok]
+;0xB442: DkkAusgMitStatus: DkkAusgMitStatus WW_PUMPE                                 = AUS [ok]
+;0xB443: DkkAusgMitStatus: DkkAusgMitStatus VERDICHTER                               = AUS [ok]
+;0xB444: DkkAusgMitStatus: DkkAusgMitStatus KAELTEKR_UMKEHR                          = AUS [nv]
+;0xB445:                                                                             = AUS [nv]
+;0xB446:                                                                             = AUS [nv]
+;
+;Diagnose Kältekreis 2, Kältemittel: R410A
+;0xB480: DkkTempMitStatus: DkkTempMitStatus PRIMAER_VL                               =   7.2°C [ok]
+;0xB481: DkkTempMitStatus: DkkTempMitStatus PRIMAER_RL                               =   7.9°C [ok]
+;0xB482: DkkTempMitStatus: DkkTempMitStatus SEK_VL                                   =   ---°C [nv]
+;0xB483: DkkTempMitStatus: DkkTempMitStatus SEK_RL                                   =   ---°C [nv]
+;0xB484: DkkTempMitStatus: DkkTempMitStatus FLUESSIGGAS                              =   ---°C [nv]
+;0xB485: DkkTempMitStatus: DkkTempMitStatus FLUESSIGGAS_REV                          =   ---°C [nv]
+;0xB486: DkkTempMitStatus: DkkTempMitStatus VERDAMPFUNG_SOLL                         =   ---°C [nv]
+;0xB487: DkkTempMitStatus: DkkTempMitStatus VERDAMPFUNG                              =   0.0°C [ok]
+;0xB488: DkkTempMitStatus: DkkTempMitStatus KONDENSATION                             =   0.0°C [ok]
+;0xB489: DkkTempMitStatus: DkkTempMitStatus SAUGGAS                                  =   ---°C [nv]
+;0xB48A: DkkTempMitStatus: DkkTempMitStatus HEISSGAS                                 =   ---°C [nv]
+;0xB48B: DkkTempMitStatus: DkkTempMitStatus UEBERHITZUNG_SOLL                        =   ---°C [nv]
+;0xB48C: DkkTempMitStatus: DkkTempMitStatus UEBERHITZUNG                             =   ---°C [nv]
+;0xB4B0:                                                                             =   ---°C [nv]
+;0xB4B1:                                                                             =   ---°C [nv]
+;0xB4B2:                                                                             =   ---°C [nv]
+;0xB4B3:                                                                             =   ---°C [nv]
+;0xB4B4:                                                                             =   ---°C [nv]
+;0xB4B5:                                                                             =   ---°C [nv]
+;0xB490: DkkDrueckeMitStatus: DkkDrueckeMitStatus SAUGGAS                            =   --- bara [nv]
+;0xB491: DkkDrueckeMitStatus: DkkDrueckeMitStatus HEISSGAS                           =   --- bara [nv]
+;0xB4A0: DkkProzMitStatus: DkkProzMitStatus PRIMAERQUELLE                            =   0% [nv]
+;0xB4A1: DkkProzMitStatus: DkkProzMitStatus SEKUNDAERPUMPE                           =   0% [nv]
+;0xB4A2: DkkProzMitStatus: DkkProzMitStatus WW_PUMPE                                 =   0% [ok]
+;0xB4A3: DkkProzMitStatus: DkkProzMitStatus VERDICHTER                               =   0% [nv]
+;0xB4A4: DkkProzMitStatus: DkkProzMitStatus ECV                                      =   0% [nv]
+;0xB4A5:                                                                             =   0% [nv]
+;0xB4A6:                                                                             =   0% [nv]
+;0xB4A7:                                                                             =   0% [nv]
+;0xB4A8:                                                                             =   0% [nv]
+;0xB4A9:                                                                             =   0% [nv]
+;0xB4C0: DkkAusgMitStatus: DkkAusgMitStatus PRIMAERQUELLE                            = AUS [nv]
+;0xB4C1: DkkAusgMitStatus: DkkAusgMitStatus SEKUNDAERPUMPE                           = AUS [nv]
+;0xB4C2: DkkAusgMitStatus: DkkAusgMitStatus WW_PUMPE                                 = AUS [nv]
+;0xB4C3: DkkAusgMitStatus: DkkAusgMitStatus VERDICHTER                               = AUS [nv]
+;0xB4C4: DkkAusgMitStatus: DkkAusgMitStatus KAELTEKR_UMKEHR                          = AUS [nv]
+;0xB4C5:                                                                             = AUS [nv]
+;0xB4C6:                                                                             = AUS [nv]
+;------------------------------------------------------------------------------------------------------------------
+;Hybrid
+;0xB370: GWG_Temperaturen KESSEL_IST                                                 =   ---°C [nv]
+;0xB371: GWG_Temperaturen KESSEL_SOLL                                                =   ---°C [nv]
+;0xB372: GWG_Temperaturen ABGAS                                                      =   ---°C [nv]
+;------------------------------------------------------------------------------------------------------------------
+;------------------------------------------------------------------------------------------------------------------
+
+----
