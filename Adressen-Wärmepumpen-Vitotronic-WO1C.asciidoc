@@ -1,4 +1,7 @@
-Adressen aus einem Protokoll eines Viessmann Technikers. Ab Zeilenanfang der Wert V:XXXX oder 0xXXXX ist als adresse zu interpretieren und kann über das KM oder 300 Protokoll ausgelesen werden.
+Ein offizielles Dokument von Viessmann bezüglich Datenpunkte die wohl ein EIB-Gateway kommunizieren kann. Diese Datenpunkte gibt es auch über Optolink:
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwjg7urS5OvkAhXUTsAKHYqOBsEQFjAAegQIARAC&url=https%3A%2F%2Fwww.viessmann-community.com%2Fviessmann%2Fattachments%2Fviessmann%2Fqanda_anlagenbetreiber%2F9447%2F1%2FDatenpunkte%2520Vitogate%2520200%2520EIB%2520bei%2520Verwendung%2520Vitotronic%2520200%2520W01C.pdf&usg=AOvVaw16_4iMeOH1-sNAhjqFVjJ4[Datenpunkte Viessmann offiziell]
+
+Adressen aus einem Protokoll eines Viessmann Technikers. Ab Zeilenanfang der Wert V:XXXX oder 0xXXXX ist als Adresse zu interpretieren und kann über das KM oder 300 Protokoll ausgelesen werden.
 
 ----
 ;
