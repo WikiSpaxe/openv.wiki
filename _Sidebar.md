@@ -26,7 +26,7 @@
 * [Adressen](Adressen)
 * [Weitere Adressen](Weitere-Adressen)
 * [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
-* [Adressen Vitocal xxx](Adressen Wärmepumpen Vitotronic WO1C)
+* [Adressen Vitocal/WO1C](Adressen-Wärmepumpen-Vitotronic-WO1C)
 
 ### [Linux Software](Linux-Software)
 * [vcontrold](https://github.com/openv/vcontrold)
