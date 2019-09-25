@@ -19,8 +19,8 @@
 
 ### [Protokolle](Protokolle)
 * [GWG](Protokoll-GWG)
-* [KW](Protokoll-KW)
-* [300](Protokoll-300)
+* [KW](Protokoll-KW (VS1))
+* [300](Protokoll-300 (VS2))
 
 ### [Geräte](Geräte)
 * [Adressen](Adressen)
