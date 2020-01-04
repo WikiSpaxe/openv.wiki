@@ -31,7 +31,7 @@ Vorgehensweiße:
 ***
 
 
-2.  Zunächst ging es daran einen Prototyp zu entwickeln, das Gehäuse wurde aus der [Bauanleitung USB] entnommen (https://github.com/openv/openv/wiki/Bauanleitung-USB)
+2.  Zunächst ging es daran einen Prototyp zu entwickeln, das Gehäuse wurde aus der [Bauanleitung USB](https://github.com/openv/openv/wiki/Bauanleitung-USB) entnommen
    
 
 Der Testaufbau wurde genau wie im Schaltplan beschrieben zusammengebaut und funktionierte nach kleinen Problemen 
