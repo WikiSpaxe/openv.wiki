@@ -27,6 +27,7 @@ An die Bauteile werden keine großen Ansprüche gestellt, so dass durchaus auch 
   * [LAN/USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
   * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
   * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
+  * [Weiterentwicklung 3.3V TTL + 3D Teile](https://github.com/openv/openv/wiki/Weiterentwicklung-3.3V-TTL-mit-3D-Gehäuse) :new:
   * [Bauanleitung LEGO](Bauanleitung-LEGO)™
   * [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi)
   * [Bauanleitung CAN](Bauanleitung-CAN)
