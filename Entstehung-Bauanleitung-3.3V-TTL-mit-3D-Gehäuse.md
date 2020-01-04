@@ -95,7 +95,7 @@ Fertig ist der Viessmann nachbau Optolink Adapter mit USB-Serial Adapter (TTL). 
 
 Der Entwicklungsaufwand war natürlich dementsprechend höher.
 
-Viel **Spaß** beim Nachbau 
+Viel **Spaß** beim Nachbauen
 
 
 
