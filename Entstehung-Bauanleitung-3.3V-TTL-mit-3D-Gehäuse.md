@@ -47,11 +47,18 @@ Der Testaufbau wurde genau wie im Schaltplan beschrieben zusammengebaut und funk
     CAD-Gehäuse, welches meinen Anforderungen genügte. (Ich brauchte mehrere Versuche bis ich mich zufriedengab!)
     Nun folgen ein paar Bilder, welche die einzelnen "Entwicklungstadien" dokumentieren. (Ich habe nicht jedes mal 
     eine Platine angefertigt!)
-![CAD-Version1](https://user-images.githubusercontent.com/59373365/71758081-bd5cb700-2e9b-11ea-90a2-bba98beb39a3.jpg)
 
+
+![CAD-Version1](https://user-images.githubusercontent.com/59373365/71758081-bd5cb700-2e9b-11ea-90a2-bba98beb39a3.jpg)
 weiter mit Nut für den Deckel sowie Kabelführung:
 ![CAD-Version 2&3](https://user-images.githubusercontent.com/59373365/71758102-0f054180-2e9c-11ea-8622-6a044e277b3c.jpg)
 Produktion des finalen Gehäuses:
 ![CAD-Produktion](https://user-images.githubusercontent.com/59373365/71758148-994da580-2e9c-11ea-8796-5148a71687af.jpg)
-Das Endprodukt:
+Das Endprodukt der Mühe:
 ![CAD-Version 4](https://user-images.githubusercontent.com/59373365/71758133-791de680-2e9c-11ea-812c-722cc6eb8f77.jpg)
+
+
+4.  Nächster Arbeitsschritt war die finale Entwicklung des Layouts auf Lochrasterplatinen Basis. Endresultat kann sich      sehen lassen:
+
+![Platine Layout final](https://user-images.githubusercontent.com/59373365/71758225-7374d080-2e9d-11ea-93af-fafcd4364d16.jpg)
+
