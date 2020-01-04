@@ -7,7 +7,6 @@
 * [LAN/USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
 * [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
 * [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
-* [Weiterentwicklung TTL + 3D Teile](Entstehung und Bauanleitung 3.3V TTL mit 3D Gehäuse)
 * [Bauanleitung LEGO](Bauanleitung-LEGO)™
 * [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi)
 * [Bauanleitung CAN](Bauanleitung-CAN)
