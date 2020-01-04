@@ -8,7 +8,7 @@ Ziel:
 * Das Gehäuse soll aus 3D-Druckteilen hergestellt werden und das Projekt somit Optisch aufwerten. Zudem muss das Gehäuse 
   so designed werden, das mein Adapter wie das Original unter der Steuerungsabdeckung unsichtbar verschwindet. 
              
-* Mein Ergebnis soll nicht wie "Pfusch" auf jemanden wirken, es soll Hand und Fuß haben. Somit auch ein geschlossenes             Gehäuse welches die Elektronik verbirgt.
+* Mein Ergebnis soll nicht wie "Pfusch" auf jemanden wirken, es soll Hand und Fuß haben. Somit auch ein geschlossenes             Gehäuse welches die Elektronik in sich verbirgt.
 
 
 Benötigte Materialien:
@@ -37,10 +37,21 @@ Vorgehensweiße:
 Der Testaufbau wurde genau wie im Schaltplan beschrieben zusammengebaut und funktionierte nach kleinen Problemen 
     mit meinem nicht Übersichtigen Layout ohne Probleme:
 
-![20191230_192817](https://user-images.githubusercontent.com/59373365/71757728-5558a180-2e98-11ea-9e9d-23817dd05f42.jpg)
+![Prototyp](https://user-images.githubusercontent.com/59373365/71757728-5558a180-2e98-11ea-9e9d-23817dd05f42.jpg)
+
+
+***
+
 
 3.  Nun wo das Konzept klar war widmete ich mich dem Layout sowie dem Gehäuse. Also Entwarf ich ein komplett neues 
-    CAD-Gehäuse, welches meinen Anforderungen genügte.
+    CAD-Gehäuse, welches meinen Anforderungen genügte. (Ich brauchte mehrere Versuche bis ich mich zufriedengab!)
+    Nun folgen ein paar Bilder, welche die einzelnen "Entwicklungstadien" dokumentieren. (Ich habe nicht jedes mal 
+    eine Platine angefertigt!)
+![CAD-Version1](https://user-images.githubusercontent.com/59373365/71758081-bd5cb700-2e9b-11ea-90a2-bba98beb39a3.jpg)
 
-
-
+weiter mit Nut für den Deckel sowie Kabelführung:
+![CAD-Version 2&3](https://user-images.githubusercontent.com/59373365/71758102-0f054180-2e9c-11ea-8622-6a044e277b3c.jpg)
+Produktion des finalen Gehäuses:
+![CAD-Produktion](https://user-images.githubusercontent.com/59373365/71758148-994da580-2e9c-11ea-8796-5148a71687af.jpg)
+Das Endprodukt:
+![CAD-Version 4](https://user-images.githubusercontent.com/59373365/71758133-791de680-2e9c-11ea-812c-722cc6eb8f77.jpg)
