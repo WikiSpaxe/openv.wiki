@@ -23,7 +23,7 @@ Benötigte Materialien:
 *  bisschen Kabel (für die Verbindung auf der Platine sowie Verbindung zum TTL Adapter, optimal ist dort 4Polig)
 
 
-Vorgehensweiße:
+Meine Vorgehensweiße:
 
 1.  Download vom Schaltplan hier aus dem Wiki [(Downloadlink)](https://raw.githubusercontent.com/wiki/openv/openv/files/opto_usb.png)
   
@@ -58,7 +58,46 @@ Das Endprodukt der Mühe:
 ![CAD-Version 4](https://user-images.githubusercontent.com/59373365/71758133-791de680-2e9c-11ea-812c-722cc6eb8f77.jpg)
 
 
-4.  Nächster Arbeitsschritt war die finale Entwicklung des Layouts auf Lochrasterplatinen Basis. Endresultat kann sich      sehen lassen:
+***
 
-![Platine Layout final](https://user-images.githubusercontent.com/59373365/71758225-7374d080-2e9d-11ea-93af-fafcd4364d16.jpg)
+4.  Nächster Arbeitsschritt war die finale Entwicklung des Layouts auf Lochrasterplatinen Basis. Schaltplan ist identisch zum Prototyp! Endresultat kann sich sehen lassen:
+
+![Platine Layout final](https://user-images.githubusercontent.com/59373365/71758261-b20a8b00-2e9d-11ea-9306-33c58fe561c3.jpg)
+![Platine Layout final 2pic](https://user-images.githubusercontent.com/59373365/71758272-d4040d80-2e9d-11ea-9901-4b8e48e2430b.jpg)
+
+***
+5.  Noch den Deckel zur optischen Abrundung entworfen:
+![Deckel final](https://user-images.githubusercontent.com/59373365/71758303-378e3b00-2e9e-11ea-8032-863602abe59f.jpg)
+
+
+***
+
+Fertig war der Viessmann Adapter nach besonderem Vorbild von [Bauanleitung USB](https://github.com/openv/openv/wiki/Bauanleitung-USB) sowie [Bauanleitung 3.3V TTL](https://github.com/openv/openv/wiki/Bauanleitung-3.3V-TTL) und Unzähligen anderen Beiträgen aus diesem Wiki.
+![20200104_030837](https://user-images.githubusercontent.com/59373365/71758411-b0da5d80-2e9f-11ea-9401-37e9f6c0f7cc.jpg)
+
+Vorgehen beim Nachbau:
+
+1.  Download vom Schaltplan hier aus dem Wiki [(Downloadlink)](https://raw.githubusercontent.com/wiki/openv/openv/files/opto_usb.png)
+
+
+2.  Benötigte Bauteile sind oben im Beitrag schon aufgezählt.
+
+
+3.  3D-Gehäuse Downloaden und Drucken [(Downloadlink)](https://mega.nz/#F!qgczGABC!deazFWet-EB93tkaRQe0eA)
+
+
+4.  Ausarbeiten der Platine mit Fräse oder wie in meinem Fall mit Lochrasterplatine. Anschließendes Bestücken und   Verdrahten des Adapters
+
+
+***
+
+Fertig ist der Viessmann nachbau Optolink Adapter mit USB-Serial Adapter (TTL). Aufwand zum Selbstbau je nach Fingerfertigkeit und "Erfahrung" dürfte das ganze binnen eines Tages erledigt sein. 
+
+Der Entwicklungsaufwand war natürlich dementsprechend höher.
+
+Viel Spaß beim Nachbau 
+
+
+
+
 
