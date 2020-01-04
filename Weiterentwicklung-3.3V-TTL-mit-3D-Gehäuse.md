@@ -25,7 +25,10 @@
 
 **Meine Vorgehensweise:**
 
-1.  Download vom Schaltplan hier aus dem Wiki [(Downloadlink)](https://raw.githubusercontent.com/wiki/openv/openv/files/opto_usb.png)
+1. *  Download vom Schaltplan hier aus dem Wiki [(Downloadlink)](https://raw.githubusercontent.com/wiki/openv/openv/files/opto_usb.png)
+
+
+   * Besorgung aller Bauteile bei Conrad
   
 
 ***
