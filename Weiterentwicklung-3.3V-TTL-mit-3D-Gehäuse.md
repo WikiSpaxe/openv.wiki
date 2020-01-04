@@ -8,7 +8,7 @@
 * Das Gehäuse soll aus 3D-Druckteilen hergestellt werden und das Projekt somit optisch aufwerten. Zudem muss das Gehäuse 
   so designed werden, das mein Adapter wie das Original unter der Steuerungsabdeckung unsichtbar verschwindet. 
              
-* Mein Ergebnis soll nicht wie "Pfusch" auf jemanden wirken, es soll Hand und Fuß haben. Somit auch ein geschlossenes             Gehäuse welches die Elektronik in sich verbirgt.
+* Mein Ergebnis soll Hand und Fuß haben. Somit ist auch ein geschlossenes Gehäuse welches die Elektronik in sich verbirgt von Nöten.
 
 
 **benötigte Materialien:**
@@ -17,7 +17,7 @@
 *  1 x 330 Ohm Widerstand 
 *  3 x 10k Ohm Widerstand 
 *  1 x BC547A NPN Transistor 
-*  2 x 2N3906 PNP Transistor
+*  1 x 2N3906 PNP Transistor
 *  1 x USB-TTL Serial-Adapter (in meinem Fall mit PL2032 Chip, muss evtl. der Benötigte Treiber installiert werden!) [Ebay-Link!](https://www.ebay.de/itm/USB-TTL-Konverter-Adapter-Modul-PL2303-UART-RS232-Arduino-PL2303HX/252852933050?_trkparms=aid%3D111001%26algo%3DREC.SEED%26ao%3D1%26asc%3D20170511121231%26meid%3D7d28f723ab7e4d18a89791eae59249ce%26pid%3D100675%26rk%3D4%26rkt%3D15%26mehot%3Dpp%26sd%3D192507572565%26itm%3D252852933050%26pmt%3D0%26noa%3D1%26pg%3D2380057&_trksid=p2380057.c100675.m4236&_trkparms=pageci%3A5a4870bc-2e8b-11ea-b5c9-74dbd180c416%7Cparentrq%3A6e02a15d16f0ac3e258c973eff920814%7Ciid%3A1)
 *  3D-Drucker (optional) 
 *  bisschen Kabel (für die Verbindung auf der Platine sowie Verbindung zum TTL Adapter, optimal ist dort 4Polig)
