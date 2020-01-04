@@ -1,4 +1,4 @@
-Ziel:
+**Ziel:**
 
 * Konfiguration und Wartung unserer Vitoladens 300-C, welche mit der Vitotronic 200-kw6b ausgestattet ist. 
   Softwareumgebung ist die Viessmann eigene Software "Vitosoft 300"
@@ -11,7 +11,7 @@ Ziel:
 * Mein Ergebnis soll nicht wie "Pfusch" auf jemanden wirken, es soll Hand und Fuß haben. Somit auch ein geschlossenes             Gehäuse welches die Elektronik in sich verbirgt.
 
 
-Benötigte Materialien:
+**Benötigte Materialien:**
 *  1 x SFH487-2 Infrarot-LED 
 *  1 x SFH309FA Infrarot-Fototransistor
 *  1 x 330 Ohm Widerstand 
@@ -23,7 +23,7 @@ Benötigte Materialien:
 *  bisschen Kabel (für die Verbindung auf der Platine sowie Verbindung zum TTL Adapter, optimal ist dort 4Polig)
 
 
-Meine Vorgehensweiße:
+**Meine Vorgehensweise:**
 
 1.  Download vom Schaltplan hier aus dem Wiki [(Downloadlink)](https://raw.githubusercontent.com/wiki/openv/openv/files/opto_usb.png)
   
@@ -75,27 +75,27 @@ Das Endprodukt der Mühe:
 Fertig war der Viessmann Adapter nach besonderem Vorbild von [Bauanleitung USB](https://github.com/openv/openv/wiki/Bauanleitung-USB) sowie [Bauanleitung 3.3V TTL](https://github.com/openv/openv/wiki/Bauanleitung-3.3V-TTL) und Unzähligen anderen Beiträgen aus diesem Wiki.
 ![20200104_030837](https://user-images.githubusercontent.com/59373365/71758411-b0da5d80-2e9f-11ea-9401-37e9f6c0f7cc.jpg)
 
-Vorgehen beim Nachbau:
+**Vorgehen beim Nachbau:**
 
 1.  Download vom Schaltplan hier aus dem Wiki [(Downloadlink)](https://raw.githubusercontent.com/wiki/openv/openv/files/opto_usb.png)
 
 
-2.  Benötigte Bauteile sind oben im Beitrag schon aufgezählt.
+2.  Benötigte Bauteile sind oben im Beitrag schon aufgeführt.
 
 
-3.  3D-Gehäuse Downloaden und Drucken [(Downloadlink)](https://mega.nz/#F!qgczGABC!deazFWet-EB93tkaRQe0eA)
+3.  3D-Gehäuse downloaden und drucken [(Downloadlink)](https://mega.nz/#F!qgczGABC!deazFWet-EB93tkaRQe0eA)
 
 
-4.  Ausarbeiten der Platine mit Fräse oder wie in meinem Fall mit Lochrasterplatine. Anschließendes Bestücken und   Verdrahten des Adapters
+4.  Ausarbeiten der Platine mit Fräse oder wie in meinem Fall mit Lochrasterplatine. Anschließendes bestücken und   verdrahten des Adapters
 
 
 ***
 
-Fertig ist der Viessmann nachbau Optolink Adapter mit USB-Serial Adapter (TTL). Aufwand zum Selbstbau je nach Fingerfertigkeit und "Erfahrung" dürfte das ganze binnen eines Tages erledigt sein. 
+Fertig ist der Viessmann nachbau Optolink Adapter mit USB-Serial Adapter (TTL). Aufwand zum Selbstbau je nach Fingerfertigkeit und "Erfahrung" dürfte das ganze binnen **eines Tages** erledigt sein. 
 
 Der Entwicklungsaufwand war natürlich dementsprechend höher.
 
-Viel Spaß beim Nachbau 
+Viel **Spaß** beim Nachbau 
 
 
 
