@@ -102,7 +102,7 @@ Anschließend wurde der Adapter fest an die Heizung montiert und für den statio
 2.  Benötigte Bauteile sind oben im Beitrag schon aufgeführt.
 
 
-3.  3D-Gehäuseteile downloaden und drucken [(Downloadlink)](https://mega.nz/#F!qgczGABC!deazFWet-EB93tkaRQe0eA)
+3.  3D-Gehäuseteile downloaden und drucken [(Downloadlink1)](https://mega.nz/#F!qgczGABC!deazFWet-EB93tkaRQe0eA) oder alternativ [(Downloadlink2)](https://www.dropbox.com/sh/jp2kawqfd18jo2c/AABm1eUQp_BYwkhUyj6QZuIIa?dl=0)
 
 
 4.  Ausarbeiten der Platine mit Fräse oder wie in meinem Fall mit Lochrasterplatine. Anschließendes bestücken und   verdrahten des Adapters
