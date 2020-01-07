@@ -12,13 +12,13 @@
 
 
 **benötigte Materialien:**
-*  1 x SFH487-2 Infrarot-LED ( [Conrad Alternativprodukt](https://www.conrad.de/de/p/osram-sfh-485-p-ir-emitter-880-nm-40-5-mm-radial-bedrahtet-153831.html) )
-*  1 x SFH309FA Infrarot-Fototransistor ( [Conrad](https://www.conrad.de/de/p/osram-fototransistor-3-mm-1100-nm-12-sfh-309-fa-153883.html) )
-*  1 x 330 Ohm Widerstand ( [Conrad](https://www.conrad.de/de/p/weltron-kohleschicht-widerstand-330-axial-bedrahtet-0411-0-5-w-5-1-st-405191.html) )
-*  3 x 10k Ohm Widerstand ( [Conrad](https://www.conrad.de/de/p/weltron-kohleschicht-widerstand-10-k-axial-bedrahtet-0411-0-5-w-5-1-st-405370.html) )
-*  1 x BC547A NPN Transistor ( [Conrad](https://www.conrad.de/de/p/tru-components-transistor-bjt-diskret-tc-bc547a-to-92-anzahl-kanaele-1-npn-1581825.html) )
-*  1 x 2N3906 PNP Transistor ( [Conrad](https://www.conrad.de/de/p/on-semiconductor-transistor-bjt-diskret-2n3906bu-to-92-3-anzahl-kanaele-1-pnp-163376.html) )
-*  1 x USB-TTL Serial-Adapter (in meinem Fall mit PL2032 Chip, muss evtl. der Benötigte Treiber installiert werden!) [Ebay-Link!](https://www.ebay.de/itm/USB-TTL-Konverter-Adapter-Modul-PL2303-UART-RS232-Arduino-PL2303HX/252852933050?_trkparms=aid%3D111001%26algo%3DREC.SEED%26ao%3D1%26asc%3D20170511121231%26meid%3D7d28f723ab7e4d18a89791eae59249ce%26pid%3D100675%26rk%3D4%26rkt%3D15%26mehot%3Dpp%26sd%3D192507572565%26itm%3D252852933050%26pmt%3D0%26noa%3D1%26pg%3D2380057&_trksid=p2380057.c100675.m4236&_trkparms=pageci%3A5a4870bc-2e8b-11ea-b5c9-74dbd180c416%7Cparentrq%3A6e02a15d16f0ac3e258c973eff920814%7Ciid%3A1)
+*  1 x SFH487-2 Infrarot-LED
+*  1 x SFH309FA Infrarot-Fototransistor 
+*  1 x 330 Ohm Widerstand 
+*  3 x 10k Ohm Widerstand
+*  1 x BC547A NPN Transistor
+*  1 x 2N3906 PNP Transistor 
+*  1 x USB-TTL Serial-Adapter (in meinem Fall mit PL2032 Chip, muss evtl. der Benötigte Treiber installiert werden!) 
 *  3D-Drucker (optional) 
 *  bisschen Kabel (für die Verbindung auf der Platine sowie Verbindung zum TTL Adapter, optimal ist dort 4Polig)
 
