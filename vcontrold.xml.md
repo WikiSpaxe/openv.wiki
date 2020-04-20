@@ -16,7 +16,6 @@ Die Datei gliedert sich in drei Hauptabschnitte:
 **tty:**Der Name des ttys zur Kommunikation mit der Anlage.
 Hier kann auch eine *IP-Adresse:Port* statt eines Unix devices (z.B. */dev/ttyS0*) angegeben werden.
 Dieser Wert wird durch den Kommandozeilenschalter -h überschrieben.
-Der Kommandozeilenschalter -h überschreibt diesen Wert
 
 **net**:
 
