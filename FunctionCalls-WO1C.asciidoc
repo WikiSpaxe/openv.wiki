@@ -10,7 +10,7 @@ Byte 2: Wochentag von 0-6
 liefert:
 Anzahl Bytes: 16
 Byte 1 und 2 wie die Anfrage
-Byte 3 Schein das Jahr zu sein
+Byte 3 Jahr?
 Byte 4 ?
 Byte 5+6 könnte gelieferte heizenergie sein
 Byte 7+8 könnte dafür verbrauchte energie sein. (beide zahlen im Verhältnis geben bei mir in etwa die Heiz-COP im Bedienteil)
