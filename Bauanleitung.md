@@ -28,8 +28,8 @@ Die Leiterplattenbilder einschl. Dokumentationen stehen hier zum Download bereit
 2. Dito, aber gespiegelt [Brd-Plot-Mirr.pdf](files/Brd-Plot-Mirr.pdf)
 3. Vorlage für Bohrhilfe [Brd-Drillmanuell.pdf](files/Brd-Drillmanuell.pdf)
 4. Bohrsymboltabelle [Brd-Bohrsymbole.pdf](files/Brd-Bohrsymbole.pdf)
-5. Bestückungsplan [DokBestückung.pdf](files/DokBestückung.pdf)
-6. Maßzeichnung [DokMaße.pdf](files/DokMaße.pdf)
+5. Bestückungsplan [DokBestückung.pdf](files/DokBestueckung.pdf)
+6. Maßzeichnung [DokMaße.pdf](files/DokMasse.pdf)
 
 
 Das angegebene Gehäuse stammt von der [Fa. TEKO](http://www.teko.it/de/home/), verfügbar bei [Reichelt](http://www.reichelt.de/) . Datenblatt siehe [beim Hersteller](http://www.teko.it/multimedia/manuali/pdf/10006.pdf).
