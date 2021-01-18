@@ -17,3 +17,5 @@ Eine **Auswertung** der Messwerte mit Hilfe von **RRDB** ist [hier](Datenauswert
 Ein anderer [blog](http://blog.bubux.de/) zeigt auch eine PHP / mySQL Implementierung.
 
 [OpenV4J](https://sourceforge.net/projects/openv4j/) - eine in Java geschriebene Software zum Loggen via Optolink. Sourcen unter freier Lizenz, leider keine Entwickleraktivität seit 2 Jahren.
+
+[pyvcontrol](https://github.com/joppi588/pyvcontrol) - Python-Paket zur Viessmann-Steuerung via Optolink
