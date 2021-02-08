@@ -35,9 +35,9 @@ Die Kommunikation scheint sich hier an den [ASCII Steuerzeichen](https://de.wiki
 Wenn **Daten gelesen** werden:
 * `0x41` Telegramm-Start-Byte
 * `0xXX` Länge der Nutzdaten als Anzahl der Bytes zwischen dem Telegramm-Start-Byte (0x41) und der Prüfsumme)
-* `0x0X` 0x00 = Anfrage, 0x01 = Antwort, 0x03 = Fehler
-* `0x0X` 0x01 = ReadData, 0x02 = WriteData, 0x07 = Function Call<br />
-Bits 7,6,5 können wahlfrei gesetzt werden, sie werden in der Antwort dann ebenfalls gesetzt
+* `0x0X` MessageIdentifier (untere 4 Bits): 0x00 = Request, 0x01 = Response, 0x02 = UNACKD, 0x03 = Error
+* `0x0X` FunctionCode (untere 5 Bits): 0x01 = Virtual_READ, 0x02 = Virtual_WRITE, 0x07 = Remote_Procedure_Call<br />
+Bits 5-7 sind eine Message-Sequenz-Nummer, welche im Reply ebenfalls gesetzt wird.
 * `0xXX 0xXX` 2 byte Adresse der Daten oder Prozedur
 * `0xXX` Anzahl der Bytes, die in der Antwort erwartet werden
 * `0xXX` Prüfsumme = Summe der Werte ab dem 2. Byte (ohne 0x41)
