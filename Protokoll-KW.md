@@ -15,7 +15,7 @@ Soweit bekannt, sind alle Steuerungen, die das [Protokoll 300](Protokoll-300) un
 
 **Telegrammdetails:**
 * 01 Telegramm-Start-Byte (ACK auf 0x05)
-* F7 Type F7= Lesen F4=Schreiben
+* F7 Type [F4=Virtuell_Write (normales Schreiben), F7=Virtuell_Read (normales Lesen), 6B=GFA_Read, 68=GFA_Write, 78=PROZESS_WRITE, 7B=PROZESS_READ]
 * XX XX Adresse
 * XX Anzahl der angefragten Bytes
 
