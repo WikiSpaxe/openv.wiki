@@ -37,6 +37,7 @@
   * [XML-Konfiguration](vito.xml)
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
+* [vogod](https://github.com/speters/vogod)
 * [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 
@@ -56,6 +57,7 @@
 * [Windows "Daemon"](Windows-Software)
   * [vcontrold "lite"](openv_vcontrold-lite)
   * [vcontrold & cygwin](vcontrold-&-cygwin)
+* [vogod](https://github.com/speters/vogod)
 
 ### [Embedded Linux Systeme](embedded-Linux-Systeme)
 * [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
