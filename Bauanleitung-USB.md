@@ -1,3 +1,6 @@
+## Allgemeines ##
+Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem PC. Da der USB Baustein nur im SMD Gehäuse erhältlich ist kann man auch gleich den gesamten Adapter in SMD Technik ausführen. Der Vorteil, man braucht kaum Bohrlöcher. Die IR-Sender bzw. Empfängerbauteile haben sog. reverse gull-wing Gehäuse, d.h. sie schauen durch eine Bohrung in der Platine durch diese hindurch.
+
 ## Bauanleitung für Schaltung Nr. 4 neue Variante mit kleineren Abmessungen ##
 Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu groß. Es gibt mit dem Stecker Probleme. Deshalb gibt es eine neue Version, die außerdem statt des FT232RL den CH340G USB Controller verwendet. Der CH340G wird auf den meissten Arduino Clones verwendet. Treiber bringt Raspian für Raspberry PI ab Werk mit. Es sind also keine Kompatibilitätsprobleme zu befürchten. Für Windows 7 & 10 gibt es auch Treiber: Am einfachsten auf die Hersteller Seite gehen. Ich habe ihn testweise vom Hersteller hier [CH340G Treiber](http://www.wch-ic.com/downloads/CH341SER_ZIP.html) runtergeladen und ausprobiert.
 
@@ -7,7 +10,7 @@ Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Die 
 Die größere Version ist leider vergriffen, wer sie haben möchte muss selbst zum Ätzbad und Lötkolben greifen.
 
 ## Bauanleitung für Schaltung Nr. 4 ##
-Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem PC. Da der USB Baustein nur im SMD Gehäuse erhältlich ist kann man auch gleich den gesamten Adapter in SMD Technik ausführen. Der Vorteil, man braucht kaum Bohrlöcher. Die IR-Sender bzw. Empfängerbauteile haben sog. reverse gull-wing Gehäuse, d.h. sie schauen durch eine Bohrung in der Platine durch diese hindurch. In den Pads dieser beiden Bauteile befinden sich Markierungen für Bohrlöcher, so daß sie bei Beschaffungsproblemen durch Durchsteckbauelemente (Bezeichnung s. z.B. Schaltung Nr. 3) ersetzt werden könnten. Das PDF-Dokument enthält alle nötigen Files zum Aufbau.
+In den Pads dieser beiden Bauteile befinden sich Markierungen für Bohrlöcher, so daß sie bei Beschaffungsproblemen durch Durchsteckbauelemente (Bezeichnung s. z.B. Schaltung Nr. 3) ersetzt werden könnten. Das PDF-Dokument enthält alle nötigen Files zum Aufbau.
 
 ![Vitolink normale Version](http://www.rf-link.de/vitolink_breit_1.jpg)
 
