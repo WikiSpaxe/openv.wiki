@@ -32,11 +32,3 @@ Es gibt auch ein Gehäuse für die schmale Version.
 Die Leiterplatte passt bündig ins Gehäuse und kann ggfs. mit etwas Heißkleber/UHU Plus im 3D Druck gehäuse fixiert werden.
 
 ![Schmale Version an einer Vitotronic 200 KW2](http://www.rf-link.de/vitolink_schmal_halter_v2.jpg)
-
-### Normale Version ###
-Alternativ kann mit einem 3D Drucker das Gehäuse mit Hilfe des angefügten STL Model selbst gedruckt werden. Abhängig von der Toleranz des verwendeten Drucker müssen am "V" noch Nacharbeiten erfolgen.
-
-Das fertig ausgedruckte Gehäuse für die normale Version sieht dann wie folgt aus:
-
-![Vitolink normale Version. Leiterplatte und Gehäuse](http://www.rf-link.de/vitolink_breit_2.jpg)
-
