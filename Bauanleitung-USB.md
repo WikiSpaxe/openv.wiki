@@ -3,7 +3,7 @@ Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu breit. Es gibt m
 
 ![Schmale Version](http://www.rf-link.de/vitolink_schmal.jpg)
 
-Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Die schmale Variante mit CH340G 21,-€, zzgl. Versandkosten. Näheres unter ![Optolink.png](files/Optolink.png) . Ein 3D gedrucktes Gehäuse könnt Ihr ebenfalls erwerben oder selbst drucken.
+Wer sich die SMD Löterei nicht zutraut kann den Adapter bei mir bestellen. Die schmale Variante mit CH340G kostet 21,-€ zzgl. Versandkosten. Näheres unter ![Optolink.png](files/Optolink.png) . Ein 3D gedrucktes Gehäuse könnt Ihr ebenfalls erwerben oder selbst drucken.
 Die größere Version ist leider vergriffen, wer sie haben möchte muss selbst zum Ätzbad und Lötkolben greifen.
 
 ## Bauanleitung für Schaltung Nr. 4 ##
