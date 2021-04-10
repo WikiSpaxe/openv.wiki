@@ -20,7 +20,7 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 ### Optolink mit CH340G "schmale Variante" ###
 [Schaltplan schmale Version](http://www.rf-link.de/vitotronic_link_v5.pdf)
 
-[Halter für schmale Version](http://www.rf-link.de/Viessmann_Halter_V3.STL)
+[Halter für schmale Version](http://www.rf-link.de/optolink_ch340.zip)
 
 ## Bilder ##
 ### Normale Version ###
