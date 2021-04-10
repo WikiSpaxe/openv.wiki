@@ -14,17 +14,19 @@ Im Unterschied zur Schaltung Nr. 3 kommuniziert dieses Board über USB mit dem P
 ## Design Unterlagen ##
 ### Optolink mit CH340G "neue Variante" ###
 [Schaltplan neue Version](http://www.rf-link.de/vitotronic_link_v5.pdf)
+
 [Halter für neue Version](http://www.rf-link.de/optolink_ch340.zip)
 
 ### Optolink mit FT232RL "normale Variante" ###
 [Schaltplan / Layout](files/USB_optolink_v2_All.pdf)
+
 [Gehaeuse normale Version](files/Viessmann_Gehaese.zip)
 
 ## Bilder ##
 
 ### Neue Version ###
 Es gibt auch ein Gehäuse für die schmale Version.
-Die Leiterplatte wird einfach in den Halter gesteckt und kann ggfs. mit etwas Heißkleber/UHU Plus darin fixiert werden.
+Die Leiterplatte passt bündig ins Gehäuse und kann ggfs. mit etwas Heißkleber/UHU Plus im 3D Druck gehäuse fixiert werden.
 
 ![Schmale Version an einer Vitotronic 200 KW2](http://www.rf-link.de/vitolink_schmal_halter_v2.jpg)
 
