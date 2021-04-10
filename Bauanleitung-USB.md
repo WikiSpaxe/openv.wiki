@@ -1,5 +1,5 @@
 ## Bauanleitung für Schaltung Nr. 4 schmale Variante ##
-Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu breit. Es gibt mit dem Stecker Probleme. Deshalb gibt es eine neue Version, die außerdem statt des FT232RL den CH340G USB Controller verwendet. Der CH340G wird auf den meissten Arduino Clones verwendet. Treiber bringt Raspian für Raspberry PI ab Werk mit. Es sind also keine Kompatibilitätsprobleme zu befürchten. Für Windows 7 & 10 gibt es auch Treiber: Am einfachsten auf die Hersteller Seite gehen. Ich habe ihn testweise vom Hersteller hier: [CH340G Treiber Win7](http://www.wch-ic.com/downloads/CH341SER_ZIP.html) runtergeladen und ausprobiert.
+Für die Gas-Wandgeräte ist die Standard Leiterplatte ggfs. zu breit. Es gibt mit dem Stecker Probleme. Deshalb gibt es eine neue Version, die außerdem statt des FT232RL den CH340G USB Controller verwendet. Der CH340G wird auf den meissten Arduino Clones verwendet. Treiber bringt Raspian für Raspberry PI ab Werk mit. Es sind also keine Kompatibilitätsprobleme zu befürchten. Für Windows 7 & 10 gibt es auch Treiber: Am einfachsten auf die Hersteller Seite gehen. Ich habe ihn testweise vom Hersteller hier: [CH340G Treiber](http://www.wch-ic.com/downloads/CH341SER_ZIP.html) runtergeladen und ausprobiert.
 
 ![Schmale Version](http://www.rf-link.de/vitolink_schmal_v2.jpg)
 
