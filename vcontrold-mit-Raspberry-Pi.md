@@ -75,42 +75,37 @@ sudo apt-get install subversion automake autoconf telnet libxml2-dev
 ### 3. vcontrold erstellen 
 Als user pi einloggen
 Ein Unterverzeichnis erstellen z.B. /home/pi/openv und in dieses Verzeichnis wechseln:
-```
 
-mkdir openv
-cd openv
-
-```
+`mkdir openv`
+`cd openv`
 
 Source mit 'git clone' holen:
-```
 
-git clone https://github.com/openv/vcontrold.git
+`git clone https://github.com/openv/vcontrold.git`
 
-```
 
-Ggf. CMake nachinstallieren! Auf dem Raspberry mit Debian etwa mit 
-sudo apt-get install cmake
-...
+Ggf. CMake nachinstallieren! Auf Raspberry mit Debian wie folgt: 
+
+`sudo apt-get install cmake`
+
 
 Im Verzeichnis 'openv' folgendes Kommando ausführen:
-~/openv $ sudo cmake ./vcontrold/  -DVSIM=ON -DMANPAGES=OFF
 
-Für die Generierung von Manpages (oben abgeschaltet) müssten weitere Bibliotheken installiert werden, etwa Python's Docutils.
+`~/openv $ sudo cmake ./vcontrold/  -DVSIM=ON -DMANPAGES=OFF`
 
-Weitere Details zu Cmake können hier nachgeschlagen werden:
+_Hinweis: für die Erstellung von Manpages (oben ausgeschaltet) müssten weitere Bibliotheken installiert werden, etwa Python's Docutils._
 
-Building via cmake
+**Details zu Cmake können hier nachgeschlagen werden:**
+
 https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md
-```
 
-Einfacher als das manuelle Compilieren (oben) ist die Installation mit einem (zu Distribution und Maschine) passenden Paket:
+**Einfacher als das manuelle Compilieren (oben) ist die Installation mit einem (zu Distribution und Maschine) passenden Paket:**
 
 Etwa für Raspberry Pi mit ARM CPU - unter Debian:
->wget https://github.com/openv/vcontrold/releases/download/v0.98.10/vcontrold_0.98.10-176_armhf.deb
-...
->sudo apt install ./vcontrold_0.98.10-176_armhf.deb
-...
+
+`wget https://github.com/openv/vcontrold/releases/download/v0.98.10/vcontrold_0.98.10-176_armhf.deb`
+
+`sudo apt install ./vcontrold_0.98.10-176_armhf.deb`
 
 
 Wenn alles erfolgreich durchgeführt wurde, dann sind die ausführbaren Dateien vcontrold, vclient und vsim erstellt worden.
