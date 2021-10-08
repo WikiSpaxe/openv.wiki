@@ -82,24 +82,36 @@ cd openv
 
 ```
 
-Source mit svn holen:
+Source mit 'git clone' holen:
 ```
 
-svn checkout svn://svn.code.sf.net/p/vcontrold/code/trunk vcontrold-code
+git clone https://github.com/openv/vcontrold.git
 
 ```
 
-Ins Verzeichnis wechseln, build mit folgenden Commands durchführen:
+Ggf. CMake nachinstallieren! Auf dem Raspberry mit Debian etwa mit 
+sudo apt-get install cmake
+...
+
+Im Verzeichnis 'openv' folgendes Kommando ausführen:
+~/openv $ sudo cmake ./vcontrold/  -DVSIM=ON -DMANPAGES=OFF
+
+Für die Generierung von Manpages (oben abgeschaltet) müssten weitere Bibliotheken installiert werden, etwa Python's Docutils.
+
+Weitere Details zu Cmake können hier nachgeschlagen werden:
+
+Building via cmake
+https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md
 ```
 
-cd vcontrold-code/vcontrold
-chmod +x auto-build.sh
-./auto-build.sh
-./configure
-make
-sudo make install
+Einfacher als das manuelle Compilieren (oben) ist die Installation mit einem (zu Distribution und Maschine) passenden Paket:
 
-```
+Etwa für Raspberry Pi mit ARM CPU - unter Debian:
+>wget https://github.com/openv/vcontrold/releases/download/v0.98.10/vcontrold_0.98.10-176_armhf.deb
+...
+>sudo apt install ./vcontrold_0.98.10-176_armhf.deb
+...
+
 
 Wenn alles erfolgreich durchgeführt wurde, dann sind die ausführbaren Dateien vcontrold, vclient und vsim erstellt worden.
 vcontrold und vclient sind in /usr/local/bin kopiert worden und deshalb von überall her ausführbar
