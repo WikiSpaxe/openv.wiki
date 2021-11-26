@@ -59,7 +59,7 @@ Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 20.01.2012 zum d
 
 [vcontrold-v0.98.zip](files/vcontrold-v0.98.zip)
 Hier der Abzug des Archivs mit vcontrold.exe und vlient.exe vom 28.09.2011 zum direkten Download:
-[vcontrold-v0.97.zip](files/vcontrold-v0.97.zip)
+[vcontrold-v0.97.zip](https://linkify.me/WGyxsFc)
 <span style="color: #000000;">Der Quelltext kann im <span class="wiki_link_ext">SVN</span> heruntergeladen werden.</span> **[SVN](https://vcontrold.svn.sourceforge.net/svnroot/vcontrold)**
 
 ## **Die Konfiguration** des Programms wird in zwei XML-Dateien vorgenommen: 
