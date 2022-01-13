@@ -19,3 +19,5 @@ Ein anderer [blog](http://blog.bubux.de/) zeigt auch eine PHP / mySQL Implementi
 [OpenV4J](https://sourceforge.net/projects/openv4j/) - eine in Java geschriebene Software zum Loggen via Optolink. Sourcen unter freier Lizenz, leider keine Entwickleraktivität seit 2 Jahren.
 
 [pyvcontrol](https://github.com/joppi588/pyvcontrol) - Python-Paket zur Viessmann-Steuerung via Optolink
+
+[pyvcontrold-net](https://github.com/tsvsj/pyvcontrold-net) - Python Library um Daten über das Netzwerk via vcontrold abzufragen.
