@@ -20,7 +20,7 @@ Jetzt den vcontrold so konfiguriert wie im vsim Fall, also mit Ziel-IP-Adresse d
 Und siehe da, Wirehark zeigt, dass Daten geschickt werden und sogar, dass die regelmäßigen 05 von der Vitronic kommen, aber sie wird nicht in den 300er Mode gesetzt und beantwortet keine Anfragen.
 
 Ich habe ja oben schon auf meinen Optolink Adapter verwiesen, den hab ich natürlich unverändert verwendet. Problem ist aber, dass diese Schaltung für 5V Versorgungsspannung ausgelegt ist, die RaspPi sind da tolerant, ob die Pegel an den IO Pins genau bei 3V3 oder höher liegen, beim ESP32 war ich mir da nicht sicher und daher hatte ich den Optolink mit 3V3 versorgt. Damit geht bei unveränderter Schaltung natürlich ein geringerer Strom durch die Sende-Diode, kurz gesagt, sie leuchtet nicht so hell... Allerdings darf der Strom auch nicht zu groß sein, da dann, wie wir wissen, die Empfangs-Diode in der Vitronic übersteuert. Alte Überlegung, 10 mA durch die Diode sollte ausreichen. 
-Damit und da ich faul bin, einen 560 Ohm Widerstand parallel zum vorhandenen 330 Ohm gelegt, das macht dan ca 200 Ohm und begrenzt den Strom auf unter 10 mA bei 3V3, und siehe da, die Vitronic antwortet.
+Damit und da ich faul bin, einen 560 Ohm Widerstand parallel zum vorhandenen 330 Ohm gelegt, das macht dann ca 200 Ohm und begrenzt den Strom auf unter 10 mA bei 3V3, und siehe da, die Vitronic antwortet.
 
 Dieser Setup läuft jetzt seit einigen Tagen zuverlässig, einziger offener Punkt ist bei einem Restart des ESP muss ich die TCP-Seriell verbindung per Hand neu starten. Da hätten aber die Tasmotos auch eine Scripting Möglichkeit, das zu automatisieren. 
 
