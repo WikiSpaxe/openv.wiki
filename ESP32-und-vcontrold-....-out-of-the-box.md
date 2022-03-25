@@ -28,10 +28,10 @@ So sieht das ganze aus, anstatt einer Kabelverbindungläuft es nun über WiFi.
 ![grafik](https://user-images.githubusercontent.com/33361094/160210620-1ffef7fa-e908-46c8-8a63-6924a3b8de70.png)
 
 # Zwei mögliche Verbesserungen
-1. Der ESP ist sooo klein, und hier ist ja schon ein 3D-gedruckter ESP Adapter präsentiert worden, die gesamte Schalung in ein kleines Gehäuse, dass dann am Optolink-V hängt.. sollte für meine Therme gehen. Wenn ich mutig bin, suche ich mir sogar die Stromversorgung in der Therme, 5V müssten für die Viessmann Erweiterungskarten, LoRa usw, verfügbar sein. Da WiFi ist es ja galvanisch entkoppelt, man muss nur vorsichtig sein und die entsprechenden Vorschriften zur Isolierung beachten, der ESP32 braucht nicht viel, aber pulst bekanntermaßen, wenn WLAN zuschaltet.
+1. Der ESP ist sooo klein, und hier ist ja schon ein 3D-gedruckter ESP Adapter präsentiert worden, die gesamte Schaltung in ein kleines Gehäuse, dass dann am Optolink-V hängt.. sollte für meine Therme gehen. Wenn ich mutig bin, suche ich mir sogar die Stromversorgung in der Therme, 5V müssten für die Viessmann Erweiterungskarten, LoRa usw, verfügbar sein. Da WiFi ist es bereits galvanisch entkoppelt, man muss nur vorsichtig sein und die entsprechenden Vorschriften zur Isolierung beachten, der ESP32 braucht nicht viel, aber pulst bekanntermaßen, wenn WLAN zuschaltet.
 Das hätte dann den Charme, kurz Adapter aufklippen und in die Heizung schauen, kein Kabelwirrwarr.
 
-2. den ganzen vcontrold in den ESP32, also in Tasmota integrieren, könnte gehen, da Tasmota für den ESP ein kleines Filesystem mitbringt und speichermäßig reichen sollte, allerdings ist das Tasmotasystem in C++ geschrieben und event-gesteuert, das würde also substantielles  Umschreiben des vcontrold bedeuten, was für lange Winterabende.
+2. den ganzen vcontrold in den ESP32, also in Tasmota integrieren, könnte gehen, da Tasmota für den ESP32 ein kleines Filesystem mitbringt und speichermäßig reichen sollte, allerdings ist das Tasmota System in C++ geschrieben und event-gesteuert, das würde also substantielles  Umschreiben des vcontrold bedeuten, das ist was für lange Winterabende.
 
 # Links
 [Tasmota Serial-to-TCP-Bridge](https://tasmota.github.io/docs/Serial-to-TCP-Bridge/) 
