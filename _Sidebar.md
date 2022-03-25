@@ -66,7 +66,7 @@
   * [Auswertung mittels InfluxDB](vcontrold-mit-Raspberry-Pi-und-InfluxDB)
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
-* [ESP32 und vcontrold .... out-of-the-box] (ESP32-und-vcontrold-....-out-of-the-box)
+* [ESP32 und vcontrold .... out-of-the-box](ESP32-und-vcontrold-....-out-of-the-box)
 * [vcontrold auf OpenWrt](vcontrold-auf-OpenWrt)
 
 ### [KM-Bus](KM-Bus)
