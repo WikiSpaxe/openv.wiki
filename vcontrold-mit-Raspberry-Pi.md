@@ -6,7 +6,7 @@ Weil es die Synology USB Station 2 nicht bis in die Heizung geschafft hat und ic
 
 <span style="font-family: Arial,Helvetica,sans-serif; font-size: 16px; line-height: 1.5;">**Voraussetzungen**</span>
 Hardware:
-* <span style="line-height: 1.5;">Raspberry Pi (v1, v2 oder v3)</span>
+* <span style="line-height: 1.5;">Raspberry Pi (Zero, v1, v2 oder v3)</span>
 * <span style="line-height: 1.5;">ggf. Tastatur und Bildschirm</span>
 * <span style="line-height: 1.5;">Netzwerkverbindung oder WLAN Dongle</span>
 * <span style="line-height: 1.5;">Netzteil (wichtig: stabile Stromversorgung, min 1A)</span>
@@ -44,10 +44,8 @@ Vor dem Ausschalten muss mit "sudo shutdown –h now" das System sauber herunter
 
 Nach dem Neustart System aktualisieren mit:
 ```
-
 sudo apt-get update
 sudo apt-get upgrade
-
 ```
 
 Falls Pakete als “not upgraded” aufgezählt werden, können diese mit sudo apt-get dist-upgrade aktualisiert werden.
@@ -58,46 +56,45 @@ Weitere Tipps:
 * <span style="line-height: 1.5;">Unter Windows kann mit dem Win32DiskImager auch ein Image von einer SD Karte erstellt werden.</span>
 
 ### 2. Zusätzliche Software installieren 
-<span style="line-height: 1.5;">Bevor folgende Pakete installiert werden, kann auch mit dpkg –l | grep <packet > in den bereits installierten Paketen nach <packet> gesucht werden.</span>
-* subversion
+<span style="line-height: 1.5;">Bevor folgende Pakete installiert werden, kann auch mit `dpkg –l | grep <packet>` in den bereits installierten Paketen nach <packet> gesucht werden.</span>
+* git
 * automake
 * autoconf
 * build-essential (schon installiert, Dez. 2013)
+* cmake
 * libxml2-dev
 * telnet
 ```
-
-sudo apt-get install subversion automake autoconf telnet libxml2-dev
-
+sudo apt-get install git automake autoconf build-essential cmake telnet libxml2-dev
 ```
-
+* docutils-common (optional zur Generierung der Manpages)
+```
+sudo apt-get install docutils-common
+```
 
 ### 3. vcontrold erstellen 
 Als user pi einloggen
 Ein Unterverzeichnis erstellen z.B. /home/pi/openv und in dieses Verzeichnis wechseln:
-
 `mkdir openv`
 `cd openv`
 
-Source mit 'git clone' holen:
+Source mit 'git clone' holen: 
+`git clone https://github.com/openv/vcontrold.git`  
+und ins neu erstellte Verzeichnis wechseln: 
+`cd vcontrold`
 
-`git clone https://github.com/openv/vcontrold.git`
+Hier nun den Build-Instruktionen in doc/INSTALL.md folgen.
+Möchte man eine Installation ohne Manpages, mit __vsim__ Programm und in das Default-Zielverzeichnis /usr/local/,
+sollten die folgenden Befehle zum Ziel führen.
+```
+mkdir build
+cd build
+cmake -DVSIM=ON -DMANPAGES=OFF ..
+make
+sudo make install
+```
 
-
-Ggf. CMake nachinstallieren! Auf Raspberry mit Debian wie folgt: 
-
-`sudo apt-get install cmake`
-
-
-Im Verzeichnis 'openv' folgendes Kommando ausführen:
-
-`~/openv $ sudo cmake ./vcontrold/  -DVSIM=ON -DMANPAGES=OFF`
-
-_Hinweis: für die Erstellung von Manpages (oben ausgeschaltet) müssten weitere Bibliotheken installiert werden, etwa Python's Docutils._
-
-**Details zu Cmake können hier nachgeschlagen werden:**
-
-https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md
+_Hinweis: für die Erstellung von Manpages (oben ausgeschaltet) müssten weitere Bibliotheken installiert werden (s.o.)_
 
 **Einfacher als das manuelle Compilieren (oben) ist die Installation mit einem (zu Distribution und Maschine) passenden Paket:**
 
