@@ -136,6 +136,11 @@ usb 1-1.3.1: FTDI USB Serial Device converter now attached to ttyUSB0
 ```
 
 ### 4.1 Schnittellenbenennung (optional)
+
+----------------------------------
+**Anmerkung zur Schnittstellenbenennung: Seit der Debain Whezzy betreibe ich nun meinen Raspberry. Jedes Upgrade führte dazu, dass diese Rules nicht mehr funktionierten und überarbeitet werden mussten. Seit Buster habe ich keine Lösung mehr gefunden und entnervt aufgegeben. Die Schnittstellenbenennung mag funktional erscheinen ist aber aus der jahrelangen Upgrade-Erfahrung nur nervig.
+Entgegen der weiteren Darstellung habe ich aber nie erlegt, dass die Schnittstellen nicht gleich vergeben wurden**
+----------------------------------
 Sollten mehrere Adapter am PI hängen (also beispielsweise auch eine oder zwei zum Auslesen des Stromzählers), werden diese beim Reboot nicht zwangsläufig in der gleichen Reihenfolge durchnummeriert. Hierfür ist es wichtig dem Adapter einen eindeutigen Namen zuzuweisen:
 
 Ausfindig machen der ID_SERIAL_SHORT
