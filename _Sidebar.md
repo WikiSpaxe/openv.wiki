@@ -39,6 +39,7 @@
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
 * [vogod](https://github.com/speters/vogod)
+* [pyvctrl](https://github.com/dirkbaechle/pyvctrl)
 * [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 
