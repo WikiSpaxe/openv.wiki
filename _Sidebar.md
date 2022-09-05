@@ -28,7 +28,7 @@
 * [Weitere Adressen](Weitere-Adressen)
 * [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
 * [Adressen Vitocal/WO1C](Adressen-Wärmepumpen-Vitotronic-WO1C)
-* [InsideViessmannVitosoft](https://github.com/sarnau/InsideViessmannVitosoft)
+* [InsideViessmannVitosoft](https://github.com/sarnau/InsideViessmannVitosoft):link:
 
 ### [Linux Software](Linux-Software)
 * [vcontrold](https://github.com/openv/vcontrold)
@@ -39,13 +39,14 @@
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
 * [vogod](https://github.com/speters/vogod)
-* [pyvctrl](https://github.com/dirkbaechle/pyvctrl)
+* [pyvctrl](https://github.com/dirkbaechle/pyvctrl):link:
 * [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
 * [esp-link](https://github.com/jeelabs/esp-link):link:
+* [OptoProxy] (https://github.com/dumpfheimer/OptoProxy):link:
 
 ### [Windows Software](Windows-Software)
 * [v-control](v-control)
