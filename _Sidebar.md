@@ -46,7 +46,7 @@
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
 * [esp-link](https://github.com/jeelabs/esp-link):link:
-* [OptoProxy] (https://github.com/dumpfheimer/OptoProxy):link:
+* [OptoProxy](https://github.com/dumpfheimer/OptoProxy):link:
 
 ### [Windows Software](Windows-Software)
 * [v-control](v-control)
