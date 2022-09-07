@@ -66,6 +66,7 @@
 * [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
   * [Auswertung mittels RRDB](vcontrold-mit-Raspberry-Pi-und-RRDB-mit-Steuerung-über-Wettervorhersage)
   * [Auswertung mittels InfluxDB](vcontrold-mit-Raspberry-Pi-und-InfluxDB)
+  * [vitolog](https://github.com/muu55/vitolog):link:
 * [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
 * [FriendlyARM mini2440](FriendlyARM-mini2440)
 * [ESP32 und vcontrold .... out-of-the-box](ESP32-und-vcontrold-....-out-of-the-box)
