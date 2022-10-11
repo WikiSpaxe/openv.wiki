@@ -1,4 +1,4 @@
-Ich hatte mir die anderen Bauanleitungen alle angeschaut und immer wieder überlegt, ob man das nicht alles auch direkt mit den Raspberry Pi PINs umsetzen kann. Strom ist da. RX,TX ist da. Alles da. Aus meiner Sicht war der Schaltplan von Reiner Ziegler für einen [LAN-Ethernet-Adapter](Bauanleitung-LAN-Ethernet) am besten geeignet ihn auf den UART vom Raspberry Pi zu adaptieren. Gesagt getan und es funktioniert. Im Folgenden mein Schaltplan, welcher im Original von Reiner Ziegler stammt.
+Ich hatte mir die anderen Bauanleitungen alle angeschaut und immer wieder überlegt, ob man das nicht alles auch direkt mit den Raspberry Pi PINs umsetzen kann. Strom und RX,TX sind da. Aus meiner Sicht war der Schaltplan von Reiner Ziegler für einen [LAN-Ethernet-Adapter](Bauanleitung-LAN-Ethernet) am besten geeignet ihn auf den UART vom Raspberry Pi zu adaptieren. Gesagt getan und es funktioniert. Im Folgenden mein Schaltplan, welcher im Original von Reiner Ziegler stammt.
 ![RaspberryPiOptoLink.png](files/RaspberryPiOptoLink.png)(file:RaspberryPiOptoLink.png)
 Ich hab die Stromversorgung (die kommt jetzt vom Pi) entfernt und dann alles mit den entsprechenden PINs verknüpft. Etwas weiteres was ich gelernt habe ist, man sollte wirklich exakt die ausgewiesen IR-Sender (SFH487-2) und -Empfänger (SFH309FA) verwenden. Alle anderen funktionierten bei mir nicht. Ich hatte mich von einem Verkäufer die Variante des SFH309FA ohne schwarzes Gehäuse aufzuschwatzen lassen. Schlechte Idee. Die grün leuchtende LED der Heizung hat das IR-Signal überdeckt. Für den SFH309FA hatte ich erst eine Variante mit einem breiterem Streuwinkel. Da kam dann zu wenig IR bei der Heizung an. Die angegeben Elemente sind wirklich die die man braucht.
 
@@ -29,7 +29,7 @@ Dazu eine Lochrasterplatine. Durchgezogene Streifen bieten sich an, der Schaltpl
 
 <span style="line-height: 1.5;">Auf dem Raspberry Pi (mit [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)) hab ich dann [vcontrold](vcontrold) installiert und ein kleines Ruby-Skript geschrieben, das mir in 5min-Intervallen alle Temperaturen ausliest. Mit [gnuplot](http://de.wikipedia.org/wiki/Gnuplot) lasse ich mir am Ende des Tages eine schönes Diagramm erstellen, auf dass ich dann über den Webserver des Raspberry Pi von überall zugreifen kann.</span>
 
-Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen.
+Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen. Vorab: Die serielle Schnittstelle in raspi-config aktivieren, sonst geht die Kommunikation nicht. Ob die Schnittstelle aktiviert wurde sieht man in der Ausgabe von <span class="crayon-v">ls /dev/serial*</span>. Es muss serial0 zu sehen sein.
 
 **Raspberry 1 & 2:**
 Die serielle Schnittstelle ist immer: /dev/ttyAMA0
@@ -37,6 +37,8 @@ Die serielle Schnittstelle ist immer: /dev/ttyAMA0
 Zusätzlich sollte man noch:
 * in der Datei "/boot/cmdline.txt" den Eintrag "console=ttyAMA0,115200" entfernen.
 * in der Datei "/etc/inittab" alle Zeilen, die "ttyAMA0" enthalten, entfernen.
+
+Bei einigen Modellen des Raspberry Pi wurde die Schnittstellenzuordnung geändert; insbesondere dann, wenn Bluetooth im RPi verfügbar ist. Dieser Wikieintrag im FHEM-Forum enthält unter Umständen hilfreiche Hinweise [https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth].  
 
 Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml :
 <span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?></span><span style="background-color: #d6d6d6; display: block;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span><span style="background-color: #d6d6d6; display: block;"><unix></span><span style="background-color: #d6d6d6; display: block;"><config></span><span style="background-color: #d6d6d6; display: block;"><serial><tty>/dev/ttyAMA0</tty></serial></span><span style="background-color: #d6d6d6; display: block;"><net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net></span><span style="background-color: #d6d6d6; display: block;"><logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging></span><span style="background-color: #d6d6d6; display: block;"><device ID="20CB"/></span><span style="background-color: #d6d6d6; display: block;"></config></span><span style="background-color: #d6d6d6; display: block;"></unix></span><span style="background-color: #d6d6d6; display: block;">[...]</span>
