@@ -38,18 +38,18 @@ Zusätzlich sollte man noch:
 * in der Datei "/boot/cmdline.txt" den Eintrag "console=ttyAMA0,115200" entfernen.
 * in der Datei "/etc/inittab" alle Zeilen, die "ttyAMA0" enthalten, entfernen.
 
-Bei einigen Modellen des Raspberry Pi wurde die Schnittstellenzuordnung geändert; insbesondere dann, wenn Bluetooth im RPi verfügbar ist. Dieser Wikieintrag im FHEM-Forum enthält unter Umständen hilfreiche Hinweise [https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth].  
+Bei einigen Modellen des Raspberry Pi wurde die Schnittstellenzuordnung geändert; insbesondere dann, wenn Bluetooth im RPi verfügbar ist. Dieser Wikieintrag im FHEM-Forum enthält unter Umständen hilfreiche Hinweise (https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth).  
 
 Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml:
 <span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?>
-<serial><tty>/dev/ttyAMA0</tty></serial>
-<net><port>3002</port>
-<allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/>
-</net>
-<logging><file>/var/log/vcontrold.log</file>
-<syslog>n</syslog>
-<debug>n</debug>
-</logging>
+ <serial><tty>/dev/ttyAMA0</tty></serial>
+ <net><port>3002</port>
+ <allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/>
+ </net>
+ <logging><file>/var/log/vcontrold.log</file>
+ <syslog>n</syslog>
+ <debug>n</debug>
+ </logging>
 <device ID="20CB"/></span>
 
 **Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938):**
