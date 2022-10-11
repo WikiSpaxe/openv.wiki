@@ -31,7 +31,7 @@ Dazu eine Lochrasterplatine. Durchgezogene Streifen bieten sich an, der Schaltpl
 
 Bei der [vcontrold Installation Anleitung](vcontrold-mit-Raspberry-Pi) kann man den gesamten Abschnitt 4 (Schnittstelle prüfen) weglassen. Vorab: Die serielle Schnittstelle in raspi-config aktivieren, sonst geht die Kommunikation nicht. Ob die Schnittstelle aktiviert wurde sieht man in der Ausgabe von <span class="crayon-v">ls /dev/serial*</span>. Es muss serial0 zu sehen sein.
 
-**Raspberry 1 & 2:**
+**Raspberry 1 & 2 sowie Raspberry Zero (OHNE W):**
 Die serielle Schnittstelle ist immer: /dev/ttyAMA0
 
 Zusätzlich sollte man noch:
@@ -59,16 +59,17 @@ Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml:
 
 `<device ID="20CB"/>`
 
-**Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938):**
-Beim Raspberry 3 hat sich die serielle Schnittstelle geändert, da das Bluetoothmodul hinzukam:
+**Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938) sowie Raspberry Zero W:**
+Eigentlich müsste nach wie vor die Schnittstelle ttyAMA0 genutzt werden. Jedoch wurde, da das Bluetoothmodul hinzukam, diese Schnittstelle durch Bluetooth belegt und eine weitere Schnittstelle ttyS0 eingeführt. Dieser wiederum ist jedoch kein vollwertiger UART, sondern weist nur einen begrenzten Funktionsumfang auf (ich konnte lediglich die periodischen "0x05" der Vitotronic empfangen - heimtückischer Fehler!). Genau dieser begrenzte Funktionsumfang wird bei der Nutzung des Moduls nun zum Problem. Um eine plattformübergreifende Entwicklung zu ermöglichen wurden die Aliases **/dev/serial0** und **/dev/serial1** eingeführt. Damit diese genutzt werden können, sind einige Anpassungen notwendig.
+
+Siehe auch
 [http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)
 
 Zusammengefasst:
 * **/dev/ttyAMA0** verweist jetzt standardmäßig auf die integrierte Bluetooth-Schnittstelle.
-* Unter **/dev/ttyS0** steht dafür ein neuer, nicht vollwertiger “mini uart” zur Verfügung.
-* Um die plattformübergreifende Entwicklung zu ermöglichen wurden die Aliases **/dev/serial0** und **/dev/serial1** eingeführt.
+* Unter **/dev/ttyS0** steht dafür ein nicht vollwertiger “mini uart” zur Verfügung.
 
-Mit dem neuen "mini uart" war es mir leider nicht möglich Befehle an eine Vitotronic zu senden, ich konnte lediglich die periodischen "0x05" der Vitotronic empfangen - heimtückischer Fehler! Die Lösung bestand darin Bluetooth zu deaktivieren und die alte, vollwertigen serielle Schnittstelle zu aktivieren. Hierfür muss folgende Zeile in /boot/config.txt eingefügt werden:
+Die Lösung bestand darin Bluetooth zu deaktivieren und die alte, vollwertigen serielle Schnittstelle zu aktivieren. Hierfür muss folgende Zeile in /boot/config.txt eingefügt werden:
 
 dtoverlay=pi3-miniuart-bt
 
