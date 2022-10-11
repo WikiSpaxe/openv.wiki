@@ -85,4 +85,7 @@ Anschließend wie bei allen anderen Raspberries:
 * in der Datei "/etc/inittab" (sofern vorhanden) alle Zeilen, die "ttyAMA0" oder "serial0" enthalten, entfernen.
 
 Der neue Alias sollte fortan in /etc/vcontrold/vcontrold.xml genutzt werden:
-<span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?></span><span style="background-color: #d6d6d6; display: block;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span><span style="background-color: #d6d6d6; display: block;"><unix></span><span style="background-color: #d6d6d6; display: block;"><config></span><span style="background-color: #d6d6d6; display: block;"><serial><tty>**/dev/serial0**</tty></serial></span><span style="background-color: #d6d6d6; display: block;"><net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net></span><span style="background-color: #d6d6d6; display: block;"><logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging></span><span style="background-color: #d6d6d6; display: block;"><device ID="20CB"/></span><span style="background-color: #d6d6d6; display: block;"></config></span><span style="background-color: #d6d6d6; display: block;"></unix></span><span style="background-color: #d6d6d6; display: block;">[...]</span>
+`<serial><tty>**/dev/serial0**</tty></serial>`
+`<net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net>`
+`<logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging>`
+`<device ID="20CB"/></config>`
