@@ -42,13 +42,13 @@ Bei einigen Modellen des Raspberry Pi wurde die Schnittstellenzuordnung geänder
 
 Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml:
 ` <serial><tty>/dev/ttyAMA0</tty></serial>`
- `<net><port>3002</port>`
- `<allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/>`
- `</net>`
- `<logging><file>/var/log/vcontrold.log</file>`
- `<syslog>n</syslog>`
- `<debug>n</debug>`
- `</logging>`
+`<net><port>3002</port>`
+`<allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/>`
+`</net>`
+`<logging><file>/var/log/vcontrold.log</file>`
+`<syslog>n</syslog>`
+`<debug>n</debug>`
+`</logging>`
 `<device ID="20CB"/>`
 
 **Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938):**
