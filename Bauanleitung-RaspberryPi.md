@@ -40,8 +40,9 @@ Zusätzlich sollte man noch:
 
 Bei einigen Modellen des Raspberry Pi wurde die Schnittstellenzuordnung geändert; insbesondere dann, wenn Bluetooth im RPi verfügbar ist. Dieser Wikieintrag im FHEM-Forum enthält unter Umständen hilfreiche Hinweise [https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth].  
 
-Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml :
+Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml:
 <span style="background-color: #d6d6d6; display: block;"><?xml version="1.0"?></span><span style="background-color: #d6d6d6; display: block;"><V-Control xmlns:vcontrol="http://www.openv.de/vcontrol"></span><span style="background-color: #d6d6d6; display: block;"><unix></span><span style="background-color: #d6d6d6; display: block;"><config></span><span style="background-color: #d6d6d6; display: block;"><serial><tty>/dev/ttyAMA0</tty></serial></span><span style="background-color: #d6d6d6; display: block;"><net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net></span><span style="background-color: #d6d6d6; display: block;"><logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging></span><span style="background-color: #d6d6d6; display: block;"><device ID="20CB"/></span><span style="background-color: #d6d6d6; display: block;"></config></span><span style="background-color: #d6d6d6; display: block;"></unix></span><span style="background-color: #d6d6d6; display: block;">[...]</span>
+
 **Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938):**
 Beim Raspberry 3 hat sich die serielle Schnittstelle geändert, da das Bluetoothmodul hinzukam:
 [http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)
