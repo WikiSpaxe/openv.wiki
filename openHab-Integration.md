@@ -89,11 +89,12 @@ So sieht es dann aus:
 # ToDo 
 Das ist alles in allem ein erster Schuss. Folgende Dinge stehen nun an:
 
-  1. Einrichtung eines GitHub Projektes für vMon.jar
+  1. Einrichtung eines GitHub Projektes für vMon.jar - gibt es hier: https://github.com/sbsUlm/vMon
   1. Setzen von Parametern implementieren
   1. Aktives Filtern von vcontrold Lesefiltern
   1. Bugfixes
-
+  1. Seit openHab 3 verlangt openHab Http Athentifizierung, das ist derzeit nicht implementiert, daher funktioniert vMon aktuell nicht mit neuen Installationen
+  
 # Dateien 
 
 Benutzte vito.xml (für Vitotronic 200 KO1B
