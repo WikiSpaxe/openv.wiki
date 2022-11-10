@@ -95,7 +95,7 @@ Das ist alles in allem ein erster Schuss. Folgende Dinge stehen nun an:
   1. Bugfixes
   1. Seit openHab 3 verlangt openHab Http Authentifizierung. 
      Hier: https://github.com/chriskloe/vMon gibt es einen Fork, der http Authentifizierung unterstützt. 
-     Zur Zeit sind nur die Quellen verfügbar und kein jar.
+     Binaries der Version 1.1: https://github.com/chriskloe/vMon/releases/download/V1.1/vMon-jar-with-dependencies.jar
   
 # Dateien 
 
