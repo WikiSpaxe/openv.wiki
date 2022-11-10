@@ -93,7 +93,9 @@ Das ist alles in allem ein erster Schuss. Folgende Dinge stehen nun an:
   1. Setzen von Parametern implementieren
   1. Aktives Filtern von vcontrold Lesefiltern
   1. Bugfixes
-  1. Seit openHab 3 verlangt openHab Http Athentifizierung, das ist derzeit nicht implementiert, daher funktioniert vMon aktuell nicht mit neuen Installationen
+  1. Seit openHab 3 verlangt openHab Http Authentifizierung. 
+     Hier: https://github.com/chriskloe/vMon gibt es einen Fork, der http Authentifizierung unterstützt. 
+     Zur Zeit sind nur die Quellen verfügbar und kein jar.
   
 # Dateien 
 
