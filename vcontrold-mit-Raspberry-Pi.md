@@ -84,7 +84,7 @@ und ins neu erstellte Verzeichnis wechseln:
 `cd vcontrold`
 
 Hier nun den Build-Instruktionen in doc/INSTALL.md folgen.
-Möchte man eine Installation ohne Manpages, mit __vsim__ Programm und in das Default-Zielverzeichnis /usr/local/,
+Möchte man eine Installation ohne Manpages, mit __vsim__ Programm und in das Default-Zielverzeichnis /usr/,
 sollten die folgenden Befehle zum Ziel führen.
 ```
 mkdir build
@@ -100,13 +100,13 @@ _Hinweis: für die Erstellung von Manpages (oben ausgeschaltet) müssten weitere
 
 Etwa für Raspberry Pi mit ARM CPU - unter Debian:
 
-`wget https://github.com/openv/vcontrold/releases/download/v0.98.10/vcontrold_0.98.10-176_armhf.deb`
+`wget https://github.com/openv/vcontrold/releases/download/v0.98.11/vcontrold_0.98.11-7_armhf.deb`
 
-`sudo apt install ./vcontrold_0.98.10-176_armhf.deb`
+`sudo apt install ./vcontrold_0.98.11-7_armhf.deb `
 
 
 Wenn alles erfolgreich durchgeführt wurde, dann sind die ausführbaren Dateien vcontrold, vclient und vsim erstellt worden.
-vcontrold und vclient sind in /usr/local/bin kopiert worden und deshalb von überall her ausführbar
+vcontrold und vclient sind in /usr/bin kopiert worden und deshalb von überall her ausführbar
 
 ### 4. Schnittstelle prüfen 
 Den Optolink Adapter anschließen und mit lsusb prüfen, ob er erkannt worden ist, z.B.:
@@ -300,7 +300,7 @@ Bsp:
 PATH=/sbin:/usr/sbin:/bin:/usr/bin
 DESC="vcontrold deamon"
 NAME=vcontrold
-DAEMON=/usr/local/sbin/$NAME
+DAEMON=/usr/sbin/$NAME
 #DAEMON_ARGS="--options args"
 DAEMON_ARGS=""
 PIDFILE=/var/run/$NAME.pid
