@@ -446,7 +446,27 @@ sudo chmod u+x vcontrol
 sudo update-rc.d vcontrol start 99 2 3 4 5 . stop 99 0 1 6 .
 
 ```
+**Mögliche Probleme mit dem Startup script**
 
+Falls das Startup script (ohne Fehlermeldung) nicht läuft, hilft ein Blick auf Zeile 25:
+```
+DAEMON=/usr/local/sbin/$NAME
+```
+Das Verzeichnis /usr/local scheint in früheren Versionen von Raspi-OS vorhanden gewesen zu sein. In der Version "Bullseye" ist es nicht mehr vorhanden und daher wird in Zeile 32
+```
+[ -x "$DAEMON" ] || exit 0
+```
+fälschlicherweise erkannt, dass das Package nicht installiert sei und das Skript bricht ab. Wenn Zeile 25 geändert wird auf
+```
+DAEMON=/usr/sbin/$NAME
+```
+läuft das Skript durch.
+
+Ein anders Problem kann sich ergeben, wenn das Startup script von dieser Seite in einen Editor auf einem Windows-PC kopiert und dann (z.B. mit WinSCP) auf den Raspberry Pi übertragen wird. Das Skript bricht dann mit Fehlermeldungen ab wie:
+```
+vcontrol: line 14: $'\r': command not found
+```
+Die Ursache dafür ist ein "DOS-artiges" Zeilenende. Die Lösung lag darin, die Datei nach dem Kopieren auf dem Raspberry Pi mit "dos2unix vcontrol" zu konvertieren. 
 
 ### 7. Test 
 Wenn die obigen Schritte erfolgreich durchgeführt wurden, dann ist nach Aufruf von "sudo /etc/init.d/vcontrol start" der vcontrold-Server bereit.
