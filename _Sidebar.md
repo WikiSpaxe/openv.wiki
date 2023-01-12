@@ -38,6 +38,7 @@
   * [XML-Konfiguration](vito.xml)
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
+  * [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
 * [vogod](https://github.com/speters/vogod)
 * [pyvctrl](https://github.com/dirkbaechle/pyvctrl):link:
 * [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
