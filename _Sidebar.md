@@ -38,11 +38,11 @@
   * [XML-Konfiguration](vito.xml)
   * [Hinweise XML Konfig](Voraussetzungen)
   * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
-  * [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
 * [vogod](https://github.com/speters/vogod)
 * [pyvctrl](https://github.com/dirkbaechle/pyvctrl):link:
 * [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
+* [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
 
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
