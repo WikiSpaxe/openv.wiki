@@ -70,7 +70,7 @@ number:
 
 Die vollständige Beschreibung der Konfigurationsmöglichkeiten kann in der [Dokumentation des Pull Requests](https://deploy-preview-2737--esphome.netlify.app/components/optolink.html) nachgelesen werden.
 
-Da der Code noch nicht Teil des offizielle Release von ESPHome ist  aufgenommen wurde, kann es zeitweise zu Fehler beim Compilieren der Firmware kommen. Aktuell tritt der folgende Fehler auf, wenn nicht der `dev`-Branch von ESPHome verwendet wird. 
+Da der Code noch nicht Teil des offizielle Release von ESPHome ist, kann es zeitweise zu Fehler beim Compilieren der Firmware kommen. Aktuell tritt der folgende Fehler auf, wenn nicht der `dev`-Branch von ESPHome verwendet wird. 
 ```
 In file included from src/esphome/components/optolink/optolink_sensor_base.cpp:3:
 src/esphome/components/optolink/optolink_sensor_base.h:6:10: fatal error: esphome/core/string_ref.h: No such file or directory
