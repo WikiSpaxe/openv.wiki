@@ -468,6 +468,38 @@ vcontrol: line 14: $'\r': command not found
 ```
 Die Ursache dafür ist ein "DOS-artiges" Zeilenende. Die Lösung lag darin, die Datei nach dem Kopieren auf dem Raspberry Pi mit "dos2unix vcontrol" zu konvertieren. 
 
+### 6.1 Service starten (inkl. automatischer Start) in Debian Bullseye
+Mit Debian Bullseye funktionier der in Schritt 6 angegebene Weg nicht mehr.
+Im Verzeichis  /etc/systemd/system ein neues File anlegen mit nano vcontrol.service
+Folgenden Inhalt einfügen
+```
+[Unit]
+Description=Viessmann heating systems interface
+Documentation=https://github.com/openv/vcontrold
+After=networking.service
+
+[Service]
+Type=simple
+ExecStart=/home/pi/openv/startup.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+Das file mittels sudo chmod +x ausführbar machen
+
+System demon neu laden:
+sudo systemctl daemon-reload
+
+Service registrieren:
+sudo systemctl enable vcontrol
+
+Service starten:
+sudo systemctl start vcontrol
+
+ab dann startet der daemon das Strartup script jeden mal beim einschalten
+
+
 ### 7. Test 
 Wenn die obigen Schritte erfolgreich durchgeführt wurden, dann ist nach Aufruf von "sudo /etc/init.d/vcontrol start" der vcontrold-Server bereit.
 
