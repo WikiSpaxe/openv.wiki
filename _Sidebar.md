@@ -25,6 +25,7 @@
 
 ### [Geräte](Geräte)
 * [Adressen](Adressen)
+* [Datenpunkt-Adressen](https://github.com/philippoo66/ViessData21/blob/master/DP_Listen_2.zip)
 * [Weitere Adressen](Weitere-Adressen)
 * [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
 * [Adressen Vitocal/WO1C](Adressen-Wärmepumpen-Vitotronic-WO1C)
@@ -51,6 +52,7 @@
 * [ESPHome Optolink](https://github.com/openv/openv/wiki/ESPHome-Optolink) :new:
 
 ### [Windows Software](Windows-Software)
+* [ViessData21](https://github.com/philippoo66/ViessData21)
 * [v-control](v-control)
 * [v-commDLL](v-commDLL)
 * [IpSymcon Interface](IpSymcon-Interface)
