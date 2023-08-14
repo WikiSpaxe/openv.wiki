@@ -33,11 +33,18 @@ optolink:
   device_info: Gerätekennung # dient zur Identifizierung der Vitotronic 
 ```
 
-Da der serielle Port `UART0` zur Kommunikation mit der Optolink-Schnittstelle verwendet wird, muss beim Einsatz der `logger`-Komponente deren Ausgabe auf `UART1` umgeleitet werden. Unabhängig davon werden die Log-Ausgabe weiterhin im _ESPHome_-Frontend angezeigt, und auch in der optionalen `web_server`-Komponente.
+Da der serielle Port `UART0` zur Kommunikation mit der Optolink-Schnittstelle verwendet wird, muss beim Einsatz der `logger`-Komponente deren Ausgabe auf `UART1` umgeleitet werden oder ganz deaktivert werden. Unabhängig davon werden die Log-Ausgabe weiterhin im _ESPHome_-Frontend angezeigt, und auch in der optionalen `web_server`-Komponente.
 
 ```yaml
 logger:
   hardware_uart: UART1
+  level: DEBUG
+```
+
+```yaml
+logger:
+  hardware_uart: UART0
+  baud_rate: 0 
   level: DEBUG
 ```
 
