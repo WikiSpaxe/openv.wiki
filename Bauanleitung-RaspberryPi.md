@@ -41,23 +41,18 @@ Zusätzlich sollte man noch:
 Bei einigen Modellen des Raspberry Pi wurde die Schnittstellenzuordnung geändert; insbesondere dann, wenn Bluetooth im RPi verfügbar ist. Dieser Wikieintrag im FHEM-Forum enthält unter Umständen hilfreiche Hinweise (https://wiki.fhem.de/wiki/Raspberry_Pi_3:_GPIO-Port_Module_und_Bluetooth).  
 
 Und hier der Anfang von meiner /etc/vcontrold/vcontrold.xml:
-`<serial><tty>/dev/ttyAMA0</tty></serial>`
 
-`<net><port>3002</port>`
-
-`<allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/>`
-
-`</net>`
-
-`<logging><file>/var/log/vcontrold.log</file>`
-
-`<syslog>n</syslog>`
-
-`<debug>n</debug>`
-
-`</logging>`
-
-`<device ID="20CB"/>`
+```xml
+<serial><tty>/dev/ttyAMA0</tty></serial>
+<net><port>3002</port>
+<allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/>
+</net>
+<logging><file>/var/log/vcontrold.log</file>
+<syslog>n</syslog>
+<debug>n</debug>
+</logging>
+<device ID="20CB"/>
+```
 
 **Raspberry 3 (Linux raspberrypi 4.4.38-v7+ #938) sowie Raspberry Zero W:**
 Eigentlich müsste nach wie vor die Schnittstelle ttyAMA0 genutzt werden. Jedoch wurde, da das Bluetoothmodul hinzukam, diese Schnittstelle durch Bluetooth belegt und eine weitere Schnittstelle ttyS0 eingeführt. Dieser wiederum ist jedoch kein vollwertiger UART, sondern weist nur einen begrenzten Funktionsumfang auf (ich konnte lediglich die periodischen "0x05" der Vitotronic empfangen - heimtückischer Fehler!). Genau dieser begrenzte Funktionsumfang wird bei der Nutzung des Moduls nun zum Problem. Um eine plattformübergreifende Entwicklung zu ermöglichen wurden die Aliases **/dev/serial0** und **/dev/serial1** eingeführt. Damit diese genutzt werden können, sind einige Anpassungen notwendig.
@@ -86,7 +81,9 @@ Anschließend wie bei allen anderen Raspberries:
 * in der Datei "/etc/inittab" (sofern vorhanden) alle Zeilen, die "ttyAMA0" oder "serial0" enthalten, entfernen.
 
 Der neue Alias sollte fortan in /etc/vcontrold/vcontrold.xml genutzt werden:
-`<serial><tty>**/dev/serial0**</tty></serial>`
-`<net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net>`
-`<logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging>`
-`<device ID="20CB"/></config>`
+```xml
+<serial><tty>**/dev/serial0**</tty></serial>
+<net><port>3002</port><allow ip='127.0.0.1'/><allow ip='192.168.0.0/16'/></net>
+<logging><file>/var/log/vcontrold.log</file><syslog>n</syslog><debug>n</debug></logging>
+<device ID="20CB"/></config>
+```
