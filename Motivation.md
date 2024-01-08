@@ -9,6 +9,3 @@ Hier in diesem WIKI haben wir die gesicherteten Erkenntisse zum Thema gesammelt.
 Das Team aus Progammiern und Autoren wünscht euch viel Spaß beim Studium der Informationen.
 
 Februar 2008
-
-Weil die wikispaces Plattform nicht mehr gratis ist, gibt es [hier](Spenden) die Möglichkeit, sich an den Kosten zu beteiligen.
-November 2015
