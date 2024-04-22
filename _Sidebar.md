@@ -46,7 +46,7 @@
 * [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
 
 ### Python (Linux, Windows etc)
-* [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :new: :fire:
+* [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :boom: :new:
 
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
