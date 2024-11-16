@@ -37,6 +37,7 @@ An die Bauteile werden keine großen Ansprüche gestellt, so dass durchaus auch 
   * [Bauanleitung Hovilink](Hovilink)
   * [Bauanleitung ESP32](Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing)
   * [Bauanleitung USB-Duo/Sniffer](Bauanleitung-USB_Duo-Sniffer) :new:
+  * [Bauanleitung ESP32+Ethernet+PoE+HA](https://github.com/JuergenLeber/home-assistant-optolink) :new:
 
 ### Kauflösungen
 
