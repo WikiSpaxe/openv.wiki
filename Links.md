@@ -9,6 +9,7 @@
 * http://vitoopen.tripod.com/page002.html
 * https://github.com/planetk/homebridge-vcontrold (homekit integration)
 * http://www.rainer-rebhan.de/proj_vvt_manager.html
+* https://github.com/sarnau/InsideViessmannVitosoft
 
 **Internet Shops die den original Optolink Adapter anbieten:**
 * [www.heizung24-shop.de](https://www.heizung24shop.de/aid-999285-Viessmann-Anschlussleitung-USB-Optolink-7856059.html)
