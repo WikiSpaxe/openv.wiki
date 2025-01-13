@@ -1,4 +1,4 @@
-Datenpunkte für eine Viessmann Vitocal 200-S. Laut `0x00F8` (Anlagentyp) Register `204d` (`CU401B_S`), da aber die bestehende `DP_Liste` für meine Vitocal Baujahr 2018 nicht gepasst hat (Beispiel Außentemperatur auf Adresse `0x0101` statt `0x01C1`) habe ich folgende Liste aus verschiedenen Quellen zusammengetragen & mir verifiziert:
+Datenpunkte für eine Viessmann Vitocal 200-S. Laut `0x00F8` (Anlagentyp) Register `204d` (`CU401B_S`), da aber die bestehende `DP_Liste` für meine Vitocal Baujahr 2018 nicht gepasst hat (Beispiel Außentemperatur auf Adresse `0x0101` statt `0x01C1`) habe ich folgende Liste aus verschiedenen Quellen zusammengetragen und verifiziert:
 
 ## [Optolink-Splitter](https://github.com/philippoo66/optolink-splitter) READ Format:
 
