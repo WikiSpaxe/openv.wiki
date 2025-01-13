@@ -4,9 +4,9 @@ Datenpunkte für eine Viessmann Vitocal 200-S. Laut `0x00F8` (Anlagentyp) Regist
 
 ```
 read;0x00F8;2;'raw';False -> devType (Information - Allgemein: Anlagentyp (204D))
-read;0x74;16;'raw' -> name
-read;0x78;3;'raw' -> ibnDate
-read;0x80;1;'raw' -> sysStatus
+read;0x0074;16;'raw' -> name
+read;0x0078;3;'raw' -> ibnDate
+read;0x0080;1;'raw' -> sysStatus
 read;0x7700;1;1;True -> vitoAnlagenschema (Anlagenschema)
 read;0x06EE;2;'raw' -> kaeltekreisID (Bestimmt einen speziellen Sub-Typ des Kaeltekreises)
 read;0x08E0;8;'raw' -> dateTime (BCD YY YY MM DD UTCoffset HH mm ss)
@@ -32,19 +32,19 @@ read;0x0E6A;3;0.1;True -> tempEvap2 (Evaporator Temperatur - Gleich wie getTempF
 read;0x0E6B;3;0.1;True -> tempEvapSuct (Evaporator Suction Temperatur - Gleich wie getTempSauggasRev)
 read;0x0E73;3;0.1;True -> tempOutdoorUnitPFC (Vss PFC temp)
 read;0x0E74;3;0.1;True -> tempOutdoorUnitIPM (Vss IPM temp)
-read;0x101;2;0.1;True -> tempA (Information - Allgemein: Aussentemperatur (-40..70))
-read;0x105;2;0.1;True -> tempSekHK1VL (Information - Heizkreis HK1: Vorlauftemperatur Sekundaer bzw. WW-Kreis (0..95))
-read;0x114;2;0.1;True -> tempSekHK2VL (Information - Heizkreis HK2: Vorlauftemperatur Sekundaer (0..95))
-read;0x106;2;0.1;True -> tempSekRL (Information - Anlagenuebersicht: Ruecklauftemperatur Sekundaer (0..95))
+read;0x0101;2;0.1;True -> tempA (Information - Allgemein: Aussentemperatur (-40..70))
+read;0x0105;2;0.1;True -> tempSekHK1VL (Information - Heizkreis HK1: Vorlauftemperatur Sekundaer bzw. WW-Kreis (0..95))
+read;0x0114;2;0.1;True -> tempSekHK2VL (Information - Heizkreis HK2: Vorlauftemperatur Sekundaer (0..95))
+read;0x0106;2;0.1;True -> tempSekRL (Information - Anlagenuebersicht: Ruecklauftemperatur Sekundaer (0..95))
 read;0x010C;2;0.1;True -> tempExtWE (Information - Temperatur externer Wärmeerzeuger (0..95))
 read;0x010D;2;0.1;True -> tempWWIstOben (Information - Warmwasser: Warmwassertemperatur oben (0..95))
 read;0x010E;2;0.1;True -> tempWWIstUnten (---Information - Warmwasser: Warmwassertemperatur unten (0..95))
-read;0x103;2;0.1;True -> tempPriVL (Diagnose - Anlagenuebersicht: Vorlauftemperatur Primaerquelle (-20..95))
+read;0x0103;2;0.1;True -> tempPriVL (Diagnose - Anlagenuebersicht: Vorlauftemperatur Primaerquelle (-20..95))
 read;0x0E10;3;0.1;True -> tempPriRL (Diagnose - Anlagenuebersicht: Ruecklauftemperatur Primaerquelle (-20..95))
 read;0x010B;2;0.1;True -> tempPufferIst (Information - Allgemein: Pufferspeichertemperatur (0..95))
-read;0x116;2;0.1;True -> tempRaumIst (Information - Heizkreis HK1: Raumtemperatur HK1 (0..40))
-read;0x117;2;0.1;True -> tempRaumIst2 (Information - Heizkreis HK2: Raumtemperatur HK2 (0..40))
-read;0x119;2;0.1;True -> tempKuehlVL (Information - Kuehlkreis: Vorlauftemperatur Kuehlkreis (0..95))
+read;0x0116;2;0.1;True -> tempRaumIst (Information - Heizkreis HK1: Raumtemperatur HK1 (0..40))
+read;0x0117;2;0.1;True -> tempRaumIst2 (Information - Heizkreis HK2: Raumtemperatur HK2 (0..40))
+read;0x0119;2;0.1;True -> tempKuehlVL (Information - Kuehlkreis: Vorlauftemperatur Kuehlkreis (0..95))
 read;0x011A;2;0.1;True -> tempRaumKuehl (Information - Kuehlkreis: Raumtemperatur Kuehlkreis (0..95))
 read;0x011B;2;0.1;True -> tempRaumSoll (Information - Heizkreis HK1: Raumsolltemperatur HK1 von FB (10..30))
 read;0x011C;2;0.1;True -> tempRaumSoll2 (Information - Heizkreis HK2: Raumsolltemperatur HK2 von FB (10..30))
@@ -73,19 +73,19 @@ read;0xB001;1;'raw';False -> betriebsart2 (Bedienung HK2 - Heizkreis 2: Betriebs
 read;0xB020;1;'raw';False -> 1xWW (1 malige Warmwasserbereitung aktiv?)
 read;0x71FE;1;1;True -> freigabeAC2 (Freigabe active cooling (0=AUS, 1=EIN))
 read;0x7100;1;1;True -> freigabeAC (Freigabe active cooling (0=AUS, 1=EIN))
-read;0x480;1;1;True -> statusV1 (---Diagnose - Anlagenuebersicht: Verdichter 1 (Schuetz) (0..1))
-read;0x481;1;1;True -> statusV2 (Diagnose - Anlagenuebersicht: Verdichter 2 (Schuetz) (0..1))
-read;0x482;1;1;True -> statusQuellePri1 (Diagnose - Anlagenuebersicht: Primaerquelle 1 (Vent. oder Primaerpumpe (0..1))
-read;0x483;1;1;True -> statusQuellePri2 (Diagnose - Anlagenuebersicht: Primaerquelle 2 (Primaerpumpe) (0..1))
-read;0x484;1;1;True -> statusSekPumpe (Diagnose - Anlagenuebersicht: Sekundaerpumpe 1 (0..1))
+read;0x0480;1;1;True -> statusV1 (---Diagnose - Anlagenuebersicht: Verdichter 1 (Schuetz) (0..1))
+read;0x0481;1;1;True -> statusV2 (Diagnose - Anlagenuebersicht: Verdichter 2 (Schuetz) (0..1))
+read;0x0482;1;1;True -> statusQuellePri1 (Diagnose - Anlagenuebersicht: Primaerquelle 1 (Vent. oder Primaerpumpe (0..1))
+read;0x0483;1;1;True -> statusQuellePri2 (Diagnose - Anlagenuebersicht: Primaerquelle 2 (Primaerpumpe) (0..1))
+read;0x0484;1;1;True -> statusSekPumpe (Diagnose - Anlagenuebersicht: Sekundaerpumpe 1 (0..1))
 read;0x048B;1;1;True -> statusExtW (Diagnose - Allgemein: Relais Ansteuerung ext. Waermeerzeuge (0..1))
 read;0x048C;1;1;True -> statusAC (Diagnose - Allgemein: Relais Ansteuerung Active Cooling (0..1))
 read;0x048D;1;1;True -> statusPumpeHK1 (---Information - Heizkreis HK1: Heizkreispumpe (0..1))
 read;0x048E;1;1;True -> statusPumpeHK2 (Information - Heizkreis HK2: Heizkreispumpe (0..1))
-read;0x490;1;1;True -> statusPumpeZirk (Information - Warmwasser: Zirkulationspumpe (0..1))
-read;0x494;1;1;True -> statusVentilWW (Diagnose - Waermepumpe: 3-W-Ventil Heizen WW1 (0 (Heizen)..1 (WW)))
-read;0x495;1;1;True -> statusVentilWW2 (Diagnose - Waermepumpe: 3-W-Ventil Heizen WW2 (0 (Heizen)..1 (WW)))
-read;0x496;1;1;True -> statusSpeicherPumpe (Information - Warmwasser: Speicherladepumpe (0..1))
+read;0x0490;1;1;True -> statusPumpeZirk (Information - Warmwasser: Zirkulationspumpe (0..1))
+read;0x0494;1;1;True -> statusVentilWW (Diagnose - Waermepumpe: 3-W-Ventil Heizen WW1 (0 (Heizen)..1 (WW)))
+read;0x0495;1;1;True -> statusVentilWW2 (Diagnose - Waermepumpe: 3-W-Ventil Heizen WW2 (0 (Heizen)..1 (WW)))
+read;0x0496;1;1;True -> statusSpeicherPumpe (Information - Warmwasser: Speicherladepumpe (0..1))
 read;0x04B3;1;1;True -> statusPufferBrueckKuehl (Information - Puffer-Überbrückung bei Kühlbetrieb (0..1))
 read;0x04C1;1;1;True -> statusBegleitheiz (Information - Abtauband (elektr. Begleitheizung) (0..1))
 read;0x04C6;1;1;True -> statusAbtaupuffer (Information - Abtaupuffer (0..1))
@@ -99,28 +99,28 @@ read;0x7110;2;0.1;True -> KKLNiveau (Bedienung Kuehlkreis: Niveau Kuehlkennlinie
 read;0x7111;2;0.1;True -> KKLNeigung (Bedienung Kuehlkreis: Neigung Kuehlkennlinie (0..35))
 read;0x5005;2;1;True -> minLaufzeit (Mindestlaufzeit der Wärmepumpe in [s]. Vor Ablauf dieser Zeitspanne schaltet die Wärmepumpe nicht ab)
 read;0x7203;2;0.1;True -> hysterese (Hysterese bei Pufferbetrieb in Kelvin)
-read;0x500;4;1;True -> anzV1 (Statistik - Schaltzyklen: Verdichter 1)
-read;0x504;4;1;True -> anzSekPumpe (Statistik - Schaltzyklen: Sekundaerpumpe)
-read;0x508;4;1;True -> anzHeizstabSt1 (Statistik - Schaltzyklen: Heizstab Stufe 1)
-read;0x509;4;1;True -> anzHeizstabSt2 (Statistik - Schaltzyklen: Heizstab Stufe 2)
+read;0x0500;4;1;True -> anzV1 (Statistik - Schaltzyklen: Verdichter 1)
+read;0x0504;4;1;True -> anzSekPumpe (Statistik - Schaltzyklen: Sekundaerpumpe)
+read;0x0508;4;1;True -> anzHeizstabSt1 (Statistik - Schaltzyklen: Heizstab Stufe 1)
+read;0x0509;4;1;True -> anzHeizstabSt2 (Statistik - Schaltzyklen: Heizstab Stufe 2)
 read;0x050C;4;1;True -> anzKuehl (Statistik - Schaltzyklen: Kuehlkreis)
 read;0x050D;4;1;True -> anzHK1 (---Statistik - Schaltzyklen: Heizkreis)
 read;0x050E;4;1;True -> anzHK2 (Statistik - Schaltzyklen: Heizkreis 2)
-read;0x514;4;1;True -> anzVentilWW (Statistik - Schaltzyklen: Warmwasserventil)
+read;0x0514;4;1;True -> anzVentilWW (Statistik - Schaltzyklen: Warmwasserventil)
 read;0x051D;4;1;True -> anzStoerLedFB1 (---Statistik - Schaltzyklen: Stoerungs-LED Fernbedienung 1)
 read;0x051C;4;1;True -> anzBetrUmkehr (Statistik - Schaltzyklen: Verdichter Kreislaufumkehrungen)
 read;0x051E;4;1;True -> anzStoerLedFB2 (Statistik - Schaltzyklen: Stoerungs-LED Fernbedienung 2)
-read;0x533;4;1;True -> anzPufferBrueckKuehl (Statistik - Schaltzyklen: Puffer-Überbrückung bei Kühlbetrieb)
-read;0x541;4;1;True -> anzBegleitheiz (Statistik - Schaltzyklen: Abtauband (elektr. Begleitheizung) Kältekreis 1)
-read;0x546;4;1;True -> anzAbtaupuffer (Statistik - Schaltzyklen: Abtaupuffer)
-read;0x580;4;0.0002777777777777778;False -> lzV1 (Statistik - Betriebsstunden: Verdichter 1)
-read;0x584;4;0.0002777777777777778;False -> lzSekPumpe (Statistik - Betriebsstunden: Sekundaerpumpe)
-read;0x588;4;0.0002777777777777778;False -> lzHeizstabSt1 (Statistik - Betriebsstunden: Heizstab Stufe 1)
-read;0x589;4;0.0002777777777777778;False -> lzHeizstabSt2 (Statistik - Betriebsstunden: Heizstab Stufe 2)
+read;0x0533;4;1;True -> anzPufferBrueckKuehl (Statistik - Schaltzyklen: Puffer-Überbrückung bei Kühlbetrieb)
+read;0x0541;4;1;True -> anzBegleitheiz (Statistik - Schaltzyklen: Abtauband (elektr. Begleitheizung) Kältekreis 1)
+read;0x0546;4;1;True -> anzAbtaupuffer (Statistik - Schaltzyklen: Abtaupuffer)
+read;0x0580;4;0.0002777777777777778;False -> lzV1 (Statistik - Betriebsstunden: Verdichter 1)
+read;0x0584;4;0.0002777777777777778;False -> lzSekPumpe (Statistik - Betriebsstunden: Sekundaerpumpe)
+read;0x0588;4;0.0002777777777777778;False -> lzHeizstabSt1 (Statistik - Betriebsstunden: Heizstab Stufe 1)
+read;0x0589;4;0.0002777777777777778;False -> lzHeizstabSt2 (Statistik - Betriebsstunden: Heizstab Stufe 2)
 read;0x058C;4;0.0002777777777777778;False -> lzAC (Statistik - Betriebsstunden: Active Cooling)
 read;0x058D;4;0.0002777777777777778;False -> lzPumpeHK1 (---Statistik - Betriebsstunden: Pumpe HK1)
 read;0x058E;4;0.0002777777777777778;False -> lzPumpeHK2 (Statistik - Betriebsstunden: Pumpe HK2)
-read;0x594;4;0.0002777777777777778;False -> lzVentilWW (Statistik - Betriebsstunden: Warmwasserventil)
+read;0x0594;4;0.0002777777777777778;False -> lzVentilWW (Statistik - Betriebsstunden: Warmwasserventil)
 read;0x059C;4;0.0002777777777777778;False -> lzBetrUmkehr (Statistik - Betriebsstunden: Verdichter Kreislaufumkehrungen)
 read;0x059D;4;0.0002777777777777778;False -> lzStoerLedFB1 (---Statistik - Betriebsstunden: Stoerungs-LED Fernbedienung 1)
 read;0x059E;4;0.0002777777777777778;False -> lzStoerLedFB2 (Statistik - Betriebsstunden: Stoerungs-LED Fernbedienung 2)
@@ -141,20 +141,20 @@ read;0xB420;2;1;False -> speedFanV1 (Drehzahl Lüfter Verdichter)
 read;0xB421;2;1;False -> speedSekPumpe (Drehzahl Sekundaerpumpe)
 read;0xB423;2;1;False -> leistungV1 (Leistung Verdichter)
 read;0xB424;2;1;False -> expansionsventil (Stellung Expansionsventil)
-read;0x700;32;'raw' -> meldungsBitfeld (Bitfeld anstehender Meldungen Wärmepumpenregelung, Belegung gem. Meldungscode)
-read;0x704;32;'raw' -> meldungsBitfeldV1 (Bitfeld der anstehenden Meldungen Verdichter 1)
-read;0x708;32;'raw' -> meldungsBitfeldVerd (Bitfeld der anstehenden Meldungen Verdichter)
-read;0x710;9;'raw';False -> meldungspuffer (Letzte gemeldete Meldung, (Puffer der 6 Eintraege???))
-read;0x740;3;'raw' -> ai1
+read;0x0700;32;'raw' -> meldungsBitfeld (Bitfeld anstehender Meldungen Wärmepumpenregelung, Belegung gem. Meldungscode)
+read;0x0704;32;'raw' -> meldungsBitfeldV1 (Bitfeld der anstehenden Meldungen Verdichter 1)
+read;0x0708;32;'raw' -> meldungsBitfeldVerd (Bitfeld der anstehenden Meldungen Verdichter)
+read;0x0710;9;'raw';False -> meldungspuffer (Letzte gemeldete Meldung, (Puffer der 6 Eintraege???))
+read;0x0740;3;'raw' -> ai1
 ```
 
 ## [Optolink-Splitter](https://github.com/philippoo66/optolink-splitter) `settings_ini.py` Format:
 
 ```
     ("devType", 0x00F8, 2, "raw", False),
-    ("name", 0x74, 16),
-    ("ibnDate", 0x78, 3),
-    ("sysStatus", 0x80, 1),
+    ("name", 0x0074, 16),
+    ("ibnDate", 0x0078, 3),
+    ("sysStatus", 0x0080, 1),
     ("vitoAnlagenschema", 0x7700, 1, 1, True),
     ("kaeltekreisID", 0x06EE, 2),
     ("dateTime", 0x08E0, 8),
@@ -180,19 +180,19 @@ read;0x740;3;'raw' -> ai1
     ("tempEvapSuct", 0x0E6B, 3, 0.1, True),
     ("tempOutdoorUnitPFC", 0x0E73, 3, 0.1, True),
     ("tempOutdoorUnitIPM", 0x0E74, 3, 0.1, True),
-    ("tempA", 0x101, 2, 0.1, True),
-    ("tempSekHK1VL", 0x105, 2, 0.1, True),
-    ("tempSekHK2VL", 0x114, 2, 0.1, True),
-    ("tempSekRL", 0x106, 2, 0.1, True),
+    ("tempA", 0x0101, 2, 0.1, True),
+    ("tempSekHK1VL", 0x0105, 2, 0.1, True),
+    ("tempSekHK2VL", 0x0114, 2, 0.1, True),
+    ("tempSekRL", 0x0106, 2, 0.1, True),
     ("tempExtWE", 0x010C, 2, 0.1, True),
     ("tempWWIstOben", 0x010D, 2, 0.1, True),
     ("tempWWIstUnten", 0x010E, 2, 0.1, True),
-    ("tempPriVL", 0x103, 2, 0.1, True),
+    ("tempPriVL", 0x0103, 2, 0.1, True),
     ("tempPriRL", 0x0E10, 3, 0.1, True),
     ("tempPufferIst", 0x010B, 2, 0.1, True),
-    ("tempRaumIst", 0x116, 2, 0.1, True),
-    ("tempRaumIst2", 0x117, 2, 0.1, True),
-    ("tempKuehlVL", 0x119, 2, 0.1, True),
+    ("tempRaumIst", 0x0116, 2, 0.1, True),
+    ("tempRaumIst2", 0x0117, 2, 0.1, True),
+    ("tempKuehlVL", 0x0119, 2, 0.1, True),
     ("tempRaumKuehl", 0x011A, 2, 0.1, True),
     ("tempRaumSoll", 0x011B, 2, 0.1, True),
     ("tempRaumSoll2", 0x011C, 2, 0.1, True),
@@ -221,19 +221,19 @@ read;0x740;3;'raw' -> ai1
     ("1xWW", 0xB020, 1, "raw", False),
     ("freigabeAC2", 0x71FE, 1, 1, True),
     ("freigabeAC", 0x7100, 1, 1, True),
-    ("statusV1", 0x480, 1, 1, True),
-    ("statusV2", 0x481, 1, 1, True),
-    ("statusQuellePri1", 0x482, 1, 1, True),
-    ("statusQuellePri2", 0x483, 1, 1, True),
-    ("statusSekPumpe", 0x484, 1, 1, True),
+    ("statusV1", 0x0480, 1, 1, True),
+    ("statusV2", 0x0481, 1, 1, True),
+    ("statusQuellePri1", 0x0482, 1, 1, True),
+    ("statusQuellePri2", 0x0483, 1, 1, True),
+    ("statusSekPumpe", 0x0484, 1, 1, True),
     ("statusExtW", 0x048B, 1, 1, True),
     ("statusAC", 0x048C, 1, 1, True),
     ("statusPumpeHK1", 0x048D, 1, 1, True),
     ("statusPumpeHK2", 0x048E, 1, 1, True),
-    ("statusPumpeZirk", 0x490, 1, 1, True),
-    ("statusVentilWW", 0x494, 1, 1, True),
-    ("statusVentilWW2", 0x495, 1, 1, True),
-    ("statusSpeicherPumpe", 0x496, 1, 1, True),
+    ("statusPumpeZirk", 0x0490, 1, 1, True),
+    ("statusVentilWW", 0x0494, 1, 1, True),
+    ("statusVentilWW2", 0x0495, 1, 1, True),
+    ("statusSpeicherPumpe", 0x0496, 1, 1, True),
     ("statusPufferBrueckKuehl", 0x04B3, 1, 1, True),
     ("statusBegleitheiz", 0x04C1, 1, 1, True),
     ("statusAbtaupuffer", 0x04C6, 1, 1, True),
@@ -247,28 +247,28 @@ read;0x740;3;'raw' -> ai1
     ("KKLNeigung", 0x7111, 2, 0.1, True),
     ("minLaufzeit", 0x5005, 2, 1, True),
     ("hysterese", 0x7203, 2, 0.1, True),
-    ("anzV1", 0x500, 4, 1, True),
-    ("anzSekPumpe", 0x504, 4, 1, True),
-    ("anzHeizstabSt1", 0x508, 4, 1, True),
-    ("anzHeizstabSt2", 0x509, 4, 1, True),
+    ("anzV1", 0x0500, 4, 1, True),
+    ("anzSekPumpe", 0x0504, 4, 1, True),
+    ("anzHeizstabSt1", 0x0508, 4, 1, True),
+    ("anzHeizstabSt2", 0x0509, 4, 1, True),
     ("anzKuehl", 0x050C, 4, 1, True),
     ("anzHK1", 0x050D, 4, 1, True),
     ("anzHK2", 0x050E, 4, 1, True),
-    ("anzVentilWW", 0x514, 4, 1, True),
+    ("anzVentilWW", 0x0514, 4, 1, True),
     ("anzStoerLedFB1", 0x051D, 4, 1, True),
     ("anzBetrUmkehr", 0x051C, 4, 1, True),
     ("anzStoerLedFB2", 0x051E, 4, 1, True),
-    ("anzPufferBrueckKuehl", 0x533, 4, 1, True),
-    ("anzBegleitheiz", 0x541, 4, 1, True),
-    ("anzAbtaupuffer", 0x546, 4, 1, True),
-    ("lzV1", 0x580, 4, 0.0002777777777777778, False),
-    ("lzSekPumpe", 0x584, 4, 0.0002777777777777778, False),
-    ("lzHeizstabSt1", 0x588, 4, 0.0002777777777777778, False),
-    ("lzHeizstabSt2", 0x589, 4, 0.0002777777777777778, False),
+    ("anzPufferBrueckKuehl", 0x0533, 4, 1, True),
+    ("anzBegleitheiz", 0x0541, 4, 1, True),
+    ("anzAbtaupuffer", 0x0546, 4, 1, True),
+    ("lzV1", 0x0580, 4, 0.0002777777777777778, False),
+    ("lzSekPumpe", 0x0584, 4, 0.0002777777777777778, False),
+    ("lzHeizstabSt1", 0x0588, 4, 0.0002777777777777778, False),
+    ("lzHeizstabSt2", 0x0589, 4, 0.0002777777777777778, False),
     ("lzAC", 0x058C, 4, 0.0002777777777777778, False),
     ("lzPumpeHK1", 0x058D, 4, 0.0002777777777777778, False),
     ("lzPumpeHK2", 0x058E, 4, 0.0002777777777777778, False),
-    ("lzVentilWW", 0x594, 4, 0.0002777777777777778, False),
+    ("lzVentilWW", 0x0594, 4, 0.0002777777777777778, False),
     ("lzBetrUmkehr", 0x059C, 4, 0.0002777777777777778, False),
     ("lzStoerLedFB1", 0x059D, 4, 0.0002777777777777778, False),
     ("lzStoerLedFB2", 0x059E, 4, 0.0002777777777777778, False),
@@ -289,9 +289,9 @@ read;0x740;3;'raw' -> ai1
     ("speedSekPumpe", 0xB421, 2, 1, False),
     ("leistungV1", 0xB423, 2, 1, False),
     ("expansionsventil", 0xB424, 2, 1, False),
-    ("meldungsBitfeld", 0x700, 32),
-    ("meldungsBitfeldV1", 0x704, 32),
-    ("meldungsBitfeldVerd", 0x708, 32),
-    ("meldungspuffer", 0x710, 9, "raw", False),
-    ("ai1", 0x740, 3),
+    ("meldungsBitfeld", 0x0700, 32),
+    ("meldungsBitfeldV1", 0x0704, 32),
+    ("meldungsBitfeldVerd", 0x0708, 32),
+    ("meldungspuffer", 0x0710, 9, "raw", False),
+    ("ai1", 0x0740, 3),
 ```
