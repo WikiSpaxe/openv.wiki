@@ -23,7 +23,7 @@ Da die CJMCU-Module den Chip CP2102 von Silicon Labs zur USB-seriell-Umsetzung v
 
 Die Schottky-Dioden D3 und D4 entkoppeln die 3V3-Ausgänge voneinander. Damit bei Betrieb nur eines Moduls CJMCU keine Rückspeisung über die Datenports eines eventuell unbenutzten Moduls erfolgt, sind die Ausgänge TXO über T2 bzw. T3 entkoppelt. Die Ausgänge TXO liefern genügend Strom, um die Infrarot-Emitter-Diode (IRED) ausreichend anzusteuern. Bei den Eingängen RXI geschieht die Entkopplung mit den Dioden D1 und D2.
 
-*) *Tatsächlich liefern die derzeit (Mitte 2018) erhältlichen CJMCU-Module wegen einer fehlerhaften Beschaltung des CP2102 anstelle der 3,3 V etwa 4,35 V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
+*) *Tatsächlich liefern manche der CJMCU-Module wegen einer fehlerhaften Beschaltung des CP2102 anstelle der 3,3 V etwa 4,35 V am Ausgang "3V3" (Details s. [Dokumentation der Module](https://godemann.de/Datasheets/CJMCU/)). Für den vorliegenden Anwendungsfall ist das unproblematisch.*
 
 ## Aufbau
 Der USB-Duo-Adapter verwendet zur Wandlung USB nach Seriell und zurück Module mit dem länglichen Namen *"CJMCU CP2102 MICRO USB to UART TTL Module 6 Pin serial Converter"*. Diese enthalten auf der USB-Seite eine USB-Buchse Mikro-B, so dass übliche Handy-Ladekabel zum Anschluss an Geräte mit USB-A-Buchse verwendet werden können. Auf der seriellen Seite sind sechs Lötaugen im 2,54-mm-Abstand zum Anschluss der Peripherie vorgesehen. Details zu diesen Modulen siehe [Dokumentation](https://godemann.de/Datasheets/CJMCU/).
