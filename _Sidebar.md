@@ -52,6 +52,7 @@
 
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
+* [esphome_vitoconnect](https://github.com/dannerph/esphome_vitoconnect):link:
 * [esp-link](https://github.com/jeelabs/esp-link):link:
 * [OptoProxy](https://github.com/dumpfheimer/OptoProxy):link:
 * [ESPHome Optolink](https://github.com/openv/openv/wiki/ESPHome-Optolink) :new:
