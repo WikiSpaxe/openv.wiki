@@ -1,31 +1,93 @@
-# Wiki Navigation  
+**[Einführung](home)**
 
-* [:house: Home](Home)  
+### [Optolink Schnittstelle](Die-Optolink-Schnittstelle)
+* [Adapter Eigenbau](Adapter-Eigenbau)
+* [Bauanleitung RS232](Bauanleitung)
+* [Bauanleitung USB](Bauanleitung-USB)
+* [LAN/USB Kombiadapter](LAN-Ethernet-&-USB-Kombiadapter)
+* [Bauanleitung LAN-Ethernet](Bauanleitung-LAN-Ethernet)
+* [Bauanleitung 3.3V TTL](Bauanleitung-3.3V-TTL)
+* [Weiterentwicklung 3.3V TTL + 3D Teile](https://github.com/openv/openv/wiki/Weiterentwicklung-3.3V-TTL-mit-3D-Gehäuse) :new:
+* [Bauanleitung LEGO](Bauanleitung-LEGO)™
+* [Bauanleitung Raspberry Pi](Bauanleitung-RaspberryPi)
+* [Bauanleitung CAN](Bauanleitung-CAN)
+* [Bauanleitung ESP8266](Bauanleitung-ESP8266)
+* [Bauanleitung OptoPi](Bauanleitung-OptoPi)
+* [openHab Integration](openHab-Integration)
+* [Bauanleitung Hovilink](Hovilink)
+* [Bauanleitung ESP32](Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing)
+* [Bauanleitung USB-Duo/Sniffer](Bauanleitung-USB_Duo-Sniffer)
+* [Bauanleitung ESP32+Ethernet+PoE+HA](https://github.com/JuergenLeber/home-assistant-optolink) :new:
 
-## Optolink-Splitter Usage  
-* :computer: [Command Syntax](010-Command-Syntax)  
-* :1234: [ByteBit Filter](015-ByteBit-Filter-additional-explanation)  
+### [Protokolle](Protokolle)
+* [GWG](Protokoll-GWG)
+* [KW (VS1-Protokoll)](Protokoll-KW)
+* [300 (VS2-Protokoll)](Protokoll-300)
 
-## Installation & Configuration  
-### Environment  
-* :electric_plug: [Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
-* :desktop_computer: [USB Devices: Fixed Naming](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
-* :file_folder: [Direct SMB/Windows Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)  
+### [Geräte](Geräte)
+* [Adressen](Adressen)
+* [Datenpunkt-Adressen](https://github.com/philippoo66/ViessData21/blob/master/DP_Listen_2.zip)
+* [Weitere Adressen](Weitere-Adressen)
+* [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
+* [Adressen Vitocal/WO1C](Adressen-Wärmepumpen-Vitotronic-WO1C)
+* [Adressen Vitocal 200-S (Bj. 2018)](Adressen-Wärmepumpen-Vitocal-200‐S-(Bj.---2018))
+* [InsideViessmannVitosoft](https://github.com/sarnau/InsideViessmannVitosoft):link:
 
-### Datapoints  
-* :scroll: [Example Configurations / Poll Lists](350-Poll-Configuration-Samples)  
-* :pushpin: [Known Parameter Addresses](310-Parameter-Addresses)  
+### [Linux Software](Linux-Software)
+* [vcontrold](https://github.com/openv/vcontrold)
+  * [Konfig vcontrold](vcontrold.xml)
+  * [vclient](https://github.com/openv/vcontrold/blob/master/doc/man/vclient.rst)
+  * [Auswertung mit RRDB](Datenauswertung-mit-RRDB)
+  * [XML-Konfiguration](vito.xml)
+  * [Hinweise XML Konfig](Voraussetzungen)
+  * [Vcontrold Kompilieren](https://github.com/openv/vcontrold/blob/master/doc/INSTALL.md)
+* [vogod](https://github.com/speters/vogod)
+* [pyvctrl](https://github.com/dirkbaechle/pyvctrl):link:
+* [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
+* [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
+* [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
 
-### Extended Capabilities  
-* :thermometer: [1-Wire Sensors (e.g. Temperature)](180-Using-1%E2%80%90Wire-Sensors)  
-* :bar_chart: [Vitolog Reading](185-Reading-the-vitolog)  
+### Python (Linux, Windows etc)
+* [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :boom: :new:
 
-## Smart Home Integration  
-* :house: [Home Assistant](210-Home-Assistant-Integration-of-Optolink%E2%80%90Splitter)  
+### Microcontroller
+* [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
+* [esphome_vitoconnect](https://github.com/dannerph/esphome_vitoconnect):link:
+* [esp-link](https://github.com/jeelabs/esp-link):link:
+* [OptoProxy](https://github.com/dumpfheimer/OptoProxy):link:
+* [ESPHome Optolink](https://github.com/openv/openv/wiki/ESPHome-Optolink) :new:
 
-## Known Issues  
-* :warning: [error: externally‐managed‐environment](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/510-error:-externally%E2%80%90managed%E2%80%90environment-%E2%80%90%E2%80%90-venv)  
-* :x: [termios.error: (22, 'Invalid argument')](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/520-termios.error:-(22,-'Invalid-argument'))  
+### [Windows Software](Windows-Software)
+* [ViessData21](https://github.com/philippoo66/ViessData21)
+* [v-control](v-control)
+* [v-commDLL](v-commDLL)
+* [IpSymcon Interface](IpSymcon-Interface)
+* [RS232 Test / VitoTest](RS232-Test)
+* [voIdent](voIdent)
+* [VitoGraph](VitoGraph)
+* [Viess-Data](Viess-Data), [Viess-Data 2.0](Viess-Data-2.0)
+* [Vies-sion](Vies-sion)
+* [Windows "Daemon"](Windows-Software)
+  * [vcontrold "lite"](openv_vcontrold-lite)
+  * [vcontrold & cygwin](vcontrold-&-cygwin)
+* [vogod](https://github.com/speters/vogod)
 
-## Version Log  
-* :label: [Version Log](990-Version-Log)  
+### [Embedded Linux Systeme](embedded-Linux-Systeme)
+* [Raspberry Pi](vcontrold-mit-Raspberry-Pi)
+  * [Auswertung mittels RRDB](vcontrold-mit-Raspberry-Pi-und-RRDB-mit-Steuerung-über-Wettervorhersage)
+  * [Auswertung mittels InfluxDB](vcontrold-mit-Raspberry-Pi-und-InfluxDB)
+  * [vitolog](https://github.com/muu55/vitolog):link:
+* [Synology USB Station 2](vcontrold-mit-Synology-USB-Station-2)
+* [FriendlyARM mini2440](FriendlyARM-mini2440)
+* [ESP32 und vcontrold .... out-of-the-box](ESP32-und-vcontrold-....-out-of-the-box)
+* [vcontrold auf OpenWrt](vcontrold-auf-OpenWrt)
+
+### [KM-Bus](KM-Bus)
+* [KM-Bus cmd 0xBF(u.c.)](KM-Bus-Command-0xBF)
+* [KM-Bus Interface](KM-Bus-Interface)
+
+### 
+* [AVR-LAN-Interface](AVR-LAN-Interface)
+* [Anlagen Galerie](Anlagen-Galerie)
+* [Motivation](Motivation)
+* [Links](Links)
