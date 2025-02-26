@@ -47,8 +47,9 @@
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 * [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
 
-### Python (Linux, Windows etc)
+### Python / Node.js (Linux, Windows etc)
 * [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :boom: :new:
+* [ViLocal: ViCare Lokal in MQTT & HA](https://github.com/kristian/ViLocal#readme) :boom: :new:
 
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
