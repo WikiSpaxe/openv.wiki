@@ -3,7 +3,7 @@ Die [_ESPHome_](https://esphome.io/)-Plattform erlaubt es, sehr komfortable eine
 
 Ein mit dieser Firmware ausgestatteter Microcontroller lässt sich danach sehr einfach in die Hausautomatisierung integrieren, insbesondere die Integration in [_Home Assistant_](https://www.home-assistant.io/) funktioniert fast aufwandslos. Bei Bedarf kann über _ESPHome_ ein eigener Web-Server in die Firmware integriert werden, so dass auch ohne Hausautomatisierung-Plattform die Ansteuerung möglich ist. Auch die Verbindung zu einem MQTT-Broker ist möglich (wurde von mir aber nicht getestet). 
 
-![viessmann_esphome_homeassistant](https://user-images.githubusercontent.com/125505649/227738187-49419693-9bc1-4e2f-97fc-7bc16a420bc4.jpg)
+![viessmann_esphome_homeassistant](https://github.com/user-attachments/assets/1621824f-2207-4922-a238-5fa22f3275f0)
 
 # Hardware
 Der von mir verwendete Optolink-Adapter orientiert sich an den [hier](https://github.com/openv/openv/wiki/Bauanleitung-ESP8266) und [hier](https://github.com/openv/openv/wiki/Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing) vorgestellten Bauanleitungen. Da die IR-LED `SFH487-2` quasi nicht mehr verfügbar ist, habe ich beim Elektronik-Händler meiner Wahl nach einer LED mit gleichem Frequenzband gesucht und bin mit der `SIR 204 EVL` fündig geworden. Den in den beiden Bauanleitungen vorgeschlagenen Vorwiderstand von 180Ω habe ich durch 220Ω ersetzt. Erst versuchsweise, weil ich 180Ω gerade nicht zur Hand hatte, inzwischen dauerhaft, weil die Schaltung so seit einigen Monaten problemlos läuft.
