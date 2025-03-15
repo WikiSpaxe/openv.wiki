@@ -77,3 +77,11 @@ number:
 
 Die vollständige Beschreibung der Konfigurationsmöglichkeiten kann in der [Dokumentation des Pull Requests](https://deploy-preview-2737--esphome.netlify.app/components/optolink.html) nachgelesen werden.
 
+# Gehäuse
+Das von mir verwendete Gehäuse ist etwas größer als für den `Wemos D1 mini` notwendig. Für den Anschluss einer Buchse, über die ich von der Gasuhr Signale über den Gasverbrauch beziehe habe ich etwas mehr Platz gebraucht.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/3c7c7307-45bb-4bb3-ac0f-70bb972a93cb" height="500px">
+<img src="https://github.com/user-attachments/assets/736fb91d-8a02-4750-bdc2-e2d8c1026cef" height="500px">
+<img src="https://github.com/user-attachments/assets/20fa65b1-f56a-4d46-a4f8-1e698e36ad75" height="500px">
+</p>
