@@ -85,3 +85,6 @@ Das von mir verwendete Gehäuse ist etwas größer als für den `Wemos D1 mini` 
 <img src="https://github.com/user-attachments/assets/736fb91d-8a02-4750-bdc2-e2d8c1026cef" height="500px">
 <img src="https://github.com/user-attachments/assets/20fa65b1-f56a-4d46-a4f8-1e698e36ad75" height="500px">
 </p>
+
+Hier die STL-Dateien meines Gehäuses für den 3D-Druck: [STL.zip](https://github.com/user-attachments/files/19270729/STL.zip).
+
