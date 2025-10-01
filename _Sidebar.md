@@ -49,6 +49,7 @@
 
 ### Python / Node.js (Linux, Windows etc)
 * [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :boom: :new:
+* [Optolink Bridge: Forward Vitoconnect Traffic to MQTT](https://github.com/kristian/optolink-bridge#readme) :boom: :new:
 * [ViLocal: ViCare ohne API/Internet in MQTT & HA einbinden](https://github.com/kristian/ViLocal#readme) :boom: :new:
 
 ### Microcontroller
