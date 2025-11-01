@@ -31,6 +31,7 @@
 * [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
 * [Adressen Vitocal/WO1C](Adressen-Wärmepumpen-Vitotronic-WO1C)
 * [Adressen Vitocal 200-S (Bj. 2018)](Adressen-Wärmepumpen-Vitocal-200‐S-(Bj.---2018))
+* [Vitodens 200-W (B2HB-19): vito.xml & vcontrold.xml](https://github.com/v3DJG6GL/home-automation/tree/main/viessmann/viessmann_vitodens_200-w_vcontrold-config) :link: :new:
 * [InsideViessmannVitosoft](https://github.com/sarnau/InsideViessmannVitosoft):link:
 
 ### [Linux Software](Linux-Software)
@@ -46,6 +47,7 @@
 * [vconnect](https://github.com/openv/vconnect) :no_entry_sign:
 * [ViTalk](https://github.com/openv/vitalk) :no_entry_sign:
 * [Home Assistant vcontrold](https://github.com/Alexandre-io/homeassistant-vcontrol) :new:
+* [Vitodens 200-W (B2HB-19): Home Assistant Konfiguration](https://github.com/v3DJG6GL/home-automation/tree/main/viessmann/viessmann_vitodens_200-w_home-assistant_config) :link: :new:
 
 ### Python / Node.js (Linux, Windows etc)
 * [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :boom: :new:
