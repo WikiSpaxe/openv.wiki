@@ -53,7 +53,7 @@
 * [OptolinkVS2-Switch: Vitoconnect & MQTT & TCP/IP zusammen](https://github.com/philippoo66/optolink-splitter/tree/develop) :boom: :new:
 * [Optolink Bridge: Forward Vitoconnect Traffic to MQTT](https://github.com/kristian/optolink-bridge#readme) :boom: :new:
 * [ViLocal: ViCare ohne API/Internet in MQTT & HA einbinden](https://github.com/kristian/ViLocal#readme) :boom: :new:
-
+* [vcontrold-Tester: Python-Script, vcontrold-Commands/Adressen automatisiert zu testen](https://github.com/v3DJG6GL/home-automation/tree/main/viessmann/vcontrold_tester) :new:
 ### Microcontroller
 * [VitoWifi ESP8266/ESP32](https://github.com/bertmelis/VitoWifi):link:
 * [esphome_vitoconnect](https://github.com/dannerph/esphome_vitoconnect):link:
