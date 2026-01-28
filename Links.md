@@ -12,4 +12,4 @@
 * https://github.com/sarnau/InsideViessmannVitosoft
 
 **Internet Shops die den original Optolink Adapter anbieten:**
-* [www.heizung24-shop.de](https://www.heizung24shop.de/aid-999285-Viessmann-Anschlussleitung-USB-Optolink-7856059.html)
+* [tga-shop.de](https://tga-shop.de/Viessmann-Anschlussleitung-USB-Optolink-7856059/70058-7856059) - drop ship delivery from Viessmann
