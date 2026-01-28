@@ -12,4 +12,4 @@
 * https://github.com/sarnau/InsideViessmannVitosoft
 
 **Internet Shops die den original Optolink Adapter anbieten:**
-* [tga-shop.de](https://tga-shop.de/Viessmann-Anschlussleitung-USB-Optolink-7856059/70058-7856059) - drop ship delivery from Viessmann
+* [tga-shop.de](https://tga-shop.de/Viessmann-Anschlussleitung-USB-Optolink-7856059/70058-7856059) - drop ship delivery durch Viessmann
