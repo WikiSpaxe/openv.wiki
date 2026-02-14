@@ -18,7 +18,7 @@
 * [Bauanleitung ESP32](Bauanleitung-ESP32-Adafruit-Feather-Huzzah32-and-Proto-Wing)
 * [Bauanleitung USB-Duo/Sniffer](Bauanleitung-USB_Duo-Sniffer)
 * [Bauanleitung ESP32+Ethernet+PoE+HA](https://github.com/JuergenLeber/home-assistant-optolink) :new:
-* [Bauanleitung-Optolink-Adapter-auf-Basis-ESP32-S3,-C6-oder-C3]
+* [Bauanleitung auf-Basis ESP32 S3, C6 oder C3](https://github.com/openv/openv/wiki/Bauanleitung-Optolink-Adapter-auf-Basis-ESP32-S3,-C6-oder-C3)
 
 ### [Protokolle](Protokolle)
 * [GWG](Protokoll-GWG)
