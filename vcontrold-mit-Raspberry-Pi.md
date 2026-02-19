@@ -479,8 +479,9 @@ Documentation=https://github.com/openv/vcontrold
 After=networking.service
 
 [Service]
-Type=simple
-ExecStart=/home/pi/openv/startup.sh
+Type=forking
+ExecStart=/usr/sbin/vcontrold -v -P /run/vcontrol.pid
+PIDFile=/run/vcontrol.pid
 Restart=always
 
 [Install]
