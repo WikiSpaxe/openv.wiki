@@ -32,7 +32,7 @@
 * [Vito-Masterdateien](Vorschlag__Vito-Masterdateien)
 * [Adressen Vitocal/WO1C](Adressen-Wärmepumpen-Vitotronic-WO1C)
 * [Adressen Vitocal 200-S (Bj. 2018)](Adressen-Wärmepumpen-Vitocal-200‐S-(Bj.---2018))
-* [Adressen / Datenpunkte Vitocal 200-G BWP 108](https://github.com/openv/openv/wiki/Adressen---Datenpunkte-Vitocal-200%E2%80%90G-BWP-108)
+* [Adressen Vitocal 200-G BWP 108](https://github.com/openv/openv/wiki/Adressen---Datenpunkte-Vitocal-200%E2%80%90G-BWP-108)
 * [Vitodens 200-W (B2HB-19): vito.xml & vcontrold.xml](https://github.com/v3DJG6GL/home-automation/tree/main/viessmann/viessmann_vitodens_200-w_vcontrold-config) :link: :new:
 * [InsideViessmannVitosoft](https://github.com/sarnau/InsideViessmannVitosoft):link:
 
