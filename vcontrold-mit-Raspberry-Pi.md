@@ -480,8 +480,9 @@ After=networking.service
 
 [Service]
 Type=forking
-ExecStart=/usr/sbin/vcontrold -v -P /run/vcontrol.pid
-PIDFile=/run/vcontrol.pid
+User=pi
+ExecStart=/usr/sbin/vcontrold -v -P /opt/vcontrold/vcontrol.pid
+PIDFile=/opt/vcontrold/vcontrol.pid
 Restart=always
 
 [Install]
