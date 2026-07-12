@@ -4,7 +4,6 @@ Diese Seite sammelt Datenpunkt-Adressen fuer Viessmann Vitocal 300-G Anlagen mit
 
 Die vollstaendige Tabelle liegt als CSV im `esphome_vitoconnect` Repository:
 
-* CSV: https://github.com/MichaelSp/esphome_vitoconnect/blob/main/docs/addresses/vitocal-300g-vbc700-bw-ww.csv
 * Rohdaten: https://raw.githubusercontent.com/MichaelSp/esphome_vitoconnect/main/docs/addresses/vitocal-300g-vbc700-bw-ww.csv
 
 ## Umfang
