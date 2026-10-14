@@ -63,7 +63,6 @@
 * [esphome_vitoconnect](https://github.com/dannerph/esphome_vitoconnect):link:
 * [esp-link](https://github.com/jeelabs/esp-link):link:
 * [OptoProxy](https://github.com/dumpfheimer/OptoProxy):link:
-* [ESPHome Optolink](https://github.com/openv/openv/wiki/ESPHome-Optolink)
 
 ### [Windows Software](Windows-Software)
 * [ViessData21](https://github.com/philippoo66/ViessData21)
