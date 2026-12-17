@@ -9,8 +9,8 @@ read;0x0078;3;'raw' -> ibnDate
 read;0x0080;1;'raw' -> sysStatus
 read;0x7700;1;1;True -> vitoAnlagenschema (Anlagenschema)
 read;0x06EE;2;'raw' -> kaeltekreisID (Bestimmt einen speziellen Sub-Typ des Kaeltekreises)
-read;0x08E0;8;'raw' -> dateTime (BCD YY YY MM DD UTCoffset HH mm ss)
-read;0x08E0;8;'raw';True -> dateTimeBCD (BCD YY YY MM DD UTCoffset HH mm ss)
+read;0x08E0;8;'raw' -> dateTime (BCD YY YY MM DD WD HH mm ss, WD = Wochentag, 00 = Montag)
+read;0x08E0;8;'raw';True -> dateTimeBCD (BCD YY YY MM DD WD HH mm ss, WD = Wochentag, 00 = Montag)
 read;0x08E1;4;'raw';False -> dateTimeUTC (Unix Timestamp localtime)
 read;0x08E8;4;'raw';False -> dateTimeLastSet (Zuletzt von Hand eingestellte Zeit)
 read;0x011E;2;0.1;True -> tempSauggas (Temperatur Sauggas in Grad C)
